@@ -14927,5 +14927,13 @@ var pre=false;try{pre=localStorage.getItem('statoz_zh_trad')==='1';}catch(e){}if
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
+<script>(function(){var sp;function w(sel,txt,fs,cs){if(!sp){sp=document.createElement('span');sp.style.cssText='position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;pointer-events:none';document.body.appendChild(sp)}sp.style.fontFamily=cs.fontFamily;sp.style.fontWeight=cs.fontWeight;sp.style.letterSpacing=cs.letterSpacing;sp.style.fontSize=fs+'px';sp.textContent=txt;return sp.getBoundingClientRect().width}
+function fit(sel){try{var o=sel.options[sel.selectedIndex];if(!o||!sel.clientWidth)return;sel.style.removeProperty('font-size');var cs=getComputedStyle(sel);var fs=parseFloat(cs.fontSize);var avail=sel.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-36;var n=0;while(w(sel,o.text,fs,cs)>avail&&fs>10&&n++<40)fs-=0.5;if(fs!==parseFloat(cs.fontSize))sel.style.setProperty('font-size',fs+'px','important')}catch(e){}}
+function all(){var l=document.querySelectorAll('.field select');for(var i=0;i<l.length;i++)fit(l[i])}
+function go(){all();setTimeout(all,300);setTimeout(all,1000);setTimeout(all,2500)}
+document.addEventListener('change',function(e){if(e.target&&e.target.tagName==='SELECT'){fit(e.target);setTimeout(all,60)}},true);window.addEventListener('resize',all);window.addEventListener('orientationchange',function(){setTimeout(all,300)});document.addEventListener('visibilitychange',function(){if(!document.hidden)all()});
+if(window.ResizeObserver){try{new ResizeObserver(all).observe(document.body)}catch(e){}}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(all);
+if(document.readyState==='complete')go();else window.addEventListener('load',go)})();</script>
 </body>
 </html>
