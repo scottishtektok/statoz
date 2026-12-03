@@ -14967,7 +14967,7 @@ function breaker(){head();document.getElementById('qzT').textContent='🧱 Quiz 
     if(o.length<PN)return false;o=shuffle(o);
     waves.push({r:r,d:d,o:o});return false;});
   if(waves.length<3){intro();return;}
-  var HINT0='Move the paddle so the dotted line points at a brick.',HINT1='Drag to move the paddle.';
+  var HINT0='Get ready to catch the ball with the paddle.',HINT1='Drag to move the paddle.';
   var G={i:0,score:0,streak:0,lives:3,right:0,miss:[],over:false};
   var PXF='font-family:ui-monospace,Menlo,Consolas,monospace;';
   main.innerHTML='<div class="qz-body"><div class="qz-stats" style="padding:0"><span class="qz-chip" id="bkS" style="'+PXF+'"></span><span class="qz-chip" id="bkL"></span><span class="qz-chip" style="margin-left:auto;'+PXF+'" id="bkN"></span></div><p class="qz-ins" id="bkQ" style="min-height:3.2em"></p><div style="position:relative;border:3px solid #2f6bff;box-shadow:0 0 0 3px #12235a;background:#080c26"><canvas id="bkC" style="display:block;width:100%;image-rendering:pixelated;touch-action:none;cursor:crosshair"></canvas><div style="position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.09) 0 1px,transparent 1px 3px)"></div></div><p id="bkM" style="margin:8px 0 0;font-weight:800;font-size:13px;color:#475569;text-align:center;min-height:2.6em;'+PXF+'">'+HINT0+'</p></div>';
@@ -14979,7 +14979,7 @@ function breaker(){head();document.getElementById('qzT').textContent='🧱 Quiz 
   function hud(){document.getElementById('bkS').textContent=tr('score')+' '+G.score+(G.streak>=3?' 🔥':'');document.getElementById('bkL').textContent='❤️'.repeat(G.lives)+'🖤'.repeat(3-G.lives);document.getElementById('bkN').textContent=Math.min(G.i+1,N)+' / '+waves.length;}
   function msg(t,col){var m=document.getElementById('bkM');if(m){m.textContent=t;m.style.color=col||'#475569';}}
   function speed(){return 230+G.i*14;}
-  function dock(){touched=false;ball.on=true;ball.vx=0;ball.vy=0;bounce=0;ball.ang=(Math.random()<.5?-1:1)*(.3+Math.random()*.3);launchAt=performance.now()+3500;lastSec=0;msg(HINT0);}
+  function dock(){touched=false;ball.on=true;ball.vx=0;ball.vy=0;bounce=0;ball.ang=(Math.random()<.5?-1:1)*(1.05+Math.random()*.08);launchAt=performance.now()+2500;lastSec=0;msg(HINT0);}
   function wave(){var w=waves[G.i];document.getElementById('bkQ').textContent=w.d;var n=w.o.length,g=4,bw=(W-(n+1)*g)/n;bricks=w.o.map(function(r,k){return {r:r,ok:r===w.r||(r.subject===w.r.subject&&r.term===w.r.term),x:Math.round(g+k*(bw+g)),y:8,w:Math.round(bw),h:BH,alive:true,state:''};});dock();wait=0;hud();}
   function launch(){if(!ball.on||wait||G.over)return;var sp=speed(),a=ball.ang||0;ball.on=false;ball.vx=Math.sin(a)*sp;ball.vy=-Math.cos(a)*sp;msg(HINT1);}
   function boom(x,y,col,n){for(var i=0;i<(n||14);i++){var a=Math.random()*6.28,v=40+Math.random()*120;fx.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:.55,col:col});}}
@@ -15011,8 +15011,8 @@ function breaker(){head();document.getElementById('qzT').textContent='🧱 Quiz 
     stars.forEach(function(s){var a=.35+.45*Math.abs(Math.sin(tw*1.4+s.p));ctx.fillStyle='rgba(255,255,255,'+a.toFixed(2)+')';ctx.fillRect(Math.round(s.x*W),Math.round(s.y*H),s.r,s.r);});
     bricks.forEach(function(b){if(b.alive||b.state==='show')drawBrick(b);});
     // ball
-    if(ball.on){ball.x=pad.x;ball.y=PY()-9;if(!wait&&!G.over){var left=Math.ceil((launchAt-now)/1000);if(left!==lastSec&&left>=1&&left<=3){lastSec=left;msg('Launching in '+left+'… '+'move the paddle so the dotted line points at a brick.');}if(now>=launchAt)launch();}
-      if(ball.on){ctx.fillStyle='rgba(109,240,255,.85)';var dx=Math.sin(ball.ang),dy=-Math.cos(ball.ang);for(var dd=14;dd<H*2;dd+=14){var qy=ball.y+dy*dd;if(qy<BH+8)break;var ux=ball.x+dx*dd-5,PP=2*(W-10);ux=((ux%PP)+PP)%PP;var qx=(ux<=W-10?ux:PP-ux)+5;ctx.fillRect(Math.round(qx)-1,Math.round(qy)-1,3,3);}}}
+    if(ball.on){ball.x=pad.x;ball.y=PY()-9;if(!wait&&!G.over){var left=Math.ceil((launchAt-now)/1000);if(left!==lastSec&&left>=1&&left<=3){lastSec=left;msg('Launching in '+left+'… get ready to catch the ball.');}if(now>=launchAt)launch();}
+      }
     else if(!wait){var steps=3;for(var st=0;st<steps;st++){ball.x+=ball.vx*dt/steps;ball.y+=ball.vy*dt/steps;
       if(ball.x<5){ball.x=5;ball.vx=Math.abs(ball.vx);}if(ball.x>W-5){ball.x=W-5;ball.vx=-Math.abs(ball.vx);}if(ball.y<5){ball.y=5;ball.vy=Math.abs(ball.vy);}
       for(var k=0;k<bricks.length;k++){var b=bricks[k];if(!b.alive)continue;if(ball.x>b.x-4&&ball.x<b.x+b.w+4&&ball.y>b.y-4&&ball.y<b.y+b.h+4){var ox=Math.min(ball.x-(b.x-4),b.x+b.w+4-ball.x),oy=Math.min(ball.y-(b.y-4),b.y+b.h+4-ball.y);if(ox<oy){ball.vx=ball.x<b.x+b.w/2?-Math.abs(ball.vx):Math.abs(ball.vx);}else{ball.vy=ball.y<b.y+b.h/2?-Math.abs(ball.vy):Math.abs(ball.vy);}bounce++;hitBrick(b);break;}}
