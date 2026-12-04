@@ -503,6 +503,10 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
   .field label{margin:0 0 3px}
   .field select{min-height:38px;padding:5px 10px}
   .titleblock{background:#fff}
+  .titleblock{box-shadow:0 -2px 8px rgba(30,64,175,.08),0 5px 0 0 #fff}
+  .tb-merge>div:nth-child(2){display:none}
+  .tb-merge>div:first-child small{font-size:0}
+  .tb-merge>div:first-child small::after{content:'Subject \00b7  Level';font-size:8.5px}
   .titleblock div{padding:4px 6px}
   .titleblock b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;font-size:11px}
   .tb-cards,.tb-quiz{min-width:46px!important;padding:4px 6px!important}
@@ -11306,6 +11310,9 @@ renderAll();
     var wide=window.innerWidth>=960;
     document.getElementById('tbSubj').textContent=all?'All':(wide?sv:(SA[sv]||sv));
     document.getElementById('tbLvl').textContent=all?'All':(wide?lvv:(LA[lvv]||lvv));
+    var merge=window.innerWidth<=560;tb.classList.toggle('tb-merge',merge);
+    tb.style.gridTemplateColumns=merge?'2fr .8fr auto auto':'1.5fr 1fr .75fr auto auto';
+    if(merge&&!all)document.getElementById('tbSubj').textContent=(SA[sv]||sv)+' \u00b7 '+(LA[lvv]||lvv);
     var line=window.innerHeight*0.35,n=1;
     for(var k=0;k<cs.length;k++){if(cs[k].getBoundingClientRect().top<=line)n=k+1;}
     var pi=document.getElementById('pageInfo'),pag=document.getElementById('pagination'),off=0;
