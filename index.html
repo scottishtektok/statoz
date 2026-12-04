@@ -512,7 +512,8 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
   .titleblock{box-shadow:0 -2px 8px rgba(30,64,175,.08),0 5px 0 0 #fff}
   .tb-merge>div:nth-child(2){display:none}
   .tb-merge>div:first-child b{font-size:10.5px;letter-spacing:-.01em;white-space:nowrap;display:block}
-  .tb-merge>div:nth-child(3){padding-left:4px;padding-right:4px}
+  .tb-merge>div:nth-child(3){padding-left:6px;padding-right:6px}
+  .tb-merge>div:nth-child(3) b{overflow:visible;text-overflow:clip;white-space:nowrap}
   .tb-merge>div:first-child small{font-size:0}
   .tb-merge>div:first-child small::after{content:'Subject \00b7  Level';font-size:8.5px}
   .titleblock div{padding:4px 6px}
@@ -11319,7 +11320,7 @@ renderAll();
     document.getElementById('tbSubj').textContent=all?'All':(wide?sv:(SA[sv]||sv));
     document.getElementById('tbLvl').textContent=all?'All':(wide?lvv:(LA[lvv]||lvv));
     var merge=window.innerWidth<=560;tb.classList.toggle('tb-merge',merge);
-    tb.style.gridTemplateColumns=merge?'2.4fr .55fr auto auto':'1.5fr 1fr .75fr auto auto';
+    tb.style.gridTemplateColumns=merge?'1fr auto auto auto':'1.5fr 1fr .75fr auto auto';
     if(merge&&!all)document.getElementById('tbSubj').textContent=(SA[sv]||sv)+' \u00b7 '+(LA[lvv]||lvv);
     var line=window.innerHeight*0.35,n=1;
     for(var k=0;k<cs.length;k++){if(cs[k].getBoundingClientRect().top<=line)n=k+1;}
