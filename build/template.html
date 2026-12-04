@@ -506,8 +506,13 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
 @media(max-width:560px){
   #resultSummary{display:none}
   .status-strip{display:none}
-  .search-row #cmdBtnPhone{flex:0 0 auto;width:66px!important;min-height:48px;padding:3px 4px!important;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:10px!important;line-height:1.1;text-align:center;white-space:normal}
-  .search-row #cmdBtnPhone .ec-i{font-size:19px;line-height:1}
+  .search-row{align-items:center}
+  .control-card .search-wrap input{min-height:38px;height:38px;padding-top:5px;padding-bottom:5px}
+  .search-row #cmdBtnPhone{flex:0 0 auto;width:auto!important;min-height:38px;height:38px;padding:0 8px!important;border-radius:14px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:4px;font-size:12px!important;line-height:1;text-align:center;white-space:nowrap}
+  .search-row #cmdBtnPhone .ec-i{font-size:16px;line-height:1}
+  .control-card .search-wrap input::placeholder{font-size:14px}
+  .control-card .search-wrap input:placeholder-shown{padding-right:8px}
+  .control-card .search-wrap input{padding-left:12px;padding-right:30px}
   .search-row #cmdBtnPhone .ec-t{display:none}
   .search-row #cmdBtnPhone .ec-s{display:block!important}
   .header-strapline{font-size:11.5px;margin-top:2px}
