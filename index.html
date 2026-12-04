@@ -494,6 +494,19 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
   .site-header .toolname{font-size:26px}
   .header-strapline{font-size:12px; margin-top:4px}
 }
+@media(max-width:560px){
+  .site-header .brand-logo-wide{width:80%!important;margin:0 auto}
+  .header-strapline{font-size:11.5px;margin-top:2px}
+  .site-header{margin-bottom:8px}
+  .control-card{padding:10px 8px;gap:6px}
+  .field{padding:6px 10px}
+  .field label{margin:0 0 3px}
+  .field select{min-height:38px;padding:5px 10px}
+  .titleblock{background:#fff}
+  .titleblock div{padding:4px 6px}
+  .titleblock b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;font-size:11px}
+  .tb-cards,.tb-quiz{min-width:46px!important;padding:4px 6px!important}
+}
   .no-diagram{margin:0;padding:18px 10px;text-align:center;font-size:13px;color:var(--muted)}
   .tr-foot{margin:10px 0 0;font-size:11.5px;line-height:1.4;color:var(--muted)}
   .simple{margin:2px 0 6px;font-size:16px;line-height:1.5;font-weight:600;color:var(--ink)}
@@ -11299,7 +11312,7 @@ renderAll();
     if(pi&&pag&&!pag.classList.contains('hidden')){var m=/Page (\d+)/.exec(pi.textContent);if(m)off=(parseInt(m[1],10)-1)*(typeof PAGE_SIZE==='number'?PAGE_SIZE:30);}
     var st=document.getElementById('resultSummary').querySelectorAll('strong')[1];
     var total=st?st.textContent:(off+cs.length);
-    document.getElementById('tbNum').textContent=(off+n)+' of '+total;
+    document.getElementById('tbNum').textContent=(off+n)+'/'+total;
     tb.classList.remove('off');
   }
   var cb=document.getElementById('tbCards');if(cb)cb.addEventListener('click',function(){if(typeof openFlashcards==='function')openFlashcards();try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'feature/flashcards',title:'Flashcards opened (title bar)',event:true});}catch(e){}});
@@ -15443,7 +15456,7 @@ document.getElementById('qzX').addEventListener('click',close);
 modal.addEventListener('click',function(e){if(e.target===modal)close();});
 document.addEventListener('keydown',function(e){if(modal.classList.contains('hidden'))return;if(e.key==='Escape')close();else if(S&&!S.answered&&/^[1-6]$/.test(e.key)&&S.qs[S.i]){var q0=S.qs[S.i];if(q0.fmt==='order')tap(+e.key-1);else if(q0.fmt==='match')return;else if(+e.key<=q0.opts.length)answer(+e.key-1);}else if(S&&S.answered&&(e.key==='Enter'||e.key===' ')){var nb=document.getElementById('qzNext');if(nb&&document.activeElement!==nb){e.preventDefault();nb.click();}}});
 var tb=document.getElementById('titleBlock'),cb=document.getElementById('tbCards');
-if(tb&&cb){var b=document.createElement('button');b.type='button';b.id='tbQuiz';b.className='tb-quiz';b.setAttribute('aria-label',tr('tip'));b.title=tr('tip');b.innerHTML='<span class="tb-cap" aria-hidden="true">🏆</span><span class="tb-lbl" aria-hidden="true">'+tr('games')+'</span>';tb.appendChild(b);tb.style.gridTemplateColumns='1.15fr .85fr .9fr auto auto';function relabel(){b.setAttribute('aria-label',tr('tip'));b.title=tr('tip');var l=b.querySelector('.tb-lbl');if(l)l.textContent=tr('games');}try{langEl.addEventListener('change',relabel);}catch(e){}relabel();b.addEventListener('click',function(){open();try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'feature/quiz',title:'Quiz opened',event:true});}catch(e){}});}
+if(tb&&cb){var b=document.createElement('button');b.type='button';b.id='tbQuiz';b.className='tb-quiz';b.setAttribute('aria-label',tr('tip'));b.title=tr('tip');b.innerHTML='<span class="tb-cap" aria-hidden="true">🏆</span><span class="tb-lbl" aria-hidden="true">'+tr('games')+'</span>';tb.appendChild(b);tb.style.gridTemplateColumns='1.5fr 1fr .75fr auto auto';function relabel(){b.setAttribute('aria-label',tr('tip'));b.title=tr('tip');var l=b.querySelector('.tb-lbl');if(l)l.textContent=tr('games');}try{langEl.addEventListener('change',relabel);}catch(e){}relabel();b.addEventListener('click',function(){open();try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'feature/quiz',title:'Quiz opened',event:true});}catch(e){}});}
 })();
 </script><script>/* Answer Builder bank. Each item: id, s=subject, lv=minimum level (N4,N5,H,AH), cw, t=glossary term, q, slots, why.
    slot: {lab, pre, o:[right,wrong,wrong]}  link slot: {lab, link:true, o:[...], good:[...]}
