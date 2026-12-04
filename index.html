@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- STATOZ (c) Scottish TekTok. All rights reserved. Unauthorised copying, republication or reuse of this file, its content, diagrams or translations is prohibited. Build e9f496b1e1bc -->
+<!-- STATOZ (c) Scottish TekTok. All rights reserved. Unauthorised copying, republication or reuse of this file, its content, diagrams or translations is prohibited. Build 47c9e02a4b11 -->
 <meta name="copyright" content="(c) Scottish TekTok. All rights reserved.">
-<meta name="statoz-build" content="e9f496b1e1bc">
+<meta name="statoz-build" content="47c9e02a4b11">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
@@ -14901,12 +14901,12 @@ function blaster(){head();document.getElementById('qzT').textContent='🚀 Brain
   var cv=document.getElementById('bzC'),ctx=cv.getContext('2d'),W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1);
   function size(){W=Math.max(240,cv.parentNode.clientWidth);H=Math.max(230,Math.min(400,window.innerHeight-360));cv.style.height=H+'px';cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.imageSmoothingEnabled=false;}
   size();
-  var DUR=7000,fz=0,ship={x:W/2,tx:W/2,hurt:0},bul=[],fx=[],haz=[],pods=[],t0=0,last=0,lastShot=0,pressed=false,wait=0,stars=[],hzT=0,tw=0;
+  var DUR=8200,fz=0,ship={x:W/2,tx:W/2,hurt:0},bul=[],fx=[],haz=[],pods=[],t0=0,last=0,lastShot=0,pressed=false,wait=0,stars=[],hzT=0,tw=0;
   for(var s=0;s<46;s++)stars.push({x:Math.random(),y:Math.random(),r:Math.random()<.2?3:2,p:Math.random()*6});
   var PH=70,SHIP_Y=function(){return H-34;};
   function hud(){document.getElementById('bzS').textContent=tr('score')+' '+G.score+(G.streak>=3?' 🔥':'');document.getElementById('bzL').textContent='❤️'.repeat(G.lives)+'🖤'.repeat(3-G.lives);document.getElementById('bzN').textContent=Math.min(G.i+1,N)+' / '+waves.length;}
   function msg(t,col){var m=document.getElementById('bzM');if(m){m.textContent=t;m.style.color=col||'#475569';}}
-  function wave(){var w=waves[G.i];document.getElementById('bzQ').textContent=w.d;pods=w.o.map(function(r,k){return {r:r,ok:r===w.r||(r.subject===w.r.subject&&r.term===w.r.term),col:k,row:0,alive:true,state:''};});DUR=Math.max(4200,7000-G.i*300);t0=performance.now();wait=0;bul=[];haz=[];hzT=1.6;hud();}
+  function wave(){var w=waves[G.i];document.getElementById('bzQ').textContent=w.d;pods=w.o.map(function(r,k){return {r:r,ok:r===w.r||(r.subject===w.r.subject&&r.term===w.r.term),col:k,row:0,alive:true,state:''};});DUR=Math.max(5000,8200-G.i*300);t0=performance.now();wait=0;bul=[];haz=[];hzT=1.6;hud();}
   function podXY(p,now){var n=pods.length,g=4,pw=(W-(n+1)*g)/n,x=g+p.col*(pw+g),travel=SHIP_Y()-24-PH-6,y=6+Math.min(1,(now-t0)/DUR)*travel;return {x:Math.round(x),y:Math.round(y+(Math.floor(now/400+p.col)%2)*2),w:Math.round(pw),h:PH};}
   function wrap(t,mw,fs){ctx.font='800 '+fs+'px system-ui,sans-serif';var ws=t.split(/\s+/),lines=[],cur='';ws.forEach(function(w){var n=cur?cur+' '+w:w;if(ctx.measureText(n).width<=mw||!cur)cur=n;else{lines.push(cur);cur=w;}});if(cur)lines.push(cur);return lines;}
   function fire(px,py){var now=performance.now();if(wait||G.over||now-lastShot<320)return;lastShot=now;var sx=ship.x,sy=SHIP_Y()-16,tg=null;if(py!==undefined)pods.forEach(function(p){var r=p._r;if(p.alive&&r&&px>=r.x&&px<=r.x+r.w&&py>=r.y&&py<=r.y+r.h)tg=p;});var vx=0,vy=-1;if(tg){var dx=tg._r.x+tg._r.w/2-sx,dy=tg._r.y+tg._r.h/2-sy,L=Math.sqrt(dx*dx+dy*dy)||1;vx=dx/L;vy=dy/L;}bul.push({x:sx,y:sy,vx:vx,vy:vy,tg:tg});}
