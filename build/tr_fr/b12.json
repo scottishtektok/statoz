@@ -1,0 +1,263 @@
+[
+ {
+  "k": "Graphic Communication|Drawing sets",
+  "fr": {
+   "t": "Jeu de dessins",
+   "s": "Un ensemble de dessins qui montrent ensemble un produit ou un bâtiment en entier.",
+   "e": "En anglais courant : « set » peut désigner un groupe de choses qui vont ensemble.",
+   "x": "Le jeu de dessins de la lampe contient un dessin d'ensemble et un dessin de chaque pièce."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing flat surfaces",
+  "fr": {
+   "t": "Représentation d'un méplat",
+   "s": "Fines lignes croisées dessinées sur une pièce ronde pour montrer qu'une face est plane.",
+   "e": "Il ne s'agit pas de faire paraître une surface plane : c'est un symbole dessiné sur une pièce ronde.",
+   "x": "Les lignes croisées sur l'arbre montrent un méplat où se place une clé."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing a web",
+  "fr": {
+   "t": "Représentation d'une nervure",
+   "s": "Dans une coupe, une mince paroi de renfort (nervure) coupée dans le sens de la longueur n'est pas hachurée.",
+   "e": "En anglais courant : « web » signifie la toile d'une araignée. Ici, c'est une mince paroi de renfort dans une pièce.",
+   "x": "La nervure du support n'est pas hachurée dans la vue en coupe."
+  }
+ },
+ {
+  "k": "Graphic Communication|Partial views",
+  "fr": {
+   "t": "Vues partielles",
+   "s": "Une vue qui montre seulement la partie utile d'un objet, et non l'objet entier.",
+   "e": "En anglais courant : « partial » veut dire incomplet.",
+   "x": "Une vue partielle montre seulement la face inclinée de la pièce."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital advertising",
+  "fr": {
+   "t": "Publicité numérique",
+   "s": "Des publicités qui apparaissent sur des écrans, comme les sites web, les applications et les réseaux sociaux.",
+   "e": "En anglais courant : « digital » veut dire qui utilise des ordinateurs ou des écrans.",
+   "x": "Une bannière publicitaire sur un site d'actualités est de la publicité numérique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Internet advertising",
+  "fr": {
+   "t": "Publicité sur internet",
+   "s": "Des publicités diffusées en ligne, comme les bannières, les fenêtres pop-up et les vidéos publicitaires.",
+   "e": "En anglais courant : « the internet » est le réseau mondial d'ordinateurs.",
+   "x": "Une publicité vidéo se lance avant un extrait sur un site de vidéos."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphics in society",
+  "fr": {
+   "t": "Le graphisme dans la société",
+   "s": "La façon dont les éléments graphiques, comme les publicités et les panneaux, influencent les gens et le monde autour d'eux.",
+   "e": "En anglais courant : « society » désigne toutes les personnes qui vivent ensemble dans un lieu.",
+   "x": "Les panneaux routiers aident à assurer la sécurité des gens : c'est un exemple de graphisme dans la société."
+  }
+ },
+ {
+  "k": "Graphic Communication|Section (Printing)",
+  "fr": {
+   "t": "Cahier (imprimerie)",
+   "s": "Une feuille imprimée pliée en un groupe de pages.",
+   "e": "En anglais courant : « section » est une partie de quelque chose, comme une section d'un livre ou un quartier d'orange. En imprimerie, une « section » est une feuille imprimée pliée.",
+   "x": "L'imprimeur a plié la feuille en un cahier de huit pages."
+  }
+ },
+ {
+  "k": "Practical Woodworking|G clamp",
+  "fr": {
+   "t": "Serre-joint en C",
+   "s": "Un serre-joint en forme de C. On tourne la vis pour serrer fermement le bois.",
+   "e": "En anglais courant : « clamp » sert à tenir des objets serrés. Le « G » décrit sa forme.",
+   "x": "Utiliser un serre-joint en C pour maintenir l'assemblage collé pendant le séchage."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Band clamp",
+  "fr": {
+   "t": "Serre-joint à sangle",
+   "s": "Une sangle qui entoure un cadre et qui se serre pour le maintenir pendant que la colle sèche.",
+   "e": "En anglais courant : « band » est une bande de matière, ou un groupe de musiciens.",
+   "x": "Un serre-joint à sangle maintient les quatre côtés d'un cadre."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Knifing and notching",
+  "fr": {
+   "t": "Traçage au couteau et encoche",
+   "s": "Marquer un trait avec un couteau, puis couper une petite rainure en V pour que la scie démarre exactement au bon endroit.",
+   "e": "En anglais courant : « notch » est une petite entaille ou un niveau sur une échelle.",
+   "x": "Il a tracé la ligne d'épaulement au couteau et fait une encoche avant de scier le tenon."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Squareness",
+  "fr": {
+   "t": "Équerrage",
+   "s": "La précision avec laquelle deux arêtes se rencontrent à 90°. On la vérifie avec une équerre.",
+   "e": "En anglais courant : « square » est une forme à quatre côtés égaux. Ici, l'équerrage veut dire un angle droit exact.",
+   "x": "Elle a vérifié l'équerrage de l'extrémité avec une équerre."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Granny's tooth",
+  "fr": {
+   "t": "Guimbarde",
+   "s": "Un outil à main avec une petite lame qui rend le fond d'une rainure plat et d'une profondeur régulière.",
+   "e": "En anglais courant : ce n'est pas une partie du corps. Le nom est un vieux surnom de l'outil.",
+   "x": "Utiliser une guimbarde pour rendre le fond de la feuillure plat."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Turning blank",
+  "fr": {
+   "t": "Bloc à tourner",
+   "s": "Un morceau de bois préparé pour être tourné sur un tour.",
+   "e": "En anglais courant : « blank » veut dire vide.",
+   "x": "Raboter les angles du bloc à tourner avant de le mettre sur le tour."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Twist drill bit",
+  "fr": {
+   "t": "Foret hélicoïdal",
+   "s": "Un foret avec des rainures en spirale qui perce des trous ronds.",
+   "e": "En anglais courant : « to twist » veut dire tourner. Ici, ce mot décrit la forme en spirale.",
+   "x": "Un foret hélicoïdal perce le trou pour la vis."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Tee halving joint",
+  "fr": {
+   "t": "Assemblage à mi-bois en T",
+   "s": "Un assemblage en forme de T où chaque pièce est entaillée de la moitié de son épaisseur pour qu'elles soient à fleur.",
+   "e": "En anglais courant : « tee » est la lettre T, ou un support utilisé au golf.",
+   "x": "Un assemblage à mi-bois en T relie la traverse au milieu du pied."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Corner halving joint",
+  "fr": {
+   "t": "Assemblage à mi-bois d'angle",
+   "s": "Un assemblage où deux pièces se rencontrent à un angle, chacune entaillée de la moitié de son épaisseur.",
+   "e": "En anglais courant : « corner » est l'endroit où deux arêtes se rencontrent.",
+   "x": "L'assemblage à mi-bois d'angle relie les deux traverses supérieures du cadre."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Machine vice",
+  "fr": {
+   "t": "Étau de machine",
+   "s": "Un étau solide fixé sur la table d'une machine. Il maintient le métal immobile pendant qu'on le coupe ou qu'on le perce.",
+   "e": "En anglais courant : « vice » peut aussi désigner une mauvaise habitude.",
+   "x": "Serrer la barre dans l'étau de machine avant de percer."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Through hole",
+  "fr": {
+   "t": "Trou débouchant",
+   "s": "Un trou qui traverse complètement la matière.",
+   "e": "En anglais courant : « hole » est un vide. « Through » veut dire d'un côté à l'autre.",
+   "x": "Un trou débouchant laisse passer le boulon à travers la plaque."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Twist drill bit",
+  "fr": {
+   "t": "Foret hélicoïdal",
+   "s": "Un foret avec des rainures en spirale qui perce des trous ronds.",
+   "e": "En anglais courant : « to twist » veut dire tourner. Ici, ce mot décrit la forme en spirale.",
+   "x": "Un foret hélicoïdal perce le trou pour la vis."
+  }
+ },
+ {
+  "k": "Engineering Science|Pitch circle diameter",
+  "fr": {
+   "t": "Diamètre primitif",
+   "s": "La taille du cercle imaginaire situé à mi-hauteur des dents d'un engrenage, utilisée pour mesurer les engrenages.",
+   "e": "En anglais courant : « pitch » peut désigner la hauteur d'un son, ou un discours de vente.",
+   "x": "Deux engrenages s'engrènent correctement quand leurs cercles primitifs se touchent."
+  }
+ },
+ {
+  "k": "Graphic Communication|Blueprint",
+  "fr": {
+   "t": "Plan bleu",
+   "s": "Un dessin technique, traditionnellement en lignes blanches sur papier bleu, qui montre comment fabriquer ou construire quelque chose.",
+   "e": "En anglais courant : « blueprint » peut désigner un plan détaillé ou une idée pour quelque chose.",
+   "x": "Le constructeur a travaillé d'après le plan bleu de l'extension."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ray tracing",
+  "fr": {
+   "t": "Lancer de rayons",
+   "s": "Une méthode qui permet à l'ordinateur de créer des images réalistes en suivant le trajet de la lumière.",
+   "e": "En anglais courant : « ray » est un rayon de lumière et « tracing » veut dire suivre une ligne.",
+   "x": "Le lancer de rayons rend le verre transparent, avec de vrais reflets."
+  }
+ },
+ {
+  "k": "Graphic Communication|Projection line",
+  "fr": {
+   "t": "Ligne de projection",
+   "s": "Une fine ligne qui relie le même point dans deux vues différentes d'un dessin.",
+   "e": "En anglais courant : « projection » peut désigner une prévision sur l'avenir, ou la projection d'un film sur un écran.",
+   "x": "Les lignes de projection relient la vue de face à la vue de dessus."
+  }
+ },
+ {
+  "k": "Graphic Communication|Engineering drawing",
+  "fr": {
+   "t": "Dessin industriel",
+   "s": "Un dessin qui indique exactement au fabricant comment réaliser une pièce, avec des dimensions et des notes.",
+   "e": "En anglais courant : « drawing » peut être un croquis ou une image.",
+   "x": "Le dessin industriel indique le diamètre du trou et sa tolérance."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dimension",
+  "fr": {
+   "t": "Cote",
+   "s": "Une mesure sur un dessin, comme la longueur, la largeur ou le diamètre.",
+   "e": "En anglais courant : « dimension » peut aussi désigner un aspect, comme dans « a new dimension ».",
+   "x": "La cote indique que la plaque mesure 80 mm de long."
+  }
+ },
+ {
+  "k": "Graphic Communication|BSI (British Standards Institute)",
+  "fr": {
+   "t": "BSI (British Standards Institute)",
+   "s": "L'organisme britannique qui rédige les règles reconnues pour les dessins et les produits.",
+   "e": "En anglais courant : « standard » peut désigner un niveau de qualité.",
+   "x": "Le dessin suit la norme BSI pour les types de traits et les cotes."
+  }
+ },
+ {
+  "k": "Graphic Communication|Architecture",
+  "fr": {
+   "t": "Architecture",
+   "s": "Concevoir des bâtiments et dessiner leurs plans.",
+   "e": "En anglais courant : « architecture » peut aussi désigner le style des bâtiments, ou la structure d'un système informatique.",
+   "x": "Un étudiant en architecture a dessiné les plans de la bibliothèque."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD modelling",
+  "fr": {
+   "t": "Modélisation CAO",
+   "s": "Créer un modèle 3D sur ordinateur, généralement en dessinant une esquisse puis en l'extrudant.",
+   "e": "En anglais courant : « modelling » peut désigner le fait de porter des vêtements pour une photo, ou de fabriquer une petite maquette à la main.",
+   "x": "En modélisation CAO, on extrude l'esquisse pour créer un bloc."
+  }
+ }
+]

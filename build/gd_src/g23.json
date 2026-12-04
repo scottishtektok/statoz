@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Publication",
+"term": "Publication",
+"simple": "A printed or digital multi-page work, such as a magazine, brochure or book.",
+"everyday": "Same as everyday English.",
+"example": "A magazine is a publication."
+},
+{
+"k": "Graphic Communication|Purpose",
+"term": "Purpose",
+"simple": "The reason a graphic is made: preliminary (explore), production (make), promotional (advertise) or informational (inform).",
+"everyday": "Same as everyday English: the reason for something.",
+"example": "The purpose of the poster is to advertise the concert."
+},
+{
+"k": "Graphic Communication|Pyramid",
+"term": "Pyramid",
+"simple": "A 3D solid with a flat polygon base and triangle sides that meet at a point at the top.",
+"everyday": "Same as everyday English: the shape of the Egyptian pyramids.",
+"example": "A square-based pyramid has four triangle faces and a square base."
+},
+{
+"k": "Graphic Communication|RGB",
+"term": "RGB",
+"simple": "The red, green and blue light used on screens. Mixing all three lights makes white.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Use RGB for a website, and CMYK for printing."
+},
+{
+"k": "Graphic Communication|Radial array",
+"term": "Radial array",
+"simple": "A CAD pattern that repeats a feature around a centre point or axis.",
+"everyday": "In everyday English: an array is a group of things.",
+"example": "Make a radial array of eight holes around the centre."
+},
+{
+"k": "Graphic Communication|Radial dimension",
+"term": "Radial dimension",
+"simple": "A dimension that shows the radius of an arc or a circle.",
+"everyday": "Not an everyday phrase.",
+"example": "The radial dimension is R10."
+},
+{
+"k": "Graphic Communication|Radius",
+"term": "Radius",
+"simple": "The distance from the centre of a circle to its edge. It is half the diameter.",
+"everyday": "Same as everyday English.",
+"example": "The radius of the circle is 15 mm."
+},
+{
+"k": "Graphic Communication|Radius constraint",
+"term": "Radius constraint",
+"simple": "A sketch size that fixes the radius of an arc or circle.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Apply a radius constraint of 10 mm to the arc."
+},
+{
+"k": "Graphic Communication|Raster graphic",
+"term": "Raster graphic",
+"simple": "An image made from a grid of pixels. It can look blocky if it is enlarged too much.",
+"everyday": "Not an everyday word.",
+"example": "A photograph is a raster graphic."
+},
+{
+"k": "Graphic Communication|Rectangle",
+"term": "Rectangle",
+"simple": "A four-sided shape with four right angles. The opposite sides are the same length.",
+"everyday": "Same as everyday English.",
+"example": "Draw a rectangle that is 40 mm wide and 20 mm tall."
+},
+{
+"k": "Graphic Communication|Recycled material",
+"term": "Recycled material",
+"simple": "Paper, card or plastic made from waste that has been processed again.",
+"everyday": "Same as everyday English.",
+"example": "The packaging is made from recycled card."
+},
+{
+"k": "Graphic Communication|Reduction",
+"term": "Reduction",
+"simple": "Drawing a large object smaller than its real size, for example at a scale of 1:50.",
+"everyday": "In everyday English: making something less.",
+"example": "The house is drawn as a reduction at a scale of 1:100."
+},
+{
+"k": "Graphic Communication|Reduction scale",
+"term": "Reduction scale",
+"simple": "A scale that shows the object smaller than its real size, such as 1:50.",
+"everyday": "Not an everyday phrase.",
+"example": "A scale of 1:50 is a reduction scale."
+},
+{
+"k": "Graphic Communication|Reflection",
+"term": "Reflection",
+"simple": "Light bouncing off a shiny surface so you see the objects around it.",
+"everyday": "In everyday English: an image in a mirror, or serious thinking.",
+"example": "The reflection of the window is on the surface of the metal."
+},
+{
+"k": "Graphic Communication|Regular chamfer",
+"term": "Regular chamfer",
+"simple": "A standard 45 degree sloping edge that has the same size on both sides.",
+"everyday": "Not an everyday phrase.",
+"example": "A regular chamfer of 2 mm is applied to the edge."
+},
+{
+"k": "Graphic Communication|Regular fillet",
+"term": "Regular fillet",
+"simple": "A rounded edge with the same radius all the way along it.",
+"everyday": "In everyday English: a piece of boneless fish or meat.",
+"example": "The regular fillet has a constant radius of 4 mm."
+},
+{
+"k": "Graphic Communication|Related orthographic views",
+"term": "Related orthographic views",
+"simple": "Two or more views, such as elevation, plan and end elevation, lined up with each other.",
+"everyday": "Not an everyday phrase.",
+"example": "The elevation and plan are related orthographic views."
+},
+{
+"k": "Graphic Communication|Remote working",
+"term": "Remote working",
+"simple": "Working on a project from a different place, using cloud storage and online communication.",
+"everyday": "In everyday English: remote can mean far away.",
+"example": "Remote working lets two designers share a CAD file."
+},
+{
+"k": "Graphic Communication|Render",
+"term": "Render",
+"simple": "A realistic picture made by the computer from a 3D model. The program adds colour, materials, light and shadows so it looks like a photo.",
+"everyday": "In everyday English: to make something become a certain way, or to cover a wall with cement.",
+"example": "The designer renders the chair model with a wood material and window light to show it to a client."
+},
+{
+"k": "Graphic Communication|Rendering marker",
+"term": "Rendering marker",
+"simple": "A professional pen, often alcohol-based, used for smooth layers of colour and tone.",
+"everyday": "In everyday English: to render means to give, or to cover a wall.",
+"example": "Use a rendering marker to colour the side of the bottle."
+},
+{
+"k": "Graphic Communication|Repetitive strain injury (RSI)",
+"term": "Repetitive strain injury (RSI)",
+"simple": "Pain or damage in the hands, wrists or arms caused by doing the same movement many times, for example using a mouse.",
+"everyday": "Same as everyday English: a health problem from repeated movement.",
+"example": "Take regular breaks to avoid repetitive strain injury."
+},
+{
+"k": "Graphic Communication|Research",
+"term": "Research",
+"simple": "Finding facts about users, ergonomics, materials and similar graphics to help the design.",
+"everyday": "Same as everyday English.",
+"example": "Research showed the users prefer large type."
+},
+{
+"k": "Graphic Communication|Resolution",
+"term": "Resolution",
+"simple": "The amount of detail in an image. It is measured in pixels, or pixels per inch.",
+"everyday": "In everyday English: a decision, or solving a problem.",
+"example": "A high resolution image looks sharp when it is printed."
+},
+{
+"k": "Graphic Communication|Resolution independence",
+"term": "Resolution independence",
+"simple": "The ability of vector artwork to be made bigger or smaller without looking blocky.",
+"everyday": "Not an everyday phrase.",
+"example": "A logo has resolution independence because it is a vector graphic."
+},
+{
+"k": "Graphic Communication|Reversed type",
+"term": "Reversed type",
+"simple": "Type that is white or light on a dark background, instead of dark on a light background. The whites and blacks swap.",
+"everyday": "In everyday English: to go backwards.",
+"example": "The title is reversed out of the black banner, so the letters are white."
+},
+{
+"k": "Graphic Communication|Review",
+"term": "Review",
+"simple": "Checking a drawing or layout while you work to find mistakes and check that the brief is met.",
+"everyday": "Same as everyday English: to look at again.",
+"example": "Review the layout and check that every item in the brief is included."
+},
+{
+"k": "Graphic Communication|Revolution feature",
+"term": "Revolution feature",
+"simple": "A CAD feature made by turning a profile around an axis to make a solid or surface.",
+"everyday": "Not an everyday phrase. In everyday English: revolution can mean a big change or a full turn.",
+"example": "Use a revolution feature to make a round bottle from a profile."
+},
+{
+"k": "Graphic Communication|Revolve",
+"term": "Revolve",
+"simple": "A CAD operation that turns a profile around an axis to make a 3D form.",
+"everyday": "In everyday English: to go round in a circle.",
+"example": "Revolve the half profile 360 degrees to make a bowl."
+},
+{
+"k": "Graphic Communication|Revolved section",
+"term": "Revolved section",
+"simple": "A section where the cut shape is turned through 90 degrees into the plane of the drawing, and drawn on the view.",
+"everyday": "In everyday English: to revolve is to go round.",
+"example": "A revolved section shows the shape of the spoke."
+},
+{
+"k": "Graphic Communication|Revolved surface",
+"term": "Revolved surface",
+"simple": "A surface made by turning a curve around an axis.",
+"everyday": "Not an everyday phrase.",
+"example": "A vase has a revolved surface."
+}
+]

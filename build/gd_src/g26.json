@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|TIFF",
+"term": "TIFF",
+"simple": "A high-quality file type (.tiff) that keeps all the detail. It is used for printing.",
+"everyday": "Not an everyday word.",
+"example": "Save the image as a TIFF for the printer."
+},
+{
+"k": "Graphic Communication|Tangent",
+"term": "Tangent",
+"simple": "A straight line that touches a curve at one point and has the same direction as the curve there.",
+"everyday": "In everyday English: going off the main subject when you talk.",
+"example": "Draw a tangent to the circle at point A."
+},
+{
+"k": "Graphic Communication|Tangent constraint",
+"term": "Tangent constraint",
+"simple": "A sketch rule that makes a curve and a line, or two curves, touch smoothly at one point.",
+"everyday": "In everyday English: a tangent is also a side topic in a conversation.",
+"example": "Apply a tangent constraint between the line and the arc."
+},
+{
+"k": "Graphic Communication|Taper",
+"term": "Taper",
+"simple": "A gradual change in width or diameter along a form, with a sloping side.",
+"everyday": "In everyday English: to become narrower at one end, or a thin candle.",
+"example": "Apply a taper to the extrusion so the top is narrower than the base."
+},
+{
+"k": "Graphic Communication|Technical pen",
+"term": "Technical pen",
+"simple": "A drawing pen that draws lines of exactly the same width, such as 0.25 mm or 0.5 mm.",
+"everyday": "Same as everyday English.",
+"example": "Use a 0.5 mm technical pen to draw the outline."
+},
+{
+"k": "Graphic Communication|Text box",
+"term": "Text box",
+"simple": "A frame on a DTP page that holds text. You can move it and change its size.",
+"everyday": "Same as everyday English: a box for text.",
+"example": "Draw a text box, then type the heading inside it."
+},
+{
+"k": "Graphic Communication|Text wrap",
+"term": "Text wrap",
+"simple": "Text that flows around the edge of a picture or shape instead of going over it.",
+"everyday": "In everyday English: to cover a present in paper.",
+"example": "Turn on text wrap so the paragraph flows around the photograph."
+},
+{
+"k": "Graphic Communication|Texture",
+"term": "Texture",
+"simple": "The roughness, grain or pattern of a surface, such as wood, metal, fabric or concrete.",
+"everyday": "Same as everyday English: how something feels.",
+"example": "Apply a wood texture to the table."
+},
+{
+"k": "Graphic Communication|Texture map",
+"term": "Texture map",
+"simple": "An image wrapped around a 3D model to make it look like a material.",
+"everyday": "In everyday English: a map shows places.",
+"example": "Apply a texture map of brick to the wall."
+},
+{
+"k": "Graphic Communication|Texture tessellation",
+"term": "Texture tessellation",
+"simple": "Making a texture image so that its top matches its bottom and its left matches its right. It repeats without a visible join.",
+"everyday": "Not an everyday phrase. A tessellation is a repeating pattern of tiles.",
+"example": "A tessellated brick texture covers the whole wall with no join."
+},
+{
+"k": "Graphic Communication|Textured fill",
+"term": "Textured fill",
+"simple": "A repeating surface pattern or texture inside a shape, instead of a flat colour.",
+"everyday": "Not an everyday phrase.",
+"example": "Use a textured fill of wood grain on the rectangle."
+},
+{
+"k": "Graphic Communication|Third-angle projection",
+"term": "Third-angle projection",
+"simple": "The standard UK way of arranging orthographic views. The plan is drawn above the elevation and the end elevation is drawn to the right of it.",
+"everyday": "In everyday English: an angle is the space between two lines.",
+"example": "The drawing uses third-angle projection, so the plan is above the elevation."
+},
+{
+"k": "Graphic Communication|Thumbnail",
+"term": "Thumbnail",
+"simple": "A very small, quick, rough sketch used to try out many layout ideas fast.",
+"everyday": "In everyday English: a thumbnail is also the small picture shown for a video, or the nail on your thumb.",
+"example": "Draw six thumbnails of the poster layout in five minutes."
+},
+{
+"k": "Graphic Communication|Title",
+"term": "Title",
+"simple": "The main name of a publication, poster or technical drawing.",
+"everyday": "In everyday English: a name of a book, or a word like Mr or Dr.",
+"example": "The title is in the title block of the drawing."
+},
+{
+"k": "Graphic Communication|Title block",
+"term": "Title block",
+"simple": "A box on a drawing with the title, the scale, the date, the drawer's name and other information.",
+"everyday": "Not an everyday phrase.",
+"example": "The title block shows that the drawing is at 1:2."
+},
+{
+"k": "Graphic Communication|Tolerance dimension",
+"term": "Tolerance dimension",
+"simple": "A dimension that includes the allowed variation, such as 20 ± 0.5 mm.",
+"everyday": "Not an everyday phrase.",
+"example": "The tolerance dimension is 20 ± 0.5 mm."
+},
+{
+"k": "Graphic Communication|Top-down modelling",
+"term": "Top-down modelling",
+"simple": "Making the parts inside the assembly, so that the shape of one part is based on the others.",
+"everyday": "Not an everyday phrase.",
+"example": "In top-down modelling, the lid is sized to fit the box in the assembly."
+},
+{
+"k": "Graphic Communication|Tracing paper",
+"term": "Tracing paper",
+"simple": "Thin see-through paper placed over a drawing so you can trace or develop it.",
+"everyday": "Same as everyday English.",
+"example": "Place tracing paper over the sketch and draw a new version."
+},
+{
+"k": "Graphic Communication|Transparency",
+"term": "Transparency",
+"simple": "Making a shape, layer or material partly see-through, so you can see the objects behind it.",
+"everyday": "In everyday English: being honest and open.",
+"example": "Reduce the transparency of the shape so the photograph shows through."
+},
+{
+"k": "Graphic Communication|Trim",
+"term": "Trim",
+"simple": "A CAD command that removes part of a line or curve, up to where it crosses another line.",
+"everyday": "In everyday English: to cut a small amount off something.",
+"example": "Trim the extra part of the line inside the circle."
+},
+{
+"k": "Graphic Communication|Trim size",
+"term": "Trim size",
+"simple": "The final size of the printed page after the paper has been trimmed.",
+"everyday": "Not an everyday phrase.",
+"example": "The trim size of the leaflet is A5."
+},
+{
+"k": "Graphic Communication|True length",
+"term": "True length",
+"simple": "The real length of a sloping edge, found by using a projection that shows it at its full size.",
+"everyday": "In everyday English: true means correct.",
+"example": "An auxiliary view shows the true length of the sloping edge."
+},
+{
+"k": "Graphic Communication|Two-point perspective",
+"term": "Two-point perspective",
+"simple": "A perspective drawing where two sets of lines going away meet at two vanishing points.",
+"everyday": "In everyday English: a perspective is a point of view.",
+"example": "A two-point perspective shows a building from a corner."
+},
+{
+"k": "Graphic Communication|Type hierarchy",
+"term": "Type hierarchy",
+"simple": "Using different sizes and weights of type to show which text is most important. The reader sees the headline first, then the subheading, then the body text.",
+"everyday": "Not an everyday phrase. A hierarchy is a list from most important to least important.",
+"example": "The headline is 36 pt bold, the subheading is 18 pt and the body text is 10 pt. This creates a clear type hierarchy."
+},
+{
+"k": "Graphic Communication|Typography",
+"term": "Typography",
+"simple": "Choosing and arranging type so that text is easy to read and looks good.",
+"everyday": "Not an everyday word.",
+"example": "Good typography uses a few typefaces and a clear type hierarchy."
+},
+{
+"k": "Graphic Communication|Vanishing point",
+"term": "Vanishing point",
+"simple": "A point on the horizon line where the lines that go back into the picture meet. It makes a drawing look 3D.",
+"everyday": "In everyday English: a place where something disappears.",
+"example": "In a perspective drawing of a road, the two sides of the road meet at the vanishing point in the distance."
+},
+{
+"k": "Graphic Communication|Vector graphic",
+"term": "Vector graphic",
+"simple": "An image built from mathematical paths and shapes, not pixels.",
+"everyday": "Not an everyday phrase.",
+"example": "The logo is a vector graphic and stays sharp when enlarged."
+},
+{
+"k": "Graphic Communication|Vertex",
+"term": "Vertex",
+"simple": "A point where edges of a model meet, such as the corner of a cube.",
+"everyday": "Not an everyday word.",
+"example": "A cube has eight vertices."
+},
+{
+"k": "Graphic Communication|Vertices",
+"term": "Vertices",
+"simple": "The corner points where edges meet. It is the plural of vertex.",
+"everyday": "Not an everyday word.",
+"example": "A cube has eight vertices."
+},
+{
+"k": "Graphic Communication|Viewing direction",
+"term": "Viewing direction",
+"simple": "The direction you look at an object from to make a particular view.",
+"everyday": "Same as everyday English.",
+"example": "The arrow shows the viewing direction for the end elevation."
+}
+]

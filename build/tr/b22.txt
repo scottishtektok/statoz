@@ -1,0 +1,240 @@
+## Graphic Communication|Light
+zh: 光（光照） ¦ 在渲染中，产生高光、中间调和阴影的光。它显示物体的形状。 ¦ 日常英语中：不重，或者来自太阳或灯的亮度。 ¦ 从左上方添加光照。
+pl: Światło (light) ¦ W renderze: światło tworzące rozbłyski, półcienie i cienie. Pokazuje formę przedmiotu. ¦ W zwykłym angielskim: nie ciężki albo jasność ze słońca lub lampy. ¦ Dodaj światło z lewej góry.
+ur: روشنی / لائٹ (Light) ¦ رینڈر میں وہ روشنی جو ہائی لائٹس، درمیانے ٹون اور سائے بناتی ہے۔ یہ چیز کی شکل دکھاتی ہے۔ ¦ عام انگریزی میں: ہلکا (وزن میں)، یا سورج یا لیمپ کی روشنی۔ ¦ اوپر بائیں طرف سے روشنی شامل کریں۔
+ar: الضوء (Light) ¦ في التجسيم: الضوء الذي يصنع اللمعات والدرجات الوسطى والظلال. يُظهر شكل الجسم. ¦ في الإنجليزية اليومية: غير ثقيل، أو السطوع من الشمس أو المصباح. ¦ أضف ضوءًا من أعلى اليسار.
+uk: Світло (light) ¦ У рендері: світло, що створює блики, півтони й тіні. Показує форму предмета. ¦ У звичайній англійській: нетяжкий, або яскравість від сонця чи лампи. ¦ Додайте світло згори ліворуч.
+## Graphic Communication|Light source
+zh: 光源 ¦ 渲染中光的位置、方向和类型，例如太阳光、聚光灯或点光源。 ¦  ¦ 光源在左上方，所以影子落在右边。
+pl: Źródło światła ¦ Miejsce, kierunek i rodzaj światła w renderze, na przykład słońce, reflektor lub światło punktowe. ¦  ¦ Źródło światła jest nad i po lewej, więc cień pada na prawo.
+ur: روشنی کا ماخذ (Light source) ¦ رینڈر میں روشنی کی جگہ، سمت اور قسم، جیسے سورج، اسپاٹ لائٹ یا پوائنٹ لائٹ۔ ¦  ¦ روشنی کا ماخذ اوپر بائیں طرف ہے، اس لیے سایہ دائیں طرف پڑتا ہے۔
+ar: مصدر الضوء (Light source) ¦ مكان الضوء واتجاهه ونوعه في التجسيم، مثل الشمس أو الضوء الكاشف أو الضوء النقطي. ¦  ¦ مصدر الضوء فوق اليسار، لذا يقع الظل إلى اليمين.
+uk: Джерело світла ¦ Місце, напрямок і тип світла в рендері, наприклад сонце, прожектор чи точкове світло. ¦  ¦ Джерело світла вгорі ліворуч, тому тінь падає праворуч.
+## Graphic Communication|Lighting rig
+zh: 灯光布置（灯光组） ¦ 用来给三维场景打光的一组经过规划的数字灯光。 ¦ 日常英语中：rig 是设备，例如石油钻井平台。 ¦ 用三盏灯设置灯光组。
+pl: Zestaw oświetlenia (lighting rig) ¦ Zaplanowany zestaw cyfrowych świateł do oświetlenia sceny 3D. ¦ W zwykłym angielskim: „rig” to sprzęt, na przykład platforma wiertnicza. ¦ Ustaw zestaw oświetlenia z trzema światłami.
+ur: لائٹنگ رگ (Lighting rig) ¦ ڈیجیٹل روشنیوں کا منصوبہ بند مجموعہ جو 3D منظر کو روشن کرتا ہے۔ ¦ عام انگریزی میں: rig سازوسامان ہے، جیسے تیل کا رگ۔ ¦ تین روشنیوں کے ساتھ لائٹنگ رگ ترتیب دیں۔
+ar: منظومة الإضاءة (Lighting rig) ¦ مجموعة مخطَّطة من الأضواء الرقمية لإنارة مشهد ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: «rig» معدات، مثل منصة النفط. ¦ أعدّ منظومة إضاءة من ثلاثة أضواء.
+uk: Схема освітлення (lighting rig) ¦ Спланований набір цифрових світильників для освітлення 3D-сцени. ¦ У звичайній англійській: rig — обладнання, наприклад бурова установка. ¦ Налаштуйте схему освітлення з трьох джерел світла.
+## Graphic Communication|Limit of size
+zh: 极限尺寸 ¦ 应用公差后，零件允许的最大和最小尺寸。 ¦ 日常英语中：limit 是不能越过的界限。 ¦ 极限尺寸是 19.5 毫米和 20.5 毫米。
+pl: Wymiar graniczny (limit of size) ¦ Największy i najmniejszy rozmiar dopuszczalny dla części po zastosowaniu tolerancji. ¦ W zwykłym angielskim: „limit” to punkt, którego nie można przekroczyć. ¦ Wymiary graniczne to 19,5 mm i 20,5 mm.
+ur: سائز کی حدیں (Limit of size) ¦ رواداری (tolerance) لگانے کے بعد پرزے کے لیے اجازت یافتہ سب سے بڑا اور سب سے چھوٹا سائز۔ ¦ عام انگریزی میں: limit وہ نقطہ ہے جس سے آگے نہیں جایا جا سکتا۔ ¦ سائز کی حدیں 19.5 ملی میٹر اور 20.5 ملی میٹر ہیں۔
+ar: حدود الحجم (Limit of size) ¦ أكبر حجم وأصغر حجم مسموح بهما للقطعة بعد تطبيق التفاوت. ¦ في الإنجليزية اليومية: «limit» نقطة لا يمكن تجاوزها. ¦ حدود الحجم هي 19.5 ملم و20.5 ملم.
+uk: Граничні розміри ¦ Найбільший і найменший розміри, дозволені для деталі після застосування допуску. ¦ У звичайній англійській: limit — межа, яку не можна переступити. ¦ Граничні розміри — 19,5 мм і 20,5 мм.
+## Graphic Communication|Limitation
+zh: 局限（限制） ¦ 某个工具、文件类型或工艺的弱点或限制。 ¦ 日常英语中：与日常含义相同：限制你的东西。 ¦ JPEG 的一个局限是会丢失一些细节。
+pl: Ograniczenie (limitation) ¦ Słabość lub restrykcja narzędzia, typu pliku lub procesu. ¦ Tak samo jak w zwykłym angielskim: coś, co cię ogranicza. ¦ Ograniczeniem JPEG jest utrata części szczegółów.
+ur: حد / کمزوری (Limitation) ¦ کسی اوزار، فائل کی قسم یا عمل کی کمزوری یا پابندی۔ ¦ عام انگریزی میں: وہی مطلب: وہ چیز جو آپ کو محدود کرے۔ ¦ JPEG کی ایک حد یہ ہے کہ وہ کچھ تفصیل کھو دیتا ہے۔
+ar: القيد / نقطة الضعف (Limitation) ¦ ضعف أو قيد في أداة أو نوع ملف أو عملية. ¦ في الإنجليزية اليومية: المعنى نفسه: شيء يحدّ منك. ¦ من قيود JPEG أنه يفقد بعض التفاصيل.
+uk: Обмеження (limitation) ¦ Слабкість чи межа інструмента, типу файлу чи процесу. ¦ У звичайній англійській: те саме: те, що вас обмежує. ¦ Обмеження JPEG — він втрачає частину деталей.
+## Graphic Communication|Line
+zh: 线条 ¦ 一种基本的设计元素，连接两点。用于轮廓线并引导视线。 ¦ 日常英语中：排队的人，或者电话线。 ¦ 粗线表示零件的轮廓。
+pl: Linia (line) ¦ Podstawowy element projektu łączący dwa punkty. Używany do konturów i prowadzenia wzroku. ¦ W zwykłym angielskim: kolejka ludzi albo linia telefoniczna. ¦ Gruba linia pokazuje kontur części.
+ur: لکیر (Line) ¦ ڈیزائن کا بنیادی عنصر جو دو نقطوں کو جوڑتا ہے۔ یہ خاکے (outline) کے لیے اور نظر کی رہنمائی کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: لوگوں کی قطار، یا ٹیلی فون لائن۔ ¦ موٹی لکیر پرزے کا خاکہ دکھاتی ہے۔
+ar: الخط (Line) ¦ عنصر تصميم أساسي يصل بين نقطتين. يُستخدم للمخططات ولتوجيه العين. ¦ في الإنجليزية اليومية: صف من الناس، أو خط هاتف. ¦ يُظهر الخط السميك مخطط القطعة.
+uk: Лінія ¦ Основний елемент дизайну, що з'єднує дві точки. Використовується для контурів і для спрямування погляду. ¦ У звичайній англійській: черга людей або телефонна лінія. ¦ Товста лінія показує контур деталі.
+## Graphic Communication|Line of intersection
+zh: 相贯线（交线） ¦ 两个表面或实体相遇处的线或曲线，画在各个视图中。 ¦  ¦ 画出两根管子的相贯线。
+pl: Linia przenikania (line of intersection) ¦ Linia lub krzywa, w której spotykają się dwie powierzchnie lub bryły, rysowana na widokach. ¦  ¦ Wyznacz linię przenikania dwóch rur.
+ur: تقاطع کی لکیر (Line of intersection) ¦ وہ لکیر یا منحنی جہاں دو سطحیں یا ٹھوس اجسام ملتے ہیں، جو مناظر میں بنائی جاتی ہے۔ ¦  ¦ دو پائپوں کے تقاطع کی لکیر معلوم کر کے بنائیں۔
+ar: خط التقاطع (Line of intersection) ¦ الخط أو المنحنى الذي يلتقي عنده سطحان أو جسمان، ويُرسم في المناظر. ¦  ¦ ارسم خط تقاطع الأنبوبين.
+uk: Лінія перетину ¦ Лінія чи крива, де зустрічаються дві поверхні або тіла, що креслиться на видах. ¦  ¦ Побудуйте лінію перетину двох труб.
+## Graphic Communication|Line of symmetry
+zh: 对称线（对称轴） ¦ 图中的一条中心线。一侧的形状与另一侧的形状一致。 ¦  ¦ 对称线从瓶子的中间穿过。
+pl: Oś symetrii ¦ Linia środkowa na rysunku. Kształt po jednej stronie odpowiada kształtowi po drugiej. ¦  ¦ Oś symetrii przechodzi przez środek butelki.
+ur: تشاکل کی لکیر (Line of symmetry) ¦ ڈرائنگ میں مرکزی لکیر۔ ایک طرف کی شکل دوسری طرف کی شکل سے ملتی ہے۔ ¦  ¦ تشاکل کی لکیر بوتل کے درمیان سے گزرتی ہے۔
+ar: محور التناظر (Line of symmetry) ¦ خط مركزي في الرسم. يتطابق الشكل في أحد الجانبين مع الشكل في الجانب الآخر. ¦  ¦ يمرّ محور التناظر عبر منتصف الزجاجة.
+uk: Вісь симетрії ¦ Осьова лінія на кресленні. Форма з одного боку збігається з формою з іншого. ¦  ¦ Вісь симетрії проходить через середину пляшки.
+## Graphic Communication|Line quality
+zh: 线条质量 ¦ 画出的线有多清晰、均匀和整洁。 ¦  ¦ 用削尖的铅笔，线条质量更好。
+pl: Jakość linii ¦ Jak wyraźna, równa i staranna jest narysowana linia. ¦  ¦ Użyj ostrego ołówka, aby uzyskać dobrą jakość linii.
+ur: لکیر کا معیار (Line quality) ¦ کھینچی گئی لکیر کتنی واضح، یکساں اور صاف ہے۔ ¦  ¦ لکیر کے اچھے معیار کے لیے تیز نوک والی پنسل استعمال کریں۔
+ar: جودة الخط (Line quality) ¦ مدى وضوح الخط المرسوم وانتظامه ونظافته. ¦  ¦ استخدم قلم رصاص مبريًّا لجودة خط جيدة.
+uk: Якість лінії ¦ Наскільки чітка, рівна й охайна намальована лінія. ¦  ¦ Використайте гострий олівець для доброї якості лінії.
+## Graphic Communication|Line spacing
+zh: 行距 ¦ 文字行与行之间的间隔。在桌面排版中也叫 leading（行间距）。 ¦ 日常英语中：与日常含义相同：行与行之间的空隙。 ¦ 增大行距，让这一段更容易阅读。
+pl: Interlinia (line spacing) ¦ Odstęp między wierszami tekstu. W DTP nazywany też „leading”. ¦ Tak samo jak w zwykłym angielskim: odstęp między wierszami. ¦ Zwiększ interlinię, aby akapit łatwiej się czytało.
+ur: سطروں کا فاصلہ (Line spacing) ¦ متن کی سطروں کے درمیان فاصلہ۔ DTP میں اسے لیڈنگ (leading) بھی کہتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: سطروں کے درمیان جگہ۔ ¦ پیراگراف کو پڑھنے میں آسان بنانے کے لیے سطروں کا فاصلہ بڑھائیں۔
+ar: تباعد الأسطر (Line spacing) ¦ المسافة بين أسطر النص. تُسمى أيضًا leading في النشر المكتبي. ¦ في الإنجليزية اليومية: المعنى نفسه: المسافة بين الأسطر. ¦ زد تباعد الأسطر ليسهل قراءة الفقرة.
+uk: Міжрядковий інтервал ¦ Відстань між рядками тексту. У DTP також називається інтерліньяжем (leading). ¦ У звичайній англійській: те саме: простір між рядками. ¦ Збільшіть міжрядковий інтервал, щоб абзац легше читався.
+## Graphic Communication|Line tool
+zh: 直线工具 ¦ 一种基本绘图命令，在点与点之间画直线。 ¦ 日常英语中：与日常含义相同：画线的工具。 ¦ 用直线工具画出轮廓。
+pl: Narzędzie linia (line tool) ¦ Podstawowe polecenie rysowania, które rysuje proste linie między punktami. ¦ Tak samo jak w zwykłym angielskim: narzędzie do linii. ¦ Użyj narzędzia linia, aby narysować kontur.
+ur: لائن ٹول (Line tool) ¦ ڈرائنگ کا بنیادی کمانڈ جو نقطوں کے درمیان سیدھی لکیریں کھینچتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: لکیروں کا اوزار۔ ¦ خاکہ بنانے کے لیے لائن ٹول استعمال کریں۔
+ar: أداة الخط (Line tool) ¦ أمر رسم أساسي يرسم خطوطًا مستقيمة بين النقاط. ¦ في الإنجليزية اليومية: المعنى نفسه: أداة للخطوط. ¦ استخدم أداة الخط لرسم المخطط الخارجي.
+uk: Інструмент «Лінія» ¦ Базова команда малювання, що проводить прямі лінії між точками. ¦ У звичайній англійській: те саме: інструмент для ліній. ¦ Використайте інструмент «Лінія», щоб накреслити контур.
+## Graphic Communication|Line type
+zh: 线型 ¦ 一种标准的线条样式，例如粗实线、虚线或点画线，在 BS 8888 中有特定含义。 ¦ 日常英语中：一种钓鱼线，或者一种绳子。 ¦ 虚线这种线型表示隐藏细节。
+pl: Rodzaj linii (line type) ¦ Standardowy styl linii, na przykład gruba, kreskowa lub punktowa, mający określone znaczenie w BS 8888. ¦ W zwykłym angielskim: rodzaj żyłki wędkarskiej albo liny. ¦ Linia kreskowa oznacza ukryty szczegół.
+ur: لکیر کی قسم (Line type) ¦ لکیر کا معیاری انداز، جیسے موٹی، ٹوٹی ہوئی یا چین لکیر، جس کا BS 8888 میں خاص مطلب ہے۔ ¦ عام انگریزی میں: مچھلی پکڑنے کی ڈوری یا رسی کی ایک قسم۔ ¦ ٹوٹی ہوئی لکیر کی قسم چھپی ہوئی تفصیل دکھاتی ہے۔
+ar: نوع الخط (Line type) ¦ نمط قياسي للخط، مثل السميك أو المتقطع أو الخط ذي الشرطة والنقطة، له معنى محدد في BS 8888. ¦ في الإنجليزية اليومية: نوع من خيوط الصيد أو الحبال. ¦ نوع الخط المتقطع يُظهر التفاصيل المخفية.
+uk: Тип лінії ¦ Стандартний стиль лінії, наприклад товста, штрихова чи штрихпунктирна, що має певне значення в BS 8888. ¦ У звичайній англійській: тип волосіні чи мотузки. ¦ Штриховий тип лінії показує приховану деталь.
+## Graphic Communication|Line weight
+zh: 线宽（线条粗细） ¦ 线条有多粗或多深。粗线表示轮廓，细线表示作图线和尺寸线。 ¦ 日常英语中：weight 是某样东西有多重。 ¦ 轮廓用粗线宽，尺寸线用细线宽。
+pl: Grubość linii (line weight) ¦ Jak gruba lub ciemna jest linia. Grube linie pokazują kontur, a cienkie – konstrukcję i wymiary. ¦ W zwykłym angielskim: „weight” to ciężar czegoś. ¦ Narysuj kontur grubą linią, a linie wymiarowe cienką.
+ur: لکیر کی موٹائی (Line weight) ¦ لکیر کتنی موٹی یا گہری ہے۔ موٹی لکیریں خاکہ دکھاتی ہیں اور پتلی لکیریں تعمیری اور پیمائشی لکیریں۔ ¦ عام انگریزی میں: weight کا مطلب ہے کوئی چیز کتنی بھاری ہے۔ ¦ خاکہ موٹی لکیر سے اور ڈائمنشن لائنیں پتلی لکیر سے بنائیں۔
+ar: سُمك الخط (Line weight) ¦ مدى سماكة الخط أو غمقه. الخطوط السميكة تُظهر المخطط الخارجي والرفيعة تُظهر خطوط الإنشاء والأبعاد. ¦ في الإنجليزية اليومية: «weight» تعني مدى ثقل شيء. ¦ ارسم المخطط بخط سميك وخطوط الأبعاد بخط رفيع.
+uk: Товщина лінії ¦ Наскільки товста чи темна лінія. Товсті лінії показують контур, а тонкі — побудови та розміри. ¦ У звичайній англійській: weight — наскільки щось важке. ¦ Накресліть контур товстою лінією, а розмірні лінії — тонкою.
+## Graphic Communication|Linear array
+zh: 线性阵列 ¦ 一种 CAD 阵列，把一个特征沿直线按相等间距重复。 ¦ 日常英语中：array 是一组东西。 ¦ 做一个五个槽口的线性阵列。
+pl: Szyk liniowy (linear array) ¦ Wzór CAD, który powtarza element wzdłuż prostej w równych odstępach. ¦ W zwykłym angielskim: „array” to zbiór rzeczy. ¦ Wykonaj szyk liniowy pięciu rowków.
+ur: لکیری ارے (Linear array) ¦ CAD کا نمونہ جو کسی خصوصیت کو سیدھی لکیر میں برابر فاصلوں پر دہراتا ہے۔ ¦ عام انگریزی میں: array چیزوں کا گروہ ہے۔ ¦ پانچ سلاٹوں کا لکیری ارے بنائیں۔
+ar: المصفوفة الخطية (Linear array) ¦ نمط في CAD يكرر ميزة على خط مستقيم بمسافات متساوية. ¦ في الإنجليزية اليومية: «array» مجموعة من الأشياء. ¦ أنشئ مصفوفة خطية من خمس شقوق.
+uk: Лінійний масив ¦ Шаблон у CAD, що повторює елемент уздовж прямої лінії через рівні проміжки. ¦ У звичайній англійській: array — набір речей. ¦ Створіть лінійний масив із п'яти пазів.
+## Graphic Communication|Linear constraint
+zh: 线性约束 ¦ 一种草图规则，设定点或线之间的直线距离。 ¦ 日常英语中：constraint 的意思是限制。 ¦ 在两个点之间应用 30 毫米的线性约束。
+pl: Wiązanie liniowe ¦ Reguła szkicu ustalająca odległość w linii prostej między punktami lub liniami. ¦ W zwykłym angielskim: „constraint” to ograniczenie. ¦ Zastosuj wiązanie liniowe 30 mm między dwoma punktami.
+ur: لکیری کنسٹرینٹ (Linear constraint) ¦ اسکیچ کا قاعدہ جو نقطوں یا لکیروں کے درمیان سیدھی لکیر میں فاصلہ مقرر کرتا ہے۔ ¦ عام انگریزی میں: constraint کا مطلب پابندی یا حد ہے۔ ¦ دونوں نقطوں کے درمیان 30 ملی میٹر کا لکیری کنسٹرینٹ لگائیں۔
+ar: القيد الخطي (Linear constraint) ¦ قاعدة في المخطط تحدد مسافة بخط مستقيم بين نقاط أو خطوط. ¦ في الإنجليزية اليومية: «constraint» حدّ أو قيد. ¦ طبّق قيدًا خطيًا قدره 30 ملم بين النقطتين.
+uk: Лінійне обмеження ¦ Правило ескіза, що задає відстань по прямій між точками чи лініями. ¦ У звичайній англійській: constraint — обмеження. ¦ Застосуйте лінійне обмеження 30 мм між двома точками.
+## Graphic Communication|Linear dimension
+zh: 线性尺寸 ¦ 表示直线距离的尺寸，例如水平、垂直或倾斜的尺寸。 ¦  ¦ 线性尺寸显示板长 80 毫米。
+pl: Wymiar liniowy ¦ Wymiar pokazujący odległość w linii prostej, na przykład poziomy, pionowy lub pod kątem. ¦  ¦ Wymiar liniowy pokazuje, że płyta ma 80 mm długości.
+ur: لکیری پیمائش (Linear dimension) ¦ وہ پیمائش جو سیدھی لکیر میں فاصلہ دکھاتی ہے، جیسے افقی، عمودی یا ترچھی۔ ¦  ¦ لکیری پیمائش دکھاتی ہے کہ پلیٹ 80 ملی میٹر لمبی ہے۔
+ar: البُعد الخطي (Linear dimension) ¦ بُعد يُظهر مسافة بخط مستقيم، مثل أفقي أو رأسي أو مائل. ¦  ¦ يُظهر البُعد الخطي أن طول اللوح 80 ملم.
+uk: Лінійний розмір ¦ Розмір, що показує відстань по прямій, наприклад горизонтальну, вертикальну чи під кутом. ¦  ¦ Лінійний розмір показує, що пластина має довжину 80 мм.
+## Graphic Communication|Linear section
+zh: 直线剖切（单一平面剖视） ¦ 用一个平直的剖切面穿过物体所做的剖视。 ¦  ¦ 剖视 A-A 显示了圆柱体的内部。
+pl: Przekrój liniowy ¦ Przekrój wykonany jedną prostą płaszczyzną cięcia przez przedmiot. ¦  ¦ Przekrój liniowy A-A pokazuje wnętrze walca.
+ur: خطی تراش (Linear section) ¦ چیز کے آر پار ایک سیدھی کاٹنے والی سطح سے بنائی گئی تراش۔ ¦  ¦ خطی تراش A-A بیلن کا اندرونی حصہ دکھاتی ہے۔
+ar: المقطع الخطي (Linear section) ¦ مقطع ناتج عن مستوى قطع مستقيم واحد عبر الجسم. ¦  ¦ يُظهر المقطع الخطي A-A داخل الأسطوانة.
+uk: Лінійний розріз ¦ Розріз, зроблений однією прямою січною площиною крізь предмет. ¦  ¦ Лінійний розріз A-A показує внутрішню частину циліндра.
+## Graphic Communication|Location plan
+zh: 位置图（区位图） ¦ 一种按小比例、依据地图绘制的图，显示场地在城镇中的位置。 ¦  ¦ 位置图的比例是 1:1250。
+pl: Plan lokalizacyjny ¦ Rysunek w małej skali, oparty na mapie, pokazujący, gdzie w mieście leży działka. ¦  ¦ Plan lokalizacyjny jest w skali 1:1250.
+ur: مقام کا نقشہ (Location plan) ¦ چھوٹے پیمانے پر نقشے پر مبنی ڈرائنگ جو دکھاتی ہے کہ جگہ (site) شہر میں کہاں ہے۔ ¦  ¦ مقام کا نقشہ 1:1250 کے پیمانے پر ہے۔
+ar: مخطط الموقع (Location plan) ¦ رسم بمقياس صغير مبني على خريطة يُظهر أين يقع الموقع في البلدة. ¦  ¦ مخطط الموقع بمقياس 1:1250.
+uk: Ситуаційний план (location plan) ¦ Креслення в малому масштабі на основі карти, що показує, де в місті розташована ділянка. ¦  ¦ Ситуаційний план — у масштабі 1:1250.
+## Graphic Communication|Locus
+zh: 轨迹 ¦ 遵循某条规则的一系列点所走的路径，例如轮子上一点的运动。 ¦ 日常英语中：不是常用词。 ¦ 滚动车轮上一点的轨迹是一条曲线。
+pl: Miejsce geometryczne (locus) ¦ Ścieżka punktów, które spełniają podaną regułę, na przykład punktu poruszającego się na kole. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Miejscem geometrycznym punktu na toczącym się kole jest krzywa.
+ur: محل / راستہ (Locus) ¦ نقطوں کا وہ راستہ جو کسی بتائے گئے قاعدے کی پیروی کرتا ہے، جیسے پہیے پر حرکت کرتا نقطہ۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ لڑھکتے پہیے پر نقطے کا راستہ (locus) ایک منحنی ہوتا ہے۔
+ar: المحل الهندسي (Locus) ¦ مسار النقاط التي تتبع قاعدة محددة، مثل نقطة تتحرك على عجلة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ المحل الهندسي لنقطة على عجلة تدور منحنى.
+uk: Геометричне місце точок (locus) ¦ Шлях точок, що підпорядковуються заданому правилу, наприклад точки, що рухається по колесу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Геометричне місце точки на колесі, що котиться, — крива.
+## Graphic Communication|Lorem ipsum
+zh: 乱数假文（Lorem ipsum） ¦ 没有意义的拉丁文占位文字，在写出真正的文字之前用来测试版面。 ¦ 日常英语中：不是常用短语。 ¦ 用乱数假文填满各栏，检查版面。
+pl: Lorem ipsum ¦ Łaciński tekst zastępczy bez znaczenia. Służy do testowania układu, zanim powstanie prawdziwy tekst. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wypełnij szpalty tekstem lorem ipsum, aby sprawdzić układ.
+ur: لوریم اِپسم (Lorem ipsum) ¦ لاطینی کا بے معنی عارضی متن۔ اصل متن لکھے جانے سے پہلے لے آؤٹ آزمانے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ لے آؤٹ جانچنے کے لیے کالموں کو لوریم اِپسم سے بھر دیں۔
+ar: لوريم إيبسوم (Lorem ipsum) ¦ نص لاتيني بديل بلا معنى. يُستخدم لاختبار التخطيط قبل كتابة النص الحقيقي. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ املأ الأعمدة بنص لوريم إيبسوم لاختبار التخطيط.
+uk: Лорем іпсум (Lorem ipsum) ¦ Латинський текст-заповнювач без змісту. Використовується для перевірки макета, перш ніж буде написаний справжній текст. ¦ У звичайній англійській: це не поширена фраза. ¦ Заповніть колонки лорем іпсум, щоб перевірити макет.
+## Graphic Communication|Manhole
+zh: 检查井（人孔） ¦ 排水管道上带盖的洞，人们可以打开它来检查或清理排水管。 ¦ 日常英语中：路面上带盖的洞。 ¦ 总平面图上画出了检查井。
+pl: Studzienka kanalizacyjna (manhole) ¦ Przykryty otwór w kanale ściekowym, który można otworzyć, aby sprawdzić lub wyczyścić kanał. ¦ W zwykłym angielskim: otwór w jezdni z pokrywą (właz). ¦ Studzienka jest pokazana na planie zagospodarowania działki.
+ur: مین ہول (Manhole) ¦ نالے میں ڈھکا ہوا سوراخ جسے لوگ نالے کو دیکھنے یا صاف کرنے کے لیے کھول سکتے ہیں۔ ¦ عام انگریزی میں: سڑک میں ڈھکن والا سوراخ۔ ¦ مین ہول سائٹ پلان میں دکھایا گیا ہے۔
+ar: غرفة التفتيش (Manhole) ¦ فتحة مغطاة في المجاري يستطيع الناس فتحها لفحص المجرى أو تنظيفه. ¦ في الإنجليزية اليومية: فتحة بغطاء في الطريق (بالوعة). ¦ تظهر غرفة التفتيش على مخطط الموقع.
+uk: Каналізаційний колодязь (manhole) ¦ Закритий люком отвір у каналізації, який люди можуть відкрити, щоб перевірити чи почистити стік. ¦ У звичайній англійській: отвір у дорозі з кришкою (люк). ¦ Колодязь показано на плані ділянки.
+## Graphic Communication|Manual process
+zh: 手工方法 ¦ 用铅笔和绘图板等工具手工绘图，而不是在计算机上。 ¦ 日常英语中：用手完成的。 ¦ 用铅笔绘图是一种手工方法。
+pl: Proces ręczny ¦ Tworzenie rysunków ręcznie przy użyciu narzędzi takich jak ołówki i deski kreślarskie, a nie na komputerze. ¦ W zwykłym angielskim: wykonywany ręcznie. ¦ Rysowanie ołówkiem jest procesem ręcznym.
+ur: ہاتھ کا طریقہ (Manual process) ¦ کمپیوٹر کی بجائے پنسل اور ڈرائنگ بورڈ جیسے اوزاروں سے ہاتھ سے ڈرائنگ بنانا۔ ¦ عام انگریزی میں: ہاتھ سے کیا ہوا۔ ¦ پنسل سے ڈرائنگ کرنا ہاتھ کا طریقہ ہے۔
+ar: العملية اليدوية (Manual process) ¦ إنتاج الرسوم باليد بأدوات مثل أقلام الرصاص ولوحات الرسم، لا على الحاسوب. ¦ في الإنجليزية اليومية: يُنجز باليد. ¦ الرسم بقلم الرصاص عملية يدوية.
+uk: Ручний процес ¦ Створення креслень вручну інструментами, як-от олівці й креслярські дошки, а не на комп'ютері. ¦ У звичайній англійській: виконаний вручну. ¦ Малювання олівцем — ручний процес.
+## Graphic Communication|Manual technique
+zh: 手工技法 ¦ 一种手上的技能，例如打轮廓框架、明暗处理或线宽。 ¦ 日常英语中：与日常含义相同：用手完成的技能。 ¦ 用铅笔打明暗是一种手工技法。
+pl: Technika ręczna ¦ Umiejętność wykonywana ręką, na przykład budowanie bryły z prostopadłościanów (crating), cieniowanie lub grubość linii. ¦ Tak samo jak w zwykłym angielskim: umiejętność wykonywana ręcznie. ¦ Cieniowanie ołówkiem jest techniką ręczną.
+ur: ہاتھ کی تکنیک (Manual technique) ¦ ہاتھ کی مہارت، جیسے کریٹنگ (ڈبہ نما ڈھانچہ بنانا)، ٹون لگانا یا لکیر کی موٹائی۔ ¦ عام انگریزی میں: وہی مطلب: ہاتھ سے کی جانے والی مہارت۔ ¦ پنسل سے ٹون لگانا ہاتھ کی تکنیک ہے۔
+ar: التقنية اليدوية (Manual technique) ¦ مهارة يدوية، مثل بناء الهيكل الصندوقي (crating) أو التظليل أو سُمك الخط. ¦ في الإنجليزية اليومية: المعنى نفسه: مهارة تُنجز باليد. ¦ التظليل بقلم الرصاص تقنية يدوية.
+uk: Ручна техніка ¦ Навичка, що виконується рукою, наприклад побудова каркаса з коробок (crating), тушування чи товщина лінії. ¦ У звичайній англійській: те саме: навичка, що виконується вручну. ¦ Тушування олівцем — ручна техніка.
+## Graphic Communication|Manufacturing
+zh: 制造 ¦ 在工厂里用原材料并根据生产图纸制造实物产品。 ¦ 日常英语中：与日常含义相同：制造东西。 ¦ 制造要用到标有尺寸的图纸。
+pl: Produkcja (manufacturing) ¦ Wytwarzanie fizycznych produktów w fabryce z surowców, na podstawie rysunków produkcyjnych. ¦ Tak samo jak w zwykłym angielskim: wytwarzanie rzeczy. ¦ Produkcja korzysta z rysunków z wymiarami.
+ur: تیاری / مینوفیکچرنگ (Manufacturing) ¦ کارخانے میں خام مال سے پیداواری ڈرائنگز کے مطابق مادی مصنوعات بنانا۔ ¦ عام انگریزی میں: وہی مطلب: چیزیں بنانا۔ ¦ تیاری میں پیمائش والی ڈرائنگز استعمال ہوتی ہیں۔
+ar: التصنيع (Manufacturing) ¦ صنع منتجات مادية في مصنع من مواد خام باستخدام رسوم الإنتاج. ¦ في الإنجليزية اليومية: المعنى نفسه: صنع الأشياء. ¦ يستخدم التصنيع رسومًا ذات أبعاد.
+uk: Виробництво (manufacturing) ¦ Виготовлення фізичних виробів на фабриці із сировини за виробничими кресленнями. ¦ У звичайній англійській: те саме: виготовлення речей. ¦ Виробництво використовує креслення з розмірами.
+## Graphic Communication|Manufacturing industry
+zh: 制造业 ¦ 大量制造实物产品的企业和工厂。 ¦ 日常英语中：与日常含义相同。 ¦ 制造业使用 CAD 图纸来制造产品。
+pl: Przemysł produkcyjny ¦ Firmy i fabryki wytwarzające fizyczne produkty, często w dużych ilościach. ¦ Tak samo jak w zwykłym angielskim. ¦ Przemysł produkcyjny używa rysunków CAD do wytwarzania produktów.
+ur: مینوفیکچرنگ انڈسٹری (Manufacturing industry) ¦ وہ کاروبار اور کارخانے جو اکثر بڑی تعداد میں مادی مصنوعات بناتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ مینوفیکچرنگ انڈسٹری مصنوعات بنانے کے لیے CAD ڈرائنگز استعمال کرتی ہے۔
+ar: قطاع التصنيع (Manufacturing industry) ¦ شركات ومصانع تصنع منتجات مادية، غالبًا بأعداد كبيرة. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يستخدم قطاع التصنيع رسوم CAD لصنع المنتجات.
+uk: Обробна промисловість (manufacturing industry) ¦ Підприємства й фабрики, що виготовляють фізичні вироби, часто у великих кількостях. ¦ У звичайній англійській: те саме. ¦ Обробна промисловість використовує креслення CAD для виготовлення виробів.
+## Graphic Communication|Marker
+zh: 马克笔 ¦ 一种毡头笔，用来给图纸快速上色。 ¦ 日常英语中：在白板上写字的笔。 ¦ 用马克笔给产品上色。
+pl: Marker ¦ Pisak z miękką końcówką używany do szybkiego dodawania koloru do rysunków. ¦ W zwykłym angielskim: pisak do pisania na tablicy. ¦ Użyj markera, aby pokolorować produkt.
+ur: مارکر (Marker) ¦ فیلٹ ٹپ قلم جو ڈرائنگز میں جلدی رنگ بھرنے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: بورڈ پر لکھنے والا قلم۔ ¦ مصنوعہ میں رنگ بھرنے کے لیے مارکر استعمال کریں۔
+ar: قلم الماركر (Marker) ¦ قلم برأس لبّادي يُستخدم لإضافة اللون بسرعة إلى الرسوم. ¦ في الإنجليزية اليومية: قلم للكتابة على اللوح. ¦ استخدم قلم ماركر لتلوين المنتج.
+uk: Маркер ¦ Фломастер, що використовується для швидкого додавання кольору до малюнків. ¦ У звичайній англійській: ручка для письма на дошці. ¦ Використайте маркер, щоб розфарбувати виріб.
+## Graphic Communication|Marketing
+zh: 市场营销 ¦ 通过品牌、包装、海报和广告向顾客推广和销售产品。 ¦ 日常英语中：与日常含义相同。 ¦ 市场营销用海报来宣传产品。
+pl: Marketing ¦ Promowanie i sprzedawanie produktów klientom za pomocą marki, opakowań, plakatów i reklam. ¦ Tak samo jak w zwykłym angielskim. ¦ Marketing używa plakatu do reklamowania produktu.
+ur: مارکیٹنگ (Marketing) ¦ برانڈنگ، پیکیجنگ، پوسٹروں اور اشتہاروں سے گاہکوں کو مصنوعات کی تشہیر اور فروخت۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ مارکیٹنگ مصنوعہ کے اشتہار کے لیے پوسٹر استعمال کرتی ہے۔
+ar: التسويق (Marketing) ¦ الترويج للمنتجات وبيعها للعملاء باستخدام العلامة التجارية والتغليف والملصقات والإعلانات. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يستخدم التسويق ملصقًا للإعلان عن المنتج.
+uk: Маркетинг ¦ Просування й продаж виробів клієнтам за допомогою брендингу, упаковки, плакатів і реклами. ¦ У звичайній англійській: те саме. ¦ Маркетинг використовує плакат, щоб рекламувати виріб.
+## Graphic Communication|Mate constraint
+zh: 配合约束 ¦ 一种装配关系，让选定的面或特征相互接触。 ¦ 日常英语中：mate 的意思是朋友。 ¦ 在盖子和盒子之间应用配合约束。
+pl: Wiązanie styku (mate constraint) ¦ Relacja w złożeniu, która doprowadza wybrane ściany lub elementy do zetknięcia. ¦ W zwykłym angielskim: „mate” to kumpel. ¦ Zastosuj wiązanie styku między wiekiem a pudełkiem.
+ur: میٹ کنسٹرینٹ (Mate constraint) ¦ اسمبلی کا تعلق جو منتخب رخوں یا خصوصیات کو آپس میں چھوا دیتا ہے۔ ¦ عام انگریزی میں: mate کا مطلب دوست ہے۔ ¦ ڈھکن اور ڈبے کے درمیان میٹ کنسٹرینٹ لگائیں۔
+ar: قيد التلامس (Mate constraint) ¦ علاقة تجميع تجعل أوجهًا أو ميزات مختارة تتلامس. ¦ في الإنجليزية اليومية: «mate» تعني صديقًا. ¦ طبّق قيد التلامس بين الغطاء والصندوق.
+uk: Обмеження сполучення (mate constraint) ¦ Зв'язок у складанні, що приводить вибрані грані чи елементи в контакт. ¦ У звичайній англійській: mate — друг, приятель. ¦ Застосуйте обмеження сполучення між кришкою й коробкою.
+## Graphic Communication|Material
+zh: 材料（材质） ¦ 产品所用的物质，或者渲染中的表面类型，例如金属、塑料、木材、玻璃或卡纸。 ¦ 日常英语中：布料，或者用于一项工作的资料。 ¦ 给模型应用钢材材质。
+pl: Materiał (material) ¦ Substancja, z której wykonany jest produkt, albo typ powierzchni w renderze, na przykład metal, plastik, drewno, szkło lub karton. ¦ W zwykłym angielskim: tkanina albo informacje potrzebne do pracy. ¦ Zastosuj do modelu materiał stal.
+ur: مواد / میٹریل (Material) ¦ وہ مادہ جس سے مصنوعہ بنا ہو، یا رینڈر میں سطح کی قسم، جیسے دھات، پلاسٹک، لکڑی، شیشہ یا گتہ۔ ¦ عام انگریزی میں: کپڑا، یا کسی کام کے لیے معلومات۔ ¦ ماڈل پر اسٹیل کا میٹریل لگائیں۔
+ar: المادة (Material) ¦ المادة التي صُنع منها المنتج، أو نوع السطح في التجسيم، مثل المعدن أو البلاستيك أو الخشب أو الزجاج أو الكرتون. ¦ في الإنجليزية اليومية: قماش، أو معلومات تُستخدم لعمل ما. ¦ طبّق مادة الفولاذ على النموذج.
+uk: Матеріал ¦ Речовина, з якої зроблений виріб, або тип поверхні в рендері, наприклад метал, пластик, дерево, скло чи картон. ¦ У звичайній англійській: тканина або інформація для роботи. ¦ Застосуйте до моделі матеріал «сталь».
+## Graphic Communication|Measured perspective
+zh: 实测透视图 ¦ 用测量得到的尺寸和给定的观察点绘制的透视图。 ¦  ¦ 实测透视图使用站点和画面。
+pl: Perspektywa mierzona ¦ Rysunek perspektywiczny wykonany z użyciem zmierzonych rozmiarów i określonego punktu widzenia. ¦  ¦ Perspektywa mierzona używa punktu stania i płaszczyzny obrazu.
+ur: ناپی ہوئی پرسپیکٹو (Measured perspective) ¦ ناپے ہوئے سائز اور بتائے گئے نقطۂ نظر سے بنائی گئی پرسپیکٹو ڈرائنگ۔ ¦  ¦ ناپی ہوئی پرسپیکٹو میں اسٹیشن پوائنٹ اور تصویری سطح (picture plane) استعمال ہوتی ہے۔
+ar: المنظور المقيس (Measured perspective) ¦ رسم منظوري يُنجز بأحجام مقيسة ونقطة نظر محددة. ¦  ¦ يستخدم المنظور المقيس نقطة الوقوف ومستوى الصورة.
+uk: Вимірювана перспектива ¦ Перспективне креслення, виконане за виміряними розмірами та заданою точкою зору. ¦  ¦ Вимірювана перспектива використовує точку стояння й картинну площину.
+## Graphic Communication|Mesh
+zh: 网格模型 ¦ 计算机上由相连的点、边和面组成的一组，构成一个三维形状。 ¦ 日常英语中：用金属丝或绳子做成的网。 ¦ STL 文件把模型存成由小三角形组成的网格。
+pl: Siatka (mesh) ¦ Zbiór połączonych punktów, krawędzi i ścian tworzący kształt 3D w komputerze. ¦ W zwykłym angielskim: siatka z drutu lub sznurka. ¦ Plik STL zapisuje model jako siatkę małych trójkątów.
+ur: میش (Mesh) ¦ جڑے ہوئے نقطوں، کناروں اور رخوں کا مجموعہ جو کمپیوٹر پر 3D شکل بناتا ہے۔ ¦ عام انگریزی میں: تار یا ڈوری سے بنا جال۔ ¦ STL فائل ماڈل کو چھوٹی تکونوں کے میش کے طور پر محفوظ کرتی ہے۔
+ar: الشبكة المضلَّعة (Mesh) ¦ مجموعة من النقاط والحواف والأوجه المتصلة تُكوّن شكلًا ثلاثي الأبعاد على الحاسوب. ¦ في الإنجليزية اليومية: شبكة مصنوعة من سلك أو خيط. ¦ يخزن ملف STL النموذج كشبكة من مثلثات صغيرة.
+uk: Сітка (mesh) ¦ Набір з'єднаних точок, ребер і граней, що утворює 3D-форму на комп'ютері. ¦ У звичайній англійській: сітка з дроту чи шнура. ¦ Файл STL зберігає модель як сітку з маленьких трикутників.
+## Graphic Communication|Mirror
+zh: 镜像 ¦ 一个命令，在线或平面的另一侧做出形状的精确副本，就像倒影。 ¦ 日常英语中：能照出你影子的玻璃（镜子）。 ¦ 把草图的左侧镜像，得到右侧。
+pl: Odbicie lustrzane (mirror) ¦ Polecenie tworzące dokładną kopię kształtu po drugiej stronie linii lub płaszczyzny, jak odbicie. ¦ W zwykłym angielskim: szklana tafla pokazująca twoje odbicie (lustro). ¦ Odbij lustrzanie lewą stronę szkicu, aby uzyskać prawą.
+ur: مرر / عکس (Mirror) ¦ کمانڈ جو کسی لکیر یا سطح کی دوسری طرف شکل کی ہو بہو نقل بناتا ہے، گویا عکس ہو۔ ¦ عام انگریزی میں: شیشہ جو آپ کا عکس دکھاتا ہے (آئینہ)۔ ¦ اسکیچ کے بائیں حصے کو مرر کر کے دایاں حصہ بنائیں۔
+ar: الانعكاس المرآتي (Mirror) ¦ أمر ينشئ نسخة مطابقة من شكل على الجانب الآخر من خط أو مستوٍ، كالانعكاس. ¦ في الإنجليزية اليومية: قطعة زجاج تُظهر انعكاسك (مرآة). ¦ اعكس الجانب الأيسر للمخطط لعمل الجانب الأيمن.
+uk: Дзеркало (mirror) ¦ Команда, що створює точну копію форми з іншого боку лінії чи площини, як відображення. ¦ У звичайній англійській: скло, що показує ваше відображення. ¦ Віддзеркальте ліву частину ескіза, щоб утворити праву.
+## Graphic Communication|Mirror feature
+zh: 镜像特征 ¦ 一种 CAD 操作，把一个特征沿平面或线做对称复制。 ¦ 日常英语中：mirror 是能照出你影子的玻璃（镜子）。 ¦ 用镜像特征把孔复制到另一侧。
+pl: Odbicie elementu (mirror feature) ¦ Operacja CAD, która tworzy kopię elementu odbitą względem płaszczyzny lub linii. ¦ W zwykłym angielskim: „mirror” to lustro. ¦ Użyj odbicia elementu, aby skopiować otwór na drugą stronę.
+ur: مرر فیچر (Mirror feature) ¦ CAD کا عمل جو کسی فیچر کی نقل کو سطح یا لکیر کے آر پار عکس کی صورت میں بناتا ہے۔ ¦ عام انگریزی میں: mirror وہ شیشہ ہے جو آپ کا عکس دکھاتا ہے (آئینہ)۔ ¦ سوراخ کو دوسری طرف نقل کرنے کے لیے مرر فیچر استعمال کریں۔
+ar: ميزة الانعكاس (Mirror feature) ¦ عملية في CAD تنشئ نسخة من ميزة معكوسة عبر مستوٍ أو خط. ¦ في الإنجليزية اليومية: «mirror» مرآة. ¦ استخدم ميزة الانعكاس لنسخ الثقب إلى الجانب الآخر.
+uk: Дзеркальне відображення елемента ¦ Операція CAD, що створює копію елемента, віддзеркалену відносно площини чи лінії. ¦ У звичайній англійській: mirror — дзеркало. ¦ Використайте дзеркальне відображення елемента, щоб скопіювати отвір на інший бік.
+## Graphic Communication|Model
+zh: 模型 ¦ 物体的三维数字版本，或者实体的测试物体。用来测试和展示设计。 ¦ 日常英语中：展示服装的人（模特），或某物的小型复制品。 ¦ 用卡纸做一个椅子的模型。
+pl: Model (model) ¦ Cyfrowa wersja 3D przedmiotu albo fizyczny przedmiot testowy. Służy do testowania i pokazywania projektu. ¦ W zwykłym angielskim: osoba pokazująca ubrania (modelka) albo mała kopia czegoś. ¦ Zrób model krzesła z kartonu.
+ur: ماڈل (Model) ¦ کسی چیز کا 3D ڈیجیٹل نسخہ، یا جانچ کے لیے مادی چیز۔ یہ ڈیزائن کو جانچنے اور دکھانے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: کپڑے دکھانے والا شخص، یا کسی چیز کی چھوٹی نقل۔ ¦ گتے سے کرسی کا ماڈل بنائیں۔
+ar: النموذج (Model) ¦ نسخة رقمية ثلاثية الأبعاد من جسم، أو جسم اختبار مادي. يُستخدم لاختبار التصميم وعرضه. ¦ في الإنجليزية اليومية: شخص يعرض الملابس (عارض أزياء)، أو نسخة صغيرة من شيء. ¦ اصنع نموذجًا للكرسي من الكرتون.
+uk: Модель ¦ 3D-цифрова версія предмета або фізичний тестовий предмет. Використовується, щоб випробувати й показати дизайн. ¦ У звичайній англійській: людина, що демонструє одяг (модель), або мала копія чогось. ¦ Зробіть модель стільця з картону.
+## Graphic Communication|Model space
+zh: 模型空间 ¦ CAD 中按真实大小制作模型的区域。 ¦ 日常英语中：给人或玩具模型的空间。 ¦ 在模型空间中按原尺寸做出零件，再把视图放到图纸上。
+pl: Przestrzeń modelu (model space) ¦ Obszar w CAD, w którym tworzy się model w rzeczywistym rozmiarze. ¦ W zwykłym angielskim: miejsce dla modela (osoby lub zabawki). ¦ Wykonaj część w przestrzeni modelu w skali 1:1, a potem umieść widoki na arkuszu.
+ur: ماڈل اسپیس (Model space) ¦ CAD میں وہ جگہ جہاں آپ ماڈل کو اس کے اصل سائز میں بناتے ہیں۔ ¦ عام انگریزی میں: کسی شخص یا کھلونا ماڈل کے لیے جگہ۔ ¦ پرزہ ماڈل اسپیس میں اصل سائز میں بنائیں، پھر مناظر کو ڈرائنگ شیٹ پر رکھیں۔
+ar: فضاء النموذج (Model space) ¦ المنطقة في CAD التي تصنع فيها النموذج بحجمه الحقيقي. ¦ في الإنجليزية اليومية: مساحة لشخص أو نموذج لعبة. ¦ اصنع القطعة في فضاء النموذج بالحجم الحقيقي ثم ضع المناظر على ورقة الرسم.
+uk: Простір моделі (model space) ¦ Ділянка в CAD, де модель створюють у реальному розмірі. ¦ У звичайній англійській: місце для людини-моделі чи іграшкової моделі. ¦ Створіть деталь у просторі моделі в натуральну величину, а потім розмістіть види на аркуші креслення.
+## Graphic Communication|Modelling edit
+zh: 建模编辑 ¦ 修改模型中已有的特征，例如拉伸的深度或圆角的半径。 ¦  ¦ 通过建模编辑把板的厚度从 5 毫米改为 8 毫米。
+pl: Edycja modelu (modelling edit) ¦ Zmiana istniejącej operacji w modelu, na przykład głębokości wyciągnięcia lub promienia zaokrąglenia. ¦  ¦ Wykonaj edycję modelu, aby zmienić grubość płyty z 5 mm na 8 mm.
+ur: ماڈلنگ ایڈٹ (Modelling edit) ¦ ماڈل میں موجود فیچر کو بدلنا، جیسے ایکسٹروژن کی گہرائی یا فِلیٹ کا رداس۔ ¦  ¦ پلیٹ کو 5 ملی میٹر سے 8 ملی میٹر موٹا کرنے کے لیے ماڈلنگ ایڈٹ کریں۔
+ar: تعديل النمذجة (Modelling edit) ¦ تغيير ميزة موجودة في النموذج، مثل عمق البثق أو نصف قطر التدوير. ¦  ¦ أجرِ تعديل نمذجة لتغيير سماكة اللوح من 5 ملم إلى 8 ملم.
+uk: Редагування моделі (modelling edit) ¦ Зміна наявного елемента в моделі, наприклад глибини видавлювання чи радіуса скруглення. ¦  ¦ Виконайте редагування моделі, щоб змінити товщину пластини з 5 мм на 8 мм.
+## Graphic Communication|Modelling feature
+zh: 建模特征 ¦ 构建数字零件的三维操作，例如拉伸、旋转、放样、扫掠、孔、抽壳或圆角。 ¦  ¦ 拉伸是一种建模特征。
+pl: Operacja modelowania (modelling feature) ¦ Operacja 3D, taka jak wyciągnięcie, obrót, wyciągnięcie po profilach (loft), przeciągnięcie po ścieżce (sweep), otwór, wydrążenie lub zaokrąglenie, która buduje cyfrową część. ¦  ¦ Wyciągnięcie jest operacją modelowania.
+ur: ماڈلنگ فیچر (Modelling feature) ¦ 3D عمل جیسے ایکسٹروڈ، ریوالو، لوفٹ، سویپ، سوراخ، شیل یا فِلیٹ جو ڈیجیٹل پرزہ بناتا ہے۔ ¦  ¦ ایکسٹروڈ ایک ماڈلنگ فیچر ہے۔
+ar: ميزة النمذجة (Modelling feature) ¦ عملية ثلاثية الأبعاد مثل البثق أو الدوران أو الربط (loft) أو الكنس (sweep) أو الثقب أو التجويف أو التدوير تبني قطعة رقمية. ¦  ¦ البثق ميزة نمذجة.
+uk: Елемент моделювання (modelling feature) ¦ 3D-операція, як-от видавлювання, обертання, лофт, зсув по траєкторії (sweep), отвір, оболонка чи скруглення, що будує цифрову деталь. ¦  ¦ Видавлювання — елемент моделювання.
+## Graphic Communication|Modelling plan
+zh: 建模计划 ¦ 一份有顺序的计划清单，列出你将用来构建模型的草图和特征。 ¦  ¦ 建模计划从拉伸到 20 毫米的矩形开始。
+pl: Plan modelowania ¦ Zaplanowana lista szkiców i operacji, w kolejności, których użyjesz do zbudowania modelu. ¦  ¦ Plan modelowania zaczyna się od prostokąta wyciągniętego na 20 mm.
+ur: ماڈلنگ پلان (Modelling plan) ¦ اسکیچز اور فیچرز کی منصوبہ بند فہرست، ترتیب سے، جو آپ ماڈل بنانے کے لیے استعمال کریں گے۔ ¦  ¦ ماڈلنگ پلان 20 ملی میٹر ایکسٹروڈ کیے گئے مستطیل سے شروع ہوتا ہے۔
+ar: خطة النمذجة (Modelling plan) ¦ قائمة مخطَّطة بالمخططات والميزات بالترتيب ستستخدمها لبناء النموذج. ¦  ¦ تبدأ خطة النمذجة بمستطيل مبثوق إلى 20 ملم.
+uk: План моделювання ¦ Спланований перелік ескізів і елементів у порядку, які ви використаєте для побудови моделі. ¦  ¦ План моделювання починається з прямокутника, витягнутого на 20 мм.
+## Graphic Communication|Modelling tree
+zh: 模型树 ¦ 按制作顺序列出草图、特征和操作的清单。 ¦ 日常英语中：tree 是一种植物（树）。 ¦ 在模型树中右键点击该特征来编辑它。
+pl: Drzewo modelowania (modelling tree) ¦ Lista szkiców, operacji i działań w kolejności ich wykonania. ¦ W zwykłym angielskim: „tree” to drzewo, roślina. ¦ Kliknij prawym przyciskiem operację w drzewie modelowania, aby ją edytować.
+ur: ماڈلنگ ٹری (Modelling tree) ¦ اسکیچز، فیچرز اور اعمال کی فہرست اسی ترتیب میں جس میں وہ بنائے گئے۔ ¦ عام انگریزی میں: tree ایک پودا (درخت) ہے۔ ¦ فیچر کو ایڈٹ کرنے کے لیے ماڈلنگ ٹری میں اس پر دایاں کلک کریں۔
+ar: شجرة النمذجة (Modelling tree) ¦ قائمة بالمخططات والميزات والعمليات بالترتيب الذي أُنشئت به. ¦ في الإنجليزية اليومية: «tree» نبات (شجرة). ¦ انقر بزر الفأرة الأيمن على الميزة في شجرة النمذجة لتحريرها.
+uk: Дерево моделювання ¦ Перелік ескізів, елементів і операцій у порядку їх створення. ¦ У звичайній англійській: tree — дерево, рослина. ¦ Клацніть правою кнопкою на елемент у дереві моделювання, щоб редагувати його.
+## Graphic Communication|Monitor
+zh: 显示器 ¦ 用来查看 CAD 模型、桌面排版版面和彩色样张的屏幕。 ¦ 日常英语中：仔细观察某事物（监视）。 ¦ 校准显示器，让颜色准确。
+pl: Monitor ¦ Ekran do oglądania modeli CAD, układów DTP i próbnych wydruków kolorów. ¦ W zwykłym angielskim: uważnie obserwować coś (monitorować). ¦ Skalibruj monitor, aby kolory były poprawne.
+ur: مانیٹر (Monitor) ¦ اسکرین جو CAD ماڈل، DTP لے آؤٹ اور رنگوں کے نمونے دیکھنے کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: کسی چیز کو غور سے دیکھنا (نگرانی کرنا)۔ ¦ مانیٹر کو کیلبریٹ کریں تاکہ رنگ درست ہوں۔
+ar: الشاشة (Monitor) ¦ شاشة تُستخدم لرؤية نماذج CAD وتخطيطات النشر المكتبي وبروفات الألوان. ¦ في الإنجليزية اليومية: مراقبة شيء بعناية. ¦ عايِر الشاشة لتكون الألوان صحيحة.
+uk: Монітор ¦ Екран для перегляду моделей CAD, макетів DTP і кольорових проб. ¦ У звичайній англійській: уважно стежити за чимось (моніторити). ¦ Відкалібруйте монітор, щоб кольори були правильними.

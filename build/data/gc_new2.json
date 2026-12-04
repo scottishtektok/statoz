@@ -1,0 +1,97 @@
+{
+ "Graphic Communication|Colour wheel": {
+  "simple": "A circle of colours in order. It shows which colours go together and which clash.",
+  "everyday": "In everyday English, a wheel is a round part that turns. A colour wheel does not turn: it is a chart.",
+  "example": "Red and green sit opposite each other on the colour wheel, so they contrast strongly."
+ },
+ "Graphic Communication|Primary colour": {
+  "simple": "A basic colour that cannot be made by mixing other colours, for example red, yellow or blue.",
+  "everyday": "In everyday English, primary can mean first or most important.",
+  "example": "Mixing the primary colours blue and yellow makes green."
+ },
+ "Graphic Communication|Secondary colour": {
+  "simple": "A colour made by mixing two primary colours, for example orange or green.",
+  "everyday": "In everyday English, secondary can mean second in importance.",
+  "example": "Red mixed with yellow makes orange, a secondary colour."
+ },
+ "Graphic Communication|Tertiary colour": {
+  "simple": "A colour made by mixing a primary colour with the secondary colour next to it, for example blue-green.",
+  "everyday": "In everyday English, tertiary means third.",
+  "example": "Blue mixed with green makes blue-green, a tertiary colour."
+ },
+ "Graphic Communication|Colour mood": {
+  "simple": "The feeling that colours give to the person looking at them, such as calm or excited.",
+  "everyday": "In everyday English, mood means how a person feels.",
+  "example": "Blue and green give a calm colour mood for a spa poster."
+ },
+ "Graphic Communication|Focal point": {
+  "simple": "The part of a design your eye sees first because it stands out.",
+  "everyday": "In everyday English, focal can mean central or most important.",
+  "example": "The large red button is the focal point of the advert."
+ },
+ "Graphic Communication|Silhouette": {
+  "simple": "The solid dark shape of an object with no detail inside.",
+  "everyday": "In everyday English, a silhouette is the dark shape of someone against a light background.",
+  "example": "The logo uses the silhouette of a mountain."
+ },
+ "Graphic Communication|Golden ratio": {
+  "simple": "A special proportion, about 1 to 1.6, that looks balanced and pleasing.",
+  "everyday": "In everyday English, a ratio compares two amounts. This one is a special proportion used in design.",
+  "example": "The poster is 16 cm wide and 10 cm tall, close to the golden ratio."
+ },
+ "Graphic Communication|Dynamic effects": {
+  "simple": "Ways to make a design look like it is moving, such as diagonal lines or tilted shapes.",
+  "everyday": "In everyday English, dynamic means full of energy and change.",
+  "example": "Diagonal lines give the sports poster dynamic effects."
+ },
+ "Graphic Communication|Radial balance": {
+  "simple": "Balance where parts spread out in a circle from one centre point.",
+  "everyday": "In everyday English, radial means spreading out from a centre, like the spokes of a wheel.",
+  "example": "The petals of a flower logo show radial balance."
+ },
+ "Graphic Communication|Negative space": {
+  "simple": "The empty area around and between the main shapes in a design.",
+  "everyday": "In everyday English, negative means bad. In design it does not: it simply means the empty space.",
+  "example": "The white space between the two faces also forms the shape of a vase."
+ },
+ "Graphic Communication|Manual illustration": {
+  "simple": "A drawing made by hand with pencils, markers or pens, not on a computer.",
+  "everyday": "In everyday English, manual means done by hand.",
+  "example": "She used markers to make a manual illustration of the trainer."
+ },
+ "Graphic Communication|Drawing sets": {
+  "simple": "A group of drawings that together show one product or building in full.",
+  "everyday": "In everyday English, a set can mean a group of things that belong together.",
+  "example": "The drawing set for the lamp has an assembly drawing and a drawing of each part."
+ },
+ "Graphic Communication|Showing flat surfaces": {
+  "simple": "Thin crossed lines drawn on a round part to show that one face is flat.",
+  "everyday": "Not about making a surface look flat; it is a symbol drawn on a round part.",
+  "example": "Crossed lines on the shaft show a flat surface where a spanner fits."
+ },
+ "Graphic Communication|Showing a web": {
+  "simple": "In a section, a thin supporting wall (web) cut lengthways is not hatched.",
+  "everyday": "In everyday English, a web is a spider's net. Here it is a thin supporting wall in a part.",
+  "example": "The rib in the bracket is left without hatching in the section view."
+ },
+ "Graphic Communication|Partial views": {
+  "simple": "A view that shows only the useful part of an object, not all of it.",
+  "everyday": "In everyday English, partial means not complete.",
+  "example": "A partial view shows just the inclined face of the part."
+ },
+ "Graphic Communication|Digital advertising": {
+  "simple": "Adverts that appear on screens, such as websites, apps and social media.",
+  "everyday": "In everyday English, digital means using computers or screens.",
+  "example": "A banner advert on a news website is digital advertising."
+ },
+ "Graphic Communication|Internet advertising": {
+  "simple": "Adverts shown online, such as banners, pop-ups and video adverts.",
+  "everyday": "In everyday English, the internet is the worldwide network of computers.",
+  "example": "A video advert plays before a clip on a video website."
+ },
+ "Graphic Communication|Graphics in society": {
+  "simple": "How graphics, such as adverts and signs, affect people and the world around them.",
+  "everyday": "In everyday English, society means all the people who live together in a place.",
+  "example": "Road signs help keep people safe, which is an example of graphics in society."
+ }
+}

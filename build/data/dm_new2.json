@@ -1,0 +1,52 @@
+{
+ "Design & Manufacture|Mind map": {
+  "simple": "A diagram with one idea in the centre and branches of related ideas coming out from it.",
+  "everyday": "In everyday English, a map shows places. A mind map shows ideas.",
+  "example": "She drew a mind map with \"bike light\" in the centre and branches for cost, safety and materials."
+ },
+ "Design & Manufacture|Lateral thinking": {
+  "simple": "Solving a problem by trying unusual, creative ideas instead of the obvious one.",
+  "everyday": "In everyday English, lateral means sideways.",
+  "example": "Using lateral thinking, he asked how to stop litter without bins, and designed a game."
+ },
+ "Design & Manufacture|SCAMPER": {
+  "simple": "A checklist of seven questions that helps you improve a product or find new ideas.",
+  "everyday": "It is not a word with another meaning; it is a made-up name from seven first letters.",
+  "example": "Using SCAMPER, the team asked \"Can we eliminate the handle?\" and designed a handle-free mug."
+ },
+ "Design & Manufacture|Celebrity endorsement": {
+  "simple": "A famous person is paid to say they like a product so more people buy it.",
+  "everyday": "In everyday English, to endorse means to say you support something.",
+  "example": "A footballer wearing a trainer brand in an advert is celebrity endorsement."
+ },
+ "Design & Manufacture|Focus group": {
+  "simple": "A small group of target users who discuss a product and give their opinions.",
+  "everyday": "In everyday English, a focus is the centre of attention.",
+  "example": "The designer showed three bag prototypes to a focus group and noted their comments."
+ },
+ "Design & Manufacture|Lean manufacturing": {
+  "simple": "Making products with as little waste of time, materials and stock as possible.",
+  "everyday": "In everyday English, lean can mean thin or without fat.",
+  "example": "A lean factory orders only the parts it needs, so no stock sits unused."
+ },
+ "Design & Manufacture|Metal spinning": {
+  "simple": "A flat metal disc is turned on a lathe and pressed over a shape to make a round hollow part.",
+  "everyday": "In everyday English, spinning means turning round and round, or making thread.",
+  "example": "A bowl is made by metal spinning an aluminium disc."
+ },
+ "Design & Manufacture|Stamping": {
+  "simple": "A press pushes a shaped tool onto sheet metal to cut or shape many identical parts.",
+  "everyday": "In everyday English, to stamp can mean to put your foot down hard or to mark with an ink stamp.",
+  "example": "Car body panels are made by stamping steel sheet."
+ },
+ "Design & Manufacture|Fair trade": {
+  "simple": "Buying and selling where the people who make the product are paid a fair price.",
+  "everyday": "In everyday English, fair means right and equal, and trade means buying and selling.",
+  "example": "The chocolate has a Fair trade label, so the farmers received a fair price."
+ },
+ "Design & Manufacture|6Rs": {
+  "simple": "Six action words starting with R, such as reduce, reuse and recycle, that help designers cut waste.",
+  "everyday": "Not six letters of the alphabet; it is six action words that all start with R.",
+  "example": "Using the 6Rs, the designer made a lamp that can be repaired, not thrown away."
+ }
+}

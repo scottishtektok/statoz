@@ -1,0 +1,902 @@
+[
+{
+"k": "Engineering Science|NAND gate",
+"fr": {
+"t": "Porte NAND",
+"s": "Porte logique dont la sortie vaut 0 seulement quand toutes les entrées valent 1.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Quand les deux entrées valent 1, la sortie de la porte NAND vaut 0."
+}
+},
+{
+"k": "Engineering Science|Negative feedback",
+"fr": {
+"t": "Rétroaction négative",
+"s": "Rétroaction qui réduit l'écart entre la sortie et la valeur voulue.",
+"e": "En anglais courant : «negative» veut dire mauvais.",
+"x": "Un thermostat utilise la rétroaction négative pour garder la pièce à température stable."
+}
+},
+{
+"k": "Engineering Science|Neutral axis",
+"fr": {
+"t": "Axe neutre",
+"s": "La ligne d'une poutre où il n'y a ni traction ni compression quand elle fléchit.",
+"e": "En anglais courant : «neutral» veut dire qui ne prend le parti de personne.",
+"x": "L'axe neutre est au milieu de la poutre."
+}
+},
+{
+"k": "Engineering Science|Nodal analysis",
+"fr": {
+"t": "Méthode des nœuds",
+"s": "Méthode pour trouver les forces dans une structure en regardant les forces à chaque articulation.",
+"e": "En anglais courant : un «node» est un point de connexion.",
+"x": "Utiliser la méthode des nœuds pour trouver les forces dans la ferme."
+}
+},
+{
+"k": "Engineering Science|Non-inverting amplifier",
+"fr": {
+"t": "Amplificateur non inverseur",
+"s": "Circuit à amplificateur opérationnel qui agrandit le signal et garde le même signe.",
+"e": "Ce n'est pas une expression courante.",
+"x": "La sortie d'un amplificateur non inverseur est en phase avec l'entrée."
+}
+},
+{
+"k": "Engineering Science|Npn transistor",
+"fr": {
+"t": "Transistor npn",
+"s": "Transistor bipolaire (BJT) qui se met en marche avec une tension positive sur la base. Le courant circule du collecteur vers l'émetteur.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un transistor npn se met en marche quand la base est à l'état haut."
+}
+},
+{
+"k": "Engineering Science|Open-loop control",
+"fr": {
+"t": "Commande en boucle ouverte",
+"s": "Système de commande sans rétroaction. Il ne vérifie pas la sortie.",
+"e": "En anglais courant : un «loop» est une forme en cercle.",
+"x": "La minuterie d'un grille-pain est une commande en boucle ouverte."
+}
+},
+{
+"k": "Engineering Science|Operational amplifier",
+"fr": {
+"t": "Amplificateur opérationnel",
+"s": "Une puce qui amplifie ou compare des tensions. On l'appelle aussi AOP (op-amp en anglais).",
+"e": "En anglais courant : une «operation» peut être une opération chirurgicale.",
+"x": "L'AOP agrandit le signal du capteur."
+}
+},
+{
+"k": "Engineering Science|Output",
+"fr": {
+"t": "Sortie",
+"s": "Dans votre cours, le signal ou l'action qui sort d'un système, comme une lampe ou un moteur.",
+"e": "En anglais courant : même sens, ce qui sort.",
+"x": "Le moteur est la sortie."
+}
+},
+{
+"k": "Engineering Science|Pawl and ratchet",
+"fr": {
+"t": "Cliquet et roue à rochet",
+"s": "Une roue dentée et un cliquet qui laisse la roue tourner dans un seul sens.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Une clé à cliquet fonctionne avec un cliquet."
+}
+},
+{
+"k": "Engineering Science|Pin-jointed framework",
+"fr": {
+"t": "Structure articulée",
+"s": "Structure faite de barres droites reliées par des axes. Les barres supportent seulement de la traction ou de la compression.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Une ferme de pont est une structure articulée."
+}
+},
+{
+"k": "Engineering Science|Pneumatic system",
+"fr": {
+"t": "Système pneumatique",
+"s": "Système qui utilise de l'air comprimé pour produire un mouvement.",
+"e": "Ce n'est pas un mot courant. En anglais, il se prononce «new-matic».",
+"x": "Un système pneumatique ouvre la porte du bus."
+}
+},
+{
+"k": "Engineering Science|Point load",
+"fr": {
+"t": "Charge ponctuelle",
+"s": "Charge qui agit en un seul point.",
+"e": "En anglais courant : un «point» est une position.",
+"x": "Une personne debout sur une poutre est une charge ponctuelle."
+}
+},
+{
+"k": "Engineering Science|Power",
+"fr": {
+"t": "Puissance",
+"s": "La vitesse à laquelle l'énergie est utilisée ou le travail est fait. Elle se mesure en watts.",
+"e": "En anglais courant : la force ou le contrôle.",
+"x": "Une lampe de 60 W utilise 60 joules par seconde."
+}
+},
+{
+"k": "Engineering Science|Process",
+"fr": {
+"t": "Traitement",
+"s": "L'action dans un système qui transforme l'entrée en sortie.",
+"e": "En anglais courant : une suite d'étapes.",
+"x": "Le microcontrôleur effectue le traitement."
+}
+},
+{
+"k": "Engineering Science|Proportional control",
+"fr": {
+"t": "Commande proportionnelle",
+"s": "Méthode de commande où la correction est plus grande quand l'erreur est plus grande.",
+"e": "En anglais courant : «proportional» veut dire dans le même rapport.",
+"x": "Une erreur plus grande fait tourner le moteur plus vite."
+}
+},
+{
+"k": "Engineering Science|Pulse-width modulation (PWM)",
+"fr": {
+"t": "Modulation de largeur d'impulsion (MLI)",
+"s": "Façon de commander la puissance en changeant la durée pendant laquelle un signal numérique est actif à chaque cycle.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un signal MLI commande la luminosité de la LED."
+}
+},
+{
+"k": "Engineering Science|Rack and pinion",
+"fr": {
+"t": "Pignon et crémaillère",
+"s": "Un petit engrenage (le pignon) tourne sur une barre droite dentée (la crémaillère). Il transforme un mouvement de rotation en mouvement droit.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La direction à crémaillère fait tourner les roues de la voiture."
+}
+},
+{
+"k": "Engineering Science|Radial bearing",
+"fr": {
+"t": "Palier radial",
+"s": "Palier qui supporte des charges à 90 degrés par rapport à l'arbre.",
+"e": "En anglais courant : «radial» veut dire autour d'un centre.",
+"x": "Un roulement de roue est un palier radial."
+}
+},
+{
+"k": "Engineering Science|Reaction force",
+"fr": {
+"t": "Force de réaction",
+"s": "La force d'un appui qui équilibre les charges.",
+"e": "En anglais courant : une «reaction» est la façon dont on répond.",
+"x": "Chaque extrémité de la poutre a une force de réaction."
+}
+},
+{
+"k": "Engineering Science|Relay",
+"fr": {
+"t": "Relais",
+"s": "Interrupteur électrique qui utilise un petit courant pour commander un courant plus grand.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un relais permet à un petit circuit de commander un moteur."
+}
+},
+{
+"k": "Engineering Science|Resistance",
+"fr": {
+"t": "Résistance",
+"s": "Mesure de l'opposition d'une pièce au passage du courant. Elle se mesure en ohms.",
+"e": "En anglais courant : refuser ou combattre quelque chose.",
+"x": "Le résistor a une résistance de 100 ohms."
+}
+},
+{
+"k": "Engineering Science|Resultant force",
+"fr": {
+"t": "Force résultante",
+"s": "Une seule force qui a le même effet que plusieurs forces ensemble.",
+"e": "En anglais courant : un «result» est un résultat.",
+"x": "La force résultante est de 5 N vers la droite."
+}
+},
+{
+"k": "Engineering Science|Rigid coupling",
+"fr": {
+"t": "Accouplement rigide",
+"s": "Pièce qui relie deux arbres si fermement qu'ils tournent ensemble, sans aucun mouvement entre eux.",
+"e": "En anglais courant : «rigid» veut dire raide.",
+"x": "Un accouplement rigide demande des arbres parfaitement alignés."
+}
+},
+{
+"k": "Engineering Science|Sankey diagram",
+"fr": {
+"t": "Diagramme de Sankey",
+"s": "Diagramme avec des flèches. La largeur de chaque flèche montre la quantité d'énergie utile ou perdue.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le diagramme de Sankey montre 80 % d'énergie utile et 20 % de perte de chaleur."
+}
+},
+{
+"k": "Engineering Science|Saturation (Transistor / Op-amp)",
+"fr": {
+"t": "Saturation (transistor / AOP)",
+"s": "Quand un transistor est complètement passant, ou quand la sortie d'un AOP est à sa tension maximale.",
+"e": "En anglais courant : complètement plein d'eau.",
+"x": "Le transistor est en saturation quand la lampe brille à pleine puissance."
+}
+},
+{
+"k": "Engineering Science|Second moment of area",
+"fr": {
+"t": "Moment quadratique",
+"s": "Nombre qui décrit la forme d'une section et montre sa résistance à la flexion.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Une poutre en I a un moment quadratique élevé."
+}
+},
+{
+"k": "Engineering Science|Sensor",
+"fr": {
+"t": "Capteur",
+"s": "Pièce qui détecte une grandeur physique, comme la lumière ou la chaleur, et donne un signal.",
+"e": "Ce n'est pas un mot courant. En anglais, il se prononce «sen-sor».",
+"x": "Une thermistance est un capteur de température."
+}
+},
+{
+"k": "Engineering Science|Shear force",
+"fr": {
+"t": "Effort tranchant",
+"s": "Force qui agit en travers d'une pièce et essaie de faire glisser une couche sur la suivante.",
+"e": "En anglais courant : «to shear» veut dire tondre la laine d'un mouton.",
+"x": "Un boulon soumis au cisaillement peut être coupé en travers."
+}
+},
+{
+"k": "Engineering Science|Shear stress",
+"fr": {
+"t": "Contrainte de cisaillement",
+"s": "La force par unité de surface quand les couches d'un matériau essaient de glisser.",
+"e": "En anglais courant : «stress» veut dire inquiétude.",
+"x": "Contrainte de cisaillement = effort tranchant divisé par la surface."
+}
+},
+{
+"k": "Engineering Science|Shuttle valve (OR gate)",
+"fr": {
+"t": "Sélecteur de circuit (fonction OU)",
+"s": "Distributeur d'air avec deux entrées et une sortie. L'air venant de l'une ou l'autre entrée arrive à la sortie. C'est une fonction OU.",
+"e": "En anglais courant : une «shuttle» est une navette ou un vaisseau spatial.",
+"x": "Un sélecteur de circuit permet à l'un ou l'autre bouton de faire démarrer le vérin."
+}
+},
+{
+"k": "Engineering Science|Single-acting cylinder",
+"fr": {
+"t": "Vérin simple effet",
+"s": "Vérin où l'air pousse le piston vers l'extérieur et un ressort le fait revenir.",
+"e": "En anglais courant : un «cylinder» est une forme de tube.",
+"x": "Un vérin simple effet a un seul orifice d'air."
+}
+},
+{
+"k": "Engineering Science|Solenoid valve",
+"fr": {
+"t": "Électrovanne",
+"s": "Distributeur d'air ou de liquide qui s'ouvre et se ferme avec un électroaimant.",
+"e": "Ce n'est pas un mot courant.",
+"x": "L'électrovanne commande le vérin."
+}
+},
+{
+"k": "Engineering Science|Specific heat capacity",
+"fr": {
+"t": "Capacité thermique massique",
+"s": "Quantité d'énergie nécessaire pour chauffer 1 kg d'un matériau de 1 degré.",
+"e": "En anglais courant : «heat» veut dire avoir chaud.",
+"x": "L'eau a une capacité thermique massique élevée."
+}
+},
+{
+"k": "Engineering Science|Strain",
+"fr": {
+"t": "Déformation",
+"s": "De combien un matériau s'allonge par rapport à sa longueur d'origine.",
+"e": "En anglais courant : «to strain» veut dire faire un très grand effort.",
+"x": "Une déformation de 0,01 veut dire un allongement de 1 %."
+}
+},
+{
+"k": "Engineering Science|Stress",
+"fr": {
+"t": "Contrainte",
+"s": "La force sur un matériau divisée par sa surface.",
+"e": "En anglais courant : se sentir inquiet.",
+"x": "Contrainte = force divisée par la surface."
+}
+},
+{
+"k": "Engineering Science|Subroutine",
+"fr": {
+"t": "Sous-programme",
+"s": "Petit programme gardé à part et appelé quand le programme principal en a besoin.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le sous-programme fait clignoter la LED."
+}
+},
+{
+"k": "Engineering Science|Subsystem",
+"fr": {
+"t": "Sous-système",
+"s": "Un système plus petit qui fait partie d'un système plus grand.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un capteur est un sous-système de l'alarme."
+}
+},
+{
+"k": "Engineering Science|Summing amplifier",
+"fr": {
+"t": "Amplificateur sommateur",
+"s": "Circuit à amplificateur opérationnel qui additionne deux tensions ou plus.",
+"e": "En anglais courant : «to sum up» veut dire additionner.",
+"x": "L'amplificateur sommateur mélange deux signaux audio."
+}
+},
+{
+"k": "Engineering Science|System",
+"fr": {
+"t": "Système",
+"s": "Des éléments qui fonctionnent ensemble pour faire un travail.",
+"e": "En anglais courant : même sens.",
+"x": "Un système de chauffage a un capteur, un régulateur et une chaudière."
+}
+},
+{
+"k": "Engineering Science|Tensile member",
+"fr": {
+"t": "Élément tendu",
+"s": "Partie d'une structure qui supporte une force de traction.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le câble est un élément tendu."
+}
+},
+{
+"k": "Engineering Science|Tension",
+"fr": {
+"t": "Traction",
+"s": "Force de traction qui essaie d'allonger une pièce.",
+"e": "En anglais courant : se sentir nerveux.",
+"x": "Une corde en traction est tirée."
+}
+},
+{
+"k": "Engineering Science|Thermistor",
+"fr": {
+"t": "Thermistance",
+"s": "Résistance dont la valeur change avec la température.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Une thermistance sert de capteur de chaleur."
+}
+},
+{
+"k": "Engineering Science|Thrust bearing",
+"fr": {
+"t": "Butée axiale",
+"s": "Palier qui supporte des charges dans le sens de l'arbre.",
+"e": "En anglais courant : «thrust» veut dire une forte poussée.",
+"x": "La butée axiale empêche l'arbre de glisser dans sa longueur."
+}
+},
+{
+"k": "Engineering Science|Time delay",
+"fr": {
+"t": "Temporisation",
+"s": "Une attente programmée avant l'action suivante.",
+"e": "En anglais courant : même sens.",
+"x": "Ajouter une temporisation de 2 secondes avant l'arrêt du moteur."
+}
+},
+{
+"k": "Engineering Science|Torque",
+"fr": {
+"t": "Couple",
+"s": "La force de rotation sur un arbre. Il se mesure en newtons mètres.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le moteur fournit un couple de 5 Nm."
+}
+},
+{
+"k": "Engineering Science|Transducer",
+"fr": {
+"t": "Transducteur",
+"s": "Appareil qui transforme un type d'énergie ou de signal en un autre.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un microphone est un transducteur."
+}
+},
+{
+"k": "Engineering Science|Truth table",
+"fr": {
+"t": "Table de vérité",
+"s": "Tableau de toutes les entrées possibles avec la sortie pour chacune.",
+"e": "En anglais courant : une «table» est un meuble.",
+"x": "La table de vérité montre qu'une porte ET donne 1 seulement quand les deux entrées valent 1."
+}
+},
+{
+"k": "Engineering Science|Two-state feedback",
+"fr": {
+"t": "Rétroaction à deux états",
+"s": "Rétroaction où la sortie est seulement en marche ou à l'arrêt.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un thermostat utilise la rétroaction à deux états."
+}
+},
+{
+"k": "Engineering Science|Ultimate tensile strength (UTS)",
+"fr": {
+"t": "Résistance maximale à la traction (Rm)",
+"s": "La plus grande contrainte de traction qu'un matériau peut supporter avant de se rompre.",
+"e": "En anglais courant : «ultimate» veut dire le plus grand.",
+"x": "L'acier a une Rm élevée."
+}
+},
+{
+"k": "Engineering Science|Unidirectional restrictor",
+"fr": {
+"t": "Limiteur de débit unidirectionnel",
+"s": "Distributeur d'air qui ralentit l'air dans un sens et le laisse passer librement dans l'autre.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le limiteur de débit ralentit la sortie de la tige du vérin."
+}
+},
+{
+"k": "Engineering Science|Uniformly distributed load",
+"fr": {
+"t": "Charge uniformément répartie",
+"s": "Charge répartie de façon égale sur une longueur ou sur une surface.",
+"e": "En anglais courant : «uniform» veut dire tout pareil.",
+"x": "Du sable étalé régulièrement sur une poutre est une charge uniformément répartie."
+}
+},
+{
+"k": "Engineering Science|Useful energy output",
+"fr": {
+"t": "Énergie utile en sortie",
+"s": "La partie de l'énergie de sortie qui fait le travail voulu.",
+"e": "En anglais courant : même sens.",
+"x": "L'énergie utile en sortie d'une lampe est la lumière."
+}
+},
+{
+"k": "Engineering Science|Variable resistor",
+"fr": {
+"t": "Résistance variable",
+"s": "Résistance dont la valeur peut être changée.",
+"e": "En anglais courant : «variable» veut dire qui change.",
+"x": "Un bouton de volume est une résistance variable."
+}
+},
+{
+"k": "Engineering Science|Velocity ratio",
+"fr": {
+"t": "Rapport de vitesse",
+"s": "La distance parcourue par l'effort divisée par la distance parcourue par la charge.",
+"e": "En anglais courant : «velocity» veut dire vitesse.",
+"x": "Un rapport de vitesse de 4 veut dire que l'effort se déplace 4 fois plus loin."
+}
+},
+{
+"k": "Engineering Science|Voltage",
+"fr": {
+"t": "Tension",
+"s": "La poussée qui fait circuler le courant dans un circuit. Elle se mesure en volts.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La tension de la pile est de 9 V."
+}
+},
+{
+"k": "Engineering Science|Voltage divider",
+"fr": {
+"t": "Diviseur de tension",
+"s": "Deux résistances en série qui donnent une tension de sortie plus petite à partir d'une alimentation.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un diviseur de tension donne 3 V à partir d'une alimentation de 9 V."
+}
+},
+{
+"k": "Engineering Science|Voltage follower",
+"fr": {
+"t": "Suiveur de tension",
+"s": "Circuit à amplificateur opérationnel de gain 1. Il copie la tension et ne charge pas le capteur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un suiveur de tension sert de tampon."
+}
+},
+{
+"k": "Engineering Science|Work done",
+"fr": {
+"t": "Travail",
+"s": "L'énergie utilisée quand une force déplace un objet. Travail = force x distance.",
+"e": "En anglais courant : un travail terminé.",
+"x": "Soulever 10 N sur 2 m représente 20 J de travail."
+}
+},
+{
+"k": "Engineering Science|Worm and nut",
+"fr": {
+"t": "Vis sans fin et écrou",
+"s": "Une vis qui tourne (la vis sans fin) fait avancer un écrou sur sa longueur.",
+"e": "En anglais courant : un «worm» est un animal.",
+"x": "Une vis mère déplace la table avec une vis et un écrou."
+}
+},
+{
+"k": "Engineering Science|Worm and wheel",
+"fr": {
+"t": "Roue et vis sans fin",
+"s": "Une vis (la vis sans fin) fait tourner une roue dentée. Elle donne une grande réduction de vitesse.",
+"e": "En anglais courant : un «worm» est un animal.",
+"x": "Une roue et vis sans fin peut faire tourner la clé d'accord d'une guitare."
+}
+},
+{
+"k": "Engineering Science|Yield stress",
+"fr": {
+"t": "Limite d'élasticité",
+"s": "La contrainte à partir de laquelle un matériau commence à se déformer et ne reprend plus sa forme.",
+"e": "En anglais courant : «to yield» veut dire céder.",
+"x": "Un trombone plié au-delà de la limite d'élasticité reste plié."
+}
+},
+{
+"k": "Engineering Science|Young's modulus",
+"fr": {
+"t": "Module d'Young",
+"s": "Nombre qui indique la rigidité d'un matériau : contrainte divisée par déformation.",
+"e": "Ce n'est pas un mot courant. Il porte le nom de Thomas Young.",
+"x": "L'acier a un module d'Young élevé."
+}
+},
+{
+"k": "Graphic Communication|2D CAD",
+"fr": {
+"t": "CAO 2D",
+"s": "Utilisation d'un ordinateur pour faire des dessins plats qui montrent seulement la longueur et la largeur.",
+"e": "Ce n'est pas une expression courante. «2D» veut dire deux dimensions.",
+"x": "Un plan d'étage est dessiné en CAO 2D."
+}
+},
+{
+"k": "Graphic Communication|2D chamfer",
+"fr": {
+"t": "Chanfrein 2D",
+"s": "Commande d'esquisse qui remplace un angle entre deux lignes par un bord droit incliné.",
+"e": "Ce n'est pas un mot courant. En anglais, il se prononce «sham-fer».",
+"x": "Appliquer un chanfrein 2D de 3 mm à l'angle de l'esquisse."
+}
+},
+{
+"k": "Graphic Communication|2D constraint",
+"fr": {
+"t": "Contrainte 2D",
+"s": "Règle appliquée à une esquisse, comme parallèle, perpendiculaire ou fixe. Elle garde les formes aux bonnes positions.",
+"e": "En anglais courant : une «constraint» est une limite à ce qu'on peut faire.",
+"x": "Une contrainte 2D de perpendicularité garde deux lignes à 90 degrés."
+}
+},
+{
+"k": "Graphic Communication|2D drawing",
+"fr": {
+"t": "Dessin 2D",
+"s": "Dessin plat qui montre la longueur et la largeur sur un seul plan, comme une vue orthographique.",
+"e": "Ce n'est pas une expression courante.",
+"x": "L'élévation est un dessin 2D de l'avant de la pièce."
+}
+},
+{
+"k": "Graphic Communication|2D fillet",
+"fr": {
+"t": "Congé 2D",
+"s": "Commande d'esquisse qui relie deux lignes par un arc de rayon donné, pour que l'angle soit arrondi.",
+"e": "En anglais courant : un «fillet» est un morceau de poisson ou de viande sans os.",
+"x": "Appliquer un congé 2D de rayon 5 mm pour arrondir l'angle."
+}
+},
+{
+"k": "Graphic Communication|3D CAD",
+"fr": {
+"t": "CAO 3D",
+"s": "Utilisation d'un ordinateur pour faire un modèle d'un objet avec longueur, largeur et profondeur. Le modèle peut être tourné et regardé de tous les côtés.",
+"e": "Ce n'est pas une expression courante. «3D» veut dire trois dimensions.",
+"x": "Le concepteur construit un modèle CAO 3D du mug."
+}
+},
+{
+"k": "Graphic Communication|3D chamfer",
+"fr": {
+"t": "Chanfrein 3D",
+"s": "Fonction de CAO qui remplace une arête vive d'un solide par une face plane inclinée.",
+"e": "Ce n'est pas un mot courant. En anglais, il se prononce «sham-fer».",
+"x": "Appliquer un chanfrein 3D à l'arête du haut du bloc."
+}
+},
+{
+"k": "Graphic Communication|3D constraint",
+"fr": {
+"t": "Contrainte 3D",
+"s": "Règle entre les pièces d'un assemblage, comme coïncidence, alignement ou axe central. Elle positionne les pièces et limite leurs mouvements.",
+"e": "En anglais courant : une «constraint» est une limite à ce qu'on peut faire.",
+"x": "Une contrainte de coïncidence fixe le couvercle sur le dessus de la boîte."
+}
+},
+{
+"k": "Graphic Communication|3D fillet",
+"fr": {
+"t": "Congé 3D",
+"s": "Fonction de CAO qui arrondit une arête d'un solide selon un rayon choisi.",
+"e": "En anglais courant : un «fillet» est un morceau de poisson ou de viande sans os.",
+"x": "Appliquer un congé 3D de 4 mm à l'arête de l'angle."
+}
+},
+{
+"k": "Graphic Communication|3D modelling",
+"fr": {
+"t": "Modélisation 3D",
+"s": "Création d'une version numérique en trois dimensions d'un objet avec un logiciel de CAO.",
+"e": "En anglais courant : «modelling» peut vouloir dire présenter des vêtements comme métier.",
+"x": "La modélisation 3D permet au concepteur de tester la forme avant la fabrication."
+}
+},
+{
+"k": "Graphic Communication|3D rendering",
+"fr": {
+"t": "Rendu 3D",
+"s": "Création d'une image réaliste à partir d'un modèle CAO 3D en ajoutant des matériaux, des textures, des lumières et un point de vue de caméra.",
+"e": "En anglais courant : «to render» peut vouloir dire donner, ou recouvrir un mur d'enduit.",
+"x": "Le rendu 3D montre à quoi le produit ressemblera en magasin."
+}
+},
+{
+"k": "Graphic Communication|3DS",
+"fr": {
+"t": "3DS",
+"s": "Type de fichier 3D (.3ds) utilisé par certains logiciels de modélisation et de visualisation.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Exporter la scène en fichier 3DS."
+}
+},
+{
+"k": "Graphic Communication|Accent colour",
+"fr": {
+"t": "Couleur d'accent",
+"s": "Couleur vive ou différente, utilisée en petite quantité pour attirer l'attention sur une information importante.",
+"e": "En anglais courant : un «accent» est la façon de parler d'une personne.",
+"x": "Utiliser le rouge comme couleur d'accent pour le prix des soldes."
+}
+},
+{
+"k": "Graphic Communication|Add",
+"fr": {
+"t": "Union",
+"s": "Opération booléenne qui réunit en un seul corps plusieurs éléments solides qui se chevauchent.",
+"e": "En anglais courant : même sens, mettre une chose avec une autre.",
+"x": "Faire l'union du cylindre et du bloc pour obtenir un seul corps solide."
+}
+},
+{
+"k": "Graphic Communication|Add operation",
+"fr": {
+"t": "Opération d'union",
+"s": "Opération booléenne qui réunit en un seul corps des solides qui se chevauchent.",
+"e": "En anglais courant : même sens, mettre des choses ensemble.",
+"x": "Utiliser l'opération d'union pour joindre la poignée à la tasse."
+}
+},
+{
+"k": "Graphic Communication|Additive colour",
+"fr": {
+"t": "Synthèse additive",
+"s": "Couleur obtenue en additionnant des lumières. Les lumières rouge, verte et bleue ensemble donnent de la lumière blanche.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un écran d'ordinateur utilise la synthèse additive."
+}
+},
+{
+"k": "Graphic Communication|Advancing colour",
+"fr": {
+"t": "Couleur avançante",
+"s": "Couleur chaude, comme le rouge ou l'orange, qui semble venir vers l'observateur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le bouton rouge paraît plus proche parce que le rouge est une couleur avançante."
+}
+},
+{
+"k": "Graphic Communication|Advantage",
+"fr": {
+"t": "Avantage",
+"s": "Point positif d'une méthode, d'un outil ou d'un procédé par rapport à un autre.",
+"e": "En anglais courant : même sens, une bonne chose qui aide.",
+"x": "Un avantage de la CAO est que le dessin peut être changé rapidement."
+}
+},
+{
+"k": "Graphic Communication|Align",
+"fr": {
+"t": "Aligner",
+"s": "Mettre sur une même ligne droite des bords, des axes ou des centres.",
+"e": "En anglais courant : même sens, mettre des choses en ligne droite.",
+"x": "Aligner le centre du trou avec le centre de la plaque."
+}
+},
+{
+"k": "Graphic Communication|Align constraint",
+"fr": {
+"t": "Contrainte d'alignement",
+"s": "Relation d'assemblage qui aligne des axes, des faces ou des arêtes choisis.",
+"e": "En anglais courant : une «constraint» est une limite.",
+"x": "Utiliser une contrainte d'alignement pour aligner les deux faces."
+}
+},
+{
+"k": "Graphic Communication|Alignment",
+"fr": {
+"t": "Alignement",
+"s": "Mise en ligne du texte et des images sur un même bord ou une même ligne centrale. Le texte peut être aligné à gauche, aligné à droite, centré ou justifié.",
+"e": "En anglais courant : un accord étroit entre des groupes.",
+"x": "L'alignement à gauche garde tous les titres et le texte sur le même bord."
+}
+},
+{
+"k": "Graphic Communication|Alpha channel",
+"fr": {
+"t": "Canal alpha",
+"s": "Partie d'un fichier image qui garde en mémoire les zones transparentes.",
+"e": "En anglais courant : «alpha» est la première lettre de l'alphabet grec.",
+"x": "Le canal alpha rend le fond du logo transparent."
+}
+},
+{
+"k": "Graphic Communication|Analogous colours",
+"fr": {
+"t": "Couleurs analogues",
+"s": "Couleurs voisines sur le cercle chromatique, comme le bleu, le bleu-vert et le vert. Elles semblent liées.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Une mise en page en bleu, bleu-vert et vert utilise des couleurs analogues."
+}
+},
+{
+"k": "Graphic Communication|Angular dimension",
+"fr": {
+"t": "Cote angulaire",
+"s": "Cote qui montre l'angle entre deux lignes, arêtes ou surfaces.",
+"e": "En anglais courant : «angular» peut vouloir dire maigre et osseux, ou de mauvaise humeur.",
+"x": "La cote angulaire est de 45 degrés."
+}
+},
+{
+"k": "Graphic Communication|Annotation",
+"fr": {
+"t": "Annotation",
+"s": "Courtes notes ajoutées à une esquisse, un dessin ou une mise en page pour expliquer des dimensions, des matériaux ou des choix de conception.",
+"e": "Ce n'est pas un mot courant. «To annotate» veut dire ajouter des notes.",
+"x": "L'annotation indique que la poignée est en aluminium."
+}
+},
+{
+"k": "Graphic Communication|Appropriate scale",
+"fr": {
+"t": "Échelle appropriée",
+"s": "Échelle choisie pour que l'objet tienne sur la feuille et que tous les détails soient clairs.",
+"e": "En anglais courant : même sens, qui convient.",
+"x": "Choisir une échelle appropriée de 1:2 pour que la pièce tienne sur la feuille A3."
+}
+},
+{
+"k": "Graphic Communication|Arc of contact",
+"fr": {
+"t": "Arc de contact",
+"s": "La partie courbe d'un cercle entre les deux points où une tangente le touche. Il sert à raccorder des courbes en douceur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "L'arc de contact est la partie de la poulie que la courroie touche."
+}
+},
+{
+"k": "Graphic Communication|Array",
+"fr": {
+"t": "Réseau",
+"s": "Fonction de CAO qui fait des copies d'une fonction selon un motif, en ligne ou autour d'un centre.",
+"e": "En anglais courant : un grand groupe ou une grande collection de choses.",
+"x": "Faire un réseau de six trous autour du cercle."
+}
+},
+{
+"k": "Graphic Communication|Ascender",
+"fr": {
+"t": "Hampe",
+"s": "La partie haute d'une lettre minuscule qui dépasse la hauteur d'x, comme dans b, d, f, h, k et l.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La lettre d a une hampe."
+}
+},
+{
+"k": "Graphic Communication|Aspect ratio",
+"fr": {
+"t": "Rapport d'aspect",
+"s": "Le rapport entre la largeur et la hauteur d'une image, comme 16:9.",
+"e": "En anglais courant : un «aspect» est une partie d'une situation.",
+"x": "Garder le rapport d'aspect pour que l'image ne soit pas étirée."
+}
+},
+{
+"k": "Graphic Communication|Assembly",
+"fr": {
+"t": "Assemblage",
+"s": "Modèle CAO de deux pièces ou plus placées ensemble.",
+"e": "En anglais courant : une «assembly» est une réunion de toute l'école, ou le fait de monter quelque chose.",
+"x": "L'assemblage montre le couvercle, la boîte et la charnière ensemble."
+}
+},
+{
+"k": "Graphic Communication|Assembly drawing",
+"fr": {
+"t": "Dessin d'ensemble",
+"s": "Dessin qui montre comment des pièces séparées s'assemblent pour former le produit entier.",
+"e": "En anglais courant : une «assembly» peut être une réunion de toute l'école.",
+"x": "Le dessin d'ensemble montre le couvercle, la boîte et les vis."
+}
+},
+{
+"k": "Graphic Communication|Audience",
+"fr": {
+"t": "Public cible",
+"s": "Le groupe de personnes pour qui un visuel est fait, défini par l'âge, les centres d'intérêt ou les besoins.",
+"e": "En anglais courant : les personnes qui regardent un spectacle.",
+"x": "Le public cible de l'affiche est les adolescents."
+}
+},
+{
+"k": "Graphic Communication|Auxiliary view",
+"fr": {
+"t": "Vue auxiliaire",
+"s": "Vue supplémentaire qui regarde l'objet à angle droit depuis une face inclinée.",
+"e": "En anglais courant : «auxiliary» veut dire supplémentaire.",
+"x": "Une vue auxiliaire se dessine en regardant la face inclinée de face, pour que la face ne soit pas déformée."
+}
+},
+{
+"k": "Graphic Communication|Axis",
+"fr": {
+"t": "Axe",
+"s": "Ligne droite imaginaire autour de laquelle un élément tourne, ou qui sert de ligne de symétrie ou d'alignement.",
+"e": "En anglais courant : les puissances de l'«Axis» pendant la Seconde Guerre mondiale.",
+"x": "Faire tourner le profil autour de l'axe vertical pour obtenir un cône."
+}
+},
+{
+"k": "Graphic Communication|Balance",
+"fr": {
+"t": "Équilibre visuel",
+"s": "La façon dont le poids visuel est réparti dans une mise en page. Il peut être symétrique (pareil des deux côtés) ou asymétrique (différent de chaque côté).",
+"e": "En anglais courant : rester debout sans tomber, ou la somme d'argent sur un compte en banque.",
+"x": "La mise en page est équilibrée parce que la photo lourde à gauche est compensée par le texte foncé à droite."
+}
+},
+{
+"k": "Graphic Communication|Baseline",
+"fr": {
+"t": "Ligne de base",
+"s": "La ligne sur laquelle reposent les lettres.",
+"e": "En anglais courant : un niveau de départ utilisé pour comparer d'autres résultats.",
+"x": "Les lettres g et y descendent sous la ligne de base."
+}
+}
+]

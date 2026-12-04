@@ -1,0 +1,802 @@
+[
+{
+"k": "Engineering Science|NAND gate",
+"term": "NAND gate",
+"s": "A logic gate whose output is 0 only when all inputs are 1.",
+"e": "Not an everyday word.",
+"x": "With both inputs 1, the NAND gate output is 0.",
+"es_ref": "Puerta NAND"
+},
+{
+"k": "Engineering Science|Negative feedback",
+"term": "Negative feedback",
+"s": "Feedback that reduces the difference between the output and the wanted value.",
+"e": "In everyday English: negative means bad.",
+"x": "A thermostat uses negative feedback to keep the room steady.",
+"es_ref": "Realimentación negativa"
+},
+{
+"k": "Engineering Science|Neutral axis",
+"term": "Neutral axis",
+"s": "The line in a beam where there is no tension or compression when it bends.",
+"e": "In everyday English: neutral means not on any side.",
+"x": "The neutral axis is in the middle of the beam.",
+"es_ref": "Eje neutro"
+},
+{
+"k": "Engineering Science|Nodal analysis",
+"term": "Nodal analysis",
+"s": "A method to find the forces in a frame by looking at the forces at each joint.",
+"e": "In everyday English: a node is a connection point.",
+"x": "Use nodal analysis to find the forces in the truss.",
+"es_ref": "Análisis de nudos"
+},
+{
+"k": "Engineering Science|Non-inverting amplifier",
+"term": "Non-inverting amplifier",
+"s": "An op-amp circuit that makes the signal bigger and keeps the same sign.",
+"e": "Not an everyday phrase.",
+"x": "The output of a non-inverting amplifier is in phase with the input.",
+"es_ref": "Amplificador no inversor"
+},
+{
+"k": "Engineering Science|Npn transistor",
+"term": "Npn transistor",
+"s": "A BJT transistor with a positive base voltage that turns it on. Current flows from collector to emitter.",
+"e": "Not an everyday word.",
+"x": "An npn transistor turns on when the base is high.",
+"es_ref": "Transistor npn"
+},
+{
+"k": "Engineering Science|Open-loop control",
+"term": "Open-loop control",
+"s": "A control system with no feedback. It does not check the output.",
+"e": "In everyday English: a loop is a circle shape.",
+"x": "A toaster timer is open-loop control.",
+"es_ref": "Control en lazo abierto"
+},
+{
+"k": "Engineering Science|Operational amplifier",
+"term": "Operational amplifier",
+"s": "A chip that amplifies or compares voltages. It is also called an op-amp.",
+"e": "In everyday English: an operation can be a surgery.",
+"x": "The op-amp makes the sensor signal larger.",
+"es_ref": "Amplificador operacional"
+},
+{
+"k": "Engineering Science|Output",
+"term": "Output",
+"s": "In your course, the signal or action that comes out of a system, such as a lamp or a motor.",
+"e": "Same as everyday English: what comes out.",
+"x": "The motor is the output.",
+"es_ref": "Salida"
+},
+{
+"k": "Engineering Science|Pawl and ratchet",
+"term": "Pawl and ratchet",
+"s": "A toothed wheel and a catch that lets the wheel turn one way only.",
+"e": "Not an everyday word.",
+"x": "A ratchet spanner works with a pawl.",
+"es_ref": "Trinquete y rueda dentada"
+},
+{
+"k": "Engineering Science|Pin-jointed framework",
+"term": "Pin-jointed framework",
+"s": "A structure made of straight bars joined by pins. The bars carry only tension or compression.",
+"e": "Not an everyday phrase.",
+"x": "A bridge truss is a pin-jointed framework.",
+"es_ref": "Armazón articulado"
+},
+{
+"k": "Engineering Science|Pneumatic system",
+"term": "Pneumatic system",
+"s": "A system that uses compressed air to make movement.",
+"e": "Not an everyday word. It is said \"new-matic\".",
+"x": "A pneumatic system opens the bus door.",
+"es_ref": "Sistema neumático"
+},
+{
+"k": "Engineering Science|Point load",
+"term": "Point load",
+"s": "A load that acts at one point only.",
+"e": "In everyday English: a point is a position.",
+"x": "A person standing on a beam is a point load.",
+"es_ref": "Carga puntual"
+},
+{
+"k": "Engineering Science|Power",
+"term": "Power",
+"s": "How fast energy is used or work is done. It is measured in watts.",
+"e": "In everyday English: strength or control.",
+"x": "A 60 W lamp uses 60 joules each second.",
+"es_ref": "Potencia"
+},
+{
+"k": "Engineering Science|Process",
+"term": "Process",
+"s": "The action in a system that changes the input into the output.",
+"e": "In everyday English: a series of steps.",
+"x": "The microcontroller carries out the process.",
+"es_ref": "Proceso"
+},
+{
+"k": "Engineering Science|Proportional control",
+"term": "Proportional control",
+"s": "A control method where the correction is bigger when the error is bigger.",
+"e": "In everyday English: proportional means in the same ratio.",
+"x": "A bigger error makes the motor turn faster.",
+"es_ref": "Control proporcional"
+},
+{
+"k": "Engineering Science|Pulse-width modulation (PWM)",
+"term": "Pulse-width modulation (PWM)",
+"s": "A way to control power by changing how long a digital signal is on in each cycle.",
+"e": "Not an everyday phrase.",
+"x": "A PWM signal controls the brightness of the LED.",
+"es_ref": "Modulación por ancho de pulso (PWM)"
+},
+{
+"k": "Engineering Science|Rack and pinion",
+"term": "Rack and pinion",
+"s": "A small gear (pinion) turns on a straight toothed bar (rack). It changes turning to straight movement.",
+"e": "Not an everyday word.",
+"x": "Rack and pinion steering turns the car wheels.",
+"es_ref": "Piñón y cremallera"
+},
+{
+"k": "Engineering Science|Radial bearing",
+"term": "Radial bearing",
+"s": "A bearing that carries loads at 90 degrees to the shaft.",
+"e": "In everyday English: radial means round a centre.",
+"x": "A wheel bearing is a radial bearing.",
+"es_ref": "Cojinete radial"
+},
+{
+"k": "Engineering Science|Reaction force",
+"term": "Reaction force",
+"s": "The force from a support that balances the loads.",
+"e": "In everyday English: a reaction is how you respond.",
+"x": "Each end of the beam has a reaction force.",
+"es_ref": "Fuerza de reacción"
+},
+{
+"k": "Engineering Science|Relay",
+"term": "Relay",
+"s": "An electric switch that uses a small current to switch a larger current.",
+"e": "Not an everyday word.",
+"x": "A relay lets a small circuit switch a motor.",
+"es_ref": "Relé"
+},
+{
+"k": "Engineering Science|Resistance",
+"term": "Resistance",
+"s": "How much a part opposes the flow of current. It is measured in ohms.",
+"e": "In everyday English: refusing or fighting something.",
+"x": "The resistance of the resistor is 100 ohms.",
+"es_ref": "Resistencia"
+},
+{
+"k": "Engineering Science|Resultant force",
+"term": "Resultant force",
+"s": "One force that has the same effect as several forces together.",
+"e": "In everyday English: a result is an outcome.",
+"x": "The resultant force is 5 N to the right.",
+"es_ref": "Fuerza resultante"
+},
+{
+"k": "Engineering Science|Rigid coupling",
+"term": "Rigid coupling",
+"s": "A part that joins two shafts so tightly that they turn together with no movement between them.",
+"e": "In everyday English: rigid means stiff.",
+"x": "A rigid coupling needs perfectly aligned shafts.",
+"es_ref": "Acoplamiento rígido"
+},
+{
+"k": "Engineering Science|Sankey diagram",
+"term": "Sankey diagram",
+"s": "A diagram with arrows. The width of each arrow shows how much energy is useful or lost.",
+"e": "Not an everyday word.",
+"x": "The Sankey diagram shows 80% useful energy and 20% heat loss.",
+"es_ref": "Diagrama de Sankey"
+},
+{
+"k": "Engineering Science|Saturation (Transistor / Op-amp)",
+"term": "Saturation (Transistor / Op-amp)",
+"s": "When a transistor is fully on, or an op-amp output is at its maximum voltage.",
+"e": "In everyday English: completely full of water.",
+"x": "The transistor is in saturation when the lamp is at full brightness.",
+"es_ref": "Saturación (transistor / amplificador operacional)"
+},
+{
+"k": "Engineering Science|Second moment of area",
+"term": "Second moment of area",
+"s": "A number for the shape of a cross-section that shows how well it resists bending.",
+"e": "Not an everyday phrase.",
+"x": "An I-beam has a high second moment of area.",
+"es_ref": "Segundo momento de área"
+},
+{
+"k": "Engineering Science|Sensor",
+"term": "Sensor",
+"s": "A part that detects a physical quantity, such as light or heat, and gives a signal.",
+"e": "Not an everyday word. It is said \"sen-sor\".",
+"x": "A thermistor is a temperature sensor.",
+"es_ref": "Sensor"
+},
+{
+"k": "Engineering Science|Shear force",
+"term": "Shear force",
+"s": "A force that acts across a part and tries to slide one layer over the next.",
+"e": "In everyday English: to shear is to cut wool off a sheep.",
+"x": "A bolt in shear can be cut across.",
+"es_ref": "Fuerza cortante"
+},
+{
+"k": "Engineering Science|Shear stress",
+"term": "Shear stress",
+"s": "The force per area when layers of a material are trying to slide.",
+"e": "In everyday English: stress means worry.",
+"x": "Shear stress = shear force divided by area.",
+"es_ref": "Tensión cortante"
+},
+{
+"k": "Engineering Science|Shuttle valve (OR gate)",
+"term": "Shuttle valve (OR gate)",
+"s": "An air valve with two inlets and one outlet. Air from either inlet reaches the outlet. It is an OR function.",
+"e": "In everyday English: a shuttle is a bus or a spacecraft.",
+"x": "A shuttle valve lets either button start the cylinder.",
+"es_ref": "Válvula selectora (puerta OR)"
+},
+{
+"k": "Engineering Science|Single-acting cylinder",
+"term": "Single-acting cylinder",
+"s": "A cylinder where air pushes the piston out and a spring pushes it back.",
+"e": "In everyday English: a cylinder is a tube shape.",
+"x": "A single-acting cylinder has one air port.",
+"es_ref": "Cilindro de simple efecto"
+},
+{
+"k": "Engineering Science|Solenoid valve",
+"term": "Solenoid valve",
+"s": "An air or liquid valve that opens and closes with an electromagnet.",
+"e": "Not an everyday word.",
+"x": "The solenoid valve controls the cylinder.",
+"es_ref": "Electroválvula"
+},
+{
+"k": "Engineering Science|Specific heat capacity",
+"term": "Specific heat capacity",
+"s": "How much energy is needed to heat 1 kg of a material by 1 degree.",
+"e": "In everyday English: heat means being warm.",
+"x": "Water has a high specific heat capacity.",
+"es_ref": "Capacidad calorífica específica"
+},
+{
+"k": "Engineering Science|Strain",
+"term": "Strain",
+"s": "How much a material stretches compared with its original length.",
+"e": "In everyday English: to strain is to try very hard.",
+"x": "A strain of 0.01 means a 1% stretch.",
+"es_ref": "Deformación unitaria"
+},
+{
+"k": "Engineering Science|Stress",
+"term": "Stress",
+"s": "The force on a material divided by its area.",
+"e": "In everyday English: feeling worried.",
+"x": "Stress = force divided by area.",
+"es_ref": "Tensión (esfuerzo)"
+},
+{
+"k": "Engineering Science|Subroutine",
+"term": "Subroutine",
+"s": "A small program stored separately and called when needed by the main program.",
+"e": "Not an everyday word.",
+"x": "The subroutine flashes the LED.",
+"es_ref": "Subrutina"
+},
+{
+"k": "Engineering Science|Subsystem",
+"term": "Subsystem",
+"s": "A smaller system that is part of a larger system.",
+"e": "Not an everyday phrase.",
+"x": "A sensor is a subsystem of the alarm.",
+"es_ref": "Subsistema"
+},
+{
+"k": "Engineering Science|Summing amplifier",
+"term": "Summing amplifier",
+"s": "An op-amp circuit that adds two or more voltages together.",
+"e": "In everyday English: to sum up means to add.",
+"x": "The summing amplifier mixes two audio signals.",
+"es_ref": "Amplificador sumador"
+},
+{
+"k": "Engineering Science|System",
+"term": "System",
+"s": "Parts that work together to do a job.",
+"e": "Same as everyday English.",
+"x": "A heating system has a sensor, a controller and a boiler.",
+"es_ref": "Sistema"
+},
+{
+"k": "Engineering Science|Tensile member",
+"term": "Tensile member",
+"s": "A part of a structure that carries a pulling force.",
+"e": "Not an everyday phrase.",
+"x": "The cable is a tensile member.",
+"es_ref": "Elemento traccionado"
+},
+{
+"k": "Engineering Science|Tension",
+"term": "Tension",
+"s": "A pulling force that tries to make a part longer.",
+"e": "In everyday English: feeling nervous.",
+"x": "A rope in tension is being pulled.",
+"es_ref": "Tracción"
+},
+{
+"k": "Engineering Science|Thermistor",
+"term": "Thermistor",
+"s": "A resistor whose resistance changes with temperature.",
+"e": "Not an everyday word.",
+"x": "A thermistor is used as a heat sensor.",
+"es_ref": "Termistor"
+},
+{
+"k": "Engineering Science|Thrust bearing",
+"term": "Thrust bearing",
+"s": "A bearing that carries loads along the shaft.",
+"e": "In everyday English: thrust means a strong push.",
+"x": "The thrust bearing stops the shaft from sliding along.",
+"es_ref": "Cojinete axial"
+},
+{
+"k": "Engineering Science|Time delay",
+"term": "Time delay",
+"s": "A programmed wait before the next action.",
+"e": "Same as everyday English.",
+"x": "Add a time delay of 2 seconds before the motor stops.",
+"es_ref": "Retardo de tiempo"
+},
+{
+"k": "Engineering Science|Torque",
+"term": "Torque",
+"s": "The turning force on a shaft. It is measured in newton metres.",
+"e": "Not an everyday word.",
+"x": "The motor gives a torque of 5 Nm.",
+"es_ref": "Par de torsión"
+},
+{
+"k": "Engineering Science|Transducer",
+"term": "Transducer",
+"s": "A device that changes one kind of energy or signal into another.",
+"e": "Not an everyday word.",
+"x": "A microphone is a transducer.",
+"es_ref": "Transductor"
+},
+{
+"k": "Engineering Science|Truth table",
+"term": "Truth table",
+"s": "A table of all possible inputs and the output for each.",
+"e": "In everyday English: a table is furniture.",
+"x": "The truth table shows an AND gate gives 1 only when both inputs are 1.",
+"es_ref": "Tabla de verdad"
+},
+{
+"k": "Engineering Science|Two-state feedback",
+"term": "Two-state feedback",
+"s": "Feedback where the output is only on or off.",
+"e": "Not an everyday phrase.",
+"x": "A thermostat uses two-state feedback.",
+"es_ref": "Realimentación de dos estados"
+},
+{
+"k": "Engineering Science|Ultimate tensile strength (UTS)",
+"term": "Ultimate tensile strength (UTS)",
+"s": "The highest pulling stress a material can take before it breaks.",
+"e": "In everyday English: ultimate means the greatest.",
+"x": "Steel has a high UTS.",
+"es_ref": "Resistencia última a la tracción (UTS)"
+},
+{
+"k": "Engineering Science|Unidirectional restrictor",
+"term": "Unidirectional restrictor",
+"s": "An air valve that slows the air one way and lets it flow freely the other way.",
+"e": "Not an everyday phrase.",
+"x": "The restrictor slows the outstroke of the cylinder.",
+"es_ref": "Restrictor unidireccional"
+},
+{
+"k": "Engineering Science|Uniformly distributed load",
+"term": "Uniformly distributed load",
+"s": "A load spread evenly along a length or over an area.",
+"e": "In everyday English: uniform means all the same.",
+"x": "Sand spread evenly on a beam is a uniformly distributed load.",
+"es_ref": "Carga uniformemente distribuida"
+},
+{
+"k": "Engineering Science|Useful energy output",
+"term": "Useful energy output",
+"s": "The part of the output energy that does the job you want.",
+"e": "Same as everyday English.",
+"x": "The useful energy output of a lamp is light.",
+"es_ref": "Energía útil de salida"
+},
+{
+"k": "Engineering Science|Variable resistor",
+"term": "Variable resistor",
+"s": "A resistor whose resistance you can change.",
+"e": "In everyday English: variable means that it changes.",
+"x": "A volume control is a variable resistor.",
+"es_ref": "Resistencia variable"
+},
+{
+"k": "Engineering Science|Velocity ratio",
+"term": "Velocity ratio",
+"s": "The distance the effort moves divided by the distance the load moves.",
+"e": "In everyday English: velocity means speed.",
+"x": "A velocity ratio of 4 means the effort moves 4 times as far.",
+"es_ref": "Relación de velocidades"
+},
+{
+"k": "Engineering Science|Voltage",
+"term": "Voltage",
+"s": "The push that drives current round a circuit. It is measured in volts.",
+"e": "Not an everyday word.",
+"x": "The battery voltage is 9 V.",
+"es_ref": "Tensión eléctrica (voltaje)"
+},
+{
+"k": "Engineering Science|Voltage divider",
+"term": "Voltage divider",
+"s": "Two resistors in series that give a smaller output voltage from a supply.",
+"e": "Not an everyday phrase.",
+"x": "A voltage divider gives 3 V from a 9 V supply.",
+"es_ref": "Divisor de tensión"
+},
+{
+"k": "Engineering Science|Voltage follower",
+"term": "Voltage follower",
+"s": "An op-amp circuit with a gain of 1. It copies the voltage and does not load the sensor.",
+"e": "Not an everyday phrase.",
+"x": "A voltage follower is used as a buffer.",
+"es_ref": "Seguidor de tensión"
+},
+{
+"k": "Engineering Science|Work done",
+"term": "Work done",
+"s": "The energy used when a force moves an object. Work done = force x distance.",
+"e": "In everyday English: a job completed.",
+"x": "Lifting 10 N by 2 m is 20 J of work done.",
+"es_ref": "Trabajo realizado"
+},
+{
+"k": "Engineering Science|Worm and nut",
+"term": "Worm and nut",
+"s": "A turning screw (worm) moves a nut along its length.",
+"e": "In everyday English: a worm is an animal.",
+"x": "A lead screw moves the table using a worm and nut.",
+"es_ref": "Tornillo sin fin y tuerca"
+},
+{
+"k": "Engineering Science|Worm and wheel",
+"term": "Worm and wheel",
+"s": "A screw (worm) turns a toothed wheel. It gives a big speed reduction.",
+"e": "In everyday English: a worm is an animal.",
+"x": "A worm and wheel can turn a guitar tuning peg.",
+"es_ref": "Tornillo sin fin y rueda dentada"
+},
+{
+"k": "Engineering Science|Yield stress",
+"term": "Yield stress",
+"s": "The stress where a material starts to bend and does not return to its shape.",
+"e": "In everyday English: to yield means to give way.",
+"x": "A paper clip bent past yield stress stays bent.",
+"es_ref": "Límite elástico"
+},
+{
+"k": "Engineering Science|Young's modulus",
+"term": "Young's modulus",
+"s": "A number for how stiff a material is: stress divided by strain.",
+"e": "Not an everyday word. It is named after Thomas Young.",
+"x": "Steel has a high Young's modulus.",
+"es_ref": "Módulo de Young"
+},
+{
+"k": "Graphic Communication|2D CAD",
+"term": "2D CAD",
+"s": "Using a computer to make flat drawings that show length and width only.",
+"e": "Not an everyday phrase. \"2D\" means two dimensions.",
+"x": "A floor plan is drawn in 2D CAD.",
+"es_ref": "CAD 2D"
+},
+{
+"k": "Graphic Communication|2D chamfer",
+"term": "2D chamfer",
+"s": "A sketch command that replaces a corner between two lines with a straight sloping edge.",
+"e": "Not an everyday word. It is said \"sham-fer\".",
+"x": "Apply a 2D chamfer of 3 mm to the corner of the sketch.",
+"es_ref": "Chaflán 2D"
+},
+{
+"k": "Graphic Communication|2D constraint",
+"term": "2D constraint",
+"s": "A rule applied to a sketch, such as parallel, perpendicular or fixed. It keeps the shapes in the correct positions.",
+"e": "In everyday English: a constraint is a limit on what you can do.",
+"x": "A perpendicular 2D constraint keeps two lines at 90 degrees.",
+"es_ref": "Restricción 2D"
+},
+{
+"k": "Graphic Communication|2D drawing",
+"term": "2D drawing",
+"s": "A flat drawing that shows length and width on one plane, such as an orthographic view.",
+"e": "Not an everyday phrase.",
+"x": "The elevation is a 2D drawing of the front of the part.",
+"es_ref": "Dibujo 2D"
+},
+{
+"k": "Graphic Communication|2D fillet",
+"term": "2D fillet",
+"s": "A sketch command that joins two lines with a curved arc of a set radius, so the corner is rounded.",
+"e": "In everyday English: a piece of fish or meat with no bones.",
+"x": "Apply a 2D fillet of 5 mm radius to round the corner.",
+"es_ref": "Redondeo 2D"
+},
+{
+"k": "Graphic Communication|3D CAD",
+"term": "3D CAD",
+"s": "Using a computer to make a model of an object with length, width and depth. You can turn the model and look at it from any side.",
+"e": "Not an everyday phrase. \"3D\" means three dimensions.",
+"x": "The designer builds a 3D CAD model of the mug.",
+"es_ref": "CAD 3D"
+},
+{
+"k": "Graphic Communication|3D chamfer",
+"term": "3D chamfer",
+"s": "A CAD feature that replaces a sharp edge on a solid with a flat sloping face.",
+"e": "Not an everyday word. It is said \"sham-fer\".",
+"x": "Apply a 3D chamfer to the top edge of the block.",
+"es_ref": "Chaflán 3D"
+},
+{
+"k": "Graphic Communication|3D constraint",
+"term": "3D constraint",
+"s": "A rule between parts in an assembly, such as mate, align or centre axis. It positions the parts and limits how they can move.",
+"e": "In everyday English: a constraint is a limit on what you can do.",
+"x": "A mate constraint fixes the lid onto the top of the box.",
+"es_ref": "Restricción 3D"
+},
+{
+"k": "Graphic Communication|3D fillet",
+"term": "3D fillet",
+"s": "A CAD feature that rounds an edge of a solid to a chosen radius.",
+"e": "In everyday English: a piece of boneless fish or meat.",
+"x": "Apply a 3D fillet of 4 mm to the corner edge.",
+"es_ref": "Redondeo 3D"
+},
+{
+"k": "Graphic Communication|3D modelling",
+"term": "3D modelling",
+"s": "Making a three-dimensional digital version of an object in CAD software.",
+"e": "In everyday English: modelling can mean showing clothes as a job.",
+"x": "3D modelling lets the designer test the shape before making it.",
+"es_ref": "Modelado 3D"
+},
+{
+"k": "Graphic Communication|3D rendering",
+"term": "3D rendering",
+"s": "Making a realistic picture from a 3D CAD model by adding materials, textures, lights and a camera view.",
+"e": "In everyday English: to render can mean to give, or to cover a wall.",
+"x": "3D rendering shows what the product will look like in a shop.",
+"es_ref": "Renderizado 3D"
+},
+{
+"k": "Graphic Communication|3DS",
+"term": "3DS",
+"s": "A 3D file type (.3ds) used by some modelling and visualisation software.",
+"e": "Not an everyday word.",
+"x": "Export the scene as a 3DS file.",
+"es_ref": "3DS"
+},
+{
+"k": "Graphic Communication|Accent colour",
+"term": "Accent colour",
+"s": "A bright or different colour used in small amounts to draw attention to important information.",
+"e": "In everyday English: an accent is the way a person speaks.",
+"x": "Use red as an accent colour for the sale price.",
+"es_ref": "Color de acento"
+},
+{
+"k": "Graphic Communication|Add",
+"term": "Add",
+"s": "A Boolean operation that joins two or more overlapping solid features into one body.",
+"e": "Same as everyday English: to put one thing with another.",
+"x": "Add the cylinder to the block to make one solid body.",
+"es_ref": "Unir (Add)"
+},
+{
+"k": "Graphic Communication|Add operation",
+"term": "Add operation",
+"s": "A Boolean operation that joins overlapping solids into one body.",
+"e": "Same as everyday English: to put things together.",
+"x": "Use the add operation to join the handle to the cup.",
+"es_ref": "Operación de unión"
+},
+{
+"k": "Graphic Communication|Additive colour",
+"term": "Additive colour",
+"s": "Colour made by adding light together. Red, green and blue light together make white light.",
+"e": "Not an everyday phrase.",
+"x": "A computer screen uses additive colour.",
+"es_ref": "Color aditivo"
+},
+{
+"k": "Graphic Communication|Advancing colour",
+"term": "Advancing colour",
+"s": "A warm colour, such as red or orange, that seems to come towards the viewer.",
+"e": "Not an everyday phrase.",
+"x": "The red button looks closer because red is an advancing colour.",
+"es_ref": "Color que avanza"
+},
+{
+"k": "Graphic Communication|Advantage",
+"term": "Advantage",
+"s": "A good point of a method, tool or process compared with another one.",
+"e": "Same as everyday English: a good thing that helps you.",
+"x": "One advantage of CAD is that you can change the drawing quickly.",
+"es_ref": "Ventaja"
+},
+{
+"k": "Graphic Communication|Align",
+"term": "Align",
+"s": "To line up edges, axes or centres along the same straight line.",
+"e": "Same as everyday English: to put things in a straight line.",
+"x": "Align the centre of the hole with the centre of the plate.",
+"es_ref": "Alinear"
+},
+{
+"k": "Graphic Communication|Align constraint",
+"term": "Align constraint",
+"s": "An assembly relationship that lines up chosen axes, faces or edges.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "Use an align constraint to line up the two faces.",
+"es_ref": "Restricción de alineación"
+},
+{
+"k": "Graphic Communication|Alignment",
+"term": "Alignment",
+"s": "Lining up text and graphics along the same edge or centre line. Text can be aligned left, aligned right, centred or justified.",
+"e": "In everyday English: a close agreement between groups.",
+"x": "Left alignment keeps all the headings and the text on the same edge.",
+"es_ref": "Alineación"
+},
+{
+"k": "Graphic Communication|Alpha channel",
+"term": "Alpha channel",
+"s": "A part of an image file that stores which areas are transparent.",
+"e": "In everyday English: alpha is the first letter of the Greek alphabet.",
+"x": "The alpha channel makes the background of the logo transparent.",
+"es_ref": "Canal alfa"
+},
+{
+"k": "Graphic Communication|Analogous colours",
+"term": "Analogous colours",
+"s": "Colours that are next to each other on the colour wheel, such as blue, blue-green and green. They look related.",
+"e": "Not an everyday word.",
+"x": "A layout using blue, blue-green and green uses analogous colours.",
+"es_ref": "Colores análogos"
+},
+{
+"k": "Graphic Communication|Angular dimension",
+"term": "Angular dimension",
+"s": "A dimension that shows the angle between two lines, edges or surfaces.",
+"e": "In everyday English: angular can mean thin and bony, or bad-tempered.",
+"x": "The angular dimension is 45 degrees.",
+"es_ref": "Cota angular"
+},
+{
+"k": "Graphic Communication|Annotation",
+"term": "Annotation",
+"s": "Short notes added to a sketch, drawing or layout to explain sizes, materials or design decisions.",
+"e": "Not an everyday word. To annotate means to add notes.",
+"x": "The annotation says the handle is made from aluminium.",
+"es_ref": "Anotación"
+},
+{
+"k": "Graphic Communication|Appropriate scale",
+"term": "Appropriate scale",
+"s": "A scale chosen so the object fits on the sheet and all the detail is clear.",
+"e": "Same as everyday English: suitable.",
+"x": "Choose an appropriate scale of 1:2 so the part fits on the A3 sheet.",
+"es_ref": "Escala adecuada"
+},
+{
+"k": "Graphic Communication|Arc of contact",
+"term": "Arc of contact",
+"s": "The curved part of a circle between the two points where a tangent touches. It is used to join curves smoothly.",
+"e": "Not an everyday phrase.",
+"x": "The arc of contact is the part of the pulley that the belt touches.",
+"es_ref": "Arco de contacto"
+},
+{
+"k": "Graphic Communication|Array",
+"term": "Array",
+"s": "A CAD feature that makes copies of a feature in a pattern, in a line or around a centre.",
+"e": "In everyday English: a large group or collection of things.",
+"x": "Make an array of six holes around the circle.",
+"es_ref": "Matriz (patrón)"
+},
+{
+"k": "Graphic Communication|Ascender",
+"term": "Ascender",
+"s": "The top part of a lowercase letter that rises above the x-height, such as in b, d, f, h, k and l.",
+"e": "Not an everyday word.",
+"x": "The letter d has an ascender.",
+"es_ref": "Ascendente"
+},
+{
+"k": "Graphic Communication|Aspect ratio",
+"term": "Aspect ratio",
+"s": "The relationship between the width and the height of an image, such as 16:9.",
+"e": "In everyday English: an aspect is one part of a situation.",
+"x": "Keep the aspect ratio so the picture is not stretched.",
+"es_ref": "Relación de aspecto"
+},
+{
+"k": "Graphic Communication|Assembly",
+"term": "Assembly",
+"s": "A CAD model of two or more parts positioned together.",
+"e": "In everyday English: a meeting of the whole school, or putting something together.",
+"x": "The assembly shows the lid, the box and the hinge together.",
+"es_ref": "Ensamblaje"
+},
+{
+"k": "Graphic Communication|Assembly drawing",
+"term": "Assembly drawing",
+"s": "A drawing that shows how separate parts fit together to make the whole product.",
+"e": "In everyday English: assembly can be a meeting of the whole school.",
+"x": "The assembly drawing shows the lid, the box and the screws.",
+"es_ref": "Dibujo de conjunto"
+},
+{
+"k": "Graphic Communication|Audience",
+"term": "Audience",
+"s": "The group of people a graphic is made for, defined by age, interests or needs.",
+"e": "In everyday English: the people watching a show.",
+"x": "The audience for the poster is teenagers.",
+"es_ref": "Público objetivo"
+},
+{
+"k": "Graphic Communication|Auxiliary view",
+"term": "Auxiliary view",
+"s": "An extra view looking at the object at right angles from a sloping face.",
+"e": "In everyday English: auxiliary means extra.",
+"x": "An auxiliary view is drawn by looking straight at the sloping face, so the face is not distorted.",
+"es_ref": "Vista auxiliar"
+},
+{
+"k": "Graphic Communication|Axis",
+"term": "Axis",
+"s": "An imaginary straight line that a feature turns around, or is mirrored or lined up with.",
+"e": "In everyday English: the Axis powers in the Second World War.",
+"x": "Revolve the profile around the vertical axis to make a cone.",
+"es_ref": "Eje"
+},
+{
+"k": "Graphic Communication|Balance",
+"term": "Balance",
+"s": "How visual weight is spread across a layout. It can be symmetrical (the same on both sides) or asymmetrical (different on each side).",
+"e": "In everyday English: staying upright without falling, or the amount of money in a bank account.",
+"x": "The layout is balanced because the heavy photograph on the left is matched by dark text on the right.",
+"es_ref": "Equilibrio"
+},
+{
+"k": "Graphic Communication|Baseline",
+"term": "Baseline",
+"s": "The line that the letters sit on.",
+"e": "In everyday English: a starting level used to compare other results.",
+"x": "The letters g and y hang below the baseline.",
+"es_ref": "Línea base"
+}
+]

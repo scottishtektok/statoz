@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();await p.goto('file://'+process.env.STATOZ_FILE);await p.waitForTimeout(1000);
+const r=await p.evaluate(()=>{const v=window.vocabularyData;let n=0,a=0;v.forEach(t=>{const s=window.getTermVisualSvg(t);if(s){n++;if(/<animate/.test(s))a++;}});return [n,a];});console.log('diagrams',r[0],'animated',r[1]);await b.close();})();

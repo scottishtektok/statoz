@@ -1,0 +1,240 @@
+## Engineering Science|Belt drive
+zh: 皮带传动 ¦ 皮带绕过两个带轮，把转动从一个传到另一个的机构。 ¦ 日常英语中：belt 是系裤子的腰带。 ¦ 皮带传动把电动机和风扇连接起来。
+pl: Napęd pasowy (belt drive) ¦ Mechanizm, w którym pas obiega dwa koła pasowe i przenosi ruch obrotowy z jednego na drugie. ¦ W zwykłym angielskim: „belt” to pasek do spodni. ¦ Napęd pasowy łączy silnik z wentylatorem.
+ur: بیلٹ ڈرائیو (Belt drive) ¦ ایسا میکانزم جس میں بیلٹ دو پُلیوں کے گرد گزرتی ہے اور گھومنے کی حرکت ایک سے دوسری تک پہنچاتی ہے۔ ¦ عام انگریزی میں: belt پتلون کو سنبھالنے والی پیٹی ہے۔ ¦ بیلٹ ڈرائیو موٹر کو پنکھے سے جوڑتی ہے۔
+ar: نقل الحركة بالسير (Belt drive) ¦ آلية يمر فيها سير حول بكرتين وينقل الحركة الدورانية من إحداهما إلى الأخرى. ¦ في الإنجليزية اليومية: «belt» حزام يُمسك السروال. ¦ يربط نقل الحركة بالسير المحرك بالمروحة.
+uk: Пасова передача (belt drive) ¦ Механізм, у якому ремінь обходить два шківи й передає обертання від одного до іншого. ¦ У звичайній англійській: belt — пасок для штанів. ¦ Пасова передача з'єднує двигун із вентилятором.
+## Engineering Science|Bending moment
+zh: 弯矩 ¦ 梁内部使它弯曲的转动效应。 ¦ 日常英语中：moment 是很短的一段时间。 ¦ 梁的中间弯矩最大。
+pl: Moment zginający (bending moment) ¦ Efekt obrotowy wewnątrz belki, który powoduje jej zginanie. ¦ W zwykłym angielskim: „moment” to bardzo krótka chwila. ¦ Moment zginający jest największy pośrodku belki.
+ur: خمیدگی کا معیارِ اثر (Bending moment) ¦ شہتیر کے اندر گھمانے والا اثر جو اسے موڑ دیتا ہے۔ ¦ عام انگریزی میں: moment بہت مختصر وقت (لمحہ) ہے۔ ¦ شہتیر کے درمیان میں بینڈنگ مومنٹ سب سے زیادہ ہے۔
+ar: عزم الانحناء (Bending moment) ¦ التأثير الدوراني داخل العارضة الذي يجعلها تنحني. ¦ في الإنجليزية اليومية: «moment» وقت قصير جدًا (لحظة). ¦ عزم الانحناء أكبر ما يكون في منتصف العارضة.
+uk: Згинальний момент (bending moment) ¦ Обертальна дія всередині балки, що змушує її згинатися. ¦ У звичайній англійській: moment — дуже короткий час (мить). ¦ Згинальний момент найбільший посередині балки.
+## Engineering Science|Bending stress
+zh: 弯曲应力 ¦ 梁弯曲时内部的应力。一侧被拉，另一侧被压。 ¦ 日常英语中：stress 的意思是感到焦虑。 ¦ 梁的底部有拉伸的弯曲应力。
+pl: Naprężenie zginające (bending stress) ¦ Naprężenie wewnątrz belki, gdy się zgina. Jedna strona jest rozciągana, a druga ściskana. ¦ W zwykłym angielskim: „stress” to uczucie zdenerwowania (stres). ¦ Dół belki ma rozciągające naprężenie zginające.
+ur: خمیدگی کا دباؤ (Bending stress) ¦ شہتیر کے مڑنے پر اس کے اندر پیدا ہونے والا تناؤ (stress)۔ ایک طرف کھنچتی ہے اور دوسری طرف دبتی ہے۔ ¦ عام انگریزی میں: stress کا مطلب پریشانی محسوس کرنا۔ ¦ شہتیر کے نچلے حصے میں کھنچاؤ والا بینڈنگ اسٹریس ہے۔
+ar: إجهاد الانحناء (Bending stress) ¦ الإجهاد داخل العارضة عندما تنحني. يُشدّ جانب ويُضغط الجانب الآخر. ¦ في الإنجليزية اليومية: «stress» تعني الشعور بالقلق. ¦ أسفل العارضة فيه إجهاد انحناء شدّي.
+uk: Згинальне напруження (bending stress) ¦ Напруження всередині балки, коли вона згинається. Одна сторона розтягується, а інша стискається. ¦ У звичайній англійській: stress — відчуття тривоги (стрес). ¦ Низ балки має розтягувальне згинальне напруження.
+## Engineering Science|Bipolar junction transistor (BJT)
+zh: 双极结型晶体管（BJT） ¦ 有三个引脚的晶体管。基极的小电流控制较大的电流。用作开关或放大器。 ¦ 日常英语中：不是常用短语。 ¦ 很小的基极电流使 BJT 导通，灯就亮了。
+pl: Tranzystor bipolarny (BJT) ¦ Tranzystor z trzema nóżkami. Mały prąd w bazie steruje większym prądem. Używany jako przełącznik lub wzmacniacz. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Mały prąd bazy włącza BJT i lampka się świeci.
+ur: بائی پولر جنکشن ٹرانزسٹر (BJT) ¦ تین ٹانگوں والا ٹرانزسٹر۔ بیس میں چھوٹا کرنٹ بڑے کرنٹ کو کنٹرول کرتا ہے۔ یہ سوئچ یا ایمپلیفائر کے طور پر استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ بیس کا چھوٹا کرنٹ BJT کو آن کرتا ہے اور لیمپ جلتا ہے۔
+ar: الترانزستور ثنائي القطب (BJT) ¦ ترانزستور بثلاثة أرجل. تيار صغير في القاعدة (base) يتحكم بتيار أكبر. يُستخدم مفتاحًا أو مضخِّمًا. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تيار القاعدة الصغير يشغّل الـ BJT فيضيء المصباح.
+uk: Біполярний транзистор (BJT) ¦ Транзистор із трьома виводами. Малий струм у базі керує більшим струмом. Використовується як перемикач чи підсилювач. ¦ У звичайній англійській: це не поширена фраза. ¦ Малий струм бази вмикає BJT, і лампа світиться.
+## Engineering Science|Boolean expression
+zh: 布尔表达式 ¦ 用逻辑符号写的简短算式，例如 A AND B，显示输入如何得到输出。 ¦ 日常英语中：不是常用词。 ¦ 布尔表达式 Q = A AND B 表示两个输入都必须为开。
+pl: Wyrażenie boolowskie (Boolean expression) ¦ Krótkie działanie zapisane symbolami logicznymi, na przykład A AND B, pokazujące, jak wejścia dają wyjście. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wyrażenie Q = A AND B oznacza, że oba wejścia muszą być włączone.
+ur: بولین ایکسپریشن (Boolean expression) ¦ منطقی علامتوں سے لکھی مختصر مساوات، جیسے A AND B، جو دکھاتی ہے کہ ان پٹ سے آؤٹ پٹ کیسے ملتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ بولین ایکسپریشن Q = A AND B کا مطلب ہے دونوں ان پٹ آن ہوں۔
+ar: التعبير البولياني (Boolean expression) ¦ عملية قصيرة بالرموز المنطقية، مثل A AND B، تُظهر كيف تعطي المداخل مخرجًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ التعبير Q = A AND B يعني أن كلا المدخلين يجب أن يكونا مشغَّلين.
+uk: Булів вираз (Boolean expression) ¦ Короткий запис символами логіки, наприклад A AND B, що показує, як входи дають вихід. ¦ У звичайній англійській: це не повсякденне слово. ¦ Булів вираз Q = A AND B означає, що обидва входи мають бути ввімкнені.
+## Engineering Science|Brake
+zh: 制动器（刹车） ¦ 利用摩擦使运动减慢或停止的部件。 ¦ 日常英语中：与日常含义相同：让自行车或汽车停下来的部件。 ¦ 盘式制动器使车轮停下来。
+pl: Hamulec (brake) ¦ Część, która używa tarcia do spowolnienia lub zatrzymania ruchu. ¦ Tak samo jak w zwykłym angielskim: część zatrzymująca rower lub samochód. ¦ Hamulec tarczowy zatrzymuje koło.
+ur: بریک (Brake) ¦ وہ پرزہ جو رگڑ کے ذریعے حرکت کو آہستہ یا بند کرتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: سائیکل یا گاڑی کو روکنے والا پرزہ۔ ¦ ڈسک بریک پہیے کو روکتی ہے۔
+ar: المكبح (Brake) ¦ جزء يستخدم الاحتكاك لإبطاء الحركة أو إيقافها. ¦ في الإنجليزية اليومية: المعنى نفسه: الجزء الذي يوقف الدراجة أو السيارة. ¦ يوقف مكبح القرص العجلة.
+uk: Гальмо (brake) ¦ Деталь, що використовує тертя, щоб уповільнити або зупинити рух. ¦ У звичайній англійській: те саме: деталь, що зупиняє велосипед чи автомобіль. ¦ Дисковe гальмо зупиняє колесо.
+## Engineering Science|Chain drive
+zh: 链传动 ¦ 链条绕过两个带齿的轮子（链轮），传递转动的机构。 ¦ 日常英语中：chain 也可以是项链，或者连锁店。 ¦ 自行车有链传动。
+pl: Napęd łańcuchowy (chain drive) ¦ Mechanizm, w którym łańcuch obiega dwa koła zębate (zębatki) i przenosi ruch obrotowy. ¦ W zwykłym angielskim: „chain” to też łańcuszek na szyję albo sieć sklepów. ¦ Rower ma napęd łańcuchowy.
+ur: چین ڈرائیو (Chain drive) ¦ ایسا میکانزم جس میں زنجیر دو دندانے دار پہیوں (اسپروکٹس) کے گرد گزرتی ہے اور گھومنے کی حرکت پہنچاتی ہے۔ ¦ عام انگریزی میں: chain زیور کا ہار یا دکانوں کا سلسلہ بھی ہو سکتا ہے۔ ¦ سائیکل میں چین ڈرائیو ہوتی ہے۔
+ar: نقل الحركة بالسلسلة (Chain drive) ¦ آلية تمر فيها سلسلة حول عجلتين مسنّنتين (تروس السلسلة) وتنقل الحركة الدورانية. ¦ في الإنجليزية اليومية: «chain» قد تكون قلادة أو سلسلة متاجر. ¦ للدراجة نقل حركة بالسلسلة.
+uk: Ланцюгова передача (chain drive) ¦ Механізм, у якому ланцюг обходить два зубчасті колеса (зірочки) й передає обертання. ¦ У звичайній англійській: chain — також намисто чи мережа магазинів. ¦ Велосипед має ланцюгову передачу.
+## Engineering Science|Closed-loop control
+zh: 闭环控制 ¦ 测量输出并用它来自我纠正的控制系统。 ¦ 日常英语中：loop 是圆圈形状。 ¦ 带恒温器的供暖系统是闭环控制。
+pl: Sterowanie w pętli zamkniętej (closed-loop) ¦ System sterowania, który mierzy wyjście i używa go do samokorekty. ¦ W zwykłym angielskim: „loop” to kształt pętli lub koła. ¦ Ogrzewanie z termostatem to sterowanie w pętli zamkniętej.
+ur: بند حلقہ کنٹرول (Closed-loop control) ¦ کنٹرول نظام جو آؤٹ پٹ ناپتا ہے اور اسے استعمال کر کے خود کو درست کرتا ہے۔ ¦ عام انگریزی میں: loop دائرے کی شکل ہے۔ ¦ تھرموسٹیٹ والا ہیٹنگ سسٹم بند حلقہ کنٹرول ہے۔
+ar: التحكم بالحلقة المغلقة (Closed-loop control) ¦ نظام تحكم يقيس المخرج ويستخدمه لتصحيح نفسه. ¦ في الإنجليزية اليومية: «loop» شكل دائرة. ¦ نظام تدفئة بمنظِّم حرارة هو تحكم بالحلقة المغلقة.
+uk: Керування із замкненим контуром (closed-loop) ¦ Система керування, що вимірює вихід і використовує його для самокорекції. ¦ У звичайній англійській: loop — форма петлі чи кола. ¦ Система опалення з термостатом — керування із замкненим контуром.
+## Engineering Science|Clutch
+zh: 离合器 ¦ 连接或分离两根轴的部件，使转动力传递或不传递。 ¦ 日常英语中：与日常含义相同：手动挡汽车里的踏板。 ¦ 离合器使电动机与车轮断开。
+pl: Sprzęgło (clutch) ¦ Część łącząca lub rozłączająca dwa wały, dzięki czemu siła obrotowa jest przenoszona lub nie. ¦ Tak samo jak w zwykłym angielskim: pedał w samochodzie z manualną skrzynią. ¦ Sprzęgło odłącza silnik od kół.
+ur: کلچ (Clutch) ¦ وہ پرزہ جو دو شافٹوں کو جوڑتا یا الگ کرتا ہے، تاکہ گھمانے والی قوت منتقل ہو یا نہ ہو۔ ¦ عام انگریزی میں: وہی مطلب: مینول گاڑی کا پیڈل۔ ¦ کلچ موٹر کو پہیوں سے الگ کر دیتا ہے۔
+ar: القابض (Clutch) ¦ جزء يصل عمودَي دوران أو يفصلهما، فتنتقل قوة الدوران أو لا تنتقل. ¦ في الإنجليزية اليومية: المعنى نفسه: الدواسة في السيارة اليدوية. ¦ يفصل القابض المحرك عن العجلات.
+uk: Зчеплення (clutch) ¦ Деталь, що з'єднує або роз'єднує два вали, тож обертальна сила передається або ні. ¦ У звичайній англійській: те саме: педаль у машині з ручною коробкою. ¦ Зчеплення від'єднує двигун від коліс.
+## Engineering Science|Compound gear train
+zh: 复合齿轮系 ¦ 一根轴上有两个齿轮的一组齿轮。能产生很大的速度变化。 ¦ 日常英语中：compound 是混合物，或者围起来的场地。 ¦ 复合齿轮系能大幅降低转速。
+pl: Złożony przekład zębaty (compound gear train) ¦ Zestaw kół zębatych, w którym na jednym wale są dwa koła. Daje duże przełożenie prędkości. ¦ W zwykłym angielskim: „compound” to mieszanina albo ogrodzony teren. ¦ Złożony przekład zębaty bardzo zmniejsza prędkość.
+ur: کمپاؤنڈ گیئر ٹرین (Compound gear train) ¦ گیئروں کا سیٹ جس میں ایک شافٹ پر دو گیئر ہوتے ہیں۔ اس سے رفتار میں بڑی تبدیلی آتی ہے۔ ¦ عام انگریزی میں: compound ملاوٹ (مرکب) یا باڑ والا احاطہ ہے۔ ¦ کمپاؤنڈ گیئر ٹرین رفتار کو بہت کم کر دیتی ہے۔
+ar: قطار التروس المركّبة (Compound gear train) ¦ مجموعة تروس يحمل فيها عمود واحد ترسين. تعطي تغييرًا كبيرًا في السرعة. ¦ في الإنجليزية اليومية: «compound» خليط، أو منطقة مسيّجة. ¦ تخفض قطار التروس المركّبة السرعة كثيرًا.
+uk: Складена зубчаста передача (compound gear train) ¦ Набір зубчастих коліс, де на одному валу сидять два колеса. Дає велику зміну швидкості. ¦ У звичайній англійській: compound — суміш або обгороджена територія. ¦ Складена зубчаста передача сильно зменшує швидкість.
+## Engineering Science|Compression
+zh: 压缩（受压） ¦ 挤压部件并使其变短的推力。 ¦ 日常英语中：把东西变小，例如压缩文件。 ¦ 柱子处于受压状态。
+pl: Ściskanie (compression) ¦ Siła naciskająca, która ściska część i ją skraca. ¦ W zwykłym angielskim: zmniejszanie czegoś, na przykład plik zip (kompresja). ¦ Słup jest ściskany.
+ur: دباؤ / کمپریشن (Compression) ¦ دھکیلنے والی قوت جو پرزے کو دبا کر چھوٹا کر دیتی ہے۔ ¦ عام انگریزی میں: کسی چیز کو چھوٹا کرنا، جیسے زپ فائل۔ ¦ ستون دباؤ (کمپریشن) میں ہے۔
+ar: الضغط (Compression) ¦ قوة دفع تضغط الجزء وتجعله أقصر. ¦ في الإنجليزية اليومية: جعل شيء أصغر، مثل ملف مضغوط. ¦ العمود تحت ضغط.
+uk: Стиснення (compression) ¦ Сила, що штовхає й стискає деталь, роблячи її коротшою. ¦ У звичайній англійській: зменшення чогось, наприклад zip-файл. ¦ Колона зазнає стиснення.
+## Engineering Science|Compressive member
+zh: 受压构件 ¦ 结构中承受推力的部分。 ¦ 日常英语中：不是常用短语。 ¦ 框架顶部的杆是受压构件。
+pl: Element ściskany (compressive member) ¦ Część konstrukcji, która przenosi siłę naciskającą. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Górny pręt ramy jest elementem ściskanym.
+ur: دباؤ برداشت کرنے والا حصہ (Compressive member) ¦ ڈھانچے کا وہ حصہ جو دھکیلنے والی قوت اٹھاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ فریم کی اوپر والی سلاخ دباؤ والا رکن ہے۔
+ar: عنصر ضغط (Compressive member) ¦ جزء من الهيكل يحمل قوة دفع. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ القضيب العلوي للإطار عنصر ضغط.
+uk: Стиснутий елемент (compressive member) ¦ Частина конструкції, що несе силу, яка штовхає. ¦ У звичайній англійській: це не поширена фраза. ¦ Верхній стрижень рами — стиснутий елемент.
+## Engineering Science|Control diagram
+zh: 控制框图 ¦ 用方框和箭头画出控制系统的各部分和它们之间信号的图。 ¦ 日常英语中：不是常用短语。 ¦ 控制框图显示传感器、处理器和输出。
+pl: Schemat sterowania (control diagram) ¦ Schemat z prostokątów i strzałek pokazujący części układu sterowania i sygnały między nimi. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Schemat sterowania pokazuje czujnik, procesor i wyjście.
+ur: کنٹرول ڈایاگرام (Control diagram) ¦ ڈبوں اور تیروں کا خاکہ جو کنٹرول سسٹم کے حصے اور ان کے درمیان سگنل دکھاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کنٹرول ڈایاگرام سینسر، پروسیسر اور آؤٹ پٹ دکھاتا ہے۔
+ar: مخطط التحكم (Control diagram) ¦ مخطط من مربعات وأسهم يُظهر أجزاء نظام التحكم والإشارات بينها. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُظهر مخطط التحكم المستشعر والمعالج والمخرج.
+uk: Схема керування (control diagram) ¦ Схема з блоків і стрілок, що показує частини системи керування та сигнали між ними. ¦ У звичайній англійській: це не поширена фраза. ¦ Схема керування показує датчик, процесор і вихід.
+## Engineering Science|Control routine
+zh: 控制程序 ¦ 一组程序指令，读取输入、作出判断并切换输出。 ¦ 日常英语中：routine 是你每天做的事（日常事务）。 ¦ 如果冷了，控制程序就打开加热器。
+pl: Procedura sterująca (control routine) ¦ Zestaw instrukcji programu, który odczytuje wejścia, podejmuje decyzje i przełącza wyjścia. ¦ W zwykłym angielskim: „routine” to to, co robisz codziennie (rutyna). ¦ Procedura sterująca włącza grzejnik, jeśli jest zimno.
+ur: کنٹرول روٹین (Control routine) ¦ پروگرام کی ہدایات کا سیٹ جو ان پٹ پڑھتا ہے، فیصلے کرتا ہے اور آؤٹ پٹ آن آف کرتا ہے۔ ¦ عام انگریزی میں: routine وہ کام ہے جو آپ روز کرتے ہیں۔ ¦ کنٹرول روٹین سردی ہو تو ہیٹر آن کر دیتی ہے۔
+ar: روتين التحكم (Control routine) ¦ مجموعة تعليمات برنامج تقرأ المداخل وتتخذ قرارات وتبدّل المخارج. ¦ في الإنجليزية اليومية: «routine» ما تفعله كل يوم (روتين). ¦ يشغّل روتين التحكم المدفأة إذا كان الجو باردًا.
+uk: Процедура керування (control routine) ¦ Набір команд програми, що зчитує входи, ухвалює рішення й перемикає виходи. ¦ У звичайній англійській: routine — те, що ви робите щодня (розпорядок). ¦ Процедура керування вмикає обігрівач, якщо холодно.
+## Engineering Science|Current
+zh: 电流 ¦ 电荷在电路中的流动。用安培（安）来测量。 ¦ 日常英语中：现在正在发生的（当前的），或者河里流动的水（水流）。 ¦ 电路中的电流是 2 安。
+pl: Prąd (current) ¦ Przepływ ładunku elektrycznego w obwodzie. Mierzy się go w amperach (A). ¦ W zwykłym angielskim: „current” to też obecny, dzisiejszy, albo nurt wody w rzece. ¦ Prąd w obwodzie wynosi 2 A.
+ur: برقی رو / کرنٹ (Current) ¦ سرکٹ میں برقی چارج کا بہاؤ۔ اسے ایمپیئر (amp) میں ناپا جاتا ہے۔ ¦ عام انگریزی میں: اب ہو رہا ہو (موجودہ)، یا دریا میں بہتا پانی (دھارا)۔ ¦ سرکٹ میں کرنٹ 2 ایمپیئر ہے۔
+ar: التيار (Current) ¦ تدفق الشحنة الكهربائية في الدارة. يُقاس بالأمبير. ¦ في الإنجليزية اليومية: «current» تعني حاليًّا، أو الماء المتحرك في نهر (تيار). ¦ التيار في الدارة 2 أمبير.
+uk: Струм (current) ¦ Потік електричного заряду по колу. Вимірюється в амперах. ¦ У звичайній англійській: current — також нинішній, або вода, що тече в річці (течія). ¦ Струм у колі — 2 А.
+## Engineering Science|Current gain
+zh: 电流增益 ¦ 输出电流是输入电流的多少倍。 ¦ 日常英语中：不是常用短语。 ¦ 电流增益为 100 表示输入 1 毫安，输出 100 毫安。
+pl: Wzmocnienie prądowe (current gain) ¦ Ile razy prąd wyjściowy jest większy od prądu wejściowego. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wzmocnienie prądowe 100 oznacza, że 1 mA na wejściu daje 100 mA na wyjściu.
+ur: کرنٹ گین (Current gain) ¦ آؤٹ پٹ کرنٹ ان پٹ کرنٹ سے کتنی گنا بڑا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ 100 کرنٹ گین کا مطلب ہے 1 ملی ایمپیئر ان پٹ سے 100 ملی ایمپیئر آؤٹ پٹ ملتا ہے۔
+ar: كسب التيار (Current gain) ¦ كم مرة يكون تيار الخرج أكبر من تيار الدخل. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ كسب التيار 100 يعني أن دخلًا 1 ملي أمبير يعطي خرجًا 100 ملي أمبير.
+uk: Коефіцієнт підсилення за струмом (current gain) ¦ У скільки разів вихідний струм більший за вхідний. ¦ У звичайній англійській: це не поширена фраза. ¦ Підсилення за струмом 100 означає, що вхід 1 мА дає вихід 100 мА.
+## Engineering Science|Difference amplifier
+zh: 差分放大器 ¦ 运放电路，其输出取决于两个输入电压之差。 ¦ 日常英语中：不是常用短语。 ¦ 差分放大器可以比较两个传感器。
+pl: Wzmacniacz różnicowy (difference amplifier) ¦ Układ ze wzmacniaczem operacyjnym, którego wyjście zależy od różnicy dwóch napięć wejściowych. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wzmacniacz różnicowy porównuje dwa czujniki.
+ur: ڈفرنس ایمپلیفائر (Difference amplifier) ¦ op-amp سرکٹ جس کا آؤٹ پٹ دو ان پٹ وولٹیجز کے فرق پر منحصر ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ڈفرنس ایمپلیفائر دو سینسروں کا موازنہ کرتا ہے۔
+ar: مضخِّم الفرق (Difference amplifier) ¦ دارة مضخّم عمليات يعتمد خرجها على الفرق بين جهدَي دخل. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يقارن مضخِّم الفرق بين مستشعرين.
+uk: Диференційний підсилювач (difference amplifier) ¦ Схема на операційному підсилювачі, вихід якої залежить від різниці двох вхідних напруг. ¦ У звичайній англійській: це не поширена фраза. ¦ Диференційний підсилювач порівнює два датчики.
+## Engineering Science|Distributed load
+zh: 分布载荷 ¦ 沿一段长度或一块面积分散的载荷，而不是集中在一点。 ¦ 日常英语中：distribute 的意思是分发。 ¦ 屋顶上的雪是分布载荷。
+pl: Obciążenie rozłożone (distributed load) ¦ Obciążenie rozłożone na długości lub powierzchni zamiast w jednym punkcie. ¦ W zwykłym angielskim: „distribute” znaczy rozdawać. ¦ Śnieg na dachu jest obciążeniem rozłożonym.
+ur: پھیلا ہوا بوجھ (Distributed load) ¦ ایسا بوجھ جو ایک نقطے پر نہیں بلکہ لمبائی یا رقبے پر پھیلا ہو۔ ¦ عام انگریزی میں: distribute کا مطلب بانٹنا۔ ¦ چھت پر برف پھیلا ہوا بوجھ ہے۔
+ar: حمل موزَّع (Distributed load) ¦ حمل منتشر على طول أو مساحة بدل نقطة واحدة. ¦ في الإنجليزية اليومية: «distribute» تعني يوزّع. ¦ الثلج على السقف حمل موزَّع.
+uk: Розподілене навантаження (distributed load) ¦ Навантаження, розподілене вздовж довжини чи по площі, а не в одній точці. ¦ У звичайній англійській: distribute означає роздавати. ¦ Сніг на даху — розподілене навантаження.
+## Engineering Science|EOR gate
+zh: 异或门（EOR 门） ¦ 只有两个输入不同时输出才为 1 的逻辑门。与 XOR 相同。 ¦ 日常英语中：不是常用短语。 ¦ 输入为 1 和 0 时，异或门输出为 1。
+pl: Bramka EOR (EOR gate) ¦ Bramka logiczna, która daje na wyjściu 1 tylko wtedy, gdy jej dwa wejścia są różne. To to samo co XOR. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Dla wejść 1 i 0 wyjście bramki EOR wynosi 1.
+ur: EOR گیٹ (EOR gate) ¦ منطقی گیٹ جو صرف اس وقت 1 دیتا ہے جب اس کے دونوں ان پٹ مختلف ہوں۔ یہ XOR جیسا ہی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ان پٹ 1 اور 0 ہوں تو EOR گیٹ کا آؤٹ پٹ 1 ہے۔
+ar: بوابة EOR (EOR gate) ¦ بوابة منطقية تعطي الخرج 1 فقط عندما يكون مدخلاها مختلفين. وهي نفسها XOR. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ عند المدخلين 1 و0 يكون خرج بوابة EOR هو 1.
+uk: Вентиль EOR (EOR gate) ¦ Логічний вентиль, що дає на виході 1 лише тоді, коли два його входи різні. Те саме, що XOR. ¦ У звичайній англійській: це не поширена фраза. ¦ За входів 1 і 0 вихід вентиля EOR дорівнює 1.
+## Engineering Science|Electrical energy
+zh: 电能 ¦ 由电流携带的能量。 ¦ 日常英语中：与日常含义相同。 ¦ 灯把电能变成光和热。
+pl: Energia elektryczna (electrical energy) ¦ Energia przenoszona przez prąd elektryczny. ¦ Tak samo jak w zwykłym angielskim. ¦ Lampa zamienia energię elektryczną w światło i ciepło.
+ur: برقی توانائی (Electrical energy) ¦ برقی رو کے ذریعے منتقل ہونے والی توانائی۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ لیمپ برقی توانائی کو روشنی اور حرارت میں بدلتا ہے۔
+ar: الطاقة الكهربائية (Electrical energy) ¦ الطاقة التي ينقلها التيار الكهربائي. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يحوّل المصباح الطاقة الكهربائية إلى ضوء وحرارة.
+uk: Електрична енергія (electrical energy) ¦ Енергія, яку переносить електричний струм. ¦ У звичайній англійській: те саме. ¦ Лампа перетворює електричну енергію на світло й тепло.
+## Engineering Science|Energy audit
+zh: 能量审计 ¦ 检查系统中能量的去向：用了多少，多少有用，多少损失了。 ¦ 日常英语中：audit 是对钱款的正式检查（审计）。 ¦ 能量审计显示大部分能量以热的形式损失了。
+pl: Audyt energetyczny (energy audit) ¦ Sprawdzenie, dokąd trafia energia w układzie: ile zużyto, ile jest użyteczne, a ile stracono. ¦ W zwykłym angielskim: „audit” to oficjalna kontrola pieniędzy. ¦ Audyt energetyczny pokazuje, że większość energii jest tracona jako ciepło.
+ur: توانائی کا آڈٹ (Energy audit) ¦ نظام میں توانائی کہاں جاتی ہے اس کی جانچ: کتنی استعمال ہوئی، کتنی کارآمد رہی اور کتنی ضائع ہوئی۔ ¦ عام انگریزی میں: audit پیسوں کی سرکاری جانچ ہے۔ ¦ توانائی کا آڈٹ دکھاتا ہے کہ زیادہ تر توانائی حرارت کی صورت میں ضائع ہوتی ہے۔
+ar: تدقيق الطاقة (Energy audit) ¦ فحص لوجهة الطاقة في نظام: كم استُهلك، وكم منه مفيد، وكم ضاع. ¦ في الإنجليزية اليومية: «audit» فحص رسمي للأموال (تدقيق). ¦ يُظهر تدقيق الطاقة أن معظم الطاقة تضيع على شكل حرارة.
+uk: Енергетичний аудит (energy audit) ¦ Перевірка того, куди йде енергія в системі: скільки використано, скільки корисної й скільки втрачено. ¦ У звичайній англійській: audit — офіційна перевірка грошей. ¦ Енергетичний аудит показує, що більшість енергії втрачається як тепло.
+## Engineering Science|Energy input
+zh: 输入能量 ¦ 输入系统的总能量。 ¦ 日常英语中：与日常含义相同。 ¦ 电动机的输入能量是 100 焦。
+pl: Energia wejściowa (energy input) ¦ Całkowita energia dostarczona do układu. ¦ Tak samo jak w zwykłym angielskim. ¦ Energia wejściowa silnika wynosi 100 J.
+ur: داخل ہونے والی توانائی (Energy input) ¦ نظام میں ڈالی گئی کل توانائی۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ موٹر میں داخل ہونے والی توانائی 100 جول ہے۔
+ar: طاقة الدخل (Energy input) ¦ إجمالي الطاقة المُدخَلة إلى نظام. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ طاقة الدخل للمحرك 100 جول.
+uk: Вхідна енергія (energy input) ¦ Загальна енергія, що подається в систему. ¦ У звичайній англійській: те саме. ¦ Вхідна енергія двигуна — 100 Дж.
+## Engineering Science|Energy loss
+zh: 能量损失 ¦ 散到周围环境中、没有用处的能量，例如摩擦产生的热。 ¦ 日常英语中：与日常含义相同。 ¦ 齿轮箱的能量损失是热。
+pl: Strata energii (energy loss) ¦ Energia, która trafia do otoczenia i jest bezużyteczna, na przykład ciepło z tarcia. ¦ Tak samo jak w zwykłym angielskim. ¦ Stratą energii w przekładni jest ciepło.
+ur: توانائی کا ضیاع (Energy loss) ¦ وہ توانائی جو ماحول میں چلی جائے اور کارآمد نہ ہو، جیسے رگڑ سے پیدا ہونے والی حرارت۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ گیئر باکس میں توانائی کا ضیاع حرارت ہے۔
+ar: فقد الطاقة (Energy loss) ¦ طاقة تذهب إلى المحيط ولا فائدة منها، مثل الحرارة من الاحتكاك. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ فقد الطاقة في صندوق التروس حرارة.
+uk: Втрата енергії (energy loss) ¦ Енергія, що йде в навколишнє середовище й не є корисною, наприклад тепло від тертя. ¦ У звичайній англійській: те саме. ¦ Втрата енергії в коробці передач — це тепло.
+## Engineering Science|Equilibrium
+zh: 平衡 ¦ 力和力矩相互平衡的状态。物体不移动也不转动。 ¦ 日常英语中：一种平衡。 ¦ 梁处于平衡状态。
+pl: Równowaga (equilibrium) ¦ Stan, w którym siły i momenty się równoważą. Przedmiot się nie porusza ani nie obraca. ¦ W zwykłym angielskim: równowaga. ¦ Belka jest w równowadze.
+ur: توازن (Equilibrium) ¦ ایسی حالت جس میں قوتیں اور مومنٹس متوازن ہوں۔ چیز نہ حرکت کرتی ہے نہ گھومتی ہے۔ ¦ عام انگریزی میں: توازن۔ ¦ شہتیر توازن میں ہے۔
+ar: الاتزان (Equilibrium) ¦ حالة تتوازن فيها القوى والعزوم. لا يتحرك الجسم ولا يدور. ¦ في الإنجليزية اليومية: توازن. ¦ العارضة في حالة اتزان.
+uk: Рівновага (equilibrium) ¦ Стан, коли сили й моменти зрівноважені. Предмет не рухається й не обертається. ¦ У звичайній англійській: баланс. ¦ Балка перебуває в рівновазі.
+## Engineering Science|Error detection
+zh: 误差检测 ¦ 找出想要的值与实际测量值之间的差。 ¦ 日常英语中：找出错误。 ¦ 比较器通过比较温度来进行误差检测。
+pl: Wykrywanie błędu (error detection) ¦ Znajdowanie różnicy między wartością zadaną a rzeczywistą zmierzoną. ¦ W zwykłym angielskim: znajdowanie pomyłki. ¦ Komparator wykrywa błąd, porównując temperatury.
+ur: خرابی کی نشاندہی (Error detection) ¦ مطلوبہ قدر اور اصل ناپی گئی قدر کا فرق معلوم کرنا۔ ¦ عام انگریزی میں: غلطی ڈھونڈنا۔ ¦ کمپیریٹر درجۂ حرارت کا موازنہ کر کے فرق معلوم کرتا ہے۔
+ar: كشف الخطأ (Error detection) ¦ إيجاد الفرق بين القيمة المطلوبة والقيمة المقيسة الفعلية. ¦ في الإنجليزية اليومية: إيجاد خطأ. ¦ يكشف المقارن الخطأ بمقارنة درجات الحرارة.
+uk: Виявлення похибки (error detection) ¦ Знаходження різниці між бажаним значенням і реальним виміряним. ¦ У звичайній англійській: знайти помилку. ¦ Компаратор виявляє похибку, порівнюючи температури.
+## Engineering Science|Error signal
+zh: 误差信号 ¦ 想要的值与测量值之间的差。 ¦ 日常英语中：error 是错误。 ¦ 误差信号是 5 度。
+pl: Sygnał błędu (error signal) ¦ Różnica między wartością zadaną a zmierzoną. ¦ W zwykłym angielskim: „error” to pomyłka. ¦ Sygnał błędu wynosi 5 stopni.
+ur: ایرر سگنل (Error signal) ¦ مطلوبہ قدر اور ناپی گئی قدر کے درمیان فرق۔ ¦ عام انگریزی میں: error کا مطلب غلطی۔ ¦ ایرر سگنل 5 ڈگری ہے۔
+ar: إشارة الخطأ (Error signal) ¦ الفرق بين القيمة المطلوبة والقيمة المقيسة. ¦ في الإنجليزية اليومية: «error» تعني خطأ. ¦ إشارة الخطأ 5 درجات.
+uk: Сигнал похибки (error signal) ¦ Різниця між бажаним і виміряним значенням. ¦ У звичайній англійській: error — помилка. ¦ Сигнал похибки — 5 градусів.
+## Engineering Science|Exclusive OR (XOR)
+zh: 异或（XOR） ¦ 只有两个输入不同时才得 1 的逻辑功能。 ¦ 日常英语中：不是常用短语。 ¦ 两个输入都是 1 时，XOR 得 0。
+pl: Alternatywa wykluczająca (XOR) ¦ Funkcja logiczna, która daje 1 tylko wtedy, gdy jej dwa wejścia są różne. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ XOR daje 0, gdy oba wejścia mają 1.
+ur: ایکسکلوسیو OR (XOR) ¦ منطقی فنکشن جو صرف اس وقت 1 دیتا ہے جب اس کے دونوں ان پٹ مختلف ہوں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ جب دونوں ان پٹ 1 ہوں تو XOR کا جواب 0 ہے۔
+ar: أو الحصرية (XOR) ¦ دالة منطقية تعطي 1 فقط عندما يكون مدخلاها مختلفين. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تعطي XOR الناتج 0 عندما يكون كلا المدخلين 1.
+uk: Виключне АБО (XOR) ¦ Логічна функція, що дає 1 лише тоді, коли два її входи різні. ¦ У звичайній англійській: це не поширена фраза. ¦ XOR дає 0, коли обидва входи дорівнюють 1.
+## Engineering Science|Factor of safety
+zh: 安全系数 ¦ 为了安全，部件做得比它承受的载荷强多少倍。 ¦ 日常英语中：与日常含义相同：安全。 ¦ 安全系数为 3，表示这个部件能承受 3 倍的载荷。
+pl: Współczynnik bezpieczeństwa (factor of safety) ¦ Ile razy mocniejsza jest część od obciążenia, które przenosi, dla bezpieczeństwa. ¦ Tak samo jak w zwykłym angielskim: bycie bezpiecznym. ¦ Współczynnik bezpieczeństwa 3 oznacza, że część wytrzyma 3 razy większe obciążenie.
+ur: حفاظتی عدد (Factor of safety) ¦ حفاظت کے لیے پرزے کو اس کے بوجھ سے کتنی گنا مضبوط بنایا گیا ہے۔ ¦ عام انگریزی میں: وہی مطلب: محفوظ ہونا۔ ¦ حفاظتی عدد 3 کا مطلب ہے پرزہ 3 گنا بوجھ سہہ سکتا ہے۔
+ar: معامل الأمان (Factor of safety) ¦ كم مرة يُصنع الجزء أقوى من الحمل الذي يحمله، من أجل السلامة. ¦ في الإنجليزية اليومية: المعنى نفسه: أن تكون آمنًا. ¦ معامل الأمان 3 يعني أن الجزء يتحمل ثلاثة أضعاف الحمل.
+uk: Коефіцієнт запасу міцності (factor of safety) ¦ У скільки разів деталь міцніша за навантаження, яке вона несе, задля безпеки. ¦ У звичайній англійській: те саме: бути в безпеці. ¦ Коефіцієнт запасу 3 означає, що деталь витримає втричі більше навантаження.
+## Engineering Science|Finite loop
+zh: 有限循环 ¦ 重复固定次数然后停止的程序循环。 ¦ 日常英语中：finite 的意思是有终点。 ¦ 有限循环让 LED 闪烁五次。
+pl: Pętla skończona (finite loop) ¦ Pętla programu, która powtarza się ustaloną liczbę razy, a potem się kończy. ¦ W zwykłym angielskim: „finite” znaczy mający koniec. ¦ Pętla skończona miga diodą LED pięć razy.
+ur: محدود لوپ (Finite loop) ¦ پروگرام کا لوپ جو مقررہ تعداد میں دہراتا ہے اور پھر رک جاتا ہے۔ ¦ عام انگریزی میں: finite کا مطلب جس کا اختتام ہو۔ ¦ محدود لوپ LED کو پانچ بار جھپکاتا ہے۔
+ar: حلقة محدودة (Finite loop) ¦ حلقة برنامج تتكرر عددًا محددًا من المرات ثم تتوقف. ¦ في الإنجليزية اليومية: «finite» تعني لها نهاية. ¦ تُومض الحلقة المحدودة الـ LED خمس مرات.
+uk: Скінченний цикл (finite loop) ¦ Цикл програми, що повторюється задану кількість разів і зупиняється. ¦ У звичайній англійській: finite означає такий, що має кінець. ¦ Скінченний цикл блимає світлодіодом п'ять разів.
+## Engineering Science|Flexible coupling
+zh: 挠性联轴器 ¦ 连接两根轴并允许有轻微对不准的部件。 ¦ 日常英语中：flexible 的意思是能弯曲。 ¦ 挠性联轴器把电动机和水泵连起来。
+pl: Sprzęgło elastyczne (flexible coupling) ¦ Część łącząca dwa wały i dopuszczająca niewielkie niewspółosiowość. ¦ W zwykłym angielskim: „flexible” znaczy giętki. ¦ Sprzęgło elastyczne łączy silnik z pompą.
+ur: لچکدار کپلنگ (Flexible coupling) ¦ وہ پرزہ جو دو شافٹوں کو جوڑتا ہے اور تھوڑی سی بے ترتیبی (misalignment) کی اجازت دیتا ہے۔ ¦ عام انگریزی میں: flexible کا مطلب مڑ سکنے والا۔ ¦ لچکدار کپلنگ موٹر اور پمپ کو جوڑتی ہے۔
+ar: وصلة مرنة (Flexible coupling) ¦ جزء يصل عمودين ويسمح بقدر صغير من عدم المحاذاة. ¦ في الإنجليزية اليومية: «flexible» تعني قابل للانحناء. ¦ تصل الوصلة المرنة المحرك بالمضخة.
+uk: Гнучка муфта (flexible coupling) ¦ Деталь, що з'єднує два вали й допускає невелику неспіввісність. ¦ У звичайній англійській: flexible означає такий, що гнеться. ¦ Гнучка муфта з'єднує двигун і насос.
+## Engineering Science|Flowchart
+zh: 流程图 ¦ 用标准形状和箭头连接起来表示程序的图。 ¦ 日常英语中：不是常用词。 ¦ 流程图用菱形表示判断。
+pl: Schemat blokowy (flowchart) ¦ Diagram programu z użyciem standardowych kształtów połączonych strzałkami. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Schemat blokowy ma romb dla decyzji.
+ur: فلو چارٹ (Flowchart) ¦ پروگرام کا خاکہ جو معیاری شکلوں اور تیروں سے بنتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ فلو چارٹ میں فیصلے کے لیے ہیرے کی شکل ہوتی ہے۔
+ar: مخطط انسيابي (Flowchart) ¦ رسم لبرنامج بأشكال قياسية موصولة بأسهم. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ في المخطط الانسيابي معيّن للقرار.
+uk: Блок-схема (flowchart) ¦ Схема програми зі стандартних фігур, з'єднаних стрілками. ¦ У звичайній англійській: це не повсякденне слово. ¦ У блок-схемі для рішення є ромб.
+## Engineering Science|Gear ratio
+zh: 齿轮比 ¦ 两个齿轮的齿数或转速之间的关系。 ¦ 日常英语中：ratio 是比较两个数的比。 ¦ 齿轮比是 3:1。
+pl: Przełożenie (gear ratio) ¦ Zależność między liczbą zębów lub prędkościami dwóch kół zębatych. ¦ W zwykłym angielskim: „ratio” porównuje dwie liczby (stosunek). ¦ Przełożenie wynosi 3:1.
+ur: گیئر ریشو (Gear ratio) ¦ دو گیئروں کے دانتوں کی تعداد یا رفتار کے درمیان تعلق۔ ¦ عام انگریزی میں: ratio دو عددوں کا موازنہ ہے (تناسب)۔ ¦ گیئر ریشو 3:1 ہے۔
+ar: نسبة التروس (Gear ratio) ¦ العلاقة بين عدد أسنان ترسين أو سرعتيهما. ¦ في الإنجليزية اليومية: «ratio» تقارن بين رقمين (نسبة). ¦ نسبة التروس 3:1.
+uk: Передавальне число (gear ratio) ¦ Співвідношення кількості зубів або швидкостей двох зубчастих коліс. ¦ У звичайній англійській: ratio порівнює два числа (співвідношення). ¦ Передавальне число — 3:1.
+## Engineering Science|Gravitational potential energy
+zh: 重力势能 ¦ 物体因为高度而储存的能量。 ¦ 日常英语中：potential 的意思是可能的。 ¦ 架子上的书有重力势能。
+pl: Energia potencjalna grawitacji (gravitational potential energy) ¦ Energia zmagazynowana w przedmiocie z powodu jego wysokości. ¦ W zwykłym angielskim: „potential” znaczy możliwy. ¦ Książka na półce ma energię potencjalną grawitacji.
+ur: ثقلی مخفی توانائی (Gravitational potential energy) ¦ بلندی کی وجہ سے کسی چیز میں جمع توانائی۔ ¦ عام انگریزی میں: potential کا مطلب ممکن۔ ¦ شیلف پر رکھی کتاب میں ثقلی مخفی توانائی ہے۔
+ar: طاقة الوضع الثقالية (Gravitational potential energy) ¦ طاقة مخزّنة في جسم بسبب ارتفاعه. ¦ في الإنجليزية اليومية: «potential» تعني محتمل. ¦ كتاب على رف له طاقة وضع ثقالية.
+uk: Гравітаційна потенціальна енергія (gravitational potential energy) ¦ Енергія, накопичена в предметі через його висоту. ¦ У звичайній англійській: potential означає можливий. ¦ Книжка на полиці має гравітаційну потенціальну енергію.
+## Engineering Science|Hydraulic system
+zh: 液压系统 ¦ 用加压液体（通常是油）传递动力的系统。 ¦ 日常英语中：不是常用词。 ¦ 汽车千斤顶是液压系统。
+pl: Układ hydrauliczny (hydraulic system) ¦ Układ używający cieczy pod ciśnieniem, zwykle oleju, do przenoszenia mocy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Podnośnik samochodowy jest układem hydraulicznym.
+ur: ہائیڈرولک نظام (Hydraulic system) ¦ ایسا نظام جو دباؤ والے مائع، عموماً تیل، کے ذریعے طاقت منتقل کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ گاڑی کا جیک ہائیڈرولک نظام ہے۔
+ar: النظام الهيدروليكي (Hydraulic system) ¦ نظام يستخدم سائلًا مضغوطًا، عادةً زيتًا، لنقل القدرة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ رافعة السيارة نظام هيدروليكي.
+uk: Гідравлічна система (hydraulic system) ¦ Система, що використовує рідину під тиском, зазвичай олію, для передачі потужності. ¦ У звичайній англійській: це не повсякденне слово. ¦ Домкрат автомобіля — гідравлічна система.
+## Engineering Science|Infinite loop
+zh: 无限循环 ¦ 永远不会停止的程序循环。 ¦ 日常英语中：infinite 的意思是没有尽头。 ¦ 程序在无限循环中不断检查传感器。
+pl: Pętla nieskończona (infinite loop) ¦ Pętla programu, która nigdy się nie kończy. ¦ W zwykłym angielskim: „infinite” znaczy bez końca. ¦ Program sprawdza czujnik w pętli nieskończonej.
+ur: لامحدود لوپ (Infinite loop) ¦ پروگرام کا لوپ جو کبھی نہیں رکتا۔ ¦ عام انگریزی میں: infinite کا مطلب جس کا اختتام نہ ہو۔ ¦ پروگرام لامحدود لوپ میں سینسر کو مسلسل چیک کرتا رہتا ہے۔
+ar: حلقة لانهائية (Infinite loop) ¦ حلقة برنامج لا تتوقف أبدًا. ¦ في الإنجليزية اليومية: «infinite» تعني بلا نهاية. ¦ يفحص البرنامج المستشعر باستمرار في حلقة لانهائية.
+uk: Нескінченний цикл (infinite loop) ¦ Цикл програми, що ніколи не зупиняється. ¦ У звичайній англійській: infinite означає без кінця. ¦ Програма постійно перевіряє датчик у нескінченному циклі.
+## Engineering Science|Input-process-output
+zh: 输入-处理-输出 ¦ 描述系统的一种方式：什么进来，发生什么，什么出去。 ¦ 日常英语中：不是常用短语。 ¦ 输入：开关。处理：微控制器。输出：灯。
+pl: Wejście–przetwarzanie–wyjście (input-process-output) ¦ Sposób opisu układu: co wchodzi, co się dzieje i co wychodzi. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wejście: przełącznik. Przetwarzanie: mikrokontroler. Wyjście: lampa.
+ur: ان پٹ-پروسیس-آؤٹ پٹ (Input-process-output) ¦ نظام بیان کرنے کا طریقہ: کیا اندر جاتا ہے، کیا ہوتا ہے اور کیا باہر آتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ان پٹ: سوئچ۔ پروسیس: مائیکرو کنٹرولر۔ آؤٹ پٹ: لیمپ۔
+ar: دخل-معالجة-خرج (Input-process-output) ¦ طريقة لوصف نظام: ما الذي يدخل، وماذا يحدث، وما الذي يخرج. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ الدخل: مفتاح. المعالجة: متحكم دقيق. الخرج: مصباح.
+uk: Вхід–обробка–вихід (input-process-output) ¦ Спосіб опису системи: що входить, що відбувається і що виходить. ¦ У звичайній англійській: це не поширена фраза. ¦ Вхід: вимикач. Обробка: мікроконтролер. Вихід: лампа.
+## Engineering Science|Inverting amplifier
+zh: 反相放大器 ¦ 一种运放电路，把信号放大并上下颠倒。 ¦ 日常英语中：不是常用短语。 ¦ 反相放大器的输出与输入符号相反。
+pl: Wzmacniacz odwracający (inverting amplifier) ¦ Układ ze wzmacniaczem operacyjnym, który powiększa sygnał i odwraca go do góry nogami. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wyjście wzmacniacza odwracającego ma znak przeciwny do wejścia.
+ur: انورٹنگ ایمپلیفائر (Inverting amplifier) ¦ op-amp سرکٹ جو سگنل کو بڑا کرتا ہے اور اسے الٹا کر دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ انورٹنگ ایمپلیفائر کے آؤٹ پٹ کی علامت ان پٹ کے الٹ ہوتی ہے۔
+ar: مضخِّم عاكس (Inverting amplifier) ¦ دارة مضخّم عمليات تكبّر الإشارة وتقلبها رأسًا على عقب. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ إشارة خرج المضخِّم العاكس عكس إشارة الدخل.
+uk: Інвертувальний підсилювач (inverting amplifier) ¦ Схема на операційному підсилювачі, що збільшує сигнал і перевертає його. ¦ У звичайній англійській: це не поширена фраза. ¦ Вихід інвертувального підсилювача має протилежний знак щодо входу.
+## Engineering Science|Journal bearing
+zh: 滑动轴承（轴颈轴承） ¦ 一种简单的轴承，轴在光滑、有油的孔里转动。 ¦ 日常英语中：不是常用短语。 ¦ 曲轴在滑动轴承里转动。
+pl: Łożysko ślizgowe (journal bearing) ¦ Proste łożysko, w którym wał obraca się w gładkim, naoliwionym otworze. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wał korbowy obraca się w łożysku ślizgowym.
+ur: جرنل بیئرنگ (Journal bearing) ¦ سادہ بیئرنگ جس میں شافٹ ہموار، تیل لگے سوراخ میں گھومتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کرینک شافٹ جرنل بیئرنگ میں گھومتا ہے۔
+ar: محمل انزلاقي (Journal bearing) ¦ محمل بسيط يدور فيه عمود داخل ثقب أملس مزيَّت. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يدور العمود المرفقي في محمل انزلاقي.
+uk: Підшипник ковзання (journal bearing) ¦ Простий підшипник, у якому вал обертається в гладкому змащеному отворі. ¦ У звичайній англійській: це не поширена фраза. ¦ Колінчастий вал обертається в підшипнику ковзання.
+## Engineering Science|Kinetic energy
+zh: 动能 ¦ 物体因为在运动而具有的能量。 ¦ 日常英语中：不是常用词。 ¦ 行驶的汽车有动能。
+pl: Energia kinetyczna (kinetic energy) ¦ Energia, którą ma przedmiot, ponieważ się porusza. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Jadący samochód ma energię kinetyczną.
+ur: حرکی توانائی (Kinetic energy) ¦ وہ توانائی جو کسی چیز میں اس لیے ہوتی ہے کہ وہ حرکت کر رہی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ چلتی گاڑی میں حرکی توانائی ہوتی ہے۔
+ar: الطاقة الحركية (Kinetic energy) ¦ الطاقة التي يمتلكها جسم لأنه يتحرك. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ للسيارة المتحركة طاقة حركية.
+uk: Кінетична енергія (kinetic energy) ¦ Енергія, яку має предмет, бо він рухається. ¦ У звичайній англійській: це не повсякденне слово. ¦ Автомобіль, що рухається, має кінетичну енергію.
+## Engineering Science|Light-dependent resistor (LDR)
+zh: 光敏电阻（LDR） ¦ 照到的光越多，电阻越小的电阻器。 ¦ 日常英语中：不是常用短语。 ¦ LDR 可以在夜里打开路灯。
+pl: Fotorezystor (LDR) ¦ Rezystor, którego opór maleje, gdy pada na niego więcej światła. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ LDR może włączać latarnię uliczną w nocy.
+ur: روشنی پر منحصر ریزسٹر (LDR) ¦ ریزسٹر جس کی مزاحمت اس پر زیادہ روشنی پڑنے سے کم ہو جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ LDR رات کو سڑک کی بتی آن کر سکتا ہے۔
+ar: المقاومة الضوئية (LDR) ¦ مقاومة تنخفض مقاومتها عندما يسقط عليها ضوء أكثر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يمكن لـ LDR تشغيل مصباح الشارع ليلًا.
+uk: Фоторезистор (LDR) ¦ Резистор, опір якого зменшується, коли на нього падає більше світла. ¦ У звичайній англійській: це не поширена фраза. ¦ LDR може вмикати вуличний ліхтар уночі.

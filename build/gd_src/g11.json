@@ -1,0 +1,212 @@
+[
+{
+"k": "Practical Metalworking|Tack weld",
+"term": "Tack weld",
+"simple": "A small temporary weld that holds parts in place before the full weld.",
+"everyday": "In everyday English: a tack is a small nail.",
+"example": "Tack weld the corners before welding the joint."
+},
+{
+"k": "Practical Metalworking|Tap",
+"term": "Tap",
+"simple": "A tool for cutting a thread inside a hole.",
+"everyday": "In everyday English: a tap gives water.",
+"example": "Use a tap to cut a thread in the hole."
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"term": "Tap wrench",
+"simple": "A handle that holds the tap and turns it.",
+"everyday": "In everyday English: a wrench is a spanner.",
+"example": "Hold the tap in the tap wrench."
+},
+{
+"k": "Practical Metalworking|Taper tap, second tap, and plug tap",
+"term": "Taper tap, second tap, and plug tap",
+"simple": "Three taps used in order to cut a thread: taper, second, then plug.",
+"everyday": "Not an everyday phrase.",
+"example": "Start with the taper tap, then use the second tap and finish with the plug tap."
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"term": "Tapping drill size",
+"simple": "The drill size you use before cutting a thread. For M6 it is 5 mm.",
+"everyday": "Not an everyday word.",
+"example": "Drill a 5 mm hole before tapping an M6 thread."
+},
+{
+"k": "Practical Metalworking|Tempering",
+"term": "Tempering",
+"simple": "Heating hardened steel gently to make it less brittle.",
+"everyday": "Not an everyday word.",
+"example": "Temper the chisel after hardening it."
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"term": "Three-jaw chuck",
+"simple": "A lathe chuck with three jaws that move together to hold round bar.",
+"everyday": "In everyday English: a jaw is part of your face.",
+"example": "Hold the bar in the three-jaw chuck."
+},
+{
+"k": "Practical Metalworking|Tinning",
+"term": "Tinning",
+"simple": "Covering the soldering iron tip or metal with a thin layer of melted solder.",
+"everyday": "In everyday English: tin is a metal, or a can.",
+"example": "Tin the iron before soldering."
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"term": "Tolerance",
+"simple": "The allowed difference from the exact size.",
+"everyday": "In everyday English: patience.",
+"example": "The tolerance is plus or minus 0.2 mm."
+},
+{
+"k": "Practical Metalworking|Tool post",
+"term": "Tool post",
+"simple": "The part on the lathe that holds the cutting tool.",
+"everyday": "In everyday English: a post is a pole, or a letter service.",
+"example": "Tighten the tool in the tool post."
+},
+{
+"k": "Practical Metalworking|Turning",
+"term": "Turning",
+"simple": "Cutting a spinning piece of metal on a lathe to make a round shape.",
+"everyday": "In everyday English: to turn is to change direction.",
+"example": "Turning reduces the diameter of the bar."
+},
+{
+"k": "Practical Metalworking|Welding",
+"term": "Welding",
+"simple": "Joining metals by melting them together, often with a filler.",
+"everyday": "In everyday English: joining.",
+"example": "Welding joins two steel plates."
+},
+{
+"k": "Graphic Communication|2D CAD",
+"term": "2D CAD",
+"simple": "Using a computer to make flat drawings that show length and width only.",
+"everyday": "Not an everyday phrase. \"2D\" means two dimensions.",
+"example": "A floor plan is drawn in 2D CAD."
+},
+{
+"k": "Graphic Communication|2D chamfer",
+"term": "2D chamfer",
+"simple": "A sketch command that replaces a corner between two lines with a straight sloping edge.",
+"everyday": "Not an everyday word. It is said \"sham-fer\".",
+"example": "Apply a 2D chamfer of 3 mm to the corner of the sketch."
+},
+{
+"k": "Graphic Communication|2D constraint",
+"term": "2D constraint",
+"simple": "A rule applied to a sketch, such as parallel, perpendicular or fixed. It keeps the shapes in the correct positions.",
+"everyday": "In everyday English: a constraint is a limit on what you can do.",
+"example": "A perpendicular 2D constraint keeps two lines at 90 degrees."
+},
+{
+"k": "Graphic Communication|2D drawing",
+"term": "2D drawing",
+"simple": "A flat drawing that shows length and width on one plane, such as an orthographic view.",
+"everyday": "Not an everyday phrase.",
+"example": "The elevation is a 2D drawing of the front of the part."
+},
+{
+"k": "Graphic Communication|2D fillet",
+"term": "2D fillet",
+"simple": "A sketch command that joins two lines with a curved arc of a set radius, so the corner is rounded.",
+"everyday": "In everyday English: a piece of fish or meat with no bones.",
+"example": "Apply a 2D fillet of 5 mm radius to round the corner."
+},
+{
+"k": "Graphic Communication|3D CAD",
+"term": "3D CAD",
+"simple": "Using a computer to make a model of an object with length, width and depth. You can turn the model and look at it from any side.",
+"everyday": "Not an everyday phrase. \"3D\" means three dimensions.",
+"example": "The designer builds a 3D CAD model of the mug."
+},
+{
+"k": "Graphic Communication|3D chamfer",
+"term": "3D chamfer",
+"simple": "A CAD feature that replaces a sharp edge on a solid with a flat sloping face.",
+"everyday": "Not an everyday word. It is said \"sham-fer\".",
+"example": "Apply a 3D chamfer to the top edge of the block."
+},
+{
+"k": "Graphic Communication|3D constraint",
+"term": "3D constraint",
+"simple": "A rule between parts in an assembly, such as mate, align or centre axis. It positions the parts and limits how they can move.",
+"everyday": "In everyday English: a constraint is a limit on what you can do.",
+"example": "A mate constraint fixes the lid onto the top of the box."
+},
+{
+"k": "Graphic Communication|3D fillet",
+"term": "3D fillet",
+"simple": "A CAD feature that rounds an edge of a solid to a chosen radius.",
+"everyday": "In everyday English: a piece of boneless fish or meat.",
+"example": "Apply a 3D fillet of 4 mm to the corner edge."
+},
+{
+"k": "Graphic Communication|3D modelling",
+"term": "3D modelling",
+"simple": "Making a three-dimensional digital version of an object in CAD software.",
+"everyday": "In everyday English: modelling can mean showing clothes as a job.",
+"example": "3D modelling lets the designer test the shape before making it."
+},
+{
+"k": "Graphic Communication|3D rendering",
+"term": "3D rendering",
+"simple": "Making a realistic picture from a 3D CAD model by adding materials, textures, lights and a camera view.",
+"everyday": "In everyday English: to render can mean to give, or to cover a wall.",
+"example": "3D rendering shows what the product will look like in a shop."
+},
+{
+"k": "Graphic Communication|3DS",
+"term": "3DS",
+"simple": "A 3D file type (.3ds) used by some modelling and visualisation software.",
+"everyday": "Not an everyday word.",
+"example": "Export the scene as a 3DS file."
+},
+{
+"k": "Graphic Communication|Accent colour",
+"term": "Accent colour",
+"simple": "A bright or different colour used in small amounts to draw attention to important information.",
+"everyday": "In everyday English: an accent is the way a person speaks.",
+"example": "Use red as an accent colour for the sale price."
+},
+{
+"k": "Graphic Communication|Add",
+"term": "Add",
+"simple": "A Boolean operation that joins two or more overlapping solid features into one body.",
+"everyday": "Same as everyday English: to put one thing with another.",
+"example": "Add the cylinder to the block to make one solid body."
+},
+{
+"k": "Graphic Communication|Add operation",
+"term": "Add operation",
+"simple": "A Boolean operation that joins overlapping solids into one body.",
+"everyday": "Same as everyday English: to put things together.",
+"example": "Use the add operation to join the handle to the cup."
+},
+{
+"k": "Graphic Communication|Additive colour",
+"term": "Additive colour",
+"simple": "Colour made by adding light together. Red, green and blue light together make white light.",
+"everyday": "Not an everyday phrase.",
+"example": "A computer screen uses additive colour."
+},
+{
+"k": "Graphic Communication|Advantage",
+"term": "Advantage",
+"simple": "A good point of a method, tool or process compared with another one.",
+"everyday": "Same as everyday English: a good thing that helps you.",
+"example": "One advantage of CAD is that you can change the drawing quickly."
+},
+{
+"k": "Graphic Communication|Align",
+"term": "Align",
+"simple": "To line up edges, axes or centres along the same straight line.",
+"everyday": "Same as everyday English: to put things in a straight line.",
+"example": "Align the centre of the hole with the centre of the plate."
+}
+]

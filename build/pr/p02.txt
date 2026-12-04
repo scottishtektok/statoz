@@ -1,0 +1,131 @@
+## Graphic Communication
+DPC (Damp Proof Course) ¦ 迪皮西（登普 普鲁夫 考斯） ¦ di pi si (demp pruf kors) ¦ ڈی پی سی (ڈیمپ پروف کورس) ¦ دي بي سي (دامب بروف كورس) ¦ ді пі сі (демп пруф корс)
+DPM (Damp Proof Membrane) ¦ 迪皮艾姆（登普 普鲁夫 门布雷恩） ¦ di pi em (demp pruf membrejn) ¦ ڈی پی ایم (ڈیمپ پروف میمبرین) ¦ دي بي إم (دامب بروف ممبرين) ¦ ді пі ем (демп пруф мембрейн)
+DRM ¦ 迪阿艾姆 ¦ di ar em ¦ ڈی آر ایم ¦ دي آر إم ¦ ді ар ем
+DXF ¦ 迪埃克斯艾弗 ¦ di eks ef ¦ ڈی ایکس ایف ¦ دي إكس إف ¦ ді екс еф
+Datum ¦ 戴特姆 ¦ dejtem ¦ ڈیٹم ¦ ديتوم ¦ дейтем
+Decal ¦ 迪卡尔 ¦ dikal ¦ ڈیکل ¦ ديكال ¦ дікел
+Degrees of freedom (DOF) ¦ 迪格里兹 奥夫 弗里德姆 ¦ digriz of fridem dof ¦ ڈگریز آف فریڈم (ڈی او ایف) ¦ ديغريز أوف فريدوم (دي أو إف) ¦ дігріз оф фрідом (ді оу еф)
+Densitometer bar ¦ 登西托米特 巴 ¦ densitomiter bar ¦ ڈینسیٹومیٹر بار ¦ دانسيتوميتر بار ¦ денситомітер бар
+Depth ¦ 戴普斯 ¦ depf ¦ ڈیپتھ ¦ ديبث ¦ депс
+Depth of field (DoF) ¦ 戴普斯 奥夫 菲尔德 ¦ depf of fild ¦ ڈیپتھ آف فیلڈ ¦ ديبث أوف فيلد ¦ депс оф філд
+Descender ¦ 迪森德 ¦ disender ¦ ڈیسینڈر ¦ ديسندر ¦ дісендер
+Design element ¦ 迪赞 埃利门特 ¦ dyzajn element ¦ ڈیزائن ایلیمنٹ ¦ ديزاين إليمنت ¦ дизайн елімент
+Design principle ¦ 迪赞 普林西普尔 ¦ dyzajn prynsypl ¦ ڈیزائن پرنسپل ¦ ديزاين برنسيبل ¦ дизайн прінсіпл
+Desktop publishing ¦ 戴斯克托普 帕布利申 ¦ desktop pablyszing ¦ ڈیسک ٹاپ پبلشنگ ¦ ديسكتوب بابلشينغ ¦ десктоп паблішінг
+Desktop publishing (DTP) ¦ 戴斯克托普 帕布利申（迪提皮） ¦ desktop pablyszing di ti pi ¦ ڈیسک ٹاپ پبلشنگ (ڈی ٹی پی) ¦ ديسكتوب بابلشينغ (دي تي بي) ¦ десктоп паблішінг (ді ті пі)
+Detail ¦ 迪特尔 ¦ ditejl ¦ ڈیٹیل ¦ ديتيل ¦ дітейл
+Detail view ¦ 迪特尔 维尤 ¦ ditejl wju ¦ ڈیٹیل ویو ¦ ديتيل فيو ¦ дітейл в'ю
+Development ¦ 迪维洛普门特 ¦ dywelopment ¦ ڈویلپمنٹ ¦ ديفيلوبمنت ¦ дівелопмент
+Device ¦ 迪外斯 ¦ dywajs ¦ ڈیوائس ¦ ديفايس ¦ дівайс
+Diameter ¦ 戴阿米特 ¦ dajamiter ¦ ڈائیمیٹر ¦ دايميتر ¦ даймітер
+Diameter constraint ¦ 戴阿米特 肯斯特雷恩特 ¦ dajamiter konstrejnt ¦ ڈائیمیٹر کنسٹرینٹ ¦ دايميتر كونسترينت ¦ даймітер констрейнт
+Diametric dimension ¦ 戴阿梅特里克 迪门申 ¦ dajametryk dajmenszyn ¦ ڈائیمیٹرک ڈائمینشن ¦ دايميتريك دايمنشن ¦ даймєтрік даймеошн
+Digital camera ¦ 迪吉特尔 卡姆拉 ¦ dydżital kamera ¦ ڈیجیٹل کیمرا ¦ ديجيتال كاميرا ¦ діджитал камера
+Digital input device ¦ 迪吉特尔 因普特 迪外斯 ¦ dydżital input dywajs ¦ ڈیجیٹل ان پٹ ڈیوائس ¦ ديجيتال إنبوت ديفايس ¦ діджитал інпут дівайс
+Digital output device ¦ 迪吉特尔 奥特普特 迪外斯 ¦ dydżital autput dywajs ¦ ڈیجیٹل آؤٹ پٹ ڈیوائس ¦ ديجيتال أوتبوت ديفايس ¦ діджитал аутпут дівайс
+Digital rights management ¦ 迪吉特尔 莱茨 马纳吉门特 ¦ dydżital rajts menedżment ¦ ڈیجیٹل رائٹس مینیجمنٹ ¦ ديجيتال رايتس مانجمنت ¦ діджитал райтс менеджмент
+Dimension line ¦ 迪门申 莱因 ¦ dajmenszyn lajn ¦ ڈائمینشن لائن ¦ دايمنشن لاين ¦ даймеошн лайн
+Dimensioning ¦ 迪门申宁 ¦ dajmenszyning ¦ ڈائمینشننگ ¦ دايمنشنينغ ¦ даймеошнінг
+Divider ¦ 迪外德 ¦ dywajder ¦ ڈیوائیڈر ¦ ديفايدر ¦ дівайдер
+Document size ¦ 多丘门特 赛兹 ¦ dokjument sajz ¦ ڈاکیومنٹ سائز ¦ دوكيومنت سايز ¦ докьюмент сайз
+Dominance ¦ 多米南斯 ¦ dominans ¦ ڈومیننس ¦ دومينانس ¦ домінанс
+Draft angle ¦ 德拉夫特 安格尔 ¦ draft engl ¦ ڈرافٹ اینگل ¦ درافت أنغل ¦ драфт енґл
+Draft angle analysis ¦ 德拉夫特 安格尔 阿纳利西斯 ¦ draft engl analysys ¦ ڈرافٹ اینگل اینالیسس ¦ درافت أنغل أناليسيس ¦ драфт енґл аналісіс
+Drainage run ¦ 德雷尼奇 兰 ¦ drejnydż ran ¦ ڈرینیج رن ¦ درينيج ران ¦ дрейнідж ран
+Drawing board ¦ 卓因 博德 ¦ drołing bord ¦ ڈرائنگ بورڈ ¦ دراوينغ بورد ¦ дроїнг борд
+Drawing convention ¦ 卓因 肯文申 ¦ drołing konwenszyn ¦ ڈرائنگ کنونشن ¦ دراوينغ كونفنشن ¦ дроїнг конвеншн
+Drawing instrument ¦ 卓因 因斯特鲁门特 ¦ drołing instrument ¦ ڈرائنگ انسٹرومنٹ ¦ دراوينغ إنستروومنت ¦ дроїнг інструмент
+Drawing protocol ¦ 卓因 普罗托科尔 ¦ drołing protokol ¦ ڈرائنگ پروٹوکول ¦ دراوينغ بروتوكول ¦ дроїнг протокол
+Drawing space ¦ 卓因 斯佩斯 ¦ drołing spejs ¦ ڈرائنگ اسپیس ¦ دراوينغ سبيس ¦ дроїнг спейс
+Drawing standard ¦ 卓因 斯坦达德 ¦ drołing stendard ¦ ڈرائنگ اسٹینڈرڈ ¦ دراوينغ ستاندرد ¦ дроїнг стендерд
+Drop cap ¦ 德罗普 卡普 ¦ drop kep ¦ ڈراپ کیپ ¦ دروب كاب ¦ дроп кеп
+Drop shadow ¦ 德罗普 谢多 ¦ drop szedoł ¦ ڈراپ شیڈو ¦ دروب شادو ¦ дроп шадоу
+Edge ¦ 埃奇 ¦ edż ¦ ایج ¦ إيدج ¦ едж
+Edge-defined surface ¦ 埃吉德 迪凡德 瑟费斯 ¦ edżd difajnd serfys ¦ ایجڈ ڈیفائنڈ سرفیس ¦ إيدجد ديفايند سيرفس ¦ еджд дефайнд серфіс
+Electronic method ¦ 伊莱克特罗尼克 梅索德 ¦ elektronyk metod ¦ الیکٹرانک میتھڈ ¦ إلكترونيك ميثود ¦ електронік метод
+Electronic sketching ¦ 伊莱克特罗尼克 斯凯奇 ¦ elektronyk sketczing ¦ الیکٹرانک اسکیچنگ ¦ إلكترونيك سكيتشينغ ¦ електронік скетчінг
+Electronic technique ¦ 伊莱克特罗尼克 泰克尼克 ¦ elektronyk teknik ¦ الیکٹرانک ٹیکنیک ¦ إلكترونيك تكنيك ¦ електронік текнік
+Elevation ¦ 埃利维申 ¦ elewejszyn ¦ ایلیویشن ¦ إليفيشن ¦ елевейшн
+Ellipse ¦ 伊利普斯 ¦ ilips ¦ ایلپس ¦ إليبس ¦ еліпс
+Emphasis ¦ 埃姆法西斯 ¦ emfasys ¦ ایمفیسس ¦ إمفاسيس ¦ емфасіс
+End elevation ¦ 恩德 埃利维申 ¦ end elewejszyn ¦ اینڈ ایلیویشن ¦ إند إليفيشن ¦ енд елевейшн
+Enlargement ¦ 因拉杰门特 ¦ inlardżment ¦ انلارجمنٹ ¦ إنلارجمنت ¦ інларджмент
+Enlargement scale ¦ 因拉杰门特 斯凯尔 ¦ inlardżment skejl ¦ انلارجمنٹ اسکیل ¦ إنلارجمنت سكيل ¦ інларджмент скейл
+Environmental impact ¦ 因瓦伊伦门塔尔 因帕克特 ¦ inwajrenmentl impakt ¦ انوائرنمنٹل امپیکٹ ¦ إنفايرونمنتال إمباكت ¦ інвайронментл імпакт
+Equipment ¦ 伊奎普门特 ¦ ikłipment ¦ ایکوپمنٹ ¦ إكويبمنت ¦ іквіпмент
+Ergonomics ¦ 厄格诺米克斯 ¦ ergonomiks ¦ ایرگونومکس ¦ إرغونوميكس ¦ ерґономікс
+Evaluation ¦ 伊瓦吕埃申 ¦ iwaljuejszyn ¦ ایویلیوایشن ¦ إيفاليويشن ¦ івелюейшн
+Exploded view ¦ 伊克斯普洛德 维尤 ¦ iksploudyd wju ¦ ایکسپلوڈڈ ویو ¦ إكسبلوديد فيو ¦ іксплоудід в'ю
+Export ¦ 埃克斯波特 ¦ ekspot ¦ ایکسپورٹ ¦ إكسبورت ¦ експорт
+Extend ¦ 伊克斯滕德 ¦ ikstend ¦ ایکسٹینڈ ¦ إكستند ¦ екстенд
+Extended text ¦ 伊克斯滕迪德 泰克斯特 ¦ ikstendyd tekst ¦ ایکسٹینڈڈ ٹیکسٹ ¦ إكستنديد تكست ¦ екстендід текст
+Extension line ¦ 伊克斯滕申 莱因 ¦ iksteńszyn lajn ¦ ایکسٹینشن لائن ¦ إكستنشن لاين ¦ екстеншн лайн
+External radius ¦ 伊克斯特纳尔 雷迪亚斯 ¦ ikstenal rejdjus ¦ ایکسٹرنل ریڈیئس ¦ إكسترنال راديوس ¦ екстернал рейдіус
+External tangency ¦ 伊克斯特纳尔 坦金西 ¦ ikstenal tendżensi ¦ ایکسٹرنل ٹینجنسی ¦ إكسترنال تانجنسي ¦ екстернал тендженсі
+Extrude ¦ 伊克斯特鲁德 ¦ ikstrud ¦ ایکسٹروڈ ¦ إكستروود ¦ екструд
+Extrude along a path ¦ 伊克斯特鲁德 阿隆 阿 帕斯 ¦ ikstrud along e paf ¦ ایکسٹروڈ ایلانگ اے پاتھ ¦ إكستروود ألونغ إي باث ¦ екструд елонг е пас
+Extrusion ¦ 伊克斯特鲁然 ¦ ikstruzyn ¦ ایکسٹروژن ¦ إكستروجن ¦ екстружн
+FEA ¦ 艾弗伊艾 ¦ ef i ej ¦ ایف ای اے ¦ إف إي إيه ¦ еф і ей
+FEA stress mesh ¦ 艾弗伊艾 斯特雷斯 梅什 ¦ ef i ej stres mesz ¦ ایف ای اے اسٹریس میش ¦ إف إي إيه ستريس ميش ¦ еф і ей стрес меш
+Face ¦ 费斯 ¦ fejs ¦ فیس ¦ فيس ¦ фейс
+Facia board (Fascia) ¦ 费夏 博德 ¦ fejszja bord ¦ فیشیا بورڈ ¦ فيشيا بورد ¦ фейша борд
+Factor of safety (FoS) ¦ 法克特 奥夫 赛弗提 ¦ fakter of sejfti ¦ فیکٹر آف سیفٹی ¦ فاكتور أوف سيفتي ¦ фактор оф сейфті
+Fair dealing ¦ 费尔 迪林 ¦ fer diling ¦ فیئر ڈیلنگ ¦ فير ديلينغ ¦ фер ділінг
+Feature ¦ 菲彻 ¦ ficzer ¦ فیچر ¦ فيتشر ¦ фічер
+File format ¦ 法伊尔 福尔马特 ¦ fajl format ¦ فائل فارمیٹ ¦ فايل فورمات ¦ файл формат
+File management ¦ 法伊尔 马纳吉门特 ¦ fajl menedżment ¦ فائل مینیجمنٹ ¦ فايل مانجمنت ¦ файл менеджмент
+Fillet ¦ 菲利特 ¦ filit ¦ فلیٹ ¦ فيليت ¦ філіт
+Finite element analysis (FEA) ¦ 法伊奈特 埃利门特 阿纳利西斯 ¦ fajnajt element analysys ¦ فائنائٹ ایلیمنٹ اینالیسس ¦ فايندت إليمنت أناليسيس ¦ файнайт елімент аналісіс
+First-angle projection ¦ 弗斯特 安格尔 普罗杰克申 ¦ ferst engl prodżekszyn ¦ فرسٹ اینگل پروجیکشن ¦ فيرست أنغل بروجكشن ¦ ферст енґл проджекшн
+Fixed ¦ 菲克斯特 ¦ fiksd ¦ فکسڈ ¦ فيكسد ¦ фіксд
+Fixed constraint ¦ 菲克斯特 肯斯特雷恩特 ¦ fiksd konstrejnt ¦ فکسڈ کنسٹرینٹ ¦ فيكسد كونسترينت ¦ фіксд констрейнт
+Flatness tolerance ¦ 弗拉特内斯 托勒伦斯 ¦ flatnes tolerans ¦ فلیٹ نیس ٹالرنس ¦ فلاتنس تولرنس ¦ флетнес толеранс
+Floating item ¦ 弗洛廷 艾特姆 ¦ floutyng ajtem ¦ فلوٹنگ آئٹم ¦ فلوتينغ آيتم ¦ флоутінг айтем
+Floor plan ¦ 弗洛尔 普兰 ¦ flor plen ¦ فلور پلان ¦ فلور بلان ¦ флор плен
+Flow text along a path ¦ 弗洛 泰克斯特 阿隆 阿 帕斯 ¦ flou tekst along e paf ¦ فلو ٹیکسٹ ایلانگ اے پاتھ ¦ فلو تكست ألونغ إي باث ¦ флоу текст елонг е пас
+Fold line ¦ 福尔德 莱因 ¦ fould lajn ¦ فولڈ لائن ¦ فولد لاين ¦ фоулд лайн
+Folio ¦ 福利奥 ¦ fouliou ¦ فولیو ¦ فوليو ¦ фоуліо
+Font ¦ 方特 ¦ font ¦ فونٹ ¦ فونت ¦ фонт
+Font style ¦ 方特 斯泰尔 ¦ font stajl ¦ فونٹ اسٹائل ¦ فونت ستايل ¦ фонт стайл
+Footer ¦ 福特 ¦ futer ¦ فوٹر ¦ فوتر ¦ футер
+Foreshortening ¦ 福尔肖特宁 ¦ forszortening ¦ فورشورٹننگ ¦ فورشورتنينغ ¦ форшортенінг
+Frame rate ¦ 弗雷姆 雷特 ¦ frejm rejt ¦ فریم ریٹ ¦ فريم ريت ¦ фрейм рейт
+Freehand sketch ¦ 弗里汉德 斯凯奇 ¦ frihend sketcz ¦ فری ہینڈ اسکیچ ¦ فري هاند سكيتش ¦ фріхенд скетч
+Fresnel effect ¦ 菲涅尔 伊菲克特 ¦ frenel efekt ¦ فرینل ایفیکٹ ¦ فرينل إفكت ¦ френел ефект
+Front view ¦ 弗兰特 维尤 ¦ frant wju ¦ فرنٹ ویو ¦ فرونت فيو ¦ франт в'ю
+Frustum ¦ 弗拉斯特姆 ¦ frastem ¦ فرسٹم ¦ فراستوم ¦ фрастум
+Full crop ¦ 弗尔 克罗普 ¦ ful krop ¦ فل کراپ ¦ فل كروب ¦ фул кроп
+Full exploded view ¦ 弗尔 伊克斯普洛德 维尤 ¦ ful iksploudyd wju ¦ فل ایکسپلوڈڈ ویو ¦ فل إكسبلوديد فيو ¦ фул іксплоудід в'ю
+Full section ¦ 弗尔 塞克申 ¦ ful sekszyn ¦ فل سیکشن ¦ فل سكشن ¦ фул секшн
+Full size ¦ 弗尔 赛兹 ¦ ful sajz ¦ فل سائز ¦ فل سايز ¦ фул сайз
+Full-size scale ¦ 弗尔 赛兹 斯凯尔 ¦ ful sajz skejl ¦ فل سائز اسکیل ¦ فل سايز سكيل ¦ фул сайз скейл
+General dimensioning ¦ 杰纳勒尔 迪门申宁 ¦ dżeneral dajmenszyning ¦ جنرل ڈائمینشننگ ¦ جنرال دايمنشنينغ ¦ дженерал даймеошнінг
+General tolerance ¦ 杰纳勒尔 托勒伦斯 ¦ dżeneral tolerans ¦ جنرل ٹالرنس ¦ جنرال تولرنس ¦ дженерал толеранс
+Geometric form ¦ 杰奥梅特里克 福姆 ¦ dżeometryk form ¦ جیومیٹرک فارم ¦ جيوميتريك فورم ¦ джеометрік форм
+Geometric shape ¦ 杰奥梅特里克 谢普 ¦ dżeometryk szejp ¦ جیومیٹرک شیپ ¦ جيوميتريك شيب ¦ джеометрік шейп
+Geometric tolerancing control frame ¦ 杰奥梅特里克 托勒伦辛 肯特罗尔 弗雷姆 ¦ dżeometryk tolerancing kontrol frejm ¦ جیومیٹرک ٹالرنسنگ کنٹرول فریم ¦ جيوميتريك تولرنسينغ كونترول فريم ¦ джеометрік толерансінг контрол фрейм
+Geometrical Product Specification (GPS) ¦ 杰奥梅特里卡尔 普罗达克特 斯佩西菲凯申 ¦ dżeometrykal prodakt specyfikejszyn ¦ جیومیٹریکل پروڈکٹ اسپیسیفکیشن (جی پی ایس) ¦ جيوميتريكال برودكت سبيسيفكيشن (جي بي إس) ¦ джеометрікл продакт спесифікейшн (джі пі ес)
+Glyph ¦ 格利夫 ¦ glif ¦ گلف ¦ غليف ¦ ґліф
+Gradient fill ¦ 格雷迪恩特 菲尔 ¦ grejdient fil ¦ گریڈیئنٹ فل ¦ غريديانت فيل ¦ грейдієнт філ
+Graphic awareness ¦ 格拉菲克 阿威尔内斯 ¦ grafik ełernes ¦ گرافک اویئرنس ¦ غرافيك أويرنس ¦ графік авернес
+Graphic communication ¦ 格拉菲克 科缪尼凯申 ¦ grafik komjunikejszyn ¦ گرافک کمیونیکیشن ¦ غرافيك كوميونيكيشن ¦ графік комюнікейшн
+Graphic communication standards ¦ 格拉菲克 科缪尼凯申 斯坦达兹 ¦ grafik komjunikejszyn stendards ¦ گرافک کمیونیکیشن اسٹینڈرڈز ¦ غرافيك كوميونيكيشن ستاندردز ¦ графік комюнікейшн стендердз
+Graphic communication technology ¦ 格拉菲克 科缪尼凯申 泰克诺洛吉 ¦ grafik komjunikejszyn teknolodżi ¦ گرافک کمیونیکیشن ٹیکنالوجی ¦ غرافيك كوميونيكيشن تكنولوجي ¦ графік комюнікейшн текнолоджі
+Graphic display ¦ 格拉菲克 迪斯普雷 ¦ grafik displej ¦ گرافک ڈسپلے ¦ غرافيك ديسبلاي ¦ графік дісплей
+Graphic form ¦ 格拉菲克 福姆 ¦ grafik form ¦ گرافک فارم ¦ غرافيك فورم ¦ графік форм
+Graphic item ¦ 格拉菲克 艾特姆 ¦ grafik ajtem ¦ گرافک آئٹم ¦ غرافيك آيتم ¦ графік айтем
+Graphic media ¦ 格拉菲克 米迪亚 ¦ grafik midia ¦ گرافک میڈیا ¦ غرافيك ميديا ¦ графік мідіа
+Graphic type ¦ 格拉菲克 泰普 ¦ grafik tajp ¦ گرافک ٹائپ ¦ غرافيك تايب ¦ графік тайп
+Graphics tablet ¦ 格拉菲克斯 塔布莱特 ¦ grafiks tablet ¦ گرافکس ٹیبلیٹ ¦ غرافيكس تابلت ¦ графікс теблет
+Grid ¦ 格里德 ¦ grid ¦ گرڈ ¦ غريد ¦ ґрід
+Grid structure ¦ 格里德 斯特拉克彻 ¦ grid strakczer ¦ گرڈ اسٹرکچر ¦ غريد ستراكتشر ¦ ґрід страктчер
+Guide ¦ 盖德 ¦ gajd ¦ گائیڈ ¦ غايد ¦ гайд
+Gutter ¦ 加特 ¦ gater ¦ گٹر ¦ غاتر ¦ гатер
+Halftone ¦ 哈夫通 ¦ haftoun ¦ ہاف ٹون ¦ هاف تون ¦ гафтоун
+Handle ¦ 汉德尔 ¦ hendl ¦ ہینڈل ¦ هاندل ¦ гендл
+Hanging indent ¦ 汉金 因登特 ¦ henging indent ¦ ہینگنگ انڈینٹ ¦ هانغينغ إندنت ¦ генґінг індент
+Hardware ¦ 哈德韦尔 ¦ hardłer ¦ ہارڈ ویئر ¦ هاردوير ¦ гардвер
+Hatching ¦ 哈钦 ¦ heczing ¦ ہیچنگ ¦ هاتشينغ ¦ гечінг
+Hazard ¦ 哈扎德 ¦ hezerd ¦ ہیزرڈ ¦ هازارد ¦ хезерд
+Header ¦ 黑德 ¦ heder ¦ ہیڈر ¦ هيدر ¦ гедер

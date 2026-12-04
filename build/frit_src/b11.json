@@ -1,0 +1,802 @@
+[
+{
+"k": "Practical Woodworking|Stile and rail",
+"term": "Stile and rail",
+"s": "In a frame, the stile is the upright side and the rail is the cross piece.",
+"e": "In everyday English: a stile is steps over a fence.",
+"x": "A door has two stiles and three rails.",
+"es_ref": "Montante y travesaño"
+},
+{
+"k": "Practical Woodworking|Through mortise and tenon",
+"term": "Through mortise and tenon",
+"s": "A joint where the slot goes right through and you can see the end of the tenon.",
+"e": "In everyday English: through means all the way.",
+"x": "The tenon shows on the outside of a through mortise and tenon.",
+"es_ref": "Caja y espiga pasante"
+},
+{
+"k": "Practical Woodworking|Stopped mortise (blind mortise)",
+"term": "Stopped mortise (blind mortise)",
+"s": "A slot that does not go all the way through, so the joint is hidden.",
+"e": "In everyday English: blind means not able to see.",
+"x": "A stopped mortise is hidden from the front.",
+"es_ref": "Caja ciega"
+},
+{
+"k": "Practical Woodworking|Paring",
+"term": "Paring",
+"s": "Taking off thin slices of wood with a sharp chisel, using hand pressure only.",
+"e": "In everyday English: to pare is to cut thin pieces from fruit.",
+"x": "Pare the shoulder with a bevel-edged chisel.",
+"es_ref": "Pelado (con formón)"
+},
+{
+"k": "Practical Woodworking|Chopping (mortise chopping)",
+"term": "Chopping (mortise chopping)",
+"s": "Cutting a deep slot by hitting a mortise chisel with a mallet.",
+"e": "In everyday English: to chop is to cut with an axe.",
+"x": "Chopping removes the waste from the mortise.",
+"es_ref": "Escopleado"
+},
+{
+"k": "Practical Woodworking|Sole (plane sole)",
+"term": "Sole (plane sole)",
+"s": "The flat bottom of a plane.",
+"e": "In everyday English: the bottom of a shoe, or a type of fish.",
+"x": "Keep the sole of the plane flat.",
+"es_ref": "Suela (del cepillo)"
+},
+{
+"k": "Practical Woodworking|Mouth (plane mouth)",
+"term": "Mouth (plane mouth)",
+"s": "The narrow opening in the sole of a plane where the blade comes out.",
+"e": "In everyday English: the opening in your face.",
+"x": "Shavings leave through the mouth of the plane.",
+"es_ref": "Boca (del cepillo)"
+},
+{
+"k": "Practical Woodworking|Tear-out (spelching)",
+"term": "Tear-out (spelching)",
+"s": "Rough splintering of wood fibres when you plane against the grain or the tool breaks out at the end.",
+"e": "In everyday English: to tear is to rip paper.",
+"x": "Plane the other way to stop tear-out.",
+"es_ref": "Arranque de fibras (astillado)"
+},
+{
+"k": "Practical Woodworking|Winding sticks",
+"term": "Winding sticks",
+"s": "Two straight sticks that you put across a board to see if it is twisted.",
+"e": "In everyday English: winding means going round and round.",
+"x": "Use winding sticks to check for twist.",
+"es_ref": "Reglas de torsión (winding sticks)"
+},
+{
+"k": "Practical Woodworking|Wasting (waste wood)",
+"term": "Wasting (waste wood)",
+"s": "Removing the unwanted wood between the saw cuts.",
+"e": "In everyday English: wasting means using something badly.",
+"x": "Mark the waste with a cross, then remove it.",
+"es_ref": "Desperdicio (madera sobrante)"
+},
+{
+"k": "Practical Woodworking|Pin and tail (dovetail joint)",
+"term": "Pin and tail (dovetail joint)",
+"s": "The pins and tails are the wedge shapes that lock together in a dovetail joint.",
+"e": "In everyday English: a pin is a thin metal point, and a tail is part of an animal.",
+"x": "Cut the tails first, then mark the pins.",
+"es_ref": "Espiga y cola (cola de milano)"
+},
+{
+"k": "Practical Woodworking|Lapped dovetail",
+"term": "Lapped dovetail",
+"s": "A dovetail where the tails do not go through the front, so the end grain is hidden.",
+"e": "Not an everyday phrase.",
+"x": "A drawer front has a lapped dovetail.",
+"es_ref": "Cola de milano ciega"
+},
+{
+"k": "Practical Woodworking|Gouge (woodturning gouge)",
+"term": "Gouge (woodturning gouge)",
+"s": "A curved chisel used on a lathe or for carving.",
+"e": "Not an everyday word. It is said \"gowj\".",
+"x": "Use a gouge to rough out a bowl.",
+"es_ref": "Gubia"
+},
+{
+"k": "Practical Woodworking|Skew chisel",
+"term": "Skew chisel",
+"s": "A flat lathe chisel with an angled edge for smooth cuts and beads.",
+"e": "In everyday English: skew means crooked.",
+"x": "Use a skew chisel to make the cylinder smooth.",
+"es_ref": "Formón oblicuo (skew chisel)"
+},
+{
+"k": "Practical Woodworking|Denibbing",
+"term": "Denibbing",
+"s": "Lightly sanding a dry coat of varnish with fine paper to remove dust bumps.",
+"e": "Not an everyday word.",
+"x": "Denibbing makes the surface smooth before the next coat.",
+"es_ref": "Desbarbado de barniz"
+},
+{
+"k": "Practical Woodworking|Beeswax finish",
+"term": "Beeswax finish",
+"s": "A natural wax rubbed on and polished to protect wood with a soft shine.",
+"e": "In everyday English: wax made by bees.",
+"x": "Buff the beeswax finish with a soft cloth.",
+"es_ref": "Acabado con cera de abeja"
+},
+{
+"k": "Practical Metalworking|Engineer's blue (marking-out fluid)",
+"term": "Engineer's blue (marking-out fluid)",
+"s": "A blue liquid painted on metal so scribed lines show clearly.",
+"e": "Not an everyday phrase.",
+"x": "Paint engineer's blue on the metal before marking out.",
+"es_ref": "Azul de trazar (líquido de trazado)"
+},
+{
+"k": "Practical Metalworking|Vernier height gauge",
+"term": "Vernier height gauge",
+"s": "A tool on a heavy base that scribes accurate lines at a set height.",
+"e": "Not an everyday word.",
+"x": "Use a vernier height gauge on the surface plate.",
+"es_ref": "Gramil de altura con nonio"
+},
+{
+"k": "Practical Metalworking|Vee block (V-block)",
+"term": "Vee block (V-block)",
+"s": "A steel block with a V-shaped groove that holds round bar.",
+"e": "In everyday English: a V is the shape of the letter V.",
+"x": "Put the bar in a V-block to mark the centre.",
+"es_ref": "Prisma en V"
+},
+{
+"k": "Practical Metalworking|Pinning (file pinning)",
+"term": "Pinning (file pinning)",
+"s": "When small bits of metal get stuck in the file teeth and scratch the surface.",
+"e": "In everyday English: a pin is a thin pointed piece of metal.",
+"x": "Pinning leaves scratches on the work.",
+"es_ref": "Empastado de la lima"
+},
+{
+"k": "Practical Metalworking|File card",
+"term": "File card",
+"s": "A wire brush that cleans the teeth of a file.",
+"e": "In everyday English: a card is a piece of stiff paper.",
+"x": "Clean the file with a file card.",
+"es_ref": "Cepillo de limpiar limas"
+},
+{
+"k": "Practical Metalworking|Pilot hole",
+"term": "Pilot hole",
+"s": "A small first hole that guides a larger drill.",
+"e": "In everyday English: a pilot flies an aeroplane.",
+"x": "Drill a pilot hole before the big hole.",
+"es_ref": "Agujero guía"
+},
+{
+"k": "Practical Metalworking|Centre drill (combined drill and countersink)",
+"term": "Centre drill (combined drill and countersink)",
+"s": "A short, strong drill that makes a small starting hole with a cone shape.",
+"e": "Not an everyday phrase.",
+"x": "Use a centre drill to start the hole accurately.",
+"es_ref": "Broca de centrar"
+},
+{
+"k": "Practical Metalworking|Blind hole",
+"term": "Blind hole",
+"s": "A hole that does not go all the way through.",
+"e": "In everyday English: blind means not able to see.",
+"x": "Drill a blind hole 10 mm deep.",
+"es_ref": "Agujero ciego"
+},
+{
+"k": "Practical Metalworking|Swarf",
+"term": "Swarf",
+"s": "Metal chips and curls made by drilling or turning. They are sharp.",
+"e": "Not an everyday word.",
+"x": "Brush swarf off the machine, do not use your hand.",
+"es_ref": "Viruta metálica (swarf)"
+},
+{
+"k": "Practical Metalworking|Cutting fluid (coolant)",
+"term": "Cutting fluid (coolant)",
+"s": "A liquid that cools the tool and reduces friction when cutting.",
+"e": "In everyday English: fluid is liquid.",
+"x": "Use cutting fluid when you drill steel.",
+"es_ref": "Fluido de corte (refrigerante)"
+},
+{
+"k": "Practical Metalworking|Spindle speed (RPM)",
+"term": "Spindle speed (RPM)",
+"s": "How fast the drill or lathe spins, in revolutions per minute.",
+"e": "In everyday English: a spindle is a thin rod for thread.",
+"x": "Use a lower spindle speed for large drills.",
+"es_ref": "Velocidad del husillo (RPM)"
+},
+{
+"k": "Practical Metalworking|Chuck key",
+"term": "Chuck key",
+"s": "A key that tightens or loosens the chuck. Always remove it before you start.",
+"e": "In everyday English: a key opens a lock.",
+"x": "Take out the chuck key before turning on the machine.",
+"es_ref": "Llave del mandril"
+},
+{
+"k": "Practical Metalworking|Compound slide (top slide)",
+"term": "Compound slide (top slide)",
+"s": "A part of the lathe that you can set at an angle for short tapers.",
+"e": "In everyday English: a slide is in a playground.",
+"x": "Set the compound slide to 15 degrees.",
+"es_ref": "Carro orientable (carro superior)"
+},
+{
+"k": "Practical Metalworking|Cross slide",
+"term": "Cross slide",
+"s": "The part of the lathe that moves the tool towards or away from the work.",
+"e": "In everyday English: a slide is in a playground.",
+"x": "Move the cross slide to set the depth of cut.",
+"es_ref": "Carro transversal"
+},
+{
+"k": "Practical Metalworking|Taper tap, second tap, and plug tap",
+"term": "Taper tap, second tap, and plug tap",
+"s": "Three taps used in order to cut a thread: taper, second, then plug.",
+"e": "Not an everyday phrase.",
+"x": "Start with the taper tap, then use the second tap and finish with the plug tap.",
+"es_ref": "Machos de roscar: cónico, intermedio y final"
+},
+{
+"k": "Practical Metalworking|Capillary action (brazing & soldering)",
+"term": "Capillary action (brazing & soldering)",
+"s": "The way melted solder is pulled into a small gap in the joint.",
+"e": "In everyday English: capillary is related to tiny tubes.",
+"x": "Capillary action pulls solder into the joint.",
+"es_ref": "Acción capilar (soldadura fuerte y blanda)"
+},
+{
+"k": "Practical Metalworking|Tinning",
+"term": "Tinning",
+"s": "Covering the soldering iron tip or metal with a thin layer of melted solder.",
+"e": "In everyday English: tin is a metal, or a can.",
+"x": "Tin the iron before soldering.",
+"es_ref": "Estañado"
+},
+{
+"k": "Practical Metalworking|Tack weld",
+"term": "Tack weld",
+"s": "A small temporary weld that holds parts in place before the full weld.",
+"e": "In everyday English: a tack is a small nail.",
+"x": "Tack weld the corners before welding the joint.",
+"es_ref": "Punto de soldadura"
+},
+{
+"k": "Practical Metalworking|Slag",
+"term": "Slag",
+"s": "The glassy crust on top of a weld from the coating on the electrode. You chip it off.",
+"e": "Not an everyday word.",
+"x": "Chip off the slag after MMA welding.",
+"es_ref": "Escoria"
+},
+{
+"k": "Practical Metalworking|Planishing",
+"term": "Planishing",
+"s": "Lightly hammering shaped sheet metal on a smooth stake to remove marks.",
+"e": "Not an everyday word.",
+"x": "Planish the bowl to make it smooth.",
+"es_ref": "Planeado (con martillo)"
+},
+{
+"k": "Design & Manufacture|3D printing",
+"term": "3D printing",
+"s": "A machine builds a solid object layer by layer from a 3D computer model.",
+"e": "Not printing words on paper; the machine makes a solid object.",
+"x": "A school 3D printer makes a plastic prototype of a phone stand.",
+"es_ref": "Impresión 3D"
+},
+{
+"k": "Design & Manufacture|Trademark",
+"term": "Trademark",
+"s": "A name, logo or symbol that is legally protected so nobody else can use it.",
+"e": "In everyday use it means a brand sign; in law it is protected so others cannot copy it.",
+"x": "The company's logo is a registered trademark, so competitors cannot copy it.",
+"es_ref": "Marca registrada"
+},
+{
+"k": "Design & Manufacture|Design right",
+"term": "Design right",
+"s": "A legal right that stops other people copying the shape and look of your product.",
+"e": "Not the right to design something; it protects a design that already exists.",
+"x": "A designer holds the design right for a new lamp, so other companies cannot copy its shape.",
+"es_ref": "Derecho de diseño"
+},
+{
+"k": "Design & Manufacture|Mood board",
+"term": "Mood board",
+"s": "A collage of pictures, colours and materials that shows the style of a design.",
+"e": "Not a board that shows your mood; it is a design tool.",
+"x": "A mood board for a café chair shows wood, green plants and warm colours.",
+"es_ref": "Panel de inspiración (mood board)"
+},
+{
+"k": "Design & Manufacture|Branding",
+"term": "Branding",
+"s": "Giving a product or company a name, logo and style that people recognise.",
+"e": "Not burning a mark onto animals; here it means creating an identity for a product.",
+"x": "The same logo and colours appear on the bottle, the box and the website.",
+"es_ref": "Creación de marca (branding)"
+},
+{
+"k": "Design & Manufacture|Test rig",
+"term": "Test rig",
+"s": "A set-up built to test a product in the same way every time.",
+"e": "Not an oil rig; here a rig is a test set-up.",
+"x": "A test rig drops the same weight on a phone case to see if it cracks.",
+"es_ref": "Banco de pruebas"
+},
+{
+"k": "Design & Manufacture|Just-in-time production",
+"term": "Just-in-time production",
+"s": "Parts arrive just when they are needed, so the factory stores very little stock.",
+"e": "Not about being on time for a meeting; it is a production method.",
+"x": "A car factory gets seats delivered a few hours before they are fitted.",
+"es_ref": "Producción justo a tiempo"
+},
+{
+"k": "Design & Manufacture|Drop forging",
+"term": "Drop forging",
+"s": "Hot metal is hammered between two dies to make a strong shaped part.",
+"e": "Not forging a signature; forging means shaping hot metal.",
+"x": "Spanners are drop forged to give them strength.",
+"es_ref": "Forja por estampación"
+},
+{
+"k": "Design & Manufacture|Piercing",
+"term": "Piercing",
+"s": "A punch pushes through sheet metal to make a hole.",
+"e": "Not piercing an ear; it is a metalworking process.",
+"x": "Piercing makes the holes in a metal bracket.",
+"es_ref": "Punzonado"
+},
+{
+"k": "Design & Manufacture|Thermoforming",
+"term": "Thermoforming",
+"s": "A plastic sheet is heated until soft, then shaped on a mould.",
+"e": "Thermo means heat; forming means shaping.",
+"x": "A food tray is thermoformed from a sheet of plastic.",
+"es_ref": "Termoformado"
+},
+{
+"k": "Design & Manufacture|Injection blow moulding",
+"term": "Injection blow moulding",
+"s": "A small plastic tube is injection moulded, then air blows it into a bottle shape.",
+"e": "Two steps in one machine: injection first, then blowing.",
+"x": "Small medicine bottles are made by injection blow moulding.",
+"es_ref": "Moldeo por inyección-soplado"
+},
+{
+"k": "Design & Manufacture|Extrusion blow moulding",
+"term": "Extrusion blow moulding",
+"s": "A hot plastic tube is trapped in a mould and blown up with air.",
+"e": "The tube is made by extrusion, then blown up like a balloon inside a mould.",
+"x": "Milk bottles and detergent bottles are made by extrusion blow moulding.",
+"es_ref": "Moldeo por extrusión-soplado"
+},
+{
+"k": "Design & Manufacture|Biomimicry",
+"term": "Biomimicry",
+"s": "Copying ideas from nature to solve design problems.",
+"e": "Not pretending to be an animal; it means learning from nature's designs.",
+"x": "Hook-and-loop fastener was inspired by burrs that stick to clothes.",
+"es_ref": "Biomimética"
+},
+{
+"k": "Design & Manufacture|Technology transfer",
+"term": "Technology transfer",
+"s": "Using technology from one product or industry in a different one.",
+"e": "Not moving a computer; it means a technology is reused somewhere new.",
+"x": "Carbon fibre from aircraft is now used to make bicycle frames.",
+"es_ref": "Transferencia de tecnología"
+},
+{
+"k": "Design & Manufacture|Biodegradable polymer",
+"term": "Biodegradable polymer",
+"s": "A plastic that microbes can break down into natural substances.",
+"e": "Most plastics do not break down naturally; this type does.",
+"x": "A biodegradable bag breaks down in a compost heap.",
+"es_ref": "Polímero biodegradable"
+},
+{
+"k": "Design & Manufacture|Interview",
+"term": "Interview",
+"s": "Asking a person questions in a conversation to find out what they think.",
+"e": "Not a job interview; here it is used to research users.",
+"x": "A designer interviews a wheelchair user about problems with a kitchen.",
+"es_ref": "Entrevista"
+},
+{
+"k": "Design & Manufacture|Observation",
+"term": "Observation",
+"s": "Watching people use a product and writing down what they do.",
+"e": "Not just looking; it means watching carefully and recording.",
+"x": "A designer watches children open a juice carton and notes where they struggle.",
+"es_ref": "Observación"
+},
+{
+"k": "Design & Manufacture|Deep drawing",
+"term": "Deep drawing",
+"s": "A punch pulls flat sheet metal into a hollow shape, such as a cup or sink.",
+"e": "Not drawing a picture; here drawing means pulling metal.",
+"x": "A stainless steel sink is made by deep drawing.",
+"es_ref": "Embutición profunda"
+},
+{
+"k": "Design & Manufacture|Sequence of operations",
+"term": "Sequence of operations",
+"s": "A list of the steps to make a product, in the right order.",
+"e": "Not a maths sequence; it is a manufacturing plan.",
+"x": "The sequence of operations says: mark out, cut, file, drill, check.",
+"es_ref": "Secuencia de operaciones"
+},
+{
+"k": "Design & Manufacture|Flexible manufacturing system",
+"term": "Flexible manufacturing system",
+"s": "A computer-controlled factory line that can switch quickly between making different products.",
+"e": "Flexible here means able to change what is made, not bendy.",
+"x": "One flexible line makes three phone case designs in the same day.",
+"es_ref": "Sistema de fabricación flexible"
+},
+{
+"k": "Design & Manufacture|Standardisation",
+"term": "Standardisation",
+"s": "Agreeing common sizes and rules so parts from different makers fit together.",
+"e": "In everyday use it can just mean making things the same.",
+"x": "USB-C is standardised, so any USB-C plug fits any USB-C port.",
+"es_ref": "Normalización"
+},
+{
+"k": "Design & Manufacture|Sub-contracting",
+"term": "Sub-contracting",
+"s": "Paying another company to make a part or do part of the job.",
+"e": "Not a contract underneath another contract; it means getting another company to do the work.",
+"x": "A bike company sub-contracts the making of its tyres.",
+"es_ref": "Subcontratación"
+},
+{
+"k": "Design & Manufacture|Lifestyle board",
+"term": "Lifestyle board",
+"s": "A collage of pictures showing the people who will use a product and how they live.",
+"e": "Not a board about lifestyle choices; it shows the target user.",
+"x": "A lifestyle board for a sports bottle shows runners, cyclists and gym classes.",
+"es_ref": "Panel de estilo de vida"
+},
+{
+"k": "Design & Manufacture|Gas-assisted injection moulding",
+"term": "Gas-assisted injection moulding",
+"s": "Gas is blown into molten plastic in the mould to make thick parts hollow.",
+"e": "The gas is a nitrogen gas, not a fuel.",
+"x": "A hollow plastic chair handle is made with gas-assisted injection moulding.",
+"es_ref": "Moldeo por inyección asistido por gas"
+},
+{
+"k": "Design & Manufacture|Flow chart",
+"term": "Flow chart",
+"s": "A diagram of shapes and arrows that shows the steps of a process in order.",
+"e": "Not a chart of water flowing.",
+"x": "A flow chart shows each step in making a pencil case, with a quality check.",
+"es_ref": "Diagrama de flujo"
+},
+{
+"k": "Design & Manufacture|Automation",
+"term": "Automation",
+"s": "Machines and robots do the work with little help from people.",
+"e": "In everyday use it means something that happens by itself.",
+"x": "Robots weld car bodies on the assembly line.",
+"es_ref": "Automatización"
+},
+{
+"k": "Design & Manufacture|Mind map",
+"term": "Mind map",
+"s": "A diagram with one idea in the centre and branches of related ideas coming out from it.",
+"e": "In everyday English, a map shows places. A mind map shows ideas.",
+"x": "She drew a mind map with \"bike light\" in the centre and branches for cost, safety and materials.",
+"es_ref": "Mapa mental"
+},
+{
+"k": "Design & Manufacture|Lateral thinking",
+"term": "Lateral thinking",
+"s": "Solving a problem by trying unusual, creative ideas instead of the obvious one.",
+"e": "In everyday English, lateral means sideways.",
+"x": "Using lateral thinking, he asked how to stop litter without bins, and designed a game.",
+"es_ref": "Pensamiento lateral"
+},
+{
+"k": "Design & Manufacture|SCAMPER",
+"term": "SCAMPER",
+"s": "A checklist of seven questions that helps you improve a product or find new ideas.",
+"e": "It is not a word with another meaning; it is a made-up name from seven first letters.",
+"x": "Using SCAMPER, the team asked \"Can we eliminate the handle?\" and designed a handle-free mug.",
+"es_ref": "SCAMPER"
+},
+{
+"k": "Design & Manufacture|Celebrity endorsement",
+"term": "Celebrity endorsement",
+"s": "A famous person is paid to say they like a product so more people buy it.",
+"e": "In everyday English, to endorse means to say you support something.",
+"x": "A footballer wearing a trainer brand in an advert is celebrity endorsement.",
+"es_ref": "Patrocinio de famosos"
+},
+{
+"k": "Design & Manufacture|Focus group",
+"term": "Focus group",
+"s": "A small group of target users who discuss a product and give their opinions.",
+"e": "In everyday English, a focus is the centre of attention.",
+"x": "The designer showed three bag prototypes to a focus group and noted their comments.",
+"es_ref": "Grupo de discusión"
+},
+{
+"k": "Design & Manufacture|Lean manufacturing",
+"term": "Lean manufacturing",
+"s": "Making products with as little waste of time, materials and stock as possible.",
+"e": "In everyday English, lean can mean thin or without fat.",
+"x": "A lean factory orders only the parts it needs, so no stock sits unused.",
+"es_ref": "Fabricación ajustada (lean)"
+},
+{
+"k": "Design & Manufacture|Metal spinning",
+"term": "Metal spinning",
+"s": "A flat metal disc is turned on a lathe and pressed over a shape to make a round hollow part.",
+"e": "In everyday English, spinning means turning round and round, or making thread.",
+"x": "A bowl is made by metal spinning an aluminium disc.",
+"es_ref": "Repujado en torno (metal spinning)"
+},
+{
+"k": "Design & Manufacture|Stamping",
+"term": "Stamping",
+"s": "A press pushes a shaped tool onto sheet metal to cut or shape many identical parts.",
+"e": "In everyday English, to stamp can mean to put your foot down hard or to mark with an ink stamp.",
+"x": "Car body panels are made by stamping steel sheet.",
+"es_ref": "Estampación"
+},
+{
+"k": "Design & Manufacture|Fair trade",
+"term": "Fair trade",
+"s": "Buying and selling where the people who make the product are paid a fair price.",
+"e": "In everyday English, fair means right and equal, and trade means buying and selling.",
+"x": "The chocolate has a Fair trade label, so the farmers received a fair price.",
+"es_ref": "Comercio justo"
+},
+{
+"k": "Design & Manufacture|6Rs",
+"term": "6Rs",
+"s": "Six action words starting with R, such as reduce, reuse and recycle, that help designers cut waste.",
+"e": "Not six letters of the alphabet; it is six action words that all start with R.",
+"x": "Using the 6Rs, the designer made a lamp that can be repaired, not thrown away.",
+"es_ref": "Las 6R"
+},
+{
+"k": "Graphic Communication|Tint",
+"term": "Tint",
+"s": "A colour with white added to it. The colour looks lighter and paler than the pure colour.",
+"e": "In everyday English: a light touch of colour, such as tinted glass or tinted hair.",
+"x": "Add white to pure red to make a tint of red, which is pink.",
+"es_ref": "Tinte claro (tint)"
+},
+{
+"k": "Graphic Communication|Parallel constraint",
+"term": "Parallel constraint",
+"s": "A rule in a CAD sketch that keeps two lines side by side, always the same distance apart.",
+"e": "In everyday English, parallel means running side by side. In CAD the software forces the lines to stay that way.",
+"x": "The two long sides of the rectangle are held parallel by a constraint.",
+"es_ref": "Restricción de paralelismo"
+},
+{
+"k": "Graphic Communication|Rendered model",
+"term": "Rendered model",
+"s": "A 3D model shown with realistic colours, materials, light and shadows.",
+"e": "In everyday English, rendered can mean given or made. In CAD it means shown realistically.",
+"x": "The rendered model of the chair shows shiny metal legs and a wooden seat.",
+"es_ref": "Modelo renderizado"
+},
+{
+"k": "Graphic Communication|Wireframe",
+"term": "Wireframe",
+"s": "A 3D model shown as lines for its edges only, with no coloured surfaces.",
+"e": "In everyday English, a frame made of wire.",
+"x": "The wireframe of the cube shows all twelve edges, front and back.",
+"es_ref": "Modelo alámbrico"
+},
+{
+"k": "Graphic Communication|Intersecting features",
+"term": "Intersecting features",
+"s": "Shapes in a 3D model that cross through each other and meet along a line.",
+"e": "In everyday English, intersect means to cross, like two roads.",
+"x": "A pipe passing through a block makes intersecting features.",
+"es_ref": "Operaciones que se intersecan"
+},
+{
+"k": "Graphic Communication|CAD animation",
+"term": "CAD animation",
+"s": "A short moving film made from a 3D CAD model, such as a product turning or parts fitting together.",
+"e": "In everyday English, animation usually means a cartoon.",
+"x": "The animation shows the lamp turning slowly so every side can be seen.",
+"es_ref": "Animación CAD"
+},
+{
+"k": "Graphic Communication|CAD simulation",
+"term": "CAD simulation",
+"s": "Testing a 3D CAD model on screen to see how the real product would behave.",
+"e": "In everyday English, a simulation is a pretend version of something, such as a flight simulator.",
+"x": "A simulation shows that the bracket bends when a heavy load is put on it.",
+"es_ref": "Simulación CAD"
+},
+{
+"k": "Graphic Communication|CAD illustration",
+"term": "CAD illustration",
+"s": "A presentation picture of a product made from its 3D CAD model.",
+"e": "In everyday English, an illustration is a drawn picture in a book or magazine.",
+"x": "A CAD illustration of the headphones is used on the poster.",
+"es_ref": "Ilustración CAD"
+},
+{
+"k": "Graphic Communication|Half section",
+"term": "Half section",
+"s": "A view of a symmetrical object. One half is cut open to show the inside and the other half shows the outside.",
+"e": "In everyday English, half means one of two equal parts.",
+"x": "The half section of the pulley shows the inside on one side and the outside on the other.",
+"es_ref": "Media sección"
+},
+{
+"k": "Graphic Communication|Removed section",
+"term": "Removed section",
+"s": "A section drawn beside the main view, not on it, to show the shape at one cut.",
+"e": "In everyday English, removed means taken away.",
+"x": "A removed section shows the shape of the shaft at cutting line A-A.",
+"es_ref": "Sección abatida"
+},
+{
+"k": "Graphic Communication|Screw threads",
+"term": "Screw threads",
+"s": "A spiral ridge on a bolt, or inside a hole, that lets parts screw together.",
+"e": "In everyday English, thread can mean cotton for sewing.",
+"x": "The drawing shows an external thread on the bolt and an internal thread in the nut.",
+"es_ref": "Roscas"
+},
+{
+"k": "Graphic Communication|Construction drawings",
+"term": "Construction drawings",
+"s": "Plans that show builders how to construct a building, such as floor plans and site plans.",
+"e": "In everyday English, construction means building something.",
+"x": "The floor plan shows the size and position of walls, doors and windows.",
+"es_ref": "Planos de construcción"
+},
+{
+"k": "Graphic Communication|Drawing scales",
+"term": "Drawing scales",
+"s": "Standard ratios that make a drawing smaller or larger than the real object.",
+"e": "In everyday English, a scale can be for weighing or a musical scale.",
+"x": "A house plan is drawn at 1:50, so 1 mm on paper is 50 mm in real life.",
+"es_ref": "Escalas de dibujo"
+},
+{
+"k": "Graphic Communication|Pictorial sketching",
+"term": "Pictorial sketching",
+"s": "Quick freehand sketches that show an object in 3D, such as isometric or perspective.",
+"e": "In everyday English, pictorial means to do with pictures.",
+"x": "She made a quick pictorial sketch of the chair to show her idea.",
+"es_ref": "Bocetos pictóricos"
+},
+{
+"k": "Graphic Communication|Cut and paste",
+"term": "Cut and paste",
+"s": "Removing something from one place and putting it in another place in a document.",
+"e": "In everyday English, cutting and pasting can mean using scissors and glue.",
+"x": "She cut the logo from page 1 and pasted it on page 2.",
+"es_ref": "Cortar y pegar"
+},
+{
+"k": "Graphic Communication|GIF",
+"term": "GIF",
+"s": "A small image file with limited colours that can show a short looping animation.",
+"e": "Not a person's name or a brand; it is a type of image file.",
+"x": "A GIF of a spinning logo plays again and again on the website.",
+"es_ref": "GIF"
+},
+{
+"k": "Graphic Communication|Colour wheel",
+"term": "Colour wheel",
+"s": "A circle of colours in order. It shows which colours go together and which clash.",
+"e": "In everyday English, a wheel is a round part that turns. A colour wheel does not turn: it is a chart.",
+"x": "Red and green sit opposite each other on the colour wheel, so they contrast strongly.",
+"es_ref": "Círculo cromático"
+},
+{
+"k": "Graphic Communication|Primary colour",
+"term": "Primary colour",
+"s": "A basic colour that cannot be made by mixing other colours, for example red, yellow or blue.",
+"e": "In everyday English, primary can mean first or most important.",
+"x": "Mixing the primary colours blue and yellow makes green.",
+"es_ref": "Color primario"
+},
+{
+"k": "Graphic Communication|Secondary colour",
+"term": "Secondary colour",
+"s": "A colour made by mixing two primary colours, for example orange or green.",
+"e": "In everyday English, secondary can mean second in importance.",
+"x": "Red mixed with yellow makes orange, a secondary colour.",
+"es_ref": "Color secundario"
+},
+{
+"k": "Graphic Communication|Tertiary colour",
+"term": "Tertiary colour",
+"s": "A colour made by mixing a primary colour with the secondary colour next to it, for example blue-green.",
+"e": "In everyday English, tertiary means third.",
+"x": "Blue mixed with green makes blue-green, a tertiary colour.",
+"es_ref": "Color terciario"
+},
+{
+"k": "Graphic Communication|Colour mood",
+"term": "Colour mood",
+"s": "The feeling that colours give to the person looking at them, such as calm or excited.",
+"e": "In everyday English, mood means how a person feels.",
+"x": "Blue and green give a calm colour mood for a spa poster.",
+"es_ref": "Ambiente de color"
+},
+{
+"k": "Graphic Communication|Focal point",
+"term": "Focal point",
+"s": "The part of a design your eye sees first because it stands out.",
+"e": "In everyday English, focal can mean central or most important.",
+"x": "The large red button is the focal point of the advert.",
+"es_ref": "Punto focal"
+},
+{
+"k": "Graphic Communication|Silhouette",
+"term": "Silhouette",
+"s": "The solid dark shape of an object with no detail inside.",
+"e": "In everyday English, a silhouette is the dark shape of someone against a light background.",
+"x": "The logo uses the silhouette of a mountain.",
+"es_ref": "Silueta"
+},
+{
+"k": "Graphic Communication|Golden ratio",
+"term": "Golden ratio",
+"s": "A special proportion, about 1 to 1.6, that looks balanced and pleasing.",
+"e": "In everyday English, a ratio compares two amounts. This one is a special proportion used in design.",
+"x": "The poster is 16 cm wide and 10 cm tall, close to the golden ratio.",
+"es_ref": "Proporción áurea"
+},
+{
+"k": "Graphic Communication|Dynamic effects",
+"term": "Dynamic effects",
+"s": "Ways to make a design look like it is moving, such as diagonal lines or tilted shapes.",
+"e": "In everyday English, dynamic means full of energy and change.",
+"x": "Diagonal lines give the sports poster dynamic effects.",
+"es_ref": "Efectos dinámicos"
+},
+{
+"k": "Graphic Communication|Radial balance",
+"term": "Radial balance",
+"s": "Balance where parts spread out in a circle from one centre point.",
+"e": "In everyday English, radial means spreading out from a centre, like the spokes of a wheel.",
+"x": "The petals of a flower logo show radial balance.",
+"es_ref": "Equilibrio radial"
+},
+{
+"k": "Graphic Communication|Negative space",
+"term": "Negative space",
+"s": "The empty area around and between the main shapes in a design.",
+"e": "In everyday English, negative means bad. In design it does not: it simply means the empty space.",
+"x": "The white space between the two faces also forms the shape of a vase.",
+"es_ref": "Espacio negativo"
+},
+{
+"k": "Graphic Communication|Manual illustration",
+"term": "Manual illustration",
+"s": "A drawing made by hand with pencils, markers or pens, not on a computer.",
+"e": "In everyday English, manual means done by hand.",
+"x": "She used markers to make a manual illustration of the trainer.",
+"es_ref": "Ilustración manual"
+}
+]

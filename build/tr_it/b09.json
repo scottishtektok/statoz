@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Metalworking|Hardening",
+"it": {
+"t": "Tempra",
+"s": "Scaldare l'acciaio e raffreddarlo in fretta per renderlo duro.",
+"e": "In inglese comune: «becoming hard» (diventare duro).",
+"x": "La tempra rende lo scalpello duro."
+}
+},
+{
+"k": "Practical Metalworking|Hazard",
+"it": {
+"t": "Pericolo",
+"s": "Qualcosa che può fare male, come un bordo tagliente o una superficie calda.",
+"e": "Come in inglese comune: «a danger» (un pericolo).",
+"x": "Il truciolo è un pericolo perché è tagliente."
+}
+},
+{
+"k": "Practical Metalworking|Heat treatment",
+"it": {
+"t": "Trattamento termico",
+"s": "Scaldare e raffreddare il metallo in modo controllato per cambiarne le proprietà.",
+"e": "In inglese comune: «a treatment» è una cura medica.",
+"x": "La tempra è un trattamento termico che rende l'acciaio più duro."
+}
+},
+{
+"k": "Practical Metalworking|Heat-affected zone",
+"it": {
+"t": "Zona termicamente alterata",
+"s": "La zona di metallo vicino a una saldatura che è cambiata a causa del calore ma non è fusa.",
+"e": "Non è un'espressione comune.",
+"x": "La zona termicamente alterata può essere più debole."
+}
+},
+{
+"k": "Practical Metalworking|High-carbon steel",
+"it": {
+"t": "Acciaio ad alto tenore di carbonio",
+"s": "Acciaio con molto carbonio. Può diventare molto duro.",
+"e": "In inglese comune: «carbon» si trova nella mina della matita.",
+"x": "Uno scalpello è fatto di acciaio ad alto tenore di carbonio."
+}
+},
+{
+"k": "Practical Metalworking|Junior hacksaw",
+"it": {
+"t": "Piccolo seghetto per metalli",
+"s": "Un piccolo seghetto per tagliare il metallo sottile.",
+"e": "In inglese comune: «junior» significa più giovane.",
+"x": "Usare un piccolo seghetto per metalli per una barretta sottile."
+}
+},
+{
+"k": "Practical Metalworking|Knurling",
+"it": {
+"t": "Zigrinatura",
+"s": "Premere un disegno di piccole righe su una superficie rotonda per dare presa.",
+"e": "Non è una parola comune. Si pronuncia «nurling».",
+"x": "Il manico è zigrinato per non scivolare."
+}
+},
+{
+"k": "Practical Metalworking|Lathe",
+"it": {
+"t": "Tornio",
+"s": "Una macchina che fa girare il pezzo mentre un utensile da taglio lo modella.",
+"e": "Non è una parola comune.",
+"x": "Tornire la barra tonda al tornio."
+}
+},
+{
+"k": "Practical Metalworking|Mandrel",
+"it": {
+"t": "Mandrino (del rivetto)",
+"s": "Il sottile perno che si tira attraverso un rivetto cieco per fissarlo.",
+"e": "Non è una parola comune.",
+"x": "Il mandrino si spezza quando il rivetto è fissato."
+}
+},
+{
+"k": "Practical Metalworking|Marking out",
+"it": {
+"t": "Tracciatura",
+"s": "Disegnare linee e segni sul metallo prima di tagliarlo o modellarlo.",
+"e": "In inglese comune: «marking» significa correggere i compiti.",
+"x": "Fare la tracciatura con una punta da tracciare."
+}
+},
+{
+"k": "Practical Metalworking|Micrometer",
+"it": {
+"t": "Micrometro",
+"s": "Uno strumento preciso che misura dimensioni molto piccole con una vite.",
+"e": "Non è una parola comune.",
+"x": "Usare un micrometro per misurare la barretta da 5 mm."
+}
+},
+{
+"k": "Practical Metalworking|MIG welding",
+"it": {
+"t": "Saldatura MIG",
+"s": "Saldatura che usa un filo fatto passare in una torcia e un gas di protezione.",
+"e": "MIG significa «metal inert gas» (gas inerte con metallo).",
+"x": "La saldatura MIG è veloce per l'acciaio."
+}
+},
+{
+"k": "Practical Metalworking|Mild steel",
+"it": {
+"t": "Acciaio dolce",
+"s": "Un acciaio comune con poco carbonio. È facile da tagliare, piegare e saldare.",
+"e": "In inglese comune: «mild» significa non forte.",
+"x": "Il telaio è fatto di acciaio dolce."
+}
+},
+{
+"k": "Practical Metalworking|MMA welding",
+"it": {
+"t": "Saldatura MMA",
+"s": "Saldatura con un elettrodo rivestito che fonde. Si chiama anche saldatura a elettrodo.",
+"e": "MMA significa «manual metal arc» (arco manuale con metallo).",
+"x": "La saldatura MMA si usa all'aperto."
+}
+},
+{
+"k": "Practical Metalworking|Non-ferrous metal",
+"it": {
+"t": "Metallo non ferroso",
+"s": "Un metallo senza ferro, come il rame o l'alluminio.",
+"e": "Non è una parola comune.",
+"x": "Il rame è un metallo non ferroso."
+}
+},
+{
+"k": "Practical Metalworking|Normalising",
+"it": {
+"t": "Normalizzazione",
+"s": "Scaldare l'acciaio e lasciarlo raffreddare all'aria per rendere la struttura uniforme.",
+"e": "Non è una parola comune.",
+"x": "La normalizzazione elimina le tensioni nell'acciaio."
+}
+},
+{
+"k": "Practical Metalworking|Odd-leg calipers",
+"it": {
+"t": "Compasso a punta piegata",
+"s": "Uno strumento di tracciatura con una gamba piegata che traccia una linea parallela a un bordo.",
+"e": "Non è una parola comune.",
+"x": "Usare il compasso a punta piegata per tracciare una linea a 10 mm dal bordo."
+}
+},
+{
+"k": "Practical Metalworking|Parallel turning",
+"it": {
+"t": "Tornitura cilindrica",
+"s": "Tagliare una barra al tornio perché il diametro sia uguale per tutta la lunghezza.",
+"e": "In inglese comune: le linee «parallel» non si incontrano mai.",
+"x": "La tornitura cilindrica dà un cilindro liscio."
+}
+},
+{
+"k": "Practical Metalworking|Parent metal",
+"it": {
+"t": "Metallo base",
+"s": "Il metallo che viene unito.",
+"e": "In inglese comune: «a parent» è una madre o un padre.",
+"x": "Il metallo base non fonde durante la brasatura."
+}
+},
+{
+"k": "Practical Metalworking|Parting off",
+"it": {
+"t": "Troncatura",
+"s": "Tagliare il pezzo al tornio per separare il pezzo finito.",
+"e": "In inglese comune: «to part» significa separare.",
+"x": "Usare la troncatura per staccare il pezzo dalla barra."
+}
+},
+{
+"k": "Practical Metalworking|Personal protective equipment",
+"it": {
+"t": "Dispositivi di protezione individuale",
+"s": "Attrezzatura di sicurezza come occhiali, guanti e scarpe.",
+"e": "Non è un'espressione comune.",
+"x": "Indossare i dispositivi di protezione individuale quando si usa la smerigliatrice."
+}
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"it": {
+"t": "Decapaggio (bagno acido)",
+"s": "Mettere il metallo caldo in un acido debole per togliere la scaglia e il disossidante.",
+"e": "In inglese comune: «pickling» significa conservare il cibo nell'aceto.",
+"x": "Il decapaggio pulisce il rame brasato."
+}
+},
+{
+"k": "Practical Metalworking|Pillar drill",
+"it": {
+"t": "Trapano a colonna",
+"s": "Una macchina per forare montata su una colonna verticale. Fa fori dritti e precisi.",
+"e": "In inglese comune: «a pillar» è una colonna alta.",
+"x": "Usare il trapano a colonna per fare il foro."
+}
+},
+{
+"k": "Practical Metalworking|Polishing compound",
+"it": {
+"t": "Pasta abrasiva per lucidare",
+"s": "Una pasta con grana molto fine usata per rendere lucido il metallo.",
+"e": "In inglese comune: «a compound» è una miscela.",
+"x": "Strofinare la pasta per lucidare sul disco lucidatore."
+}
+},
+{
+"k": "Practical Metalworking|Pop-rivet gun",
+"it": {
+"t": "Rivettatrice per rivetti ciechi",
+"s": "Uno strumento che tira il mandrino per fissare un rivetto cieco.",
+"e": "In inglese comune: «to pop» significa scoppiare.",
+"x": "Stringere la rivettatrice per fissare il rivetto."
+}
+},
+{
+"k": "Practical Metalworking|PPE",
+"it": {
+"t": "DPI",
+"s": "Attrezzatura di sicurezza come occhiali e guanti. Significa dispositivi di protezione individuale.",
+"e": "Non è una parola comune. Si dice pronunciando ogni lettera.",
+"x": "Indossare sempre i DPI in officina."
+}
+},
+{
+"k": "Practical Metalworking|Quenching",
+"it": {
+"t": "Raffreddamento rapido",
+"s": "Raffreddare in fretta il metallo caldo mettendolo in acqua o in olio.",
+"e": "Non è una parola comune.",
+"x": "Raffreddare l'acciaio in olio dopo averlo scaldato."
+}
+},
+{
+"k": "Practical Metalworking|Reaming",
+"it": {
+"t": "Alesatura",
+"s": "Rendere un foro già fatto un po' più grande e più liscio con un alesatore.",
+"e": "Non è una parola comune.",
+"x": "L'alesatura rende il foro preciso."
+}
+},
+{
+"k": "Practical Metalworking|Risk assessment",
+"it": {
+"t": "Valutazione dei rischi",
+"s": "Cercare i pericoli e decidere come stare al sicuro prima del lavoro.",
+"e": "Non è un'espressione comune.",
+"x": "La valutazione dei rischi dice di indossare gli occhiali quando si fora."
+}
+},
+{
+"k": "Practical Metalworking|Rivet",
+"it": {
+"t": "Rivetto",
+"s": "Un perno di metallo usato per unire i pezzi in modo permanente.",
+"e": "Come in inglese comune.",
+"x": "Unire le due piastre con un rivetto."
+}
+},
+{
+"k": "Practical Metalworking|Scriber",
+"it": {
+"t": "Punta da tracciare",
+"s": "Uno strumento appuntito per graffiare linee sul metallo.",
+"e": "Non è una parola comune.",
+"x": "Usare una punta da tracciare per segnare la linea."
+}
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"it": {
+"t": "Brasatura all'argento",
+"s": "Unire i metalli con un metallo d'apporto forte a base di argento, ad alta temperatura.",
+"e": "In inglese comune: «silver» è un metallo.",
+"x": "La brasatura all'argento unisce pezzi di ottone."
+}
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"it": {
+"t": "Rivetto a testa tonda",
+"s": "Un rivetto pieno con la testa tonda. La coda viene battuta col martello fino a formare una cupola.",
+"e": "In inglese comune: «to snap» significa spezzare.",
+"x": "Usare un rivetto a testa tonda per unire due piastre."
+}
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"it": {
+"t": "Brasatura dolce",
+"s": "Unire i metalli con una lega a basso punto di fusione e un saldatore.",
+"e": "In inglese comune: «soft» significa non duro.",
+"x": "La brasatura dolce unisce i fili."
+}
+},
+{
+"k": "Practical Metalworking|Soldering",
+"it": {
+"t": "Brasatura dolce",
+"s": "Unire i metalli con un metallo d'apporto fuso che scorre nel giunto.",
+"e": "Non è una parola comune.",
+"x": "La brasatura unisce i tubi di rame."
+}
+},
+{
+"k": "Practical Metalworking|Spelter",
+"it": {
+"t": "Bacchetta di ottone",
+"s": "Una bacchetta d'apporto in ottone usata per la brasatura forte.",
+"e": "Non è una parola comune.",
+"x": "Usare la bacchetta di ottone con il disossidante per brasare l'acciaio."
+}
+},
+{
+"k": "Practical Metalworking|Steel rule",
+"it": {
+"t": "Riga d'acciaio",
+"s": "Un righello di metallo per misurare e tracciare linee dritte.",
+"e": "In inglese comune: «a rule» è una legge.",
+"x": "Usare una riga d'acciaio per misurare 100 mm."
+}
+},
+{
+"k": "Practical Metalworking|Step turning",
+"it": {
+"t": "Tornitura a gradini",
+"s": "Tagliare una barra al tornio per ottenere due o più diametri.",
+"e": "In inglese comune: «a step» è un gradino di scala.",
+"x": "La tornitura a gradini crea uno spallamento sull'albero."
+}
+},
+{
+"k": "Practical Metalworking|Surface finish",
+"it": {
+"t": "Finitura superficiale",
+"s": "Come appare e come si sente la superficie di un pezzo di metallo, per esempio limata, lucidata, spazzolata o verniciata.",
+"e": "In inglese comune: «finish» significa la fine.",
+"x": "Lucidare la staffa le dà una finitura superficiale brillante."
+}
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"it": {
+"t": "Piano di riscontro",
+"s": "Un blocco molto piatto di ghisa o granito usato come riferimento per la tracciatura.",
+"e": "In inglese comune: «a plate» serve per mangiare.",
+"x": "Appoggiare il metallo sul piano di riscontro per tracciarlo."
+}
+},
+{
+"k": "Practical Metalworking|Tap",
+"it": {
+"t": "Maschio",
+"s": "Uno strumento per tagliare una filettatura dentro un foro.",
+"e": "In inglese comune: «a tap» dà l'acqua.",
+"x": "Usare un maschio per fare una filettatura nel foro."
+}
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"it": {
+"t": "Giramaschi",
+"s": "Un manico che tiene il maschio e lo fa girare.",
+"e": "In inglese comune: «a wrench» è una chiave.",
+"x": "Tenere il maschio nel giramaschi."
+}
+},
+{
+"k": "Practical Metalworking|Taper turning",
+"it": {
+"t": "Tornitura conica",
+"s": "Tagliare una barra al tornio perché un'estremità sia più sottile dell'altra.",
+"e": "In inglese comune: «to taper» significa diventare più sottile.",
+"x": "La tornitura conica crea una forma a cono."
+}
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"it": {
+"t": "Diametro della punta per maschiatura",
+"s": "La misura della punta da usare prima di tagliare una filettatura. Per M6 è 5 mm.",
+"e": "Non è una parola comune.",
+"x": "Forare con un foro da 5 mm prima di maschiare una filettatura M6."
+}
+},
+{
+"k": "Practical Metalworking|Tempering",
+"it": {
+"t": "Rinvenimento",
+"s": "Scaldare con delicatezza l'acciaio temprato per renderlo meno fragile.",
+"e": "Non è una parola comune.",
+"x": "Fare il rinvenimento dello scalpello dopo la tempra."
+}
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"it": {
+"t": "Autocentrante a tre griffe",
+"s": "Un mandrino da tornio con tre griffe che si muovono insieme per tenere una barra tonda.",
+"e": "In inglese comune: «a jaw» è una parte del viso.",
+"x": "Tenere la barra nell'autocentrante a tre griffe."
+}
+},
+{
+"k": "Practical Metalworking|TIG welding",
+"it": {
+"t": "Saldatura TIG",
+"s": "Saldatura con un elettrodo di tungsteno che non fonde e un gas di protezione.",
+"e": "TIG significa «tungsten inert gas» (gas inerte con tungsteno).",
+"x": "La saldatura TIG dà saldature pulite sull'acciaio sottile."
+}
+},
+{
+"k": "Practical Metalworking|Tin snips",
+"it": {
+"t": "Cesoie da lattoniere",
+"s": "Cesoie a mano per tagliare la lamiera sottile.",
+"e": "Non è una parola comune.",
+"x": "Tagliare la lamiera con le cesoie da lattoniere."
+}
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"it": {
+"t": "Tolleranza",
+"s": "La differenza permessa rispetto alla misura esatta.",
+"e": "In inglese comune: «tolerance» significa pazienza.",
+"x": "La tolleranza è di più o meno 0,2 mm."
+}
+},
+{
+"k": "Practical Metalworking|Tool post",
+"it": {
+"t": "Torretta portautensili",
+"s": "La parte del tornio che tiene l'utensile da taglio.",
+"e": "In inglese comune: «a post» è un palo, oppure il servizio postale.",
+"x": "Stringere l'utensile nella torretta portautensili."
+}
+},
+{
+"k": "Practical Metalworking|Turning",
+"it": {
+"t": "Tornitura",
+"s": "Tagliare al tornio un pezzo di metallo che gira per ottenere una forma rotonda.",
+"e": "In inglese comune: «to turn» significa cambiare direzione.",
+"x": "La tornitura riduce il diametro della barra."
+}
+},
+{
+"k": "Practical Metalworking|Vernier calipers",
+"it": {
+"t": "Calibro a corsoio",
+"s": "Uno strumento che misura l'esterno, l'interno e la profondità con grande precisione.",
+"e": "Non è una parola comune.",
+"x": "Usare un calibro a corsoio per misurare il diametro."
+}
+},
+{
+"k": "Practical Metalworking|Weld bead",
+"it": {
+"t": "Cordone di saldatura",
+"s": "La linea di metallo che si forma quando si salda.",
+"e": "In inglese comune: «a bead» è una piccola palla rotonda.",
+"x": "Il cordone di saldatura deve essere liscio e regolare."
+}
+},
+{
+"k": "Practical Metalworking|Weld distortion",
+"it": {
+"t": "Deformazione da saldatura",
+"s": "Quando un pezzo cambia forma a causa del calore della saldatura.",
+"e": "In inglese comune: «distortion» significa un cambio di forma.",
+"x": "I punti di saldatura aiutano a ridurre la deformazione da saldatura."
+}
+},
+{
+"k": "Practical Metalworking|Weld penetration",
+"it": {
+"t": "Penetrazione della saldatura",
+"s": "Quanto in profondità la saldatura entra nel metallo.",
+"e": "In inglese comune: «to penetrate» significa entrare dentro.",
+"x": "Una buona penetrazione della saldatura dà un giunto resistente."
+}
+},
+{
+"k": "Practical Metalworking|Welding",
+"it": {
+"t": "Saldatura",
+"s": "Unire i metalli facendoli fondere insieme, spesso con un metallo d'apporto.",
+"e": "In inglese comune: «joining» (unire).",
+"x": "La saldatura unisce due piastre d'acciaio."
+}
+},
+{
+"k": "Practical Metalworking|Wet-and-dry paper",
+"it": {
+"t": "Carta abrasiva all'acqua",
+"s": "Una carta vetrata impermeabile che si può usare con l'acqua.",
+"e": "In inglese comune: «wet» significa con acqua e «dry» significa senza.",
+"x": "Usare la carta abrasiva all'acqua per levigare il metallo."
+}
+},
+{
+"k": "Practical Metalworking|Work holding",
+"it": {
+"t": "Bloccaggio del pezzo",
+"s": "Tenere il pezzo fermo in modo che non si muova mentre ci si lavora.",
+"e": "In inglese comune: «work» significa un lavoro.",
+"x": "Il bloccaggio del pezzo in una morsa è più sicuro."
+}
+},
+{
+"k": "Practical Metalworking|Working drawing",
+"it": {
+"t": "Disegno di officina",
+"s": "Un disegno tecnico con le misure che dice come costruire il pezzo.",
+"e": "In inglese comune: «working» significa fare un lavoro.",
+"x": "Il disegno di officina mostra le misure dei fori."
+}
+},
+{
+"k": "Practical Woodworking|Abrasion",
+"it": {
+"t": "Abrasione",
+"s": "Strofinare una superficie con qualcosa di ruvido, come la carta vetrata, per renderla liscia.",
+"e": "In inglese comune: «a scrape» sulla pelle, un graffio.",
+"x": "L'abrasione toglie i segni lasciati dalla pialla."
+}
+},
+{
+"k": "Practical Woodworking|Adjusting lever",
+"it": {
+"t": "Leva di regolazione",
+"s": "La parte di una pialla che sposta il ferro di lato per mettere la lama in piano.",
+"e": "In inglese comune: «a lever» è una barra che si spinge per muovere qualcosa.",
+"x": "Muovere la leva di regolazione per rendere il taglio in piano."
+}
+},
+{
+"k": "Practical Woodworking|Band saw",
+"it": {
+"t": "Sega a nastro",
+"s": "Una sega meccanica con un lungo anello di acciaio dentato che gira su due ruote. Taglia le curve.",
+"e": "In inglese comune: «a band» è anche un gruppo di musicisti.",
+"x": "Usare la sega a nastro per tagliare una curva nell'asse."
+}
+},
+{
+"k": "Practical Woodworking|Belt sander",
+"it": {
+"t": "Levigatrice a nastro",
+"s": "Una macchina con un anello mobile di carta abrasiva che leviga in fretta il legno.",
+"e": "In inglese comune: «a belt» tiene su i pantaloni.",
+"x": "La levigatrice a nastro leviga il piano del tavolo."
+}
+},
+{
+"k": "Practical Woodworking|Bench hook",
+"it": {
+"t": "Appoggio da banco",
+"s": "Una tavola piatta che si aggancia al bordo del banco. Tiene fermo il legno mentre lo si sega.",
+"e": "Non è un'espressione comune.",
+"x": "Mettere il legno contro l'appoggio da banco e segare."
+}
+},
+{
+"k": "Practical Woodworking|Bench vice",
+"it": {
+"t": "Morsa da banco",
+"s": "Uno strumento fissato al banco. Le sue ganasce stringono forte il legno.",
+"e": "In inglese comune: «a vice» è un brutto vizio.",
+"x": "Tenere il legno nella morsa da banco."
+}
+},
+{
+"k": "Practical Woodworking|Between-centres turning",
+"it": {
+"t": "Tornitura tra le punte",
+"s": "Tornire il legno al tornio tenendolo fermo tra due punte, la testa e il contropunta.",
+"e": "Non è un'espressione comune.",
+"x": "Le gambe dei tavoli si fanno con la tornitura tra le punte."
+}
+},
+{
+"k": "Practical Woodworking|Bevel-edged chisel",
+"it": {
+"t": "Scalpello a spigoli smussati",
+"s": "Uno scalpello con i lati inclinati per arrivare negli angoli.",
+"e": "In inglese comune: «a chisel» è uno strumento per scolpire la pietra.",
+"x": "Usare uno scalpello a spigoli smussati per pulire un angolo."
+}
+},
+{
+"k": "Practical Woodworking|Biscuit joint",
+"it": {
+"t": "Giunto a lamelle",
+"s": "Un giunto in cui un pezzo di legno piatto e ovale (la lamella) entra in cave di due tavole. La colla lo fa gonfiare e tenere.",
+"e": "In inglese comune: «a biscuit» è qualcosa che si mangia.",
+"x": "Usare giunti a lamelle per unire due tavole di testa."
+}
+},
+{
+"k": "Practical Woodworking|Block plane",
+"it": {
+"t": "Pialletto",
+"s": "Una piccola pialla usata per il legno di testa, i bordi e le piccole superfici.",
+"e": "In inglese comune: «a plane» è anche un aeroplano.",
+"x": "Usare un pialletto per rifilare la testa dell'asse."
+}
+},
+{
+"k": "Practical Woodworking|Blockboard",
+"it": {
+"t": "Paniforte",
+"s": "Un pannello spesso con listelli di legno al centro e legno sottile all'esterno.",
+"e": "Non è una parola comune.",
+"x": "Il paniforte si usa per una mensola resistente."
+}
+},
+{
+"k": "Practical Woodworking|Bradawl",
+"it": {
+"t": "Punteruolo",
+"s": "Un piccolo strumento appuntito che fa un foro di partenza per una vite.",
+"e": "Non è una parola comune.",
+"x": "Fare un foro con il punteruolo prima di avvitare."
+}
+},
+{
+"k": "Practical Woodworking|Bridle joint",
+"it": {
+"t": "Giunto a forcella",
+"s": "Un giunto in cui una fessura in un pezzo riceve una linguetta all'estremità di un altro pezzo.",
+"e": "In inglese comune: «a bridle» è parte dei finimenti di un cavallo.",
+"x": "Un giunto a forcella si usa per l'angolo di un telaio."
+}
+},
+{
+"k": "Practical Woodworking|Bull-nose plane",
+"it": {
+"t": "Pialla a naso di toro",
+"s": "Una pialla corta con la lama vicina alla parte anteriore. Può piallare vicino a un angolo.",
+"e": "In inglese comune: «a bull» è un toro.",
+"x": "Usare una pialla a naso di toro per pulire l'interno di una battuta."
+}
+},
+{
+"k": "Practical Woodworking|Cap iron",
+"it": {
+"t": "Controferro",
+"s": "Un pezzo di metallo appoggiato sulla lama di una pialla. Controlla il truciolo.",
+"e": "In inglese comune: «a cap» è un cappello o un coperchio.",
+"x": "Montare il controferro vicino al filo della lama."
+}
+},
+{
+"k": "Practical Woodworking|Carcase construction",
+"it": {
+"t": "Costruzione a cassone",
+"s": "Costruire una forma a scatola con pannelli uniti, come un armadio.",
+"e": "In inglese comune: «a carcass» è il corpo di un animale morto.",
+"x": "Una cassettiera usa la costruzione a cassone."
+}
+},
+{
+"k": "Practical Woodworking|Cedar",
+"it": {
+"t": "Cedro",
+"s": "Un legno tenero che ha un buon odore e dura a lungo all'aperto.",
+"e": "Non è una parola comune.",
+"x": "Il cedro si usa per i capanni da giardino."
+}
+},
+{
+"k": "Practical Woodworking|Chipboard",
+"it": {
+"t": "Truciolare",
+"s": "Un pannello fatto di piccoli trucioli di legno incollati e pressati.",
+"e": "In inglese comune: «a chip» è un piccolo pezzo, oppure una patatina fritta.",
+"x": "I mobili economici da montare sono fatti di truciolare."
+}
+},
+{
+"k": "Practical Woodworking|Combination plane",
+"it": {
+"t": "Pialla combinata",
+"s": "Una pialla con molti ferri diversi, usata per fare scanalature e forme.",
+"e": "In inglese comune: «a combination» è un insieme.",
+"x": "Usare una pialla combinata per fare una modanatura."
+}
+},
+{
+"k": "Practical Woodworking|Coping saw",
+"it": {
+"t": "Seghetto da traforo",
+"s": "Una sega con una lama sottile in un telaio. Taglia le curve.",
+"e": "Non è una parola comune.",
+"x": "Usare un seghetto da traforo per tagliare una curva."
+}
+},
+{
+"k": "Practical Woodworking|Corner rebate joint",
+"it": {
+"t": "Giunto d'angolo a battuta",
+"s": "Un giunto d'angolo in cui un pezzo ha un gradino tagliato nel bordo per ricevere l'altro pezzo.",
+"e": "In inglese comune: «a rebate» è un rimborso di denaro.",
+"x": "Il fondo di un cassetto può usare un giunto d'angolo a battuta."
+}
+},
+{
+"k": "Practical Woodworking|Countersink bit",
+"it": {
+"t": "Punta svasatrice",
+"s": "Una punta che fa un foro a forma di cono così la testa della vite resta a filo.",
+"e": "Non è una parola comune.",
+"x": "Usare una punta svasatrice così la testa della vite è piatta."
+}
+},
+{
+"k": "Practical Woodworking|Cramping blocks (Scrap blocks)",
+"it": {
+"t": "Blocchetti di protezione",
+"s": "Piccoli pezzi di legno di scarto tra il morsetto e il pezzo. Evitano che il morsetto segni la superficie.",
+"e": "In inglese comune: «a block» è un pezzo di legno.",
+"x": "Mettere i blocchetti di protezione sotto il morsetto a C per evitare ammaccature."
+}
+},
+{
+"k": "Practical Woodworking|Cross halving joint",
+"it": {
+"t": "Giunto a mezzo legno a croce",
+"s": "Un giunto in cui due pezzi si incrociano. Si toglie metà dello spessore da ogni pezzo così stanno in piano.",
+"e": "In inglese comune: «halving» significa dividere per due.",
+"x": "Un giunto a mezzo legno a croce si usa in un traliccio."
+}
+},
+{
+"k": "Practical Woodworking|Cross-cut saw",
+"it": {
+"t": "Sega per tagli trasversali",
+"s": "Una sega con denti per tagliare attraverso la fibra.",
+"e": "In inglese comune: «a cross» è una X, oppure una persona arrabbiata.",
+"x": "Usare una sega per tagli trasversali per tagliare l'asse a misura."
+}
+},
+{
+"k": "Practical Woodworking|Cupping / Warping",
+"it": {
+"t": "Imbarcamento / Deformazione",
+"s": "Quando una tavola si piega perché asciuga in modo non uniforme. L'imbarcamento è una curvatura nella larghezza.",
+"e": "In inglese comune: «a cup» serve per bere.",
+"x": "La tavola è imbarcata, quindi non è piatta."
+}
+},
+{
+"k": "Practical Woodworking|Cutting gauge",
+"it": {
+"t": "Truschino a lama",
+"s": "Uno strumento con una piccola lama a coltello. Traccia una linea lungo la fibra o attraverso.",
+"e": "In inglese comune: «a gauge» è uno strumento di misura.",
+"x": "Usare un truschino a lama per tracciare una linea attraverso la fibra."
+}
+},
+{
+"k": "Practical Woodworking|Cutting iron",
+"it": {
+"t": "Ferro della pialla",
+"s": "La lama tagliente di una pialla che taglia trucioli sottili.",
+"e": "In inglese comune: «iron» è un metallo, oppure un apparecchio per stirare i vestiti.",
+"x": "Affilare il ferro della pialla su una pietra."
+}
+},
+{
+"k": "Practical Woodworking|Cutting list",
+"it": {
+"t": "Distinta di taglio",
+"s": "Un elenco di tutti i pezzi necessari, con le misure e il numero.",
+"e": "In inglese comune: «a list» di cose.",
+"x": "La distinta di taglio indica quattro gambe lunghe 400 mm."
+}
+},
+{
+"k": "Practical Woodworking|Danish oil",
+"it": {
+"t": "Olio danese",
+"s": "Un olio fluido che penetra nel legno. Lo protegge e fa risaltare la venatura.",
+"e": "Non è un'espressione comune.",
+"x": "Passare l'olio danese sul tavolo con uno straccio."
+}
+},
+{
+"k": "Practical Woodworking|Diametric dimension",
+"it": {
+"t": "Quota di diametro",
+"s": "Una misura su un disegno che indica il diametro di un cerchio.",
+"e": "Non è un'espressione comune.",
+"x": "La quota di diametro del tassello è 10 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dip coating",
+"it": {
+"t": "Rivestimento per immersione",
+"s": "Una finitura in cui un oggetto viene immerso in un rivestimento liquido e poi tirato fuori.",
+"e": "In inglese comune: «to dip» significa mettere in fretta qualcosa in un liquido.",
+"x": "Il manico di un utensile può essere rivestito per immersione."
+}
+},
+{
+"k": "Practical Woodworking|Disc sander",
+"it": {
+"t": "Levigatrice a disco",
+"s": "Una macchina con un disco rotondo di carta abrasiva che gira.",
+"e": "In inglese comune: «a disc» è un cerchio piatto.",
+"x": "Usare una levigatrice a disco per levigare un bordo curvo."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail halving",
+"it": {
+"t": "Giunto a mezzo legno a coda di rondine",
+"s": "Un giunto a mezzo legno con i lati inclinati che impedisce ai due pezzi di staccarsi.",
+"e": "Non è un'espressione comune.",
+"x": "Un giunto a mezzo legno a coda di rondine tiene insieme un telaio."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail joint",
+"it": {
+"t": "Giunto a coda di rondine",
+"s": "Un giunto resistente con code e incastri a forma di cuneo che si bloccano insieme.",
+"e": "Non è una parola comune.",
+"x": "I cassetti hanno spesso giunti a coda di rondine."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail template",
+"it": {
+"t": "Sagoma per code di rondine",
+"s": "Una guida per tracciare l'angolo di una coda di rondine.",
+"e": "Non è un'espressione comune.",
+"x": "Usare la sagoma per code di rondine per tracciare le code."
+}
+},
+{
+"k": "Practical Woodworking|Dowel",
+"it": {
+"t": "Tassello",
+"s": "Un breve perno rotondo di legno che allinea e rinforza un giunto.",
+"e": "Non è una parola comune.",
+"x": "Spingere un tassello nel foro con la colla."
+}
+},
+{
+"k": "Practical Woodworking|Dowel joint",
+"it": {
+"t": "Giunto a tasselli",
+"s": "Un giunto in cui perni rotondi di legno entrano in fori di entrambi i pezzi.",
+"e": "Non è un'espressione comune.",
+"x": "Un giunto a tasselli unisce la traversa alla gamba."
+}
+},
+{
+"k": "Practical Woodworking|Dowel rod",
+"it": {
+"t": "Tondino di legno",
+"s": "Un lungo bastone rotondo di legno che si taglia in tasselli.",
+"e": "Non è un'espressione comune.",
+"x": "Tagliare il tondino di legno in pezzi da 30 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dry cramping",
+"it": {
+"t": "Montaggio a secco",
+"s": "Mettere insieme il giunto con i morsetti e senza colla per controllare che combaci.",
+"e": "In inglese comune: «dry» significa non bagnato.",
+"x": "Fare un montaggio a secco prima di incollare."
+}
+},
+{
+"k": "Practical Woodworking|Epoxy resin",
+"it": {
+"t": "Resina epossidica",
+"s": "Una colla forte a due componenti. Si mescolano due liquidi e indurisce.",
+"e": "Non è una parola comune.",
+"x": "Mescolare la resina epossidica e stenderla sul giunto."
+}
+}
+]

@@ -1,0 +1,264 @@
+## Practical Metalworking|Hacksaw
+zh: 钢锯（手锯） ¦ 锯条很薄、可更换，用来锯金属的锯。 ¦ 日常英语中：不是常用词。 ¦ 用钢锯锯断钢棒。
+pl: Piłka do metalu (hacksaw) ¦ Piła z cienkim wymiennym brzeszczotem do cięcia metalu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj piłki do metalu, aby przeciąć pręt stalowy.
+ur: ہیک سا (Hacksaw) ¦ پتلے بدلے جا سکنے والے پھل والی آری جو دھات کاٹنے کے لیے ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ فولادی سلاخ کاٹنے کے لیے ہیک سا استعمال کریں۔
+ar: منشار المعادن (Hacksaw) ¦ منشار بشفرة رفيعة قابلة للاستبدال لقطع المعدن. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم منشار المعادن لقطع القضيب الفولاذي.
+uk: Ножівка по металу (hacksaw) ¦ Пилка з тонким змінним полотном для різання металу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте ножівку по металу, щоб відрізати сталевий пруток.
+## Practical Metalworking|Heat treatment
+zh: 热处理 ¦ 以可控的方式加热和冷却金属，以改变其性能。 ¦ 日常英语中：treatment 是医疗护理（治疗）。 ¦ 热处理使钢变得更硬。
+pl: Obróbka cieplna (heat treatment) ¦ Kontrolowane nagrzewanie i chłodzenie metalu w celu zmiany jego właściwości. ¦ W zwykłym angielskim: „treatment” to leczenie. ¦ Obróbka cieplna czyni stal twardszą.
+ur: حرارتی علاج (Heat treatment) ¦ دھات کو قابو میں رکھ کر گرم اور ٹھنڈا کرنا تاکہ اس کی خصوصیات بدلیں۔ ¦ عام انگریزی میں: treatment طبی علاج ہے۔ ¦ حرارتی علاج اسٹیل کو زیادہ سخت بناتا ہے۔
+ar: المعالجة الحرارية (Heat treatment) ¦ تسخين المعدن وتبريده بطريقة مضبوطة لتغيير خصائصه. ¦ في الإنجليزية اليومية: «treatment» رعاية طبية (علاج). ¦ تجعل المعالجة الحرارية الفولاذ أصلب.
+uk: Термообробка (heat treatment) ¦ Контрольоване нагрівання й охолодження металу для зміни його властивостей. ¦ У звичайній англійській: treatment — медичне лікування. ¦ Термообробка робить сталь твердішою.
+## Practical Metalworking|Heat-affected zone
+zh: 热影响区 ¦ 焊缝旁边因受热而改变了性质、但没有熔化的那片金属。 ¦ 日常英语中：不是常用短语。 ¦ 热影响区可能会比较脆弱。
+pl: Strefa wpływu ciepła (heat-affected zone) ¦ Obszar metalu obok spoiny, który zmienił się pod wpływem ciepła, ale się nie stopił. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Strefa wpływu ciepła może być słabsza.
+ur: حرارت سے متاثرہ علاقہ (Heat-affected zone) ¦ ویلڈ کے ساتھ دھات کا وہ حصہ جو حرارت سے بدل گیا ہو لیکن پگھلا نہ ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ حرارت سے متاثرہ علاقہ کمزور ہو سکتا ہے۔
+ar: منطقة التأثر بالحرارة (Heat-affected zone) ¦ المنطقة المعدنية المجاورة للّحام التي تغيّرت بسبب الحرارة دون أن تنصهر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ قد تكون منطقة التأثر بالحرارة أضعف.
+uk: Зона термічного впливу (heat-affected zone) ¦ Ділянка металу поряд зі зварним швом, що змінилася від тепла, але не розплавилася. ¦ У звичайній англійській: це не поширена фраза. ¦ Зона термічного впливу може бути слабшою.
+## Practical Metalworking|High-carbon steel
+zh: 高碳钢 ¦ 含碳量高的钢。可以做得很硬。 ¦ 日常英语中：carbon 在铅笔芯里。 ¦ 凿子是用高碳钢做的。
+pl: Stal wysokowęglowa (high-carbon steel) ¦ Stal z dużą ilością węgla. Można ją zahartować na bardzo twardą. ¦ W zwykłym angielskim: węgiel jest w grafitowym wkładzie ołówka. ¦ Przecinak jest zrobiony ze stali wysokowęglowej.
+ur: زیادہ کاربن والا اسٹیل (High-carbon steel) ¦ بہت کاربن والا اسٹیل۔ اسے بہت سخت بنایا جا سکتا ہے۔ ¦ عام انگریزی میں: carbon پنسل کی نوک میں ہوتا ہے۔ ¦ چھینی زیادہ کاربن والے اسٹیل سے بنتی ہے۔
+ar: الفولاذ عالي الكربون (High-carbon steel) ¦ فولاذ فيه كربون كثير. يمكن جعله صلبًا جدًا. ¦ في الإنجليزية اليومية: الكربون موجود في رصاص القلم. ¦ يُصنع الإزميل من الفولاذ عالي الكربون.
+uk: Високовуглецева сталь (high-carbon steel) ¦ Сталь із великим вмістом вуглецю. Її можна зробити дуже твердою. ¦ У звичайній англійській: вуглець є в грифелі олівця. ¦ Зубило зроблене з високовуглецевої сталі.
+## Practical Metalworking|Junior hacksaw
+zh: 小钢锯 ¦ 用来锯薄金属的小型钢锯。 ¦ 日常英语中：junior 的意思是年纪较小。 ¦ 用小钢锯锯细棒。
+pl: Mała piłka do metalu (junior hacksaw) ¦ Mała piłka do metalu do cięcia cienkiego metalu. ¦ W zwykłym angielskim: „junior” znaczy młodszy. ¦ Użyj małej piłki do metalu do cienkiego pręta.
+ur: جونیئر ہیک سا (Junior hacksaw) ¦ چھوٹی ہیک سا جو پتلی دھات کاٹنے کے لیے ہے۔ ¦ عام انگریزی میں: junior کا مطلب کم عمر۔ ¦ پتلی سلاخ کے لیے جونیئر ہیک سا استعمال کریں۔
+ar: منشار المعادن الصغير (Junior hacksaw) ¦ منشار معادن صغير لقطع المعدن الرقيق. ¦ في الإنجليزية اليومية: «junior» تعني أصغر سنًّا. ¦ استخدم منشار المعادن الصغير لقضيب رفيع.
+uk: Мала ножівка по металу (junior hacksaw) ¦ Невелика ножівка по металу для різання тонкого металу. ¦ У звичайній англійській: junior означає молодший. ¦ Використайте малу ножівку по металу для тонкого прутка.
+## Practical Metalworking|Lathe
+zh: 车床 ¦ 让工件旋转、用切削刀具加工成形的机器。 ¦ 日常英语中：不是常用词。 ¦ 在车床上车削圆棒。
+pl: Tokarka (lathe) ¦ Maszyna, która obraca przedmiot, podczas gdy narzędzie skrawające nadaje mu kształt. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Toczy pręt okrągły na tokarce.
+ur: لیتھ / خراد مشین (Lathe) ¦ مشین جو کام کو گھماتی ہے جبکہ کاٹنے والا اوزار اسے شکل دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ گول سلاخ کو لیتھ پر تراشیں۔
+ar: المخرطة (Lathe) ¦ آلة تدير الشغلة بينما تشكّلها أداة قطع. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اخرط القضيب المستدير على المخرطة.
+uk: Токарний верстат (lathe) ¦ Верстат, що обертає заготовку, поки різальний інструмент надає їй форми. ¦ У звичайній англійській: це не повсякденне слово. ¦ Обточіть круглий пруток на токарному верстаті.
+## Practical Metalworking|MIG welding
+zh: MIG 焊（熔化极惰性气体保护焊） ¦ 使用通过焊枪送出的焊丝和保护气体的焊接。 ¦ 日常英语中：MIG 的意思是金属惰性气体（metal inert gas）。 ¦ MIG 焊焊接钢材很快。
+pl: Spawanie MIG (MIG welding) ¦ Spawanie z użyciem drutu podawanego przez pistolet i gazu osłonowego. ¦ W zwykłym angielskim: MIG oznacza „metal inert gas” (metal i gaz obojętny). ¦ Spawanie MIG stali jest szybkie.
+ur: MIG ویلڈنگ (میٹل انرٹ گیس ویلڈنگ) ¦ ایسی ویلڈنگ جس میں گن سے تار گزرتی ہے اور حفاظتی گیس استعمال ہوتی ہے۔ ¦ عام انگریزی میں: MIG کا مطلب metal inert gas ہے۔ ¦ اسٹیل کے لیے MIG ویلڈنگ تیز ہے۔
+ar: لحام MIG (لحام القوس المعدني بالغاز الخامل) ¦ لحام يستخدم سلكًا يُغذّى عبر مسدس وغازًا واقيًا. ¦ في الإنجليزية اليومية: MIG تعني metal inert gas (معدن وغاز خامل). ¦ لحام MIG سريع للفولاذ.
+uk: Зварювання MIG (зварювання плавким електродом у інертному газі) ¦ Зварювання з використанням дроту, що подається через пістолет, і захисного газу. ¦ У звичайній англійській: MIG означає metal inert gas (метал і інертний газ). ¦ Зварювання MIG швидке для сталі.
+## Practical Metalworking|MMA welding
+zh: MMA 焊（手工电弧焊） ¦ 用带药皮的焊条（电极）熔化来焊接。也叫焊条电弧焊。 ¦ 日常英语中：MMA 的意思是手工金属电弧（manual metal arc）。 ¦ MMA 焊可用于户外。
+pl: Spawanie MMA (MMA welding) ¦ Spawanie powlekaną elektrodą (otuliną), która się topi. Nazywane też spawaniem elektrodą otuloną. ¦ W zwykłym angielskim: MMA oznacza „manual metal arc” (ręczny łuk metalowy). ¦ Spawanie MMA stosuje się na zewnątrz.
+ur: MMA ویلڈنگ (دستی دھاتی قوس ویلڈنگ) ¦ کوٹنگ والی چھڑی (الیکٹروڈ) سے ویلڈنگ جو پگھلتی ہے۔ اسے اسٹک ویلڈنگ بھی کہتے ہیں۔ ¦ عام انگریزی میں: MMA کا مطلب manual metal arc ہے۔ ¦ MMA ویلڈنگ باہر کھلی جگہ میں استعمال ہوتی ہے۔
+ar: لحام MMA (لحام القوس المعدني اليدوي) ¦ لحام بقضيب مغطّى (قطب كهربائي) ينصهر. يُسمى أيضًا اللحام بالقضيب. ¦ في الإنجليزية اليومية: MMA تعني manual metal arc (قوس معدني يدوي). ¦ يُستخدم لحام MMA في الهواء الطلق.
+uk: Зварювання MMA (ручне дугове зварювання) ¦ Зварювання покритим електродом (стрижнем), що плавиться. Також називається зварюванням штучним електродом. ¦ У звичайній англійській: MMA означає manual metal arc (ручна металева дуга). ¦ Зварювання MMA використовують просто неба.
+## Practical Metalworking|Mandrel
+zh: 芯杆（拉铆芯） ¦ 穿过抽芯铆钉、用来拉紧铆钉的细杆。 ¦ 日常英语中：不是常用词。 ¦ 铆钉拉紧后，芯杆会折断。
+pl: Trzpień (mandrel) ¦ Cienki trzpień przeciągany przez nit zrywalny, aby go osadzić. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Trzpień odłamuje się po osadzeniu nitu.
+ur: مینڈرل (Mandrel) ¦ پتلی کیل جو بلائنڈ رویٹ کو لگانے کے لیے اس میں سے کھینچی جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ رویٹ لگتے ہی مینڈرل ٹوٹ جاتی ہے۔
+ar: السِّفط (Mandrel) ¦ الدبوس الرفيع الذي يُسحب عبر البرشام الأعمى لتثبيته. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ ينكسر السِّفط عند تثبيت البرشام.
+uk: Стрижень заклепки (mandrel) ¦ Тонкий стрижень, що протягується крізь витяжну заклепку, щоб її встановити. ¦ У звичайній англійській: це не повсякденне слово. ¦ Стрижень обривається, коли заклепку встановлено.
+## Practical Metalworking|Marking out
+zh: 划线 ¦ 切割或成形之前，在金属上画线和做标记。 ¦ 日常英语中：marking 是批改作业。 ¦ 用划针划线。
+pl: Trasowanie (marking out) ¦ Rysowanie linii i znaków na metalu przed cięciem lub kształtowaniem. ¦ W zwykłym angielskim: „marking” to sprawdzanie prac domowych. ¦ Wykonaj trasowanie rysikiem.
+ur: نشان لگانا / مارکنگ آؤٹ (Marking out) ¦ کاٹنے یا شکل دینے سے پہلے دھات پر لکیریں اور نشان لگانا۔ ¦ عام انگریزی میں: marking ہوم ورک جانچنا ہے۔ ¦ اسکرائبر سے مارکنگ آؤٹ کریں۔
+ar: التخطيط (Marking out) ¦ رسم خطوط وعلامات على المعدن قبل قطعه أو تشكيله. ¦ في الإنجليزية اليومية: «marking» تصحيح الواجبات. ¦ أجرِ التخطيط بإبرة التخطيط.
+uk: Розмітка (marking out) ¦ Креслення ліній і позначок на металі перед різанням чи формуванням. ¦ У звичайній англійській: marking — перевірка домашніх завдань. ¦ Виконайте розмітку рисуванням.
+## Practical Metalworking|Micrometer
+zh: 千分尺（螺旋测微器） ¦ 用螺杆测量非常小尺寸的精密工具。 ¦ 日常英语中：不是常用词。 ¦ 用千分尺测量 5 毫米的棒。
+pl: Mikrometr (micrometer) ¦ Precyzyjne narzędzie, które mierzy bardzo małe wymiary za pomocą śruby. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj mikrometru, aby zmierzyć pręt 5 mm.
+ur: مائیکرومیٹر (Micrometer) ¦ درست اوزار جو پیچ کے ذریعے بہت چھوٹی پیمائشیں ناپتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ 5 ملی میٹر کی سلاخ ناپنے کے لیے مائیکرومیٹر استعمال کریں۔
+ar: الميكرومتر (Micrometer) ¦ أداة دقيقة تقيس أحجامًا صغيرة جدًا باستخدام برغي. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم الميكرومتر لقياس قضيب 5 ملم.
+uk: Мікрометр (micrometer) ¦ Точний інструмент, що вимірює дуже малі розміри за допомогою гвинта. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте мікрометр, щоб виміряти пруток 5 мм.
+## Practical Metalworking|Mild steel
+zh: 低碳钢 ¦ 含碳量低的常见钢。容易切割、弯曲和焊接。 ¦ 日常英语中：mild 的意思是不强烈。 ¦ 框架是用低碳钢做的。
+pl: Stal miękka (mild steel) ¦ Powszechna stal o niskiej zawartości węgla. Łatwo ją ciąć, giąć i spawać. ¦ W zwykłym angielskim: „mild” znaczy łagodny, niemocny. ¦ Rama jest zrobiona ze stali miękkiej.
+ur: ہلکا اسٹیل (Mild steel) ¦ عام اسٹیل جس میں کاربن کم ہوتا ہے۔ اسے کاٹنا، موڑنا اور ویلڈ کرنا آسان ہے۔ ¦ عام انگریزی میں: mild کا مطلب تیز نہیں (نرم)۔ ¦ فریم ہلکے اسٹیل سے بنا ہے۔
+ar: الفولاذ الطري (Mild steel) ¦ فولاذ شائع منخفض الكربون. يسهل قطعه وثنيه ولحامه. ¦ في الإنجليزية اليومية: «mild» تعني غير قوي (معتدل). ¦ الإطار مصنوع من الفولاذ الطري.
+uk: М'яка сталь (mild steel) ¦ Поширена сталь з низьким вмістом вуглецю. Її легко різати, гнути й зварювати. ¦ У звичайній англійській: mild означає не сильний (м'який). ¦ Рама зроблена з м'якої сталі.
+## Practical Metalworking|Non-ferrous metal
+zh: 有色金属（不含铁） ¦ 不含铁的金属，例如铜或铝。 ¦ 日常英语中：不是常用词。 ¦ 铜是有色金属。
+pl: Metal nieżelazny (non-ferrous metal) ¦ Metal bez żelaza, na przykład miedź lub aluminium. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Miedź jest metalem nieżelaznym.
+ur: بغیر لوہے والی دھات (Non-ferrous metal) ¦ ایسی دھات جس میں لوہا نہ ہو، جیسے تانبا یا ایلومینیم۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تانبا بغیر لوہے والی دھات ہے۔
+ar: المعدن غير الحديدي (Non-ferrous metal) ¦ معدن لا يحتوي على الحديد، مثل النحاس أو الألمنيوم. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ النحاس معدن غير حديدي.
+uk: Кольоровий метал (non-ferrous metal) ¦ Метал без заліза, наприклад мідь чи алюміній. ¦ У звичайній англійській: це не повсякденне слово. ¦ Мідь — кольоровий метал.
+## Practical Metalworking|Normalising
+zh: 正火 ¦ 把钢加热后让它在空气中冷却，使组织均匀。 ¦ 日常英语中：不是常用词。 ¦ 正火可消除钢中的应力。
+pl: Normalizowanie (normalising) ¦ Nagrzewanie stali i pozwolenie jej ostygnąć na powietrzu, aby struktura była jednorodna. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Normalizowanie usuwa naprężenia w stali.
+ur: نارملائزنگ (Normalising) ¦ اسٹیل کو گرم کر کے ہوا میں ٹھنڈا ہونے دینا تاکہ ساخت یکساں ہو جائے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ نارملائزنگ اسٹیل کا اندرونی دباؤ ختم کرتی ہے۔
+ar: التطبيع الحراري (Normalising) ¦ تسخين الفولاذ وتركه يبرد في الهواء ليصبح تركيبه متجانسًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يزيل التطبيع الحراري الإجهادات في الفولاذ.
+uk: Нормалізація (normalising) ¦ Нагрівання сталі й охолодження на повітрі, щоб структура стала однорідною. ¦ У звичайній англійській: це не повсякденне слово. ¦ Нормалізація знімає напруження в сталі.
+## Practical Metalworking|Odd-leg calipers
+zh: 单脚卡钳（划线卡钳） ¦ 一条腿弯曲的划线工具，能划出与边缘平行的线。 ¦ 日常英语中：不是常用词。 ¦ 用单脚卡钳划出距边缘 10 毫米的线。
+pl: Cyrkiel traserski jednostronny (odd-leg calipers) ¦ Narzędzie traserskie z jedną zagiętą nogą, które rysuje linię równoległą do krawędzi. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj cyrkla jednostronnego, aby zaznaczyć linię 10 mm od krawędzi.
+ur: اوڈ لیگ کیلیپرز (Odd-leg calipers) ¦ نشان لگانے کا اوزار جس کی ایک ٹانگ مڑی ہوتی ہے اور جو کنارے کے متوازی لکیر کھینچتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کنارے سے 10 ملی میٹر پر لکیر لگانے کے لیے اوڈ لیگ کیلیپرز استعمال کریں۔
+ar: الفرجار أحادي الساق المعقوفة (Odd-leg calipers) ¦ أداة تعليم بساق واحدة معقوفة تخط خطًّا موازيًا للحافة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم الفرجار أحادي الساق لتعليم خط على بعد 10 ملم من الحافة.
+uk: Несиметричний циркуль (odd-leg calipers) ¦ Розмічальний інструмент з однією зігнутою ніжкою, що проводить лінію, паралельну краю. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте несиметричний циркуль, щоб провести лінію на 10 мм від краю.
+## Practical Metalworking|PPE
+zh: PPE（个人防护装备） ¦ 护目镜和手套等安全装备。意思是个人防护装备。 ¦ 日常英语中：不是常用词。读作逐个字母念出来。 ¦ 在车间里一定要穿戴 PPE。
+pl: ŚOI / PPE (środki ochrony indywidualnej) ¦ Sprzęt ochronny, taki jak gogle i rękawice. Skrót od „personal protective equipment”. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się je literami: P-P-E. ¦ Zawsze noś PPE w warsztacie.
+ur: PPE (ذاتی حفاظتی سامان) ¦ حفاظتی سامان جیسے چشمے اور دستانے۔ اس کا مطلب personal protective equipment ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ پڑھ کر بولتے ہیں۔ ¦ ورکشاپ میں ہمیشہ PPE پہنیں۔
+ar: PPE (معدات الوقاية الشخصية) ¦ معدات سلامة مثل النظارات الواقية والقفازات. تعني personal protective equipment. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ ارتدِ PPE دائمًا في الورشة.
+uk: ЗІЗ / PPE (засоби індивідуального захисту) ¦ Захисне спорядження, як-от окуляри й рукавиці. Означає personal protective equipment. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється по літерах. ¦ Завжди носіть ЗІЗ (PPE) у майстерні.
+## Practical Metalworking|Parallel turning
+zh: 车外圆（等径车削） ¦ 车削车床上的棒料，使其直径沿长度处处相同。 ¦ 日常英语中：平行线永远不会相交。 ¦ 车外圆能做出光滑的圆柱。
+pl: Toczenie równoległe (parallel turning) ¦ Toczenie pręta na tokarce tak, aby średnica była taka sama na całej długości. ¦ W zwykłym angielskim: linie równoległe nigdy się nie spotykają. ¦ Toczenie równoległe daje gładki walec.
+ur: متوازی خراد (Parallel turning) ¦ لیتھ پر سلاخ کو یوں تراشنا کہ لمبائی کے ساتھ قطر ایک جیسا رہے۔ ¦ عام انگریزی میں: متوازی لکیریں کبھی نہیں ملتیں۔ ¦ متوازی خراد ہموار بیلن بناتی ہے۔
+ar: الخراطة المتوازية (Parallel turning) ¦ خراطة قضيب على المخرطة بحيث يكون القطر نفسه على امتداد طوله. ¦ في الإنجليزية اليومية: الخطوط المتوازية لا تلتقي أبدًا. ¦ تصنع الخراطة المتوازية أسطوانة ناعمة.
+uk: Паралельне точіння (parallel turning) ¦ Обточування прутка на токарному верстаті так, щоб діаметр був однаковий по всій довжині. ¦ У звичайній англійській: паралельні лінії ніколи не зустрічаються. ¦ Паралельне точіння дає гладкий циліндр.
+## Practical Metalworking|Parent metal
+zh: 母材（基体金属） ¦ 被连接的金属。 ¦ 日常英语中：parent 是父亲或母亲。 ¦ 钎焊时母材不会熔化。
+pl: Metal rodzimy (parent metal) ¦ Metal, który jest łączony. ¦ W zwykłym angielskim: „parent” to matka lub ojciec (rodzic). ¦ Metal rodzimy nie topi się podczas lutowania twardego.
+ur: اصل دھات (Parent metal) ¦ وہ دھات جسے جوڑا جا رہا ہو۔ ¦ عام انگریزی میں: parent ماں یا باپ (والدین) ہے۔ ¦ بریزنگ کے دوران اصل دھات نہیں پگھلتی۔
+ar: المعدن الأصلي (Parent metal) ¦ المعدن الذي يجري وصله. ¦ في الإنجليزية اليومية: «parent» أم أو أب (والد). ¦ لا ينصهر المعدن الأصلي أثناء اللحام بالنحاس.
+uk: Основний метал (parent metal) ¦ Метал, який з'єднують. ¦ У звичайній англійській: parent — мати або батько (батько чи мати). ¦ Основний метал не плавиться під час твердого паяння.
+## Practical Metalworking|Parting off
+zh: 切断 ¦ 在车床上把工件切开，使成品零件分离出来。 ¦ 日常英语中：part 的意思是分开。 ¦ 用切断把零件从棒料上切下来。
+pl: Przecinanie (parting off) ¦ Odcinanie gotowej części od pręta na tokarce przez przecięcie przedmiotu. ¦ W zwykłym angielskim: „part” znaczy rozdzielać. ¦ Użyj przecinania, aby odciąć część od pręta.
+ur: پارٹنگ آف / کاٹ کر الگ کرنا (Parting off) ¦ لیتھ میں کام کے آر پار کاٹنا تاکہ تیار پرزہ الگ ہو جائے۔ ¦ عام انگریزی میں: part کا مطلب الگ کرنا۔ ¦ سلاخ سے پرزہ کاٹنے کے لیے پارٹنگ آف استعمال کریں۔
+ar: القطع الفاصل (Parting off) ¦ القطع عبر الشغلة في المخرطة لفصل الجزء المنتهي. ¦ في الإنجليزية اليومية: «part» تعني يفصل. ¦ استخدم القطع الفاصل لقطع الجزء من القضيب.
+uk: Відрізання (parting off) ¦ Прорізання заготовки на токарному верстаті, щоб відокремити готову деталь. ¦ У звичайній англійській: part означає розділяти. ¦ Використайте відрізання, щоб відділити деталь від прутка.
+## Practical Metalworking|Personal protective equipment
+zh: 个人防护装备 ¦ 护目镜、手套和靴子等安全装备。 ¦ 日常英语中：不是常用短语。 ¦ 使用砂轮机时要穿戴个人防护装备。
+pl: Środki ochrony indywidualnej (personal protective equipment) ¦ Sprzęt ochronny, taki jak gogle, rękawice i buty. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Noś środki ochrony indywidualnej, gdy używasz szlifierki.
+ur: ذاتی حفاظتی سامان (Personal protective equipment) ¦ حفاظتی سامان جیسے چشمے، دستانے اور جوتے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ گرائنڈر استعمال کرتے وقت ذاتی حفاظتی سامان پہنیں۔
+ar: معدات الوقاية الشخصية (Personal protective equipment) ¦ معدات سلامة مثل النظارات الواقية والقفازات والأحذية. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ ارتدِ معدات الوقاية الشخصية عند استخدام آلة التجليخ.
+uk: Засоби індивідуального захисту (personal protective equipment) ¦ Захисне спорядження, як-от окуляри, рукавиці й черевики. ¦ У звичайній англійській: це не поширена фраза. ¦ Одягайте засоби індивідуального захисту, коли користуєтеся шліфувальною машиною.
+## Practical Metalworking|Pillar drill
+zh: 立式钻床 ¦ 装在垂直立柱上的钻孔机。能钻出准确笔直的孔。 ¦ 日常英语中：pillar 是高高的柱子。 ¦ 用立式钻床钻孔。
+pl: Wiertarka stołowa kolumnowa (pillar drill) ¦ Maszyna wiercąca na pionowej kolumnie. Wierci dokładne, proste otwory. ¦ W zwykłym angielskim: „pillar” to wysoka kolumna (filar). ¦ Użyj wiertarki kolumnowej, aby wykonać otwór.
+ur: پلر ڈرل (Pillar drill) ¦ ڈرل کرنے والی مشین جو عمودی ستون پر لگی ہوتی ہے۔ یہ درست سیدھے سوراخ بناتی ہے۔ ¦ عام انگریزی میں: pillar لمبا ستون ہے۔ ¦ سوراخ بنانے کے لیے پلر ڈرل استعمال کریں۔
+ar: المثقاب العمودي (Pillar drill) ¦ آلة حفر على عمود رأسي. تحفر ثقوبًا مستقيمة دقيقة. ¦ في الإنجليزية اليومية: «pillar» عمود طويل. ¦ استخدم المثقاب العمودي لعمل الثقب.
+uk: Колонковий свердлильний верстат (pillar drill) ¦ Свердлильний верстат на вертикальній колоні. Свердлить точні прямі отвори. ¦ У звичайній англійській: pillar — висока колона. ¦ Використайте колонковий верстат, щоб зробити отвір.
+## Practical Metalworking|Planishing
+zh: 敲平（锤光） ¦ 在光滑的铁砧上轻轻锤打已成形的薄板金属，以去除痕迹。 ¦ 日常英语中：不是常用词。 ¦ 把碗敲平使其光滑。
+pl: Planowanie młotkiem (planishing) ¦ Lekkie młotkowanie ukształtowanej blachy na gładkim kowadle, aby usunąć ślady. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wyplanuj miskę młotkiem, aby była gładka.
+ur: پلینشنگ (Planishing) ¦ شکل دی ہوئی دھات کی چادر کو ہموار اسٹیک پر ہلکے ہتھوڑے مار کر نشان ہٹانا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پیالے کو ہموار کرنے کے لیے پلینش کریں۔
+ar: التسوية بالطرق (Planishing) ¦ طرق صفيحة معدنية مشكّلة برفق على سندان أملس لإزالة الآثار. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ سوِّ الوعاء بالطرق ليصبح ناعمًا.
+uk: Планіровка (planishing) ¦ Легке проковування сформованого листового металу на гладкій оправці, щоб прибрати сліди. ¦ У звичайній англійській: це не повсякденне слово. ¦ Проплануйте миску, щоб вона стала гладкою.
+## Practical Metalworking|Polishing compound
+zh: 抛光膏 ¦ 含有极细磨粒、用来使金属发亮的膏体。 ¦ 日常英语中：compound 是混合物。 ¦ 把抛光膏擦在抛光轮上。
+pl: Pasta polerska (polishing compound) ¦ Pasta z bardzo drobnym ziarnem, używana do nadania metalowi połysku. ¦ W zwykłym angielskim: „compound” to mieszanina. ¦ Natrzyj pastę polerską na tarczę polerską.
+ur: پالش کمپاؤنڈ (Polishing compound) ¦ بہت باریک ذرات والا پیسٹ جو دھات کو چمکدار بنانے کے لیے ہے۔ ¦ عام انگریزی میں: compound ملاوٹ (مرکب) ہے۔ ¦ بفنگ وہیل پر پالش کمپاؤنڈ رگڑیں۔
+ar: معجون الصقل (Polishing compound) ¦ معجون بحبيبات دقيقة جدًا يُستخدم لجعل المعدن لامعًا. ¦ في الإنجليزية اليومية: «compound» خليط. ¦ افرك معجون الصقل على عجلة التلميع.
+uk: Полірувальна паста (polishing compound) ¦ Паста з дуже дрібним зерном, що використовується для надання металу блиску. ¦ У звичайній англійській: compound — суміш. ¦ Нанесіть полірувальну пасту на полірувальний круг.
+## Practical Metalworking|Pop-rivet gun
+zh: 拉铆枪 ¦ 拉动芯杆来固定抽芯铆钉的工具。 ¦ 日常英语中：pop 的意思是爆开。 ¦ 捏紧拉铆枪来固定铆钉。
+pl: Nitownica do nitów zrywalnych (pop-rivet gun) ¦ Narzędzie, które ciągnie trzpień, aby osadzić nit zrywalny. ¦ W zwykłym angielskim: „pop” znaczy pękać z trzaskiem. ¦ Ściśnij nitownicę, aby osadzić nit.
+ur: پاپ رویٹ گن (Pop-rivet gun) ¦ اوزار جو مینڈرل کھینچ کر بلائنڈ رویٹ لگاتا ہے۔ ¦ عام انگریزی میں: pop کا مطلب پھٹنا۔ ¦ رویٹ لگانے کے لیے پاپ رویٹ گن کو دبائیں۔
+ar: مسدس البرشام (Pop-rivet gun) ¦ أداة تسحب السِّفط لتثبيت البرشام الأعمى. ¦ في الإنجليزية اليومية: «pop» تعني ينفجر. ¦ اضغط مسدس البرشام لتثبيت البرشام.
+uk: Заклепочник (pop-rivet gun) ¦ Інструмент, що тягне стрижень, щоб встановити витяжну заклепку. ¦ У звичайній англійській: pop означає лопатися. ¦ Стисніть заклепочник, щоб встановити заклепку.
+## Practical Metalworking|Quenching
+zh: 淬火 ¦ 把热金属放入水或油中使其快速冷却。 ¦ 日常英语中：不是常用词。 ¦ 加热后把钢放进油里淬火。
+pl: Hartowanie przez zanurzenie (quenching) ¦ Szybkie schładzanie gorącego metalu przez zanurzenie go w wodzie lub oleju. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zanurz stal w oleju po nagrzaniu.
+ur: کوئنچنگ / بجھانا (Quenching) ¦ گرم دھات کو پانی یا تیل میں ڈال کر تیزی سے ٹھنڈا کرنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ گرم کرنے کے بعد اسٹیل کو تیل میں بجھائیں۔
+ar: التبريد السريع (السقي) (Quenching) ¦ تبريد المعدن الساخن بسرعة بوضعه في ماء أو زيت. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ برّد الفولاذ سريعًا في الزيت بعد التسخين.
+uk: Гартування охолодженням (quenching) ¦ Швидке охолодження гарячого металу зануренням у воду чи олію. ¦ У звичайній англійській: це не повсякденне слово. ¦ Загартуйте сталь в олії після нагрівання.
+## Practical Metalworking|Risk assessment
+zh: 风险评估 ¦ 在工作之前找出危险并决定如何保证安全。 ¦ 日常英语中：不是常用短语。 ¦ 风险评估规定钻孔时要戴护目镜。
+pl: Ocena ryzyka (risk assessment) ¦ Szukanie zagrożeń i decydowanie, jak pozostać bezpiecznym przed pracą. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Ocena ryzyka mówi, że podczas wiercenia trzeba nosić gogle.
+ur: خطرے کا جائزہ (Risk assessment) ¦ کام سے پہلے خطرات تلاش کرنا اور محفوظ رہنے کا فیصلہ کرنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ خطرے کا جائزہ کہتا ہے کہ ڈرل کرتے وقت چشمے پہنیں۔
+ar: تقييم المخاطر (Risk assessment) ¦ البحث عن المخاطر وتقرير كيفية البقاء آمنًا قبل العمل. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يقول تقييم المخاطر ارتداء النظارات الواقية عند الحفر.
+uk: Оцінка ризиків (risk assessment) ¦ Пошук небезпек і рішення, як залишатися в безпеці, перед роботою. ¦ У звичайній англійській: це не поширена фраза. ¦ Оцінка ризиків каже одягати окуляри під час свердління.
+## Practical Metalworking|Rivet
+zh: 铆钉 ¦ 用来永久连接零件的金属钉。 ¦ 日常英语中：与日常含义相同。 ¦ 用铆钉把两块板连起来。
+pl: Nit (rivet) ¦ Metalowy kołek do trwałego łączenia części. ¦ Tak samo jak w zwykłym angielskim. ¦ Połącz dwie płyty nitem.
+ur: رویٹ (Rivet) ¦ دھات کی کیل جو پرزوں کو مستقل طور پر جوڑتی ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ دونوں پلیٹوں کو رویٹ سے جوڑیں۔
+ar: البرشام (Rivet) ¦ دبوس معدني يُستخدم لوصل الأجزاء بشكل دائم. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ صِل اللوحين بالبرشام.
+uk: Заклепка (rivet) ¦ Металевий штифт для нероз'ємного з'єднання деталей. ¦ У звичайній англійській: те саме. ¦ З'єднайте дві пластини заклепкою.
+## Practical Metalworking|Spindle speed (RPM)
+zh: 主轴转速（RPM） ¦ 钻头或车床每分钟转多快，以转/分钟计。 ¦ 日常英语中：spindle 是纺线用的细杆（纺锤）。 ¦ 大钻头要用较低的主轴转速。
+pl: Prędkość wrzeciona (RPM) ¦ Jak szybko obraca się wiertło lub tokarka, w obrotach na minutę. ¦ W zwykłym angielskim: „spindle” to cienki pręt do nici (wrzeciono). ¦ Do dużych wierteł użyj niższej prędkości wrzeciona.
+ur: اسپنڈل کی رفتار (RPM) ¦ ڈرل یا لیتھ کتنی تیزی سے گھومتی ہے، چکر فی منٹ میں۔ ¦ عام انگریزی میں: spindle دھاگے کے لیے پتلی سلاخ (تکلا) ہے۔ ¦ بڑے ڈرل کے لیے کم اسپنڈل رفتار استعمال کریں۔
+ar: سرعة المغزل (RPM) ¦ مدى سرعة دوران المثقاب أو المخرطة، بعدد اللفات في الدقيقة. ¦ في الإنجليزية اليومية: «spindle» قضيب رفيع للخيوط (مغزل). ¦ استخدم سرعة مغزل أقل للمثاقب الكبيرة.
+uk: Швидкість шпинделя (RPM) ¦ Як швидко обертається свердло чи токарний верстат, в обертах за хвилину. ¦ У звичайній англійській: spindle — тонкий стрижень для ниток (веретено). ¦ Для великих свердл використовуйте нижчу швидкість шпинделя.
+## Practical Metalworking|Steel rule
+zh: 钢尺 ¦ 用来测量和划直线的金属尺。 ¦ 日常英语中：rule 是法律或规则。 ¦ 用钢尺量出 100 毫米。
+pl: Linijka stalowa (steel rule) ¦ Metalowa linijka do mierzenia i rysowania linii prostych. ¦ W zwykłym angielskim: „rule” to prawo lub zasada. ¦ Użyj linijki stalowej, aby odmierzyć 100 mm.
+ur: اسٹیل رول / فولادی فٹا (Steel rule) ¦ دھات کا فٹا جو ناپنے اور سیدھی لکیریں لگانے کے لیے ہے۔ ¦ عام انگریزی میں: rule قانون یا اصول ہے۔ ¦ 100 ملی میٹر ناپنے کے لیے اسٹیل رول استعمال کریں۔
+ar: المسطرة الفولاذية (Steel rule) ¦ مسطرة معدنية للقياس ورسم خطوط مستقيمة. ¦ في الإنجليزية اليومية: «rule» قانون أو قاعدة. ¦ استخدم مسطرة فولاذية لقياس 100 ملم.
+uk: Сталева лінійка (steel rule) ¦ Металева лінійка для вимірювання й проведення прямих ліній. ¦ У звичайній англійській: rule — закон або правило. ¦ Використайте сталеву лінійку, щоб відміряти 100 мм.
+## Practical Metalworking|Step turning
+zh: 车台阶 ¦ 车削车床上的棒料，做出两个或更多直径。 ¦ 日常英语中：step 是楼梯的台阶。 ¦ 车台阶在轴上做出一个轴肩。
+pl: Toczenie stopniowe (step turning) ¦ Toczenie pręta na tokarce tak, aby powstały dwie lub więcej średnic. ¦ W zwykłym angielskim: „step” to stopień schodów. ¦ Toczenie stopniowe tworzy ramię na wałku.
+ur: سیڑھی دار خراد (Step turning) ¦ لیتھ پر سلاخ کو یوں تراشنا کہ دو یا زیادہ قطر بن جائیں۔ ¦ عام انگریزی میں: step سیڑھی کا زینہ ہے۔ ¦ سیڑھی دار خراد شافٹ پر کندھا بناتی ہے۔
+ar: الخراطة المتدرّجة (Step turning) ¦ خراطة قضيب على المخرطة لعمل قطرين أو أكثر. ¦ في الإنجليزية اليومية: «step» درجة سلّم. ¦ تصنع الخراطة المتدرّجة كتفًا على العمود.
+uk: Східчасте точіння (step turning) ¦ Обточування прутка на токарному верстаті так, щоб утворилося два чи більше діаметрів. ¦ У звичайній англійській: step — сходинка. ¦ Східчасте точіння створює уступ на валу.
+## Practical Metalworking|Surface finish
+zh: 表面光洁度 ¦ 表面看起来和摸起来有多光滑、多亮或多粗糙。 ¦ 日常英语中：finish 的意思是结束。 ¦ 抛光的表面光洁度很亮。
+pl: Wykończenie powierzchni (surface finish) ¦ Jak gładka, błyszcząca lub chropowata jest powierzchnia, patrząc i dotykając. ¦ W zwykłym angielskim: „finish” znaczy koniec. ¦ Polerowane wykończenie powierzchni jest błyszczące.
+ur: سطح کی تکمیل (Surface finish) ¦ سطح دیکھنے اور چھونے میں کتنی ہموار، چمکدار یا کھردری ہے۔ ¦ عام انگریزی میں: finish کا مطلب اختتام۔ ¦ پالش کی ہوئی سطح چمکدار ہوتی ہے۔
+ar: تشطيب السطح (Surface finish) ¦ مدى نعومة السطح أو لمعانه أو خشونته مظهرًا وملمسًا. ¦ في الإنجليزية اليومية: «finish» تعني نهاية. ¦ تشطيب السطح المصقول لامع.
+uk: Обробка поверхні (surface finish) ¦ Наскільки гладка, блискуча чи шорстка поверхня на вигляд і на дотик. ¦ У звичайній англійській: finish — закінчення. ¦ Полірована поверхня блискуча.
+## Practical Metalworking|Swarf
+zh: 金属屑（切屑） ¦ 钻孔或车削产生的金属碎屑和卷屑。它们很锋利。 ¦ 日常英语中：不是常用词。 ¦ 用刷子把金属屑从机器上刷掉，不要用手。
+pl: Wióry metalowe (swarf) ¦ Metalowe drobiny i skrawki powstające przy wierceniu lub toczeniu. Są ostre. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zmiataj wióry z maszyny szczotką, nie ręką.
+ur: دھات کا برادہ (Swarf) ¦ ڈرل یا خراد سے بننے والے دھات کے ٹکڑے اور چھلکے۔ یہ تیز ہوتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مشین سے برادہ برش سے ہٹائیں، ہاتھ سے نہیں۔
+ar: نُشارة المعدن (Swarf) ¦ رقائق وتجعدات معدنية ناتجة عن الحفر أو الخراطة. إنها حادة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اكنس نُشارة المعدن عن الآلة بفرشاة، لا بيدك.
+uk: Металева стружка (swarf) ¦ Металеві шматочки й завитки, що утворюються під час свердління чи точіння. Вони гострі. ¦ У звичайній англійській: це не повсякденне слово. ¦ Змітайте стружку з верстата щіткою, а не рукою.
+## Practical Metalworking|TIG welding
+zh: TIG 焊（钨极惰性气体保护焊） ¦ 使用不会熔化的钨电极和保护气体的焊接。 ¦ 日常英语中：TIG 的意思是钨极惰性气体（tungsten inert gas）。 ¦ TIG 焊能在薄钢上焊出整齐的焊缝。
+pl: Spawanie TIG (TIG welding) ¦ Spawanie elektrodą wolframową, która się nie topi, w osłonie gazu. ¦ W zwykłym angielskim: TIG oznacza „tungsten inert gas” (wolfram i gaz obojętny). ¦ Spawanie TIG daje schludne spoiny na cienkiej stali.
+ur: TIG ویلڈنگ (ٹنگسٹن انرٹ گیس ویلڈنگ) ¦ ٹنگسٹن الیکٹروڈ سے ویلڈنگ جو پگھلتا نہیں، اور حفاظتی گیس کے ساتھ۔ ¦ عام انگریزی میں: TIG کا مطلب tungsten inert gas ہے۔ ¦ TIG ویلڈنگ پتلے اسٹیل پر صاف ویلڈ بناتی ہے۔
+ar: لحام TIG (لحام التنغستن بالغاز الخامل) ¦ لحام بقطب تنغستن لا ينصهر مع غاز واقٍ. ¦ في الإنجليزية اليومية: TIG تعني tungsten inert gas (تنغستن وغاز خامل). ¦ يعطي لحام TIG وصلات أنيقة على الفولاذ الرقيق.
+uk: Зварювання TIG (зварювання вольфрамовим електродом в інертному газі) ¦ Зварювання вольфрамовим електродом, що не плавиться, із захисним газом. ¦ У звичайній англійській: TIG означає tungsten inert gas (вольфрам та інертний газ). ¦ Зварювання TIG дає охайні шви на тонкій сталі.
+## Practical Metalworking|Taper turning
+zh: 车锥度 ¦ 车削车床上的棒料，使一端比另一端细。 ¦ 日常英语中：taper 的意思是逐渐变细。 ¦ 车锥度能做出圆锥形状。
+pl: Toczenie stożkowe (taper turning) ¦ Toczenie pręta na tokarce tak, aby jeden koniec był cieńszy niż drugi. ¦ W zwykłym angielskim: „taper” znaczy zwężać się. ¦ Toczenie stożkowe daje kształt stożka.
+ur: ٹیپر خراد (Taper turning) ¦ لیتھ پر سلاخ کو یوں تراشنا کہ ایک سرا دوسرے سے پتلا ہو۔ ¦ عام انگریزی میں: taper کا مطلب آہستہ آہستہ پتلا ہونا۔ ¦ ٹیپر خراد سے مخروط شکل بنتی ہے۔
+ar: الخراطة المخروطية (Taper turning) ¦ خراطة قضيب على المخرطة بحيث يكون أحد طرفيه أرفع من الآخر. ¦ في الإنجليزية اليومية: «taper» تعني يضيق تدريجيًا. ¦ تصنع الخراطة المخروطية شكل مخروط.
+uk: Конічне точіння (taper turning) ¦ Обточування прутка на токарному верстаті так, щоб один кінець був тоншим за інший. ¦ У звичайній англійській: taper означає звужуватися. ¦ Конічне точіння створює форму конуса.
+## Practical Metalworking|Tin snips
+zh: 铁皮剪（白铁剪） ¦ 用来剪薄板金属的手剪。 ¦ 日常英语中：不是常用词。 ¦ 用铁皮剪剪开薄板。
+pl: Nożyce do blachy (tin snips) ¦ Nożyce ręczne do cięcia cienkiej blachy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Przetnij blachę nożycami do blachy.
+ur: ٹن اسنپس / دھات کی قینچی (Tin snips) ¦ ہاتھ کی قینچی جو پتلی دھات کی چادر کاٹنے کے لیے ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ چادر کو ٹن اسنپس سے کاٹیں۔
+ar: مقص الصفائح (Tin snips) ¦ مقص يدوي لقطع الصفائح المعدنية الرقيقة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اقطع الصفيحة بمقص الصفائح.
+uk: Ножиці по металу (tin snips) ¦ Ручні ножиці для різання тонкого листового металу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Розріжте лист ножицями по металу.
+## Practical Metalworking|Vee block (V-block)
+zh: V 形块 ¦ 带 V 形槽、用来夹持圆棒的钢块。 ¦ 日常英语中：V 是字母 V 的形状。 ¦ 把棒放在 V 形块里，划出中心线。
+pl: Pryzma (V-block) ¦ Stalowy blok z rowkiem w kształcie litery V, który trzyma pręt okrągły. ¦ W zwykłym angielskim: V to kształt litery V. ¦ Połóż pręt w pryzmie, aby zaznaczyć środek.
+ur: وی بلاک (Vee block / V-block) ¦ فولادی بلاک جس میں V شکل کی نالی ہوتی ہے اور جو گول سلاخ کو تھامتا ہے۔ ¦ عام انگریزی میں: V حرف V کی شکل ہے۔ ¦ مرکز نشان زد کرنے کے لیے سلاخ کو وی بلاک میں رکھیں۔
+ar: كتلة V (Vee block / V-block) ¦ كتلة فولاذية بأخدود على شكل V تمسك القضيب المستدير. ¦ في الإنجليزية اليومية: V شكل الحرف V. ¦ ضع القضيب في كتلة V لتعليم المركز.
+uk: V-подібна призма (Vee block / V-block) ¦ Сталевий блок із V-подібним пазом, що тримає круглий пруток. ¦ У звичайній англійській: V — форма літери V. ¦ Покладіть пруток у V-подібну призму, щоб позначити центр.
+## Practical Metalworking|Vernier calipers
+zh: 游标卡尺 ¦ 能非常精确地测量外径、内径和深度的工具。 ¦ 日常英语中：不是常用词。 ¦ 用游标卡尺测量直径。
+pl: Suwmiarka noniuszowa (vernier calipers) ¦ Narzędzie, które bardzo dokładnie mierzy wymiary zewnętrzne, wewnętrzne i głębokość. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj suwmiarki noniuszowej, aby zmierzyć średnicę.
+ur: ورنیئر کیلیپرز (Vernier calipers) ¦ اوزار جو بیرونی، اندرونی اور گہرائی کی پیمائشیں بہت درستگی سے ناپتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ قطر ناپنے کے لیے ورنیئر کیلیپرز استعمال کریں۔
+ar: القدمة ذات الورنية (Vernier calipers) ¦ أداة تقيس الأبعاد الخارجية والداخلية والعمق بدقة عالية جدًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم القدمة ذات الورنية لقياس القطر.
+uk: Штангенциркуль (vernier calipers) ¦ Інструмент, що дуже точно вимірює зовнішні, внутрішні розміри й глибину. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте штангенциркуль, щоб виміряти діаметр.
+## Practical Metalworking|Vernier height gauge
+zh: 游标高度尺 ¦ 安在厚重底座上、在设定高度处划出精确线条的工具。 ¦ 日常英语中：不是常用词。 ¦ 在平台上使用游标高度尺。
+pl: Wysokościomierz noniuszowy (vernier height gauge) ¦ Narzędzie na ciężkiej podstawie, które rysuje dokładne linie na ustawionej wysokości. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj wysokościomierza noniuszowego na płycie traserskiej.
+ur: ورنیئر ہائٹ گیج (Vernier height gauge) ¦ بھاری بنیاد پر لگا اوزار جو مقررہ اونچائی پر درست لکیریں کھینچتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سرفیس پلیٹ پر ورنیئر ہائٹ گیج استعمال کریں۔
+ar: مقياس الارتفاع ذو الورنية (Vernier height gauge) ¦ أداة على قاعدة ثقيلة تخط خطوطًا دقيقة عند ارتفاع محدد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم مقياس الارتفاع ذا الورنية على لوح المعايرة.
+uk: Штангенрейсмас (vernier height gauge) ¦ Інструмент на важкій основі, що проводить точні лінії на заданій висоті. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте штангенрейсмас на розмічальній плиті.
+## Practical Metalworking|Weld bead
+zh: 焊道 ¦ 焊接时形成的那一条金属。 ¦ 日常英语中：bead 是小圆珠。 ¦ 焊道应该光滑均匀。
+pl: Ścieg spoiny (weld bead) ¦ Linia metalu powstająca podczas spawania. ¦ W zwykłym angielskim: „bead” to mały okrągły koralik. ¦ Ścieg spoiny powinien być gładki i równy.
+ur: ویلڈ بیڈ (Weld bead) ¦ ویلڈنگ کے دوران بننے والی دھات کی لکیر۔ ¦ عام انگریزی میں: bead چھوٹا گول موتی ہے۔ ¦ ویلڈ بیڈ ہموار اور یکساں ہونا چاہیے۔
+ar: خط اللحام (Weld bead) ¦ خط المعدن الذي يتكوّن عند اللحام. ¦ في الإنجليزية اليومية: «bead» خرزة صغيرة مستديرة. ¦ يجب أن يكون خط اللحام ناعمًا ومتساويًا.
+uk: Зварювальний валик (weld bead) ¦ Лінія металу, що утворюється під час зварювання. ¦ У звичайній англійській: bead — маленька кругла намистина. ¦ Зварювальний валик має бути гладким і рівним.
+## Practical Metalworking|Weld distortion
+zh: 焊接变形 ¦ 零件因焊接的热量而改变形状。 ¦ 日常英语中：distortion 的意思是形状改变。 ¦ 定位焊有助于减少焊接变形。
+pl: Odkształcenie spawalnicze (weld distortion) ¦ Zmiana kształtu części z powodu ciepła podczas spawania. ¦ W zwykłym angielskim: „distortion” znaczy zmianę kształtu. ¦ Spoiny sczepne pomagają zmniejszyć odkształcenie spawalnicze.
+ur: ویلڈ کی بگڑی شکل (Weld distortion) ¦ جب ویلڈنگ کی حرارت سے پرزے کی شکل بدل جائے۔ ¦ عام انگریزی میں: distortion کا مطلب شکل بگڑنا۔ ¦ ٹیک ویلڈ ویلڈ کی بگڑی شکل کم کرنے میں مدد دیتے ہیں۔
+ar: تشوّه اللحام (Weld distortion) ¦ عندما يتغير شكل جزء بسبب حرارة اللحام. ¦ في الإنجليزية اليومية: «distortion» تعني تغيّر الشكل. ¦ تساعد اللحامات المؤقتة في تقليل تشوّه اللحام.
+uk: Зварювальна деформація (weld distortion) ¦ Коли деталь змінює форму через тепло від зварювання. ¦ У звичайній англійській: distortion означає зміну форми. ¦ Прихватки допомагають зменшити зварювальну деформацію.
+## Practical Metalworking|Weld penetration
+zh: 焊透深度（熔深） ¦ 焊缝深入金属的深度。 ¦ 日常英语中：penetrate 的意思是进入。 ¦ 良好的熔深使接头牢固。
+pl: Przetop spoiny (weld penetration) ¦ Jak głęboko spoina wnika w metal. ¦ W zwykłym angielskim: „penetrate” znaczy wnikać. ¦ Dobry przetop daje mocne złącze.
+ur: ویلڈ کی گہرائی (Weld penetration) ¦ ویلڈ دھات کے اندر کتنی گہرائی تک جاتی ہے۔ ¦ عام انگریزی میں: penetrate کا مطلب اندر جانا۔ ¦ ویلڈ کی اچھی گہرائی مضبوط جوڑ بناتی ہے۔
+ar: اختراق اللحام (Weld penetration) ¦ مدى عمق دخول اللحام في المعدن. ¦ في الإنجليزية اليومية: «penetrate» تعني يخترق. ¦ الاختراق الجيد للحام يصنع وصلة قوية.
+uk: Проплавлення шва (weld penetration) ¦ Наскільки глибоко шов проходить у метал. ¦ У звичайній англійській: penetrate означає проникати. ¦ Добре проплавлення робить з'єднання міцним.
+## Practical Metalworking|Wet-and-dry paper
+zh: 水砂纸（干湿两用砂纸） ¦ 一种防水砂纸，可以蘸水使用。 ¦ 日常英语中：wet 是有水，dry 是没有水。 ¦ 用水砂纸把金属打磨光滑。
+pl: Papier wodny (wet-and-dry paper) ¦ Wodoodporny papier ścierny, którego można używać z wodą. ¦ W zwykłym angielskim: „wet” to mokry (z wodą), „dry” to suchy (bez wody). ¦ Użyj papieru wodnego, aby wygładzić metal.
+ur: گیلا اور سوکھا کاغذ (Wet-and-dry paper) ¦ پانی سے محفوظ ریگمال جو پانی کے ساتھ استعمال کیا جا سکتا ہے۔ ¦ عام انگریزی میں: wet کا مطلب پانی کے ساتھ اور dry کا مطلب پانی کے بغیر۔ ¦ دھات ہموار کرنے کے لیے گیلا اور سوکھا کاغذ استعمال کریں۔
+ar: ورق الصنفرة المائي (Wet-and-dry paper) ¦ ورق صنفرة مقاوم للماء يمكن استخدامه مع الماء. ¦ في الإنجليزية اليومية: «wet» يعني بالماء و«dry» بدونه. ¦ استخدم ورق الصنفرة المائي لتنعيم المعدن.
+uk: Водостійкий наждачний папір (wet-and-dry paper) ¦ Водостійкий наждачний папір, яким можна користуватися з водою. ¦ У звичайній англійській: wet — з водою, dry — без води. ¦ Використайте водостійкий наждачний папір, щоб згладити метал.
+## Practical Metalworking|Work holding
+zh: 工件装夹 ¦ 把工件牢牢固定，使你加工时它不会移动。 ¦ 日常英语中：work 是工作。 ¦ 用虎钳来装夹工件更安全。
+pl: Mocowanie przedmiotu (work holding) ¦ Trzymanie przedmiotu mocno, aby nie mógł się poruszyć podczas obróbki. ¦ W zwykłym angielskim: „work” to praca. ¦ Mocowanie przedmiotu w imadle jest bezpieczniejsze.
+ur: کام کو تھامنا (Work holding) ¦ کام کو مضبوطی سے پکڑنا تاکہ آپ کے کام کرتے وقت وہ ہل نہ سکے۔ ¦ عام انگریزی میں: work کا مطلب کام یا نوکری۔ ¦ وائس میں کام کو تھامنا زیادہ محفوظ ہے۔
+ar: تثبيت الشغلة (Work holding) ¦ إمساك الشغلة بإحكام بحيث لا تتحرك أثناء العمل عليها. ¦ في الإنجليزية اليومية: «work» تعني عملًا. ¦ تثبيت الشغلة في الملزمة أكثر أمانًا.
+uk: Закріплення заготовки (work holding) ¦ Міцне утримання заготовки, щоб вона не рухалася, поки ви з нею працюєте. ¦ У звичайній англійській: work — робота. ¦ Закріплення заготовки в лещатах безпечніше.
+## Practical Metalworking|Working drawing
+zh: 施工图（工作图） ¦ 带尺寸、告诉你如何制作零件的技术图。 ¦ 日常英语中：working 的意思是在做一份工作。 ¦ 施工图显示了孔的尺寸。
+pl: Rysunek roboczy (working drawing) ¦ Rysunek techniczny z wymiarami, który mówi, jak wykonać część. ¦ W zwykłym angielskim: „working” znaczy wykonywanie pracy. ¦ Rysunek roboczy pokazuje wymiary otworów.
+ur: ورکنگ ڈرائنگ (Working drawing) ¦ پیمائشوں والی تکنیکی ڈرائنگ جو بتاتی ہے کہ پرزہ کیسے بنانا ہے۔ ¦ عام انگریزی میں: working کا مطلب کام کرنا۔ ¦ ورکنگ ڈرائنگ سوراخوں کے سائز دکھاتی ہے۔
+ar: الرسم التنفيذي (Working drawing) ¦ رسم فني بالقياسات يخبرك كيف تصنع الجزء. ¦ في الإنجليزية اليومية: «working» تعني يؤدي عملًا. ¦ يُظهر الرسم التنفيذي أحجام الثقوب.
+uk: Робоче креслення (working drawing) ¦ Технічне креслення з розмірами, що показує, як виготовити деталь. ¦ У звичайній англійській: working означає виконувати роботу. ¦ Робоче креслення показує розміри отворів.

@@ -1,0 +1,927 @@
+{
+ "Graphic Communication|CAD": {
+  "simple": "Using computer software to make and change technical drawings or 3D models. CAD stands for computer-aided design.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "Use CAD to draw the bracket before it is made."
+ },
+ "Graphic Communication|Computer-aided design (CAD)": {
+  "simple": "Using computer software to make, change and check accurate 2D drawings and 3D models.",
+  "everyday": "Not an everyday word.",
+  "example": "The designer uses computer-aided design to model the chair."
+ },
+ "Graphic Communication|2D CAD": {
+  "simple": "Using a computer to make flat drawings that show length and width only.",
+  "everyday": "Not an everyday phrase. \"2D\" means two dimensions.",
+  "example": "A floor plan is drawn in 2D CAD."
+ },
+ "Graphic Communication|3D CAD": {
+  "simple": "Using a computer to make a model of an object with length, width and depth. You can turn the model and look at it from any side.",
+  "everyday": "Not an everyday phrase. \"3D\" means three dimensions.",
+  "example": "The designer builds a 3D CAD model of the mug."
+ },
+ "Graphic Communication|Computer-aided drawing": {
+  "simple": "Making accurate technical drawings on a computer instead of on a drawing board.",
+  "everyday": "Not an everyday word.",
+  "example": "A computer-aided drawing of the front view is printed on A3 paper."
+ },
+ "Graphic Communication|Drawing space": {
+  "simple": "The area in CAD where you arrange views on a drawing sheet, ready to present or print.",
+  "everyday": "In everyday English: an area of room for a person to draw.",
+  "example": "Place the three views in drawing space and add a title block."
+ },
+ "Graphic Communication|Model space": {
+  "simple": "The area in CAD where you make the model at its real size.",
+  "everyday": "In everyday English: space for a person or toy model.",
+  "example": "Make the part in model space at full size, then place the views on the drawing sheet."
+ },
+ "Graphic Communication|Parametric modelling": {
+  "simple": "Making a model whose sizes and links are controlled by values you can edit. When you change a value, the model updates.",
+  "everyday": "Not an everyday phrase. A parameter is a value that can change.",
+  "example": "Change the hole diameter from 8 mm to 10 mm and the whole model updates."
+ },
+ "Graphic Communication|CAD library": {
+  "simple": "A collection of ready-made parts, symbols or model pieces that you can insert into your design.",
+  "everyday": "In everyday English: a building where you borrow books.",
+  "example": "Insert the bolt from the CAD library."
+ },
+ "Graphic Communication|Library component": {
+  "simple": "A ready-made standard part or symbol stored in a CAD library, such as a bolt, a nut or a door.",
+  "everyday": "In everyday English: a library is a building where you borrow books.",
+  "example": "Insert a library component for the M6 bolt."
+ },
+ "Graphic Communication|Stock component": {
+  "simple": "A standard part that is bought in, such as a screw, a bearing or a hinge. You insert it from a library instead of modelling it.",
+  "everyday": "In everyday English: stock means goods kept for sale.",
+  "example": "Use a stock component for the hinge."
+ },
+ "Graphic Communication|Stock model": {
+  "simple": "A ready-made 3D model that is used as a base or as a reference in an assembly.",
+  "everyday": "In everyday English: stock means goods kept for sale.",
+  "example": "Insert a stock model of a screw into the assembly."
+ },
+ "Graphic Communication|2D chamfer": {
+  "simple": "A sketch command that replaces a corner between two lines with a straight sloping edge.",
+  "everyday": "Not an everyday word. It is said \"sham-fer\".",
+  "example": "Apply a 2D chamfer of 3 mm to the corner of the sketch."
+ },
+ "Graphic Communication|2D fillet": {
+  "simple": "A sketch command that joins two lines with a curved arc of a set radius, so the corner is rounded.",
+  "everyday": "In everyday English: a piece of fish or meat with no bones.",
+  "example": "Apply a 2D fillet of 5 mm radius to round the corner."
+ },
+ "Graphic Communication|Ellipse": {
+  "simple": "A closed oval curve. It has a long axis and a short axis. A circle seen at an angle looks like an ellipse.",
+  "everyday": "Same as everyday English: an oval shape.",
+  "example": "Draw an ellipse to show the circular hole in a pictorial drawing."
+ },
+ "Graphic Communication|Extend": {
+  "simple": "A CAD command that makes a line longer until it meets another line or boundary.",
+  "everyday": "Same as everyday English: to make longer.",
+  "example": "Extend the line until it touches the circle."
+ },
+ "Graphic Communication|Offset": {
+  "simple": "A CAD command that makes a parallel copy of a line, or a copy of a curve with the same centre, at a set distance.",
+  "everyday": "In everyday English: to balance one thing against another.",
+  "example": "Offset the outline by 2 mm to show the wall thickness."
+ },
+ "Graphic Communication|Project edge": {
+  "simple": "A CAD command that copies the edges of an existing model onto a sketch plane to use as reference lines.",
+  "everyday": "In everyday English: \"project\" is a piece of planned work.",
+  "example": "Project the edge of the face onto the new sketch plane."
+ },
+ "Graphic Communication|Trim": {
+  "simple": "A CAD command that removes part of a line or curve, up to where it crosses another line.",
+  "everyday": "In everyday English: to cut a small amount off something.",
+  "example": "Trim the extra part of the line inside the circle."
+ },
+ "Graphic Communication|2D constraint": {
+  "simple": "A rule applied to a sketch, such as parallel, perpendicular or fixed. It keeps the shapes in the correct positions.",
+  "everyday": "In everyday English: a constraint is a limit on what you can do.",
+  "example": "A perpendicular 2D constraint keeps two lines at 90 degrees."
+ },
+ "Graphic Communication|2D drawing": {
+  "simple": "A flat drawing that shows length and width on one plane, such as an orthographic view.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The elevation is a 2D drawing of the front of the part."
+ },
+ "Graphic Communication|3D constraint": {
+  "simple": "A rule between parts in an assembly, such as mate, align or centre axis. It positions the parts and limits how they can move.",
+  "everyday": "In everyday English: a constraint is a limit on what you can do.",
+  "example": "A mate constraint fixes the lid onto the top of the box."
+ },
+ "Graphic Communication|3D modelling": {
+  "simple": "Making a three-dimensional digital version of an object in CAD software.",
+  "everyday": "In everyday English: modelling can mean showing clothes as a job.",
+  "example": "3D modelling lets the designer test the shape before making it."
+ },
+ "Graphic Communication|Add": {
+  "simple": "A Boolean operation that joins two or more overlapping solid features into one body.",
+  "everyday": "Same as everyday English: to put one thing with another.",
+  "example": "Add the cylinder to the block to make one solid body."
+ },
+ "Graphic Communication|Align": {
+  "simple": "To line up edges, axes or centres along the same straight line.",
+  "everyday": "Same as everyday English: to put things in a straight line.",
+  "example": "Align the centre of the hole with the centre of the plate."
+ },
+ "Graphic Communication|Array": {
+  "simple": "A CAD feature that makes copies of a feature in a pattern, in a line or around a centre.",
+  "everyday": "In everyday English: a large group or collection of things.",
+  "example": "Make an array of six holes around the circle."
+ },
+ "Graphic Communication|Axis": {
+  "simple": "An imaginary straight line that a feature turns around, or is mirrored or lined up with.",
+  "everyday": "In everyday English: the Axis powers in the Second World War.",
+  "example": "Revolve the profile around the vertical axis to make a cone."
+ },
+ "Graphic Communication|Boolean intersection": {
+  "simple": "A CAD operation that keeps only the part where two or more solids overlap.",
+  "everyday": "Not an everyday phrase. \"Boolean\" is a type of maths with join, subtract and intersect.",
+  "example": "Use a Boolean intersection to keep only the shared part of the two shapes."
+ },
+ "Graphic Communication|Boolean subtraction": {
+  "simple": "A CAD operation that removes the volume of one solid from another solid.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use a Boolean subtraction to cut a hole through the block."
+ },
+ "Graphic Communication|Boolean union": {
+  "simple": "A CAD operation that joins two or more solids into one body.",
+  "everyday": "In everyday English: a union can be a group of workers.",
+  "example": "Use a Boolean union to join the handle to the cup."
+ },
+ "Graphic Communication|CAD/CAM": {
+  "simple": "Using one digital model for both designing (CAD) and making (CAM). The model is used to control the machine that makes the part.",
+  "everyday": "Not an everyday word.",
+  "example": "The CAD/CAM system sends the 3D model to the CNC machine."
+ },
+ "Graphic Communication|Centre axis": {
+  "simple": "The imaginary line through the centre of a cylinder or a symmetrical part.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use the centre axis to line up the shaft with the hole."
+ },
+ "Graphic Communication|Chamfer": {
+  "simple": "A sloping edge made by removing material at an angle from a corner or edge.",
+  "everyday": "Not an everyday word. It is said \"sham-fer\".",
+  "example": "Add a 2 mm chamfer to the edge of the plate."
+ },
+ "Graphic Communication|Circle": {
+  "simple": "A round shape. Every point on the line is the same distance from the centre.",
+  "everyday": "Same as everyday English.",
+  "example": "Draw a circle with a diameter of 20 mm."
+ },
+ "Graphic Communication|Computational fluid dynamics (CFD)": {
+  "simple": "Computer software that shows how air or liquid flows around a model, for example air around a car.",
+  "everyday": "Not an everyday word.",
+  "example": "CFD shows how air flows over the bicycle helmet."
+ },
+ "Graphic Communication|Computer numeric control (CNC)": {
+  "simple": "Machines such as mills, lathes, routers and laser cutters that are controlled by a computer program.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "The CNC router cuts the shape from the CAD file."
+ },
+ "Graphic Communication|Concentric": {
+  "simple": "Two or more circles or arcs that have the same centre point.",
+  "everyday": "Not an everyday word.",
+  "example": "The hole and the counterbore are concentric."
+ },
+ "Graphic Communication|Coordinate system": {
+  "simple": "A set of axes and a starting point used to say exactly where something is in a model.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The coordinate system has an origin at the corner of the part."
+ },
+ "Graphic Communication|Draft angle": {
+  "simple": "A small slope on the walls of a moulded part. It helps the part come out of the mould easily.",
+  "everyday": "In everyday English: a draft is a first version of writing, or cold air in a room.",
+  "example": "Add a draft angle to the walls of the injection moulded case."
+ },
+ "Graphic Communication|Edge-defined surface": {
+  "simple": "A surface in CAD whose shape is controlled by the edges around it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Make an edge-defined surface between the four edges."
+ },
+ "Graphic Communication|Extrude along a path": {
+  "simple": "Moving a closed shape along a line or curve to make a 3D form. Commonly called sweep or sweep along a path.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Extrude a circle along a curved path to make a pipe."
+ },
+ "Graphic Communication|Extrusion": {
+  "simple": "A CAD operation that pulls a flat 2D shape in a straight direction to make a 3D form.",
+  "everyday": "Not an everyday word.",
+  "example": "The extrusion of a square makes a square bar."
+ },
+ "Graphic Communication|Feature": {
+  "simple": "One single modelling operation in CAD, such as an extrude, a revolve, a hole, a fillet or a shell.",
+  "everyday": "In everyday English: an important part or quality of something.",
+  "example": "The hole is the last feature in the model tree."
+ },
+ "Graphic Communication|File format": {
+  "simple": "The type of a digital file, such as .stl, .dxf, .step, .pdf or .png. It decides which software can open it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Save the model in STL file format for the 3D printer."
+ },
+ "Graphic Communication|Fillet": {
+  "simple": "A rounded edge between two surfaces.",
+  "everyday": "In everyday English: a boneless cut of meat, chicken or fish.",
+  "example": "Add a 3 mm fillet to the edge of the block."
+ },
+ "Graphic Communication|Finite element analysis (FEA)": {
+  "simple": "A computer method that splits a 3D model into many small parts to calculate how it reacts to forces, heat or other loads.",
+  "everyday": "Not an everyday word.",
+  "example": "FEA shows where the bracket might bend or break."
+ },
+ "Graphic Communication|Fixed": {
+  "simple": "A CAD constraint that locks a point or line in position so it cannot move.",
+  "everyday": "In everyday English: repaired, or not able to move.",
+  "example": "Make the centre point fixed so the sketch does not move."
+ },
+ "Graphic Communication|Hierarchy": {
+  "simple": "Organising items by size, weight, colour and position so the viewer reads the most important item first.",
+  "everyday": "In everyday English: a list of people or things from most important to least important.",
+  "example": "The large heading is at the top of the hierarchy."
+ },
+ "Graphic Communication|Intersect": {
+  "simple": "To cross over or overlap. In 3D CAD, it keeps only the shared volume where two solids overlap.",
+  "everyday": "Same as everyday English: to cross.",
+  "example": "Intersect the two cylinders to keep only the shared volume."
+ },
+ "Graphic Communication|Irregular chamfer": {
+  "simple": "A cut-off edge whose width changes along its length.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The irregular chamfer is wide at one end of the edge and narrow at the other."
+ },
+ "Graphic Communication|Irregular fillet": {
+  "simple": "A rounded edge whose radius changes smoothly along its length.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The irregular fillet is larger at one end of the edge."
+ },
+ "Graphic Communication|Line tool": {
+  "simple": "A basic drawing command that draws straight lines between points.",
+  "everyday": "Same as everyday English: a tool for lines.",
+  "example": "Use the line tool to draw the outline."
+ },
+ "Graphic Communication|Mate": {
+  "simple": "In a 3D assembly, a constraint that brings two faces, axes or edges together so they touch.",
+  "everyday": "In everyday English: a friend.",
+  "example": "Mate the bottom face of the lid to the top face of the box."
+ },
+ "Graphic Communication|Mesh": {
+  "simple": "A group of connected points, edges and faces that makes a 3D shape on the computer.",
+  "everyday": "In everyday English: a net made of wire or string.",
+  "example": "The STL file stores the model as a mesh of small triangles."
+ },
+ "Graphic Communication|Mirror": {
+  "simple": "A command that makes an exact copy of a shape on the other side of a line or plane, like a reflection.",
+  "everyday": "In everyday English: a piece of glass that shows your reflection.",
+  "example": "Mirror the left side of the sketch to make the right side."
+ },
+ "Graphic Communication|Modelling edit": {
+  "simple": "Changing an existing feature in the model, such as the depth of an extrusion or the radius of a fillet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Make a modelling edit to change the plate from 5 mm to 8 mm thick."
+ },
+ "Graphic Communication|Modelling feature": {
+  "simple": "A 3D operation such as extrude, revolve, loft, sweep, hole, shell or fillet that builds a digital part.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Extrude is a modelling feature."
+ },
+ "Graphic Communication|Modelling history tree": {
+  "simple": "A list on the side of the screen that shows every sketch and feature in the order you made them.",
+  "everyday": "In everyday English: a tree is a plant.",
+  "example": "Click an item in the modelling history tree to edit it."
+ },
+ "Graphic Communication|Modelling plan": {
+  "simple": "A planned list of the sketches and features, in order, that you will use to build a model.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The modelling plan starts with a rectangle extruded to 20 mm."
+ },
+ "Graphic Communication|Orientate": {
+  "simple": "To turn a model or a view so that a chosen face looks towards the viewer.",
+  "everyday": "Same as everyday English: to position yourself.",
+  "example": "Orientate the model so the front face is the elevation."
+ },
+ "Graphic Communication|Parallel": {
+  "simple": "Lines or faces that are always the same distance apart and never meet.",
+  "everyday": "Same as everyday English.",
+  "example": "The top and bottom edges of the rectangle are parallel."
+ },
+ "Graphic Communication|Perpendicular": {
+  "simple": "Meeting or crossing at exactly 90 degrees.",
+  "everyday": "Not an everyday word.",
+  "example": "The wall is perpendicular to the base."
+ },
+ "Graphic Communication|Primitive": {
+  "simple": "A basic ready-made 3D shape, such as a cube or a cylinder, used as a starting point.",
+  "everyday": "In everyday English: very simple or very old.",
+  "example": "Start with a box primitive and then cut it into shape."
+ },
+ "Graphic Communication|Projected geometry": {
+  "simple": "Edges or faces of an existing part copied onto the current sketch plane to use as reference.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The projected geometry shows the edge of the face below."
+ },
+ "Graphic Communication|Rapid prototyping": {
+  "simple": "Making a physical prototype quickly straight from a 3D CAD model, usually by 3D printing.",
+  "everyday": "Not an everyday phrase. A prototype is a first test model.",
+  "example": "Use rapid prototyping to print a model of the handle."
+ },
+ "Graphic Communication|Rectangle": {
+  "simple": "A four-sided shape with four right angles. The opposite sides are the same length.",
+  "everyday": "Same as everyday English.",
+  "example": "Draw a rectangle that is 40 mm wide and 20 mm tall."
+ },
+ "Graphic Communication|Regular chamfer": {
+  "simple": "A standard 45 degree sloping edge that has the same size on both sides.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A regular chamfer of 2 mm is applied to the edge."
+ },
+ "Graphic Communication|Regular fillet": {
+  "simple": "A rounded edge with the same radius all the way along it.",
+  "everyday": "In everyday English: a piece of boneless fish or meat.",
+  "example": "The regular fillet has a constant radius of 4 mm."
+ },
+ "Graphic Communication|Repetitive strain injury (RSI)": {
+  "simple": "Pain or damage in the hands, wrists or arms caused by doing the same movement many times, for example using a mouse.",
+  "everyday": "Same as everyday English: a health problem from repeated movement.",
+  "example": "Take regular breaks to avoid repetitive strain injury."
+ },
+ "Graphic Communication|Revolution feature": {
+  "simple": "A CAD feature made by turning a profile around an axis to make a solid or surface.",
+  "everyday": "Not an everyday phrase. In everyday English: revolution can mean a big change or a full turn.",
+  "example": "Use a revolution feature to make a round bottle from a profile."
+ },
+ "Graphic Communication|Revolved surface": {
+  "simple": "A surface made by turning a curve around an axis.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A vase has a revolved surface."
+ },
+ "Graphic Communication|Ruled surface": {
+  "simple": "A surface made by straight lines joining matching points on two curves or edges.",
+  "everyday": "Not an everyday phrase. \"Ruled\" here does not mean ruled with a ruler.",
+  "example": "A ruled surface joins the top curve to the bottom curve with straight lines."
+ },
+ "Graphic Communication|Shell feature": {
+  "simple": "A CAD operation that hollows out a solid, leaving walls of a set thickness. You can remove a face to make it open.",
+  "everyday": "In everyday English: a hard outside covering, such as an egg shell.",
+  "example": "Use a shell feature to make the box hollow with 2 mm walls."
+ },
+ "Graphic Communication|Sketch plane": {
+  "simple": "The flat surface chosen in 3D CAD for drawing a new 2D sketch.",
+  "everyday": "In everyday English: a plane is an aeroplane.",
+  "example": "Select the front face as the sketch plane."
+ },
+ "Graphic Communication|Solid model": {
+  "simple": "A 3D model that has an inside volume as well as an outside. It is a complete solid object.",
+  "everyday": "Same as everyday English: not hollow, not a liquid.",
+  "example": "A solid model can be used to calculate the mass of the part."
+ },
+ "Graphic Communication|STL file": {
+  "simple": "A 3D file type (.stl) used for 3D printing. It stores the shape of the model as many small triangles.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "Export the model as an STL file to send to the 3D printer."
+ },
+ "Graphic Communication|Subtract": {
+  "simple": "A Boolean operation that removes one shape from another, for example to cut a hole or slot.",
+  "everyday": "Same as everyday English: to take away.",
+  "example": "Subtract the cylinder from the block to make a hole."
+ },
+ "Graphic Communication|Surface model": {
+  "simple": "A digital model that is only the outside surface of an object. It may not have a solid inside.",
+  "everyday": "In everyday English: the top layer of something.",
+  "example": "A surface model of the car body shows the curves clearly."
+ },
+ "Graphic Communication|Sweep along a path": {
+  "simple": "A 3D CAD feature that moves a 2D shape along a curved or straight path to make a 3D form.",
+  "everyday": "In everyday English: to clean the floor with a brush.",
+  "example": "Sweep a circle along a curved path to model a pipe."
+ },
+ "Graphic Communication|Work plane": {
+  "simple": "A flat reference surface used to place sketches and features in a CAD model.",
+  "everyday": "In everyday English: a plane is an aeroplane.",
+  "example": "Create a work plane 20 mm above the base."
+ },
+ "Graphic Communication|Boundary representation (B-rep)": {
+  "simple": "A way of storing a 3D solid by describing its faces, edges and corners.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A B-rep model stores each face and edge of the part."
+ },
+ "Graphic Communication|Parametric surface patching": {
+  "simple": "Making a smooth curved surface from four or more edge curves. You can change the curves to change the shape.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The designer uses surface patching to make a smooth car bonnet."
+ },
+ "Graphic Communication|Multi-section lofting": {
+  "simple": "Making a 3D shape that blends smoothly through three or more profiles.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use multi-section lofting to model a bottle from three profiles."
+ },
+ "Graphic Communication|Spatial path sweeping": {
+  "simple": "Moving a closed profile along a 3D curve, such as a helix, to make a form such as a spring or a pipe.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use spatial path sweeping to model a spring."
+ },
+ "Graphic Communication|Stitch / knit surfaces": {
+  "simple": "A CAD operation that joins neighbouring surfaces along their shared edges to make one complete surface or solid.",
+  "everyday": "In everyday English: to sew or to knit with thread.",
+  "example": "Stitch the surfaces together to make a solid."
+ },
+ "Graphic Communication|NURBS curve": {
+  "simple": "A smooth mathematical curve controlled by points. It is used to design smooth curved shapes.",
+  "everyday": "Not an everyday word. It is said \"nerbs\".",
+  "example": "The designer draws a NURBS curve for the shape of the handle."
+ },
+ "Graphic Communication|Curvature continuity (G2)": {
+  "simple": "A very smooth join between two surfaces. They have the same direction and the same amount of curve at the join.",
+  "everyday": "Not an everyday phrase.",
+  "example": "G2 continuity makes the join between the two surfaces look smooth in a reflection."
+ },
+ "Graphic Communication|Tangency continuity (G1)": {
+  "simple": "A join between two surfaces or curves where they meet and have the same direction, with no sharp corner.",
+  "everyday": "Not an everyday phrase.",
+  "example": "G1 continuity makes the line flow smoothly into the arc."
+ },
+ "Graphic Communication|Zebra stripe analysis": {
+  "simple": "A CAD check that shows black and white stripes on a 3D model. It shows whether surfaces join smoothly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The stripes bend at the join, so the surfaces are not smooth."
+ },
+ "Graphic Communication|Draft angle analysis": {
+  "simple": "A CAD check that colours the faces of a model. It shows whether the walls have enough slope to leave the mould.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The draft angle analysis shows red on a wall that has no slope."
+ },
+ "Graphic Communication|FEA stress mesh": {
+  "simple": "A network of small shapes added to a 3D model so FEA software can calculate stress in each one.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A finer stress mesh gives more accurate results."
+ },
+ "Graphic Communication|Constraint fixing point": {
+  "simple": "A place in an FEA test where the part is held still, such as a face or a bolt hole.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "The bolt holes are the constraint fixing points."
+ },
+ "Graphic Communication|Load / force application": {
+  "simple": "Setting the forces, pressures or weights on a model in FEA to copy real conditions.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Apply a load of 200 N to the top face of the bracket."
+ },
+ "Graphic Communication|Factor of safety (FoS)": {
+  "simple": "A number that compares the strength of the material with the greatest stress in the part. A value above 1 means the part should not fail.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A factor of safety of 2 means the part is twice as strong as it needs to be."
+ },
+ "Graphic Communication|3D chamfer": {
+  "simple": "A CAD feature that replaces a sharp edge on a solid with a flat sloping face.",
+  "everyday": "Not an everyday word. It is said \"sham-fer\".",
+  "example": "Apply a 3D chamfer to the top edge of the block."
+ },
+ "Graphic Communication|3D fillet": {
+  "simple": "A CAD feature that rounds an edge of a solid to a chosen radius.",
+  "everyday": "In everyday English: a piece of boneless fish or meat.",
+  "example": "Apply a 3D fillet of 4 mm to the corner edge."
+ },
+ "Graphic Communication|Extrude": {
+  "simple": "A CAD operation that pulls a flat 2D shape in a straight line to make a 3D form.",
+  "everyday": "Not an everyday word. It means to push out, for example toothpaste from a tube.",
+  "example": "Extrude the circle by 30 mm to make a cylinder."
+ },
+ "Graphic Communication|Helix": {
+  "simple": "A 3D curve that winds round an axis at a steady pitch, such as a spring or a screw thread.",
+  "everyday": "Not an everyday word.",
+  "example": "Sweep a circle along a helix to model a spring."
+ },
+ "Graphic Communication|Loft": {
+  "simple": "A CAD feature that blends smoothly between two or more profiles on different planes.",
+  "everyday": "In everyday English: a room under the roof of a house.",
+  "example": "Loft between the circle and the square to make a funnel."
+ },
+ "Graphic Communication|Revolve": {
+  "simple": "A CAD operation that turns a profile around an axis to make a 3D form.",
+  "everyday": "In everyday English: to go round in a circle.",
+  "example": "Revolve the half profile 360 degrees to make a bowl."
+ },
+ "Graphic Communication|Shell": {
+  "simple": "A CAD feature that hollows a solid to a set wall thickness, often by removing a face.",
+  "everyday": "In everyday English: a hard outside covering, such as an egg shell or sea shell.",
+  "example": "Use the shell tool to make the box hollow with 2 mm walls."
+ },
+ "Graphic Communication|Sweep": {
+  "simple": "A CAD feature that moves a profile along a path.",
+  "everyday": "In everyday English: to clean the floor with a brush.",
+  "example": "Sweep a circle along the path to make a pipe."
+ },
+ "Graphic Communication|Taper": {
+  "simple": "A gradual change in width or diameter along a form, with a sloping side.",
+  "everyday": "In everyday English: to become narrower at one end, or a thin candle.",
+  "example": "Apply a taper to the extrusion so the top is narrower than the base."
+ },
+ "Graphic Communication|Add operation": {
+  "simple": "A Boolean operation that joins overlapping solids into one body.",
+  "everyday": "Same as everyday English: to put things together.",
+  "example": "Use the add operation to join the handle to the cup."
+ },
+ "Graphic Communication|Subtract operation": {
+  "simple": "A Boolean operation that removes the volume of one solid from another.",
+  "everyday": "Same as everyday English: to take away.",
+  "example": "Use the subtract operation to cut a slot in the block."
+ },
+ "Graphic Communication|Intersect operation": {
+  "simple": "A Boolean operation that keeps only the volume shared by overlapping solids.",
+  "everyday": "Same as everyday English: to cross.",
+  "example": "Use the intersect operation to keep only the overlap."
+ },
+ "Graphic Communication|Box array": {
+  "simple": "A CAD pattern that repeats a feature in two or more straight directions, to make a grid.",
+  "everyday": "In everyday English: an array is a group of things.",
+  "example": "Make a box array of holes, with 4 rows and 5 columns."
+ },
+ "Graphic Communication|Linear array": {
+  "simple": "A CAD pattern that repeats a feature along a straight line at equal spaces.",
+  "everyday": "In everyday English: an array is a group of things.",
+  "example": "Make a linear array of five slots."
+ },
+ "Graphic Communication|Radial array": {
+  "simple": "A CAD pattern that repeats a feature around a centre point or axis.",
+  "everyday": "In everyday English: an array is a group of things.",
+  "example": "Make a radial array of eight holes around the centre."
+ },
+ "Graphic Communication|Mirror feature": {
+  "simple": "A CAD operation that makes a copy of a feature reflected across a plane or line.",
+  "everyday": "In everyday English: a mirror is a piece of glass that shows your reflection.",
+  "example": "Use the mirror feature to copy the hole to the other side."
+ },
+ "Graphic Communication|Assembly": {
+  "simple": "A CAD model of two or more parts positioned together.",
+  "everyday": "In everyday English: a meeting of the whole school, or putting something together.",
+  "example": "The assembly shows the lid, the box and the hinge together."
+ },
+ "Graphic Communication|Component": {
+  "simple": "One separate part inside a CAD assembly.",
+  "everyday": "Same as everyday English: a part of something.",
+  "example": "The hinge is a component of the assembly."
+ },
+ "Graphic Communication|Sub-assembly": {
+  "simple": "A smaller group of parts that is itself part of a larger assembly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The motor and gearbox are a sub-assembly of the machine."
+ },
+ "Graphic Communication|Align constraint": {
+  "simple": "An assembly relationship that lines up chosen axes, faces or edges.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Use an align constraint to line up the two faces."
+ },
+ "Graphic Communication|Mate constraint": {
+  "simple": "An assembly relationship that puts chosen faces or features in contact.",
+  "everyday": "In everyday English: a mate is a friend.",
+  "example": "Apply a mate constraint between the lid and the box."
+ },
+ "Graphic Communication|Centre-axis constraint": {
+  "simple": "An assembly relationship that lines up the centre lines of round parts, such as a bolt and a hole.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Use a centre-axis constraint to put the bolt in the hole."
+ },
+ "Graphic Communication|Insert constraint": {
+  "simple": "An assembly relationship that lines up the centre lines of two round parts and also brings their faces together.",
+  "everyday": "In everyday English: to put one thing inside another.",
+  "example": "An insert constraint puts the bolt into the hole and the head onto the surface."
+ },
+ "Graphic Communication|Rotational constraint": {
+  "simple": "An assembly relationship that links the turning of two round parts, such as gears.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "A rotational constraint makes the second gear turn when the first gear turns."
+ },
+ "Graphic Communication|Assembly constraint hierarchy": {
+  "simple": "The parent and child order of mates, aligns, inserts and sub-assemblies in an assembly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The assembly constraint hierarchy shows which part is fixed first."
+ },
+ "Graphic Communication|Degrees of freedom (DOF)": {
+  "simple": "The six ways a part can move in space: three movements in a straight line and three turns. Constraints take these away.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A mate constraint removes some degrees of freedom."
+ },
+ "Graphic Communication|Kinematic simulation": {
+  "simple": "A computer test of how the parts of a mechanism move. It checks whether any parts hit each other.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The kinematic simulation shows that the arm hits the base."
+ },
+ "Graphic Communication|Bottom-up modelling": {
+  "simple": "Making each part by itself first and then putting the parts together in an assembly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "In bottom-up modelling, the screw and the nut are modelled separately, then assembled."
+ },
+ "Graphic Communication|Top-down modelling": {
+  "simple": "Making the parts inside the assembly, so that the shape of one part is based on the others.",
+  "everyday": "Not an everyday phrase.",
+  "example": "In top-down modelling, the lid is sized to fit the box in the assembly."
+ },
+ "Graphic Communication|Datum": {
+  "simple": "A reference plane, axis or point used to position or build model shapes.",
+  "everyday": "In everyday English: a single piece of information. It is the singular of \"data\".",
+  "example": "Use the front plane as the datum for the first sketch."
+ },
+ "Graphic Communication|Edge": {
+  "simple": "The line where two faces of a 3D model meet.",
+  "everyday": "In everyday English: the outer limit of something, or the sharp side of a knife.",
+  "example": "Select the top edge to add a fillet."
+ },
+ "Graphic Communication|Face": {
+  "simple": "A flat or curved surface of a 3D model.",
+  "everyday": "In everyday English: the front of your head.",
+  "example": "Select the top face and start a new sketch."
+ },
+ "Graphic Communication|Modelling tree": {
+  "simple": "A list of the sketches, features and operations in the order they were made.",
+  "everyday": "In everyday English: a tree is a plant.",
+  "example": "Right-click the feature in the modelling tree to edit it."
+ },
+ "Graphic Communication|Sketch": {
+  "simple": "A 2D shape or set of lines that is the starting point for a CAD feature.",
+  "everyday": "In everyday English: a quick drawing, or a short comedy scene.",
+  "example": "Draw a sketch of the profile and then extrude it."
+ },
+ "Graphic Communication|Suppress": {
+  "simple": "To switch off a feature in the model history for now. It is kept so you can switch it on again.",
+  "everyday": "In everyday English: to stop something by force.",
+  "example": "Suppress the fillet to see the model without it."
+ },
+ "Graphic Communication|Vertex": {
+  "simple": "A point where edges of a model meet, such as the corner of a cube.",
+  "everyday": "Not an everyday word.",
+  "example": "Each corner of a cube is a vertex."
+ },
+ "Graphic Communication|Concentric constraint": {
+  "simple": "A sketch rule that makes two or more circles or arcs share the same centre.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Apply a concentric constraint to the two circles."
+ },
+ "Graphic Communication|Diameter constraint": {
+  "simple": "A sketch size that fixes the full width of a circle through its centre.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Apply a diameter constraint of 20 mm to the circle."
+ },
+ "Graphic Communication|Fixed constraint": {
+  "simple": "A sketch rule that stops chosen shapes from moving or changing size.",
+  "everyday": "In everyday English: fixed means repaired, or not able to move.",
+  "example": "Apply a fixed constraint to the centre point."
+ },
+ "Graphic Communication|Linear constraint": {
+  "simple": "A sketch rule that sets a straight-line distance between points or lines.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Apply a linear constraint of 30 mm between the two points."
+ },
+ "Graphic Communication|Perpendicular constraint": {
+  "simple": "A sketch rule that keeps two lines at 90 degrees to each other.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Apply a perpendicular constraint between the two lines."
+ },
+ "Graphic Communication|Radius constraint": {
+  "simple": "A sketch size that fixes the radius of an arc or circle.",
+  "everyday": "In everyday English: a constraint is a limit.",
+  "example": "Apply a radius constraint of 10 mm to the arc."
+ },
+ "Graphic Communication|Tangent constraint": {
+  "simple": "A sketch rule that makes a curve and a line, or two curves, touch smoothly at one point.",
+  "everyday": "In everyday English: a tangent is also a side topic in a conversation.",
+  "example": "Apply a tangent constraint between the line and the arc."
+ },
+ "Graphic Communication|PCD": {
+  "simple": "Pitch circle diameter. The diameter of an imaginary circle through the centres of a ring of holes.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "The four bolt holes are on a 50 mm PCD."
+ },
+ "Graphic Communication|3DS": {
+  "simple": "A 3D file type (.3ds) used by some modelling and visualisation software.",
+  "everyday": "Not an everyday word.",
+  "example": "Export the scene as a 3DS file."
+ },
+ "Graphic Communication|CAM": {
+  "simple": "Using computer systems to plan or control making things. CAM stands for computer-aided manufacture.",
+  "everyday": "In everyday English: a cam is also a part of an engine that turns a rotation into a push.",
+  "example": "CAM turns the CAD model into instructions for the machine."
+ },
+ "Graphic Communication|CFD": {
+  "simple": "Computational fluid dynamics: computer software that shows how air or liquid flows.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "CFD shows how air flows around the car."
+ },
+ "Graphic Communication|FEA": {
+  "simple": "Finite element analysis: a computer method that shows how a model reacts to forces, heat or other conditions.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "FEA shows where the part will bend."
+ },
+ "Graphic Communication|DRM": {
+  "simple": "Digital rights management: controls that limit how a digital file can be used or copied.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "DRM stops people copying the film."
+ },
+ "Graphic Communication|DXF": {
+  "simple": "A drawing exchange file type (.dxf). It moves drawing shapes from one CAD program to another.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "Save the 2D drawing as a DXF for the laser cutter."
+ },
+ "Graphic Communication|IGES": {
+  "simple": "A neutral file type for moving 2D and 3D CAD shapes between different programs.",
+  "everyday": "Not an everyday word. It is said \"eye-jess\".",
+  "example": "Export the model as an IGES file for the other company."
+ },
+ "Graphic Communication|STEP": {
+  "simple": "A neutral file type for moving 3D product models between different CAD systems.",
+  "everyday": "In everyday English: a movement of your foot, or one stage in a process.",
+  "example": "Save the model as a STEP file to send to the manufacturer."
+ },
+ "Graphic Communication|PDF": {
+  "simple": "Portable Document Format. A file type that keeps the layout of a page the same on any device.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "Save the drawing as a PDF to send to the client."
+ },
+ "Graphic Communication|Import": {
+  "simple": "Bringing a file or model from another program into the program you are using.",
+  "everyday": "In everyday English: to bring goods into a country.",
+  "example": "Import the logo into the layout."
+ },
+ "Graphic Communication|Export": {
+  "simple": "Saving or converting a file so that another program or machine can use it.",
+  "everyday": "In everyday English: to send goods to another country.",
+  "example": "Export the model as an STL file."
+ },
+ "Graphic Communication|File management": {
+  "simple": "Naming, storing and organising digital files so you can find and use them easily.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use clear file names and save a new version each day for good file management."
+ },
+ "Graphic Communication|Cloud computing": {
+  "simple": "Using computers and services on the internet instead of only on your own device.",
+  "everyday": "In everyday English: a cloud is a white or grey shape in the sky.",
+  "example": "Cloud computing lets two designers work on one model."
+ },
+ "Graphic Communication|Cloud storage": {
+  "simple": "Saving files on the internet so you can open them from different devices.",
+  "everyday": "In everyday English: a cloud is a white or grey shape in the sky.",
+  "example": "Save the file to cloud storage so you can open it at home."
+ },
+ "Graphic Communication|Cosmetic thread": {
+  "simple": "A simple drawing or model of a screw thread. It shows that a thread is there without modelling every turn.",
+  "everyday": "In everyday English: cosmetic means about appearance, like make-up.",
+  "example": "Add a cosmetic thread to the end of the bolt."
+ },
+ "Graphic Communication|Input device": {
+  "simple": "Hardware that sends information or commands into a computer, such as a mouse, keyboard, scanner or graphics tablet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A graphics tablet is an input device."
+ },
+ "Graphic Communication|Output device": {
+  "simple": "Hardware that shows or makes information from a computer, such as a monitor, printer or plotter.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A printer is an output device."
+ },
+ "Graphic Communication|3D rendering": {
+  "simple": "Making a realistic picture from a 3D CAD model by adding materials, textures, lights and a camera view.",
+  "everyday": "In everyday English: to render can mean to give, or to cover a wall.",
+  "example": "3D rendering shows what the product will look like in a shop."
+ },
+ "Graphic Communication|Bump map": {
+  "simple": "A grey image that makes a surface look bumpy in a render without changing the shape of the model.",
+  "everyday": "In everyday English: a bump is a small raised part on a road or on your head.",
+  "example": "A bump map makes the leather look rough."
+ },
+ "Graphic Communication|Cast shadow": {
+  "simple": "A dark shape on the ground or a nearby surface where an object blocks the light.",
+  "everyday": "In everyday English: to cast is to throw.",
+  "example": "The cast shadow of the bottle shows where the light comes from."
+ },
+ "Graphic Communication|Context": {
+  "simple": "The place or background shown around a product in a picture. It shows how the product is used.",
+  "everyday": "In everyday English: the situation in which something happens.",
+  "example": "Show the chair in a living room to give it context."
+ },
+ "Graphic Communication|Decal": {
+  "simple": "A picture placed on the surface of a 3D model, such as a label or a logo.",
+  "everyday": "Not an everyday word.",
+  "example": "Place a decal of the logo on the front of the bottle."
+ },
+ "Graphic Communication|Depth of field (DoF)": {
+  "simple": "An effect in a picture where objects at one distance are sharp and the objects closer or further away look blurred.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A shallow depth of field blurs the background."
+ },
+ "Graphic Communication|Electronic sketching": {
+  "simple": "Drawing quick ideas by hand on a screen or graphics tablet, using a digital pen.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use electronic sketching to draw three ideas for the logo."
+ },
+ "Graphic Communication|Freehand sketch": {
+  "simple": "A quick drawing made by hand with no instruments, to try out ideas and proportions.",
+  "everyday": "Same as everyday English: a drawing by hand.",
+  "example": "Make a freehand sketch of the chair."
+ },
+ "Graphic Communication|Fresnel effect": {
+  "simple": "In a render, glass or water reflects more light when you look at it from a low angle.",
+  "everyday": "Not an everyday phrase. It is said \"fray-nel\".",
+  "example": "The Fresnel effect makes the edge of the glass look more reflective."
+ },
+ "Graphic Communication|Highlight": {
+  "simple": "The brightest spot on a shiny surface, where light reflects towards the viewer.",
+  "everyday": "In everyday English: to mark text with a coloured pen, or the best part of an event.",
+  "example": "Add a white highlight on the top of the bottle."
+ },
+ "Graphic Communication|Illustration": {
+  "simple": "A drawn or digital picture that explains, decorates or promotes a product or idea.",
+  "everyday": "In everyday English: a picture in a book.",
+  "example": "The illustration shows the parts of the product."
+ },
+ "Graphic Communication|Image based lighting (IBL)": {
+  "simple": "Lighting a 3D scene using a 360 degree photograph, so the model gets the colours and light of a real place.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use image based lighting so the car looks like it is outside."
+ },
+ "Graphic Communication|Layout": {
+  "simple": "How text, headings, pictures and white space are arranged on a page or screen.",
+  "everyday": "In everyday English: the way things are arranged in a place.",
+  "example": "The layout has a large photograph and two columns of text."
+ },
+ "Graphic Communication|Light": {
+  "simple": "In a render, the light that makes highlights, mid-tones and shadows. It shows the form of the object.",
+  "everyday": "In everyday English: not heavy, or the brightness from the sun or a lamp.",
+  "example": "Add light from the top left."
+ },
+ "Graphic Communication|Light source": {
+  "simple": "The place, direction and type of light in a render, such as the sun, a spotlight or a point light.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The light source is above and to the left, so the shadow falls to the right."
+ },
+ "Graphic Communication|Lighting rig": {
+  "simple": "A planned set of digital lights used to light a 3D scene.",
+  "everyday": "In everyday English: a rig is equipment, such as an oil rig.",
+  "example": "Set up a lighting rig with three lights."
+ },
+ "Graphic Communication|Line quality": {
+  "simple": "How clear, even and neat a drawn line is.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use a sharp pencil for good line quality."
+ },
+ "Graphic Communication|Line weight": {
+  "simple": "How thick or dark a line is. Thick lines show the outline, and thin lines show construction and dimensions.",
+  "everyday": "In everyday English: weight means how heavy something is.",
+  "example": "Draw the outline with a thick line weight and the dimension lines with a thin one."
+ },
+ "Graphic Communication|Material": {
+  "simple": "The substance a product is made from, or the surface type in a render, such as metal, plastic, wood, glass or card.",
+  "everyday": "In everyday English: cloth, or information used for a piece of work.",
+  "example": "Apply a steel material to the model."
+ },
+ "Graphic Communication|Mediated reality": {
+  "simple": "Putting a realistic 3D model into a real photograph, matching the light and the viewpoint.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Mediated reality shows the sofa in a photograph of the customer's room."
+ },
+ "Graphic Communication|Model": {
+  "simple": "A 3D digital version of an object, or a physical test object. It is used to test and show a design.",
+  "everyday": "In everyday English: a person who shows clothes, or a small copy of something.",
+  "example": "Make a model of the chair from card."
+ },
+ "Graphic Communication|Reflection": {
+  "simple": "Light bouncing off a shiny surface so you see the objects around it.",
+  "everyday": "In everyday English: an image in a mirror, or serious thinking.",
+  "example": "The reflection of the window is on the surface of the metal."
+ },
+ "Graphic Communication|Scene": {
+  "simple": "The complete 3D set-up for a render, with the model, the ground, the background, materials, lights and camera.",
+  "everyday": "In everyday English: part of a film or play, or a place where something happened.",
+  "example": "Place the model in a scene with a plain white background."
+ },
+ "Graphic Communication|Shadow": {
+  "simple": "A dark area where an object blocks the light. It adds depth and realism.",
+  "everyday": "Same as everyday English.",
+  "example": "Add a shadow under the product so it does not look like it is floating."
+ },
+ "Graphic Communication|Surface finish": {
+  "simple": "The look and feel of a surface, such as gloss, matt, brushed metal or textured plastic.",
+  "everyday": "In everyday English: finish means the end of something.",
+  "example": "Choose a matt surface finish for the case."
+ },
+ "Graphic Communication|Texture": {
+  "simple": "The roughness, grain or pattern of a surface, such as wood, metal, fabric or concrete.",
+  "everyday": "Same as everyday English: how something feels.",
+  "example": "Apply a wood texture to the table."
+ },
+ "Graphic Communication|Texture map": {
+  "simple": "An image wrapped around a 3D model to make it look like a material.",
+  "everyday": "In everyday English: a map shows places.",
+  "example": "Apply a texture map of brick to the wall."
+ },
+ "Graphic Communication|Texture tessellation": {
+  "simple": "Making a texture image so that its top matches its bottom and its left matches its right. It repeats without a visible join.",
+  "everyday": "Not an everyday phrase. A tessellation is a repeating pattern of tiles.",
+  "example": "A tessellated brick texture covers the whole wall with no join."
+ },
+ "Graphic Communication|Visual enhancement": {
+  "simple": "Adding thick and thin outlines, shading, highlights or drop shadows to make a sketch look more 3D.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Add visual enhancement to the sketch with a thick outline and a shadow."
+ },
+ "Graphic Communication|Volumetric lighting": {
+  "simple": "A render effect that shows beams of light in the air, for example sunlight through a window.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Volumetric lighting shows beams of light through the dusty air."
+ }
+}

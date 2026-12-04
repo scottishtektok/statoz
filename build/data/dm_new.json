@@ -1,0 +1,132 @@
+{
+ "Design & Manufacture|3D printing": {
+  "simple": "A machine builds a solid object layer by layer from a 3D computer model.",
+  "everyday": "Not printing words on paper; the machine makes a solid object.",
+  "example": "A school 3D printer makes a plastic prototype of a phone stand."
+ },
+ "Design & Manufacture|Trademark": {
+  "simple": "A name, logo or symbol that is legally protected so nobody else can use it.",
+  "everyday": "In everyday use it means a brand sign; in law it is protected so others cannot copy it.",
+  "example": "The company's logo is a registered trademark, so competitors cannot copy it."
+ },
+ "Design & Manufacture|Design right": {
+  "simple": "A legal right that stops other people copying the shape and look of your product.",
+  "everyday": "Not the right to design something; it protects a design that already exists.",
+  "example": "A designer holds the design right for a new lamp, so other companies cannot copy its shape."
+ },
+ "Design & Manufacture|Mood board": {
+  "simple": "A collage of pictures, colours and materials that shows the style of a design.",
+  "everyday": "Not a board that shows your mood; it is a design tool.",
+  "example": "A mood board for a café chair shows wood, green plants and warm colours."
+ },
+ "Design & Manufacture|Branding": {
+  "simple": "Giving a product or company a name, logo and style that people recognise.",
+  "everyday": "Not burning a mark onto animals; here it means creating an identity for a product.",
+  "example": "The same logo and colours appear on the bottle, the box and the website."
+ },
+ "Design & Manufacture|Test rig": {
+  "simple": "A set-up built to test a product in the same way every time.",
+  "everyday": "Not an oil rig; here a rig is a test set-up.",
+  "example": "A test rig drops the same weight on a phone case to see if it cracks."
+ },
+ "Design & Manufacture|Just-in-time production": {
+  "simple": "Parts arrive just when they are needed, so the factory stores very little stock.",
+  "everyday": "Not about being on time for a meeting; it is a production method.",
+  "example": "A car factory gets seats delivered a few hours before they are fitted."
+ },
+ "Design & Manufacture|Drop forging": {
+  "simple": "Hot metal is hammered between two dies to make a strong shaped part.",
+  "everyday": "Not forging a signature; forging means shaping hot metal.",
+  "example": "Spanners are drop forged to give them strength."
+ },
+ "Design & Manufacture|Piercing": {
+  "simple": "A punch pushes through sheet metal to make a hole.",
+  "everyday": "Not piercing an ear; it is a metalworking process.",
+  "example": "Piercing makes the holes in a metal bracket."
+ },
+ "Design & Manufacture|Thermoforming": {
+  "simple": "A plastic sheet is heated until soft, then shaped on a mould.",
+  "everyday": "Thermo means heat; forming means shaping.",
+  "example": "A food tray is thermoformed from a sheet of plastic."
+ },
+ "Design & Manufacture|Injection blow moulding": {
+  "simple": "A small plastic tube is injection moulded, then air blows it into a bottle shape.",
+  "everyday": "Two steps in one machine: injection first, then blowing.",
+  "example": "Small medicine bottles are made by injection blow moulding."
+ },
+ "Design & Manufacture|Extrusion blow moulding": {
+  "simple": "A hot plastic tube is trapped in a mould and blown up with air.",
+  "everyday": "The tube is made by extrusion, then blown up like a balloon inside a mould.",
+  "example": "Milk bottles and detergent bottles are made by extrusion blow moulding."
+ },
+ "Design & Manufacture|Biomimicry": {
+  "simple": "Copying ideas from nature to solve design problems.",
+  "everyday": "Not pretending to be an animal; it means learning from nature's designs.",
+  "example": "Hook-and-loop fastener was inspired by burrs that stick to clothes."
+ },
+ "Design & Manufacture|Technology transfer": {
+  "simple": "Using technology from one product or industry in a different one.",
+  "everyday": "Not moving a computer; it means a technology is reused somewhere new.",
+  "example": "Carbon fibre from aircraft is now used to make bicycle frames."
+ },
+ "Design & Manufacture|Biodegradable polymer": {
+  "simple": "A plastic that microbes can break down into natural substances.",
+  "everyday": "Most plastics do not break down naturally; this type does.",
+  "example": "A biodegradable bag breaks down in a compost heap."
+ },
+ "Design & Manufacture|Interview": {
+  "simple": "Asking a person questions in a conversation to find out what they think.",
+  "everyday": "Not a job interview; here it is used to research users.",
+  "example": "A designer interviews a wheelchair user about problems with a kitchen."
+ },
+ "Design & Manufacture|Observation": {
+  "simple": "Watching people use a product and writing down what they do.",
+  "everyday": "Not just looking; it means watching carefully and recording.",
+  "example": "A designer watches children open a juice carton and notes where they struggle."
+ },
+ "Design & Manufacture|Deep drawing": {
+  "simple": "A punch pulls flat sheet metal into a hollow shape, such as a cup or sink.",
+  "everyday": "Not drawing a picture; here drawing means pulling metal.",
+  "example": "A stainless steel sink is made by deep drawing."
+ },
+ "Design & Manufacture|Sequence of operations": {
+  "simple": "A list of the steps to make a product, in the right order.",
+  "everyday": "Not a maths sequence; it is a manufacturing plan.",
+  "example": "The sequence of operations says: mark out, cut, file, drill, check."
+ },
+ "Design & Manufacture|Flexible manufacturing system": {
+  "simple": "A computer-controlled factory line that can switch quickly between making different products.",
+  "everyday": "Flexible here means able to change what is made, not bendy.",
+  "example": "One flexible line makes three phone case designs in the same day."
+ },
+ "Design & Manufacture|Standardisation": {
+  "simple": "Agreeing common sizes and rules so parts from different makers fit together.",
+  "everyday": "In everyday use it can just mean making things the same.",
+  "example": "USB-C is standardised, so any USB-C plug fits any USB-C port."
+ },
+ "Design & Manufacture|Sub-contracting": {
+  "simple": "Paying another company to make a part or do part of the job.",
+  "everyday": "Not a contract underneath another contract; it means getting another company to do the work.",
+  "example": "A bike company sub-contracts the making of its tyres."
+ },
+ "Design & Manufacture|Lifestyle board": {
+  "simple": "A collage of pictures showing the people who will use a product and how they live.",
+  "everyday": "Not a board about lifestyle choices; it shows the target user.",
+  "example": "A lifestyle board for a sports bottle shows runners, cyclists and gym classes."
+ },
+ "Design & Manufacture|Gas-assisted injection moulding": {
+  "simple": "Gas is blown into molten plastic in the mould to make thick parts hollow.",
+  "everyday": "The gas is a nitrogen gas, not a fuel.",
+  "example": "A hollow plastic chair handle is made with gas-assisted injection moulding."
+ },
+ "Design & Manufacture|Flow chart": {
+  "simple": "A diagram of shapes and arrows that shows the steps of a process in order.",
+  "everyday": "Not a chart of water flowing.",
+  "example": "A flow chart shows each step in making a pencil case, with a quality check."
+ },
+ "Design & Manufacture|Automation": {
+  "simple": "Machines and robots do the work with little help from people.",
+  "everyday": "In everyday use it means something that happens by itself.",
+  "example": "Robots weld car bodies on the assembly line."
+ }
+}

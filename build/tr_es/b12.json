@@ -1,0 +1,263 @@
+[
+{
+"k": "Graphic Communication|Drawing sets",
+"es": {
+"t": "Juegos de dibujos",
+"s": "Un grupo de dibujos que juntos muestran un producto o un edificio completo.",
+"e": "En inglés cotidiano, un «set» puede significar un grupo de cosas que van juntas.",
+"x": "El juego de dibujos de la lámpara tiene un dibujo de conjunto y un dibujo de cada pieza."
+}
+},
+{
+"k": "Graphic Communication|Showing flat surfaces",
+"es": {
+"t": "Representación de superficies planas",
+"s": "Líneas finas cruzadas dibujadas en una pieza redonda para mostrar que una cara es plana.",
+"e": "No trata de hacer que una superficie parezca plana; es un símbolo dibujado en una pieza redonda.",
+"x": "Las líneas cruzadas en el eje muestran una superficie plana donde encaja una llave."
+}
+},
+{
+"k": "Graphic Communication|Showing a web",
+"es": {
+"t": "Representación de un nervio (web)",
+"s": "En una sección, una pared fina de refuerzo (nervio) cortada a lo largo no se raya.",
+"e": "En inglés cotidiano, una «web» es una telaraña. Aquí es una pared fina de refuerzo en una pieza.",
+"x": "El nervio del soporte se deja sin rayar en la vista en sección."
+}
+},
+{
+"k": "Graphic Communication|Partial views",
+"es": {
+"t": "Vistas parciales",
+"s": "Una vista que muestra solo la parte útil de un objeto, no todo.",
+"e": "En inglés cotidiano, «partial» significa no completo.",
+"x": "Una vista parcial muestra solo la cara inclinada de la pieza."
+}
+},
+{
+"k": "Graphic Communication|Digital advertising",
+"es": {
+"t": "Publicidad digital",
+"s": "Anuncios que aparecen en pantallas, como sitios web, aplicaciones y redes sociales.",
+"e": "En inglés cotidiano, «digital» significa que usa ordenadores o pantallas.",
+"x": "Un banner en un sitio web de noticias es publicidad digital."
+}
+},
+{
+"k": "Graphic Communication|Internet advertising",
+"es": {
+"t": "Publicidad en internet",
+"s": "Anuncios que se muestran en línea, como banners, ventanas emergentes y anuncios en vídeo.",
+"e": "En inglés cotidiano, internet es la red mundial de ordenadores.",
+"x": "Un anuncio en vídeo se reproduce antes de un clip en un sitio web de vídeos."
+}
+},
+{
+"k": "Graphic Communication|Graphics in society",
+"es": {
+"t": "Los gráficos en la sociedad",
+"s": "Cómo los gráficos, como los anuncios y las señales, afectan a las personas y al mundo que las rodea.",
+"e": "En inglés cotidiano, «society» es toda la gente que vive junta en un lugar.",
+"x": "Las señales de tráfico ayudan a mantener seguras a las personas, un ejemplo de gráficos en la sociedad."
+}
+},
+{
+"k": "Graphic Communication|Section (Printing)",
+"es": {
+"t": "Cuadernillo (impresión)",
+"s": "Una hoja impresa plegada en un grupo de páginas.",
+"e": "En inglés cotidiano, una «section» es una parte de algo, como una sección de un libro o un gajo de naranja. En imprenta, es una hoja impresa plegada.",
+"x": "El impresor plegó la hoja en un cuadernillo de ocho páginas."
+}
+},
+{
+"k": "Practical Woodworking|G clamp",
+"es": {
+"t": "Sargento en G",
+"s": "Una abrazadera con forma de G. Giras el tornillo para sujetar la madera con fuerza.",
+"e": "En inglés cotidiano, una «clamp» sujeta cosas con fuerza. La G describe su forma.",
+"x": "Usa un sargento en G para sujetar la unión encolada mientras se seca."
+}
+},
+{
+"k": "Practical Woodworking|Band clamp",
+"es": {
+"t": "Abrazadera de cinta",
+"s": "Una correa que rodea un marco y se aprieta para mantenerlo unido mientras se seca la cola.",
+"e": "En inglés cotidiano, una «band» es una tira de material, o un grupo de músicos.",
+"x": "Una abrazadera de cinta mantiene unidos los cuatro lados de un marco de cuadro."
+}
+},
+{
+"k": "Practical Woodworking|Knifing and notching",
+"es": {
+"t": "Marcado con cuchillo y muesca",
+"s": "Marcar una línea con un cuchillo y luego cortar una pequeña ranura en V para que la sierra empiece justo en el sitio correcto.",
+"e": "En inglés cotidiano, una «notch» es un corte pequeño o un nivel en una escala.",
+"x": "Marcó con cuchillo la línea del hombro y cortó una muesca antes de serrar la espiga."
+}
+},
+{
+"k": "Practical Woodworking|Squareness",
+"es": {
+"t": "Escuadrado",
+"s": "Lo exactamente que se encuentran dos cantos a 90°. Se comprueba con una escuadra de carpintero.",
+"e": "En inglés cotidiano, «square» es una forma con cuatro lados iguales. Aquí «squareness» significa un ángulo recto exacto.",
+"x": "Comprobó el escuadrado del extremo con una escuadra de carpintero."
+}
+},
+{
+"k": "Practical Woodworking|Granny's tooth",
+"es": {
+"t": "Fresa de fondos (granny's tooth)",
+"s": "Una herramienta de mano con un pequeño filo que deja plano el fondo de una ranura y a profundidad uniforme.",
+"e": "En inglés cotidiano, no es una parte del cuerpo. El nombre es un apodo antiguo de la herramienta.",
+"x": "Usa una fresa de fondos para dejar plano el fondo de la caja."
+}
+},
+{
+"k": "Practical Woodworking|Turning blank",
+"es": {
+"t": "Taco para tornear",
+"s": "Una pieza de madera preparada para tornearla en un torno.",
+"e": "En inglés cotidiano, «blank» significa vacío.",
+"x": "Cepilla las esquinas del taco para tornear antes de ponerlo en el torno."
+}
+},
+{
+"k": "Practical Woodworking|Twist drill bit",
+"es": {
+"t": "Broca helicoidal",
+"s": "Una broca con ranuras en espiral que corta agujeros redondos.",
+"e": "En inglés cotidiano, «twist» significa girar. Aquí describe la forma en espiral.",
+"x": "Una broca helicoidal hace el agujero para el tornillo."
+}
+},
+{
+"k": "Practical Woodworking|Tee halving joint",
+"es": {
+"t": "Unión a media madera en T",
+"s": "Una unión en forma de T en la que cada pieza tiene la mitad de su grosor cortada para que queden a ras.",
+"e": "En inglés cotidiano, una «tee» es la letra T, o un soporte que se usa en golf.",
+"x": "Una unión a media madera en T une el travesaño con el centro de la pata."
+}
+},
+{
+"k": "Practical Woodworking|Corner halving joint",
+"es": {
+"t": "Unión a media madera en esquina",
+"s": "Una unión en la que dos piezas se encuentran en una esquina, cada una con la mitad de su grosor cortada.",
+"e": "En inglés cotidiano, una «corner» es donde se encuentran dos cantos.",
+"x": "La unión a media madera en esquina une los dos travesaños superiores del marco."
+}
+},
+{
+"k": "Practical Metalworking|Machine vice",
+"es": {
+"t": "Tornillo de máquina",
+"s": "Un tornillo de banco resistente fijado a la mesa de una máquina. Sujeta el metal quieto mientras se corta o se taladra.",
+"e": "En inglés cotidiano, «vice» también puede significar un mal hábito.",
+"x": "Sujeta la barra en el tornillo de máquina antes de taladrar."
+}
+},
+{
+"k": "Practical Metalworking|Through hole",
+"es": {
+"t": "Agujero pasante",
+"s": "Un agujero que atraviesa todo el material.",
+"e": "En inglés cotidiano, un «hole» es un hueco. «Through» significa de un lado a otro.",
+"x": "Un agujero pasante deja que el perno atraviese la placa."
+}
+},
+{
+"k": "Practical Metalworking|Twist drill bit",
+"es": {
+"t": "Broca helicoidal",
+"s": "Una broca con ranuras en espiral que corta agujeros redondos.",
+"e": "En inglés cotidiano, «twist» significa girar. Aquí describe la forma en espiral.",
+"x": "Una broca helicoidal hace el agujero para el tornillo."
+}
+},
+{
+"k": "Engineering Science|Pitch circle diameter",
+"es": {
+"t": "Diámetro de la circunferencia primitiva",
+"s": "El tamaño del círculo imaginario a media altura de los dientes del engranaje, que se usa para medir engranajes.",
+"e": "En inglés cotidiano, «pitch» puede significar el tono de un sonido, o un discurso de ventas.",
+"x": "Dos engranajes encajan bien cuando sus circunferencias primitivas se tocan."
+}
+},
+{
+"k": "Graphic Communication|Blueprint",
+"es": {
+"t": "Plano heliográfico (blueprint)",
+"s": "Un dibujo técnico, tradicionalmente con líneas blancas sobre papel azul, que muestra cómo hacer o construir algo.",
+"e": "En inglés cotidiano, un «blueprint» puede significar un plan detallado o una idea para algo.",
+"x": "El constructor trabajó con el plano de la ampliación."
+}
+},
+{
+"k": "Graphic Communication|Ray tracing",
+"es": {
+"t": "Trazado de rayos",
+"s": "Una forma de que el ordenador cree imágenes realistas siguiendo el recorrido de la luz.",
+"e": "En inglés cotidiano, un «ray» es un rayo de luz y «tracing» es seguir una línea.",
+"x": "El trazado de rayos hace que el vidrio parezca transparente, con reflejos reales."
+}
+},
+{
+"k": "Graphic Communication|Projection line",
+"es": {
+"t": "Línea de proyección",
+"s": "Una línea fina que une el mismo punto en dos vistas distintas de un dibujo.",
+"e": "En inglés cotidiano, una «projection» puede ser una previsión del futuro, o proyectar una película en una pantalla.",
+"x": "Las líneas de proyección conectan el alzado con la planta."
+}
+},
+{
+"k": "Graphic Communication|Engineering drawing",
+"es": {
+"t": "Dibujo de ingeniería",
+"s": "Un dibujo que dice a quien fabrica exactamente cómo hacer una pieza, con medidas y notas.",
+"e": "En inglés cotidiano, un «drawing» puede ser un boceto o una imagen.",
+"x": "El dibujo de ingeniería muestra el diámetro del agujero y su tolerancia."
+}
+},
+{
+"k": "Graphic Communication|Dimension",
+"es": {
+"t": "Cota (dimensión)",
+"s": "Una medida de un dibujo, como la longitud, la anchura o el diámetro.",
+"e": "En inglés cotidiano, «dimension» también puede significar un aspecto, como en «una nueva dimensión».",
+"x": "La cota muestra que la placa mide 80 mm de largo."
+}
+},
+{
+"k": "Graphic Communication|BSI (British Standards Institute)",
+"es": {
+"t": "BSI (Instituto Británico de Normalización)",
+"s": "La organización del Reino Unido que redacta las reglas acordadas para dibujos y productos.",
+"e": "En inglés cotidiano, «standard» puede significar un nivel de calidad.",
+"x": "El dibujo sigue la norma BSI para tipos de línea y cotas."
+}
+},
+{
+"k": "Graphic Communication|Architecture",
+"es": {
+"t": "Arquitectura",
+"s": "Diseñar edificios y dibujar los planos de ellos.",
+"e": "En inglés cotidiano, «architecture» también puede significar el estilo de los edificios, o la estructura de un sistema informático.",
+"x": "Un estudiante de arquitectura dibujó las plantas de la biblioteca."
+}
+},
+{
+"k": "Graphic Communication|CAD modelling",
+"es": {
+"t": "Modelado CAD",
+"s": "Hacer un modelo 3D en un ordenador, normalmente dibujando un croquis y luego extruyéndolo.",
+"e": "En inglés cotidiano, «modelling» puede significar llevar ropa para una foto, o hacer un modelo pequeño a mano.",
+"x": "En el modelado CAD, extruyes el croquis para hacer un bloque."
+}
+}
+]

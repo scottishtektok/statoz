@@ -1,0 +1,236 @@
+[
+ {
+  "k": "Design & Manufacture|3D printing",
+  "gd": {
+   "t": "Clò-bhualadh 3D (3D printing)",
+   "s": "Bidh inneal a’ togail rud cruaidh còmhdach air chòmhdach bho mhodal 3D coimpiutair.",
+   "e": "",
+   "x": "Bidh clò-bhualadair 3D na sgoile a’ dèanamh prototype plastaig de sheasamh fòn."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Trademark",
+  "gd": {
+   "t": "Comharra-malairt (trademark)",
+   "s": "Ainm, suaicheantas no samhla a tha air a dhìon gu laghail gus nach urrainn do neach sam bith eile a chleachdadh.",
+   "e": "",
+   "x": "Tha suaicheantas na companaidh na chomharra-malairt clàraichte, agus mar sin chan urrainn do cho-fharpaisich lethbhreac a dhèanamh dheth."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design right",
+  "gd": {
+   "t": "Còir dealbhaidh (design right)",
+   "s": "Còir laghail a chuireas stad air daoine eile bho bhith a’ dèanamh lethbhreac de chumadh agus coltas do bhuaidh.",
+   "e": "",
+   "x": "Tha còir dealbhaidh aig an dealbhaiche airson lampa ùr, agus mar sin chan urrainn do chompanaidhean eile lethbhreac a dhèanamh den chumadh aice."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mood board",
+  "gd": {
+   "t": "Bòrd faireachdainn (mood board)",
+   "s": "Collage de dhealbhan, dathan is stuthan a sheallas stoidhle dealbhaidh.",
+   "e": "",
+   "x": "Tha bòrd faireachdainn airson cathair cafaidh a’ sealltainn fiodh, lusan uaine agus dathan blàtha."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Branding",
+  "gd": {
+   "t": "Branndadh (branding)",
+   "s": "A’ toirt ainm, suaicheantas is stoidhle do thoradh no do chompanaidh a bhios daoine ag aithneachadh.",
+   "e": "",
+   "x": "Tha an aon suaicheantas agus na h-aon dathan air a’ bhotal, air a’ bhogsa agus air an làrach-lìn."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Test rig",
+  "gd": {
+   "t": "Uidheam deuchainn (test rig)",
+   "s": "Rèiteachadh a chaidh a thogail gus toradh a dhearbhadh san aon dòigh gach turas.",
+   "e": "",
+   "x": "Bidh uidheam deuchainn a’ leigeil an aon chuideam air cèis fòn gus faicinn a bheil i a’ sgàineadh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Just-in-time production",
+  "gd": {
+   "t": "Cinneasachadh dìreach ann an àm (just-in-time)",
+   "s": "Bidh pàirtean a’ ruighinn dìreach nuair a tha feum orra, agus mar sin chan eil mòran stoc aig an fhactaraidh.",
+   "e": "",
+   "x": "Bidh factaraidh chàraichean a’ faighinn nan suidheachan beagan uairean mus tèid an cur a-steach."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Drop forging",
+  "gd": {
+   "t": "Ceàrdachd tuiteam (drop forging)",
+   "s": "Thèid meatailt theth a chumadh eadar dà dhìe le òrd trom no preas, a bheir pàirt làidir.",
+   "e": "",
+   "x": "Thèid iuchraichean-sgriubha a dhèanamh le ceàrdachd tuiteam gus an dèanamh làidir."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Piercing",
+  "gd": {
+   "t": "Toll-bhualadh (piercing)",
+   "s": "Bidh punch a’ dol tro dhuilleag mheatailt gus toll a dhèanamh.",
+   "e": "",
+   "x": "Bidh toll-bhualadh a’ dèanamh nan tuill ann am bracaid mheatailt."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Thermoforming",
+  "gd": {
+   "t": "Teas-chumadh (thermoforming)",
+   "s": "Thèid siota plastaig a theasachadh gus am bi i bog, agus an uairsin a cumadh air molldair.",
+   "e": "",
+   "x": "Thèid treidhe bidhe a dhèanamh le teas-chumadh bho shiota plastaig."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Injection blow moulding",
+  "gd": {
+   "t": "Cumadh sèideadh le in-stealladh (injection blow moulding)",
+   "s": "Thèid tiùb bheag plastaig a chumadh le in-stealladh an toiseach, agus an uairsin bidh adhair ga sèideadh gu cumadh botail.",
+   "e": "",
+   "x": "Thèid botail leighis bheaga a dhèanamh le cumadh sèideadh le in-stealladh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Extrusion blow moulding",
+  "gd": {
+   "t": "Cumadh sèideadh le sparradh (extrusion blow moulding)",
+   "s": "Thèid tiùb plastaig theth a sparradh a-mach, a glacadh ann am molldair agus a sèideadh le adhair gus rud falamh a dhèanamh.",
+   "e": "",
+   "x": "Thèid botail bainne is lì-ghlanaidh a dhèanamh le cumadh sèideadh le sparradh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Biomimicry",
+  "gd": {
+   "t": "Bith-aithris (biomimicry)",
+   "s": "A’ lethbhreacadh bheachdan bho nàdar gus duilgheadas dealbhaidh fhuasgladh.",
+   "e": "",
+   "x": "Chaidh am fastener dubhan-is-lùb a bhrosnachadh le burrs a bhios a’ steigeadh ri aodach."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Technology transfer",
+  "gd": {
+   "t": "Tar-chuir teicneòlais (technology transfer)",
+   "s": "A’ cleachdadh teicneòlas a chaidh a leasachadh airson aon ghnìomhachas no toradh ann an gnìomhachas no toradh eile.",
+   "e": "",
+   "x": "Tha snàithleach-carbon bho itealain a-nis air a chleachdadh airson frèaman baidhseagal a dhèanamh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Biodegradable polymer",
+  "gd": {
+   "t": "Polaimear bith-lobhaidh (biodegradable polymer)",
+   "s": "Plastaig a bhios meanbh-fhàs-bheairtean ga bhriseadh sìos gu stuthan nàdarra.",
+   "e": "",
+   "x": "Bidh màileid bith-lobhaidh a’ lobhadh ann an dùn todhair."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Interview",
+  "gd": {
+   "t": "Agallamh (interview)",
+   "s": "A’ faighneachd cheistean do dhuine ann an còmhradh gus faighinn a-mach dè their iad.",
+   "e": "",
+   "x": "Bidh dealbhaiche a’ dèanamh agallamh le neach a bhios a’ cleachdadh cathair-chuibhle mu dhuilgheadasan cidsin."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Observation",
+  "gd": {
+   "t": "Amharc (observation)",
+   "s": "A’ coimhead air daoine a’ cleachdadh toraidh agus a’ sgrìobhadh sìos na bhios iad a’ dèanamh.",
+   "e": "",
+   "x": "Bidh dealbhaiche a’ coimhead air clann a’ fosgladh cartan sùgh agus a’ sgrìobhadh sìos càite a bheil duilgheadas aca."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Deep drawing",
+  "gd": {
+   "t": "Tarraing dhomhainn (deep drawing)",
+   "s": "Bidh punch a’ tarraing duilleag mheatailt rèidh gu cumadh falamh, mar cupa no sinc.",
+   "e": "",
+   "x": "Thèid sinc cruadhach-gun-meirg a dhèanamh le tarraing dhomhainn."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Sequence of operations",
+  "gd": {
+   "t": "Òrdugh obrachaidhean (sequence of operations)",
+   "s": "Liosta de na ceumannan airson toradh a dhèanamh, san òrdugh cheart.",
+   "e": "",
+   "x": "Tha òrdugh nan obrachaidhean ag ràdh: comharrachadh, gearradh, easgainn, drileadh, sgrùdadh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Flexible manufacturing system",
+  "gd": {
+   "t": "Siostam saothrachaidh sùbailte (flexible manufacturing system)",
+   "s": "Loidhne cinneasachaidh fo smachd coimpiutair as urrainn gluasad gu sgiobalta eadar diofar thoraidhean a dhèanamh.",
+   "e": "",
+   "x": "Bidh aon loidhne shùbailte a’ dèanamh trì dealbhaidhean cèise fòn san aon latha."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Standardisation",
+  "gd": {
+   "t": "Àbhaisteachadh (standardisation)",
+   "s": "A’ co-aontachadh air meudan is riaghailtean cumanta gus am freagair pàirtean bho dhiofar luchd-dèanamh a chèile.",
+   "e": "",
+   "x": "Tha USB-C àbhaisteach, agus mar sin freagraidh plug USB-C sam bith air port USB-C sam bith."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Sub-contracting",
+  "gd": {
+   "t": "Fo-cho-aontachadh (sub-contracting)",
+   "s": "A’ pàigheadh companaidh eile gus pàirt a dhèanamh no pàirt den obair a dhèanamh.",
+   "e": "",
+   "x": "Bidh companaidh baidhseagal a’ fo-cho-aontachadh dèanamh nan taidhrichean gu companaidh eile."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Lifestyle board",
+  "gd": {
+   "t": "Bòrd dòigh-beatha (lifestyle board)",
+   "s": "Collage de dhealbhan a sheallas na daoine a chleachdas toradh agus mar a tha iad beò.",
+   "e": "",
+   "x": "Tha bòrd dòigh-beatha airson botal-spòrs a’ sealltainn luchd-ruith, baidhsagalaichean agus clasaichean gym."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Gas-assisted injection moulding",
+  "gd": {
+   "t": "Cumadh in-stealladh le cuideachadh gas (gas-assisted injection moulding)",
+   "s": "Thèid gas a shèideadh a-steach don phlastaig leaghte sa mholldair gus pàirtean tiugh a dhèanamh falamh.",
+   "e": "",
+   "x": "Thèid làmh falamh cathair phlastaig a dhèanamh le cumadh in-stealladh le cuideachadh gas."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Flow chart",
+  "gd": {
+   "t": "Cairt-sruthaidh (flow chart)",
+   "s": "Diagram de chruthan is saighdean a sheallas ceumannan pròiseas an òrdugh.",
+   "e": "",
+   "x": "Tha cairt-sruthaidh a’ sealltainn gach ceum ann a bhith a’ dèanamh cèis pheansailean, le sgrùdadh càileachd."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Automation",
+  "gd": {
+   "t": "Fèin-obrachadh (automation)",
+   "s": "Bidh innealan agus robotan a’ dèanamh na h-obrach le glè bheag de chuideachadh bho dhaoine.",
+   "e": "",
+   "x": "Bidh robotan a’ tàthadh bodhaigean chàraichean air an loidhne cruinneachaidh."
+  }
+ }
+]

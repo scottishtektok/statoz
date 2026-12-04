@@ -1,0 +1,141 @@
+## Graphic Communication
+Heading ¦ 黑丁 ¦ heding ¦ ہیڈنگ ¦ هيدينغ ¦ гедінг
+Helix ¦ 希利克斯 ¦ hiliks ¦ ہیلکس ¦ هيليكس ¦ гіліх
+Hexagon across corners (A/C) ¦ 赫克萨贡 阿克罗斯 科纳斯（艾西） ¦ heksagon akros kornerz ej si ¦ ہیکسا گون اکراس کارنرز (اے/سی) ¦ هيكساغون أكروس كورنرز (إيه/سي) ¦ гексагон акрос корнерз (ей/сі)
+Hexagon across flats (A/F) ¦ 赫克萨贡 阿克罗斯 弗拉茨（艾艾弗） ¦ heksagon akros flats ej ef ¦ ہیکسا گون اکراس فلیٹس (اے/ایف) ¦ هيكساغون أكروس فلاتس (إيه/إف) ¦ гексагон акрос флетс (ей/еф)
+Hidden detail ¦ 希登 迪特尔 ¦ hiden ditejl ¦ ہڈن ڈیٹیل ¦ هيدن ديتيل ¦ гіден дітейл
+Hidden detail line ¦ 希登 迪特尔 莱因 ¦ hiden ditejl lajn ¦ ہڈن ڈیٹیل لائن ¦ هيدن ديتيل لاين ¦ гіден дітейл лайн
+Hierarchy ¦ 海勒奇 ¦ hajerarki ¦ ہائرارکی ¦ هايراركي ¦ гайєрарклі
+Highlight ¦ 海莱特 ¦ hajlajt ¦ ہائی لائٹ ¦ هايلايت ¦ гайлайт
+Hole basis system ¦ 霍尔 贝西斯 西斯特姆 ¦ hol bejsys system ¦ ہول بیسس سسٹم ¦ هول بيسيس سيستم ¦ голл бейсіс сістем
+Horizon line ¦ 霍莱曾 莱因 ¦ horajzn lajn ¦ ہورائزن لائن ¦ هورايزن لاين ¦ горайзн лайн
+Housekeeping ¦ 豪斯基平 ¦ hałskiping ¦ ہاؤس کیپنگ ¦ هاوس كيبينغ ¦ гаускіпінг
+Hue ¦ 休 ¦ hju ¦ ہیو ¦ هيو ¦ г'ю
+Hyperbola ¦ 海珀博拉 ¦ hajperbola ¦ ہائپربولا ¦ هايبربولا ¦ гайпербола
+ICC profile ¦ 艾西西 普罗法伊尔 ¦ aj si si profajl ¦ آئی سی سی پروفائل ¦ آي سي سي بروفايل ¦ ай сі сі профайл
+IGES ¦ 艾吉斯 ¦ ajdżes ¦ آئی جی ای ایس ¦ آيجيس ¦ айджес
+Illustration ¦ 伊拉斯特雷申 ¦ ilastrejszyn ¦ السٹریشن ¦ إليستريشن ¦ ілюстрейшн
+Image based lighting (IBL) ¦ 伊梅奇 贝斯特 莱廷 ¦ imydż bejsd lajting aj bi el ¦ امیج بیسڈ لائٹنگ (آئی بی ایل) ¦ إيميج بيسد لايتينغ (آي بي إل) ¦ імідж бейсд лайтінг (ай бі ел)
+Image resolution ¦ 伊梅奇 雷佐卢申 ¦ imydż rezolusyn ¦ امیج ریزولیوشن ¦ إيميج ريزوليوشن ¦ імідж резолюшн
+Import ¦ 因波特 ¦ import ¦ امپورٹ ¦ إيمبورت ¦ імпорт
+Imposition ¦ 因波齐申 ¦ impozyszyn ¦ امپوزیشن ¦ إمبوزيشن ¦ імпозішн
+Improvement ¦ 因普鲁夫门特 ¦ impruwment ¦ امپروومنٹ ¦ إمبروفمنت ¦ імпрувмент
+Indent ¦ 因登特 ¦ indent ¦ انڈینٹ ¦ إندنت ¦ індент
+Industry ¦ 因达斯特里 ¦ indastri ¦ انڈسٹری ¦ إندستري ¦ індастрі
+Infographics ¦ 因福格拉菲克斯 ¦ infografiks ¦ انفوگرافکس ¦ إنفوغرافيكس ¦ інфоґрафікс
+Information ¦ 因福梅申 ¦ informejszyn ¦ انفارمیشن ¦ إنفورميشن ¦ інформейшн
+Informational graphic ¦ 因福梅申纳尔 格拉菲克 ¦ informejszynal grafik ¦ انفارمیشنل گرافک ¦ إنفورميشنال غرافيك ¦ інформейшнл графік
+Input ¦ 因普特 ¦ input ¦ ان پٹ ¦ إنبوت ¦ інпут
+Input device ¦ 因普特 迪外斯 ¦ input dywajs ¦ ان پٹ ڈیوائس ¦ إنبوت ديفايس ¦ інпут дівайс
+Insert constraint ¦ 因瑟特 肯斯特雷恩特 ¦ insert konstrejnt ¦ انسرٹ کنسٹرینٹ ¦ إنسرت كونسترينت ¦ інсерт констрейнт
+Interference fit ¦ 因特菲伦斯 菲特 ¦ interfirens fit ¦ انٹرفیرنس فٹ ¦ إنترفيرنس فيت ¦ інтерфірнс фіт
+Internal radius ¦ 因特纳尔 雷迪亚斯 ¦ internal rejdjus ¦ انٹرنل ریڈیئس ¦ إنترنال راديوس ¦ internal рейдіус
+Internal tangency ¦ 因特纳尔 坦金西 ¦ internal tendżensi ¦ انٹرنل ٹینجنسی ¦ إنترنال تانجنسي ¦ internal тендженсі
+International communication ¦ 因特纳肖纳尔 科缪尼凯申 ¦ internaszynal komjunikejszyn ¦ انٹرنیشنل کمیونیکیشن ¦ إنترناشيونال كوميونيكيشن ¦ інтернешнл комюнікейшн
+Interpenetration ¦ 因特佩内特雷申 ¦ interpenetrejszyn ¦ انٹرپینیٹریشن ¦ إنتربنيتريشن ¦ інтерпенетрейшн
+Interrupted view ¦ 因特拉普蒂德 维尤 ¦ interaptyd wju ¦ انٹرپٹڈ ویو ¦ إنتربتد فيو ¦ інтераптід в'ю
+Intersect ¦ 因特塞克特 ¦ intersekt ¦ انٹرسیکٹ ¦ إنترسكت ¦ інтерсект
+Intersect operation ¦ 因特塞克特 奥普雷申 ¦ intersekt operejszyn ¦ انٹرسیکٹ آپریشن ¦ إنترسكت أوبريشن ¦ інтерсект оперейшн
+Intersecting surfaces ¦ 因特塞克廷 瑟费塞兹 ¦ intersekting serfysyz ¦ انٹرسیکٹنگ سرفیسز ¦ إنترسكتينغ سيرفيسز ¦ інтерсектінг серфісіз
+Intersection ¦ 因特塞克申 ¦ intersekszyn ¦ انٹرسیکشن ¦ إنترسكشن ¦ інтерсекшн
+Investigation ¦ 因维斯蒂盖申 ¦ inwestygejszyn ¦ انویسٹیگیشن ¦ إنفستيغيشن ¦ інвестіґейшн
+Involute ¦ 因沃卢特 ¦ inwolut ¦ انوولیوٹ ¦ إنفولوت ¦ інволют
+Irregular chamfer ¦ 伊雷古勒 尚弗 ¦ iregjuler szamfer ¦ اریگولر چیمفر ¦ إيريغيولار شامفر ¦ ірегюлар чемфер
+Irregular fillet ¦ 伊雷古勒 菲利特 ¦ iregjuler filit ¦ اریگولر فلیٹ ¦ إيريغيولار فيليت ¦ ірегюлар філіт
+Isometric axis ¦ 艾索梅特里克 阿克西斯 ¦ ajsometryk aksys ¦ آئسومیٹرک ایکسس ¦ أيزوميتريك أكسيس ¦ айсометрік ексіс
+Isometric drawing ¦ 艾索梅特里克 卓因 ¦ ajsometryk drołing ¦ آئسومیٹرک ڈرائنگ ¦ أيزوميتريك دراوينغ ¦ айсометрік дроїнг
+Isometric ellipse ¦ 艾索梅特里克 伊利普斯 ¦ ajsometryk ilips ¦ آئسومیٹرک ایلپس ¦ أيزوميتريك إليبس ¦ айсометрік еліпс
+Isometric projection ¦ 艾索梅特里克 普罗杰克申 ¦ ajsometryk prodżekszyn ¦ آئسومیٹرک پروجیکشن ¦ أيزوميتريك بروجكشن ¦ айсометрік проджекшн
+Isometric scale ¦ 艾索梅特里克 斯凯尔 ¦ ajsometryk skejl ¦ آئسومیٹرک اسکیل ¦ أيزوميتريك سكيل ¦ айсометрік скейл
+Isometric view ¦ 艾索梅特里克 维尤 ¦ ajsometryk wju ¦ آئسومیٹرک ویو ¦ أيزوميتريك فيو ¦ айсометрік в'ю
+JPEG ¦ 杰佩格 ¦ dżejpeg ¦ جے پیگ ¦ جيه بيغ ¦ джейпеґ
+Justification ¦ 贾斯提菲凯申 ¦ dżastyfikejszyn ¦ جسٹیفکیشن ¦ جستيفيكيشن ¦ джастифікейшн
+Kerning ¦ 克宁 ¦ kerning ¦ کرننگ ¦ كيرنينغ ¦ кернінг
+Keyframe ¦ 基弗雷姆 ¦ kifrejm ¦ کی فریم ¦ كي فريم ¦ кіфрейм
+Kinematic simulation ¦ 基尼马蒂克 西穆莱申 ¦ kinematyk symulejszyn ¦ کائنیمیٹک سمولیشن ¦ كينيماتيك سيميوليشن ¦ кінематік симюлейшн
+Knurling ¦ 纳尔陵 ¦ nerling ¦ نرلنگ ¦ نيرلينغ ¦ нерлінг
+Landscape ¦ 兰德斯凯普 ¦ lendskejp ¦ لینڈ اسکیپ ¦ لاندسكيب ¦ лендскейп
+Layer ¦ 雷尔 ¦ lejer ¦ لیئر ¦ لاير ¦ лейєр
+Layout ¦ 莱奥特 ¦ lejaut ¦ لے آؤٹ ¦ ليأوت ¦ лейаут
+Leader line ¦ 利德 莱因 ¦ lider lajn ¦ لیڈر لائن ¦ ليدر لاين ¦ лідер лайн
+Leading ¦ 莱丁 ¦ leding ¦ لیڈنگ ¦ ليدينغ ¦ лединг
+Library component ¦ 莱布拉里 肯颇嫩特 ¦ lajbrari komponent ¦ لائبریری کمپوننٹ ¦ لايبراري كومبوننت ¦ лайбрарі компонент
+Light ¦ 莱特 ¦ lajt ¦ لائٹ ¦ لايت ¦ лайт
+Light source ¦ 莱特 索斯 ¦ lajt sors ¦ لائٹ سورس ¦ لايت سورس ¦ лайт сорс
+Lighting rig ¦ 莱廷 里格 ¦ lajting rig ¦ لائٹنگ رگ ¦ لايتينغ ريغ ¦ лайтінг ріґ
+Limit of size ¦ 利米特 奥夫 赛兹 ¦ limit of sajz ¦ لمٹ آف سائز ¦ ليميت أوف سايز ¦ ліміт оф сайз
+Limitation ¦ 利米泰申 ¦ limitejszyn ¦ لمیٹیشن ¦ ليميتيشن ¦ лімітейшн
+Line ¦ 莱因 ¦ lajn ¦ لائن ¦ لاين ¦ лайн
+Line of intersection ¦ 莱因 奥夫 因特塞克申 ¦ lajn of intersekszyn ¦ لائن آف انٹرسیکشن ¦ لاين أوف إنترسكشن ¦ лайн оф інтерсекшн
+Line of symmetry ¦ 莱因 奥夫 西梅特里 ¦ lajn of symetri ¦ لائن آف سمیٹری ¦ لاين أوف سيميتري ¦ лайн оф сіметрі
+Line quality ¦ 莱因 夸利提 ¦ lajn kłolyti ¦ لائن کوالٹی ¦ لاين كواليتي ¦ лайн кволіті
+Line spacing ¦ 莱因 斯佩辛 ¦ lajn spejsing ¦ لائن اسپیسنگ ¦ لاين سبيسينغ ¦ лайн спейсінг
+Line tool ¦ 莱因 图尔 ¦ lajn tul ¦ لائن ٹول ¦ لاين تول ¦ лайн тул
+Line type ¦ 莱因 泰普 ¦ lajn tajp ¦ لائن ٹائپ ¦ لاين تايب ¦ лайн тайп
+Line weight ¦ 莱因 维特 ¦ lajn łejt ¦ لائن ویٹ ¦ لاين وايت ¦ лайн вейт
+Linear array ¦ 利尼尔 阿雷 ¦ linjer arej ¦ لینیئر ارے ¦ لينير أري ¦ лініар арей
+Linear constraint ¦ 利尼尔 肯斯特雷恩特 ¦ linjer konstrejnt ¦ لینیئر کنسٹرینٹ ¦ لينير كونسترينت ¦ лініар констрейнт
+Linear dimension ¦ 利尼尔 迪门申 ¦ linjer dajmenszyn ¦ لینیئر ڈائمینشن ¦ لينير دايمنشن ¦ лініар даймеошн
+Linear section ¦ 利尼尔 塞克申 ¦ linjer sekszyn ¦ لینیئر سیکشن ¦ لينير سكشن ¦ лініар секшн
+Lintel ¦ 林特尔 ¦ lintel ¦ لنٹل ¦ لنتل ¦ лінтел
+Load / force application ¦ 洛德 福斯 阿普利凯申 ¦ loud fors aplikejszyn ¦ لوڈ / فورس ایپلیکیشن ¦ لود / فورس أبليكيشن ¦ лоуд / форс еплікейшн
+Location plan ¦ 洛凯申 普兰 ¦ lokejszyn plen ¦ لوکیشن پلان ¦ لوكيشن بلان ¦ локейшн плен
+Locus ¦ 洛克斯 ¦ lokas ¦ لوکس ¦ لوكس ¦ локус
+Loft ¦ 洛夫特 ¦ loft ¦ لوفٹ ¦ لوفت ¦ лофт
+Lorem ipsum ¦ 洛雷姆 伊普苏姆 ¦ lorem ipsum ¦ لورم ایپسم ¦ لوريم إيبسوم ¦ лорем іпсум
+Manhole ¦ 曼霍尔 ¦ menhoul ¦ مین ہول ¦ مانهول ¦ менгоул
+Manual process ¦ 马纽尔 普罗塞斯 ¦ menjual proces ¦ مینوئل پروسیس ¦ مانيوال بروسس ¦ менюал процес
+Manual technique ¦ 马纽尔 泰克尼克 ¦ menjual teknik ¦ مینوئل ٹیکنیک ¦ مانيوال تكنيك ¦ менюал текнік
+Manufacturing ¦ 曼纽法克切陵 ¦ menjufakczering ¦ مینوفیکچرنگ ¦ مانيوفاكتشرينغ ¦ менюфекчерінг
+Manufacturing industry ¦ 曼纽法克切陵 因达斯特里 ¦ menjufakczering indastri ¦ مینوفیکچرنگ انڈسٹری ¦ مانيوفاكتشرينغ إندستري ¦ менюфекчерінг індастрі
+Margin ¦ 马金 ¦ mardżin ¦ مارجن ¦ مارجن ¦ марджін
+Marker ¦ 马克 ¦ marker ¦ مارکر ¦ ماركر ¦ маркер
+Marketing ¦ 马凯廷 ¦ marketing ¦ مارکیٹنگ ¦ ماركتينغ ¦ маркетінг
+Mass ¦ 马斯 ¦ mas ¦ ماس ¦ ماس ¦ мас
+Master page ¦ 马斯特 佩奇 ¦ master pejdż ¦ ماسٹر پیج ¦ ماستر بيدج ¦ мастер пейдж
+Mate ¦ 梅特 ¦ mejt ¦ میٹ ¦ ميت ¦ мейт
+Mate constraint ¦ 梅特 肯斯特雷恩特 ¦ mejt konstrejnt ¦ میٹ کنسٹرینٹ ¦ ميت كونسترينت ¦ мейт констрейнт
+Material ¦ 马蒂里亚尔 ¦ matirial ¦ میٹیریل ¦ ماتيريال ¦ матіріал
+Measured perspective ¦ 梅泽德 珀斯佩克提夫 ¦ mezerd perspektyw ¦ میژرڈ پرسپیکٹو ¦ ميزرد بيرسبكتيف ¦ межерд перспектів
+Mediated reality ¦ 米迪埃提德 里亚利提 ¦ midiejtyd rialiti ¦ میڈیئیٹڈ ریئلٹی ¦ ميدييتد ريالتي ¦ мідіейтід ріалті
+Mesh ¦ 梅什 ¦ mesz ¦ میش ¦ ميش ¦ меш
+Mirror ¦ 米勒 ¦ miror ¦ مرر ¦ ميرور ¦ мірор
+Mirror feature ¦ 米勒 菲彻 ¦ miror ficzer ¦ مرر فیچر ¦ ميرور فيتشر ¦ мірор фічер
+Model ¦ 莫德尔 ¦ model ¦ ماڈل ¦ مودل ¦ модел
+Model space ¦ 莫德尔 斯佩斯 ¦ model spejs ¦ ماڈل اسپیس ¦ مودل سبيس ¦ модел спейс
+Modelling edit ¦ 莫德陵 埃迪特 ¦ modeling edyt ¦ ماڈلنگ ایڈٹ ¦ مودلينغ إديت ¦ моделінг едіт
+Modelling feature ¦ 莫德陵 菲彻 ¦ modeling ficzer ¦ ماڈلنگ فیچر ¦ مودلينغ فيتشر ¦ моделінг фічер
+Modelling history tree ¦ 莫德陵 希斯托里 特里 ¦ modeling histori tri ¦ ماڈلنگ ہسٹری ٹری ¦ مودلينغ هيستوري تري ¦ моделінг гісторі трі
+Modelling plan ¦ 莫德陵 普兰 ¦ modeling plen ¦ ماڈلنگ پلان ¦ مودلينغ بلان ¦ моделінг плен
+Modelling tree ¦ 莫德陵 特里 ¦ modeling tri ¦ ماڈلنگ ٹری ¦ مودلينغ تري ¦ моделінг трі
+Monitor ¦ 莫尼特 ¦ monitor ¦ مانیٹر ¦ مونيتور ¦ монітор
+Multi-page format ¦ 马尔蒂 佩奇 福尔马特 ¦ multi pejdż format ¦ ملٹی پیج فارمیٹ ¦ مالتي بيدج فورمات ¦ мульті пейдж формат
+Multi-section lofting ¦ 马尔蒂 塞克申 洛夫廷 ¦ multi sekszyn lofting ¦ ملٹی سیکشن لوفٹنگ ¦ مالتي سكشن لوفتينغ ¦ мульті секшн лофтінг
+NURBS curve ¦ 纳布斯 柯夫 ¦ nerbs kerw ¦ نربس کرو ¦ نيربس كيرف ¦ нербс керв
+Network ¦ 内特沃克 ¦ netłerk ¦ نیٹ ورک ¦ نتورك ¦ нетверк
+Nominal size ¦ 诺米纳尔 赛兹 ¦ nominal sajz ¦ نومنل سائز ¦ نومينال سايز ¦ номінал сайз
+Normal ¦ 诺尔默尔 ¦ normal ¦ نارمل ¦ نورمال ¦ нормал
+Nutritional traffic light label ¦ 纽特里申纳尔 特拉菲克 莱特 雷贝尔 ¦ njutryszynal trafik lajt lejbl ¦ نیوٹریشنل ٹریفک لائٹ لیبل ¦ نيوتريشنال ترافيك لايت ليبل ¦ ньютрішнл трефік лайт лейбл
+Oblique drawing ¦ 奥布利克 卓因 ¦ oblik drołing ¦ اوبلیک ڈرائنگ ¦ أوبليك دراوينغ ¦ облік дроїнг
+Oblique projection ¦ 奥布利克 普罗杰克申 ¦ oblik prodżekszyn ¦ اوبلیک پروجیکشن ¦ أوبليك بروجكشن ¦ облік проджекшн
+Oblique view ¦ 奥布利克 维尤 ¦ oblik wju ¦ اوبلیک ویو ¦ أوبليك فيو ¦ облік в'ю
+Off-set lithography ¦ 奥夫塞特 利索格拉菲 ¦ ofset litografi ¦ آف سیٹ لتھوگرافی ¦ أوف ست ليثوغرافي ¦ офсет літоґрафі
+Offset ¦ 奥夫塞特 ¦ ofset ¦ آف سیٹ ¦ أوف ست ¦ офсет
+Offset lithography ¦ 奥夫塞特 利索格拉菲 ¦ ofset litografi ¦ آف سیٹ لتھوگرافی ¦ أوف ست ليثوغرافي ¦ офсет літоґрафі
+One-point perspective ¦ 万 波因特 珀斯佩克提夫 ¦ lan pojnt perspektyw ¦ ون پوائنٹ پرسپیکٹو ¦ وان بوينت بيرسبكتيف ¦ уан пойнт перспектів
+Opacity ¦ 奥帕西提 ¦ opasiti ¦ اوپیسٹی ¦ أوباسيتي ¦ опесіті
+Open web joist ¦ 奥彭 韦布 乔伊斯特 ¦ open łeb dżojst ¦ اوپن ویب جوئسٹ ¦ أوبن ويب جويست ¦ оупен веб джойст
+Ordnance Survey (OS) map ¦ 奥德南斯 瑟维（奥艾斯） 马普 ¦ ordnans serwej o es mep ¦ آرڈننس سروے (او ایس) میپ ¦ أوردنانس سيرفي (أو إس) ماب ¦ орднанс сервей (оу ес) мап
+Orientate ¦ 奥里恩泰特 ¦ orientejt ¦ اورینٹیٹ ¦ أورينتيت ¦ орієнтейт
+Orphan ¦ 奥尔芬 ¦ orfan ¦ آرفن ¦ أورفان ¦ орфан
+Orthographic projection ¦ 奥索格拉菲克 普罗杰克申 ¦ ortografik prodżekszyn ¦ آرتھوگرافک پروجیکشن ¦ أورثوغرافيك بروجكشن ¦ ортоґрафік проджекшн
+Orthographic sketch ¦ 奥索格拉菲克 斯凯奇 ¦ ortografik sketcz ¦ آرتھوگرافک اسکیچ ¦ أورثوغرافيك سكيتش ¦ ортоґрафік скетч
+Orthographic view ¦ 奥索格拉菲克 维尤 ¦ ortografik wju ¦ آرتھوگرافک ویو ¦ أورثوغرافيك فيو ¦ ортоґрафік в'ю
+Output ¦ 奥特普特 ¦ autput ¦ آؤٹ پٹ ¦ أوتبوت ¦ аутпут
+Output device ¦ 奥特普特 迪外斯 ¦ autput dywajs ¦ آؤٹ پٹ ڈیوائس ¦ أوتبوت ديفايس ¦ аутпут дівайс
+Oversized (OS) paper ¦ 奥弗赛兹德（奥艾斯） 佩珀 ¦ ouwersajzd o es pejper ¦ اوورسائزڈ (او ایس) پیپر ¦ أوفرسايزد (أو إس) بيبر ¦ оверсайзд (оу ес) пейпер
+PCD ¦ 皮西迪 ¦ pi si di ¦ پی سی ڈی ¦ بي سي دي ¦ пі сі ді
+PDF ¦ 皮迪艾弗 ¦ pi di ef ¦ پی ڈی ایف ¦ بي دي إف ¦ пі ді еф
+PNG ¦ 皮恩吉 ¦ pi en dżi ¦ پی این جی ¦ بي إن جي ¦ пі ен джі
+Page orientation ¦ 佩奇 奥里恩泰申 ¦ pejdż orientejszyn ¦ پیج اورینٹیشن ¦ بيدج أورينتيشن ¦ пейдж орієнтейшн
+Page size ¦ 佩奇 赛兹 ¦ pejdż sajz ¦ پیج سائز ¦ بيدج سايز ¦ пейдж сайз

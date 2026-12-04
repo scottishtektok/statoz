@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Woodworking|Faceplate turning",
+"fr": {
+"t": "Tournage sur plateau",
+"s": "Tournage du bois sur un tour où le bois est vissé sur un plateau plat. Il sert à faire des bols.",
+"e": "En anglais courant : « face » est l'avant de la tête.",
+"x": "Un bol est fabriqué par tournage sur plateau."
+}
+},
+{
+"k": "Practical Woodworking|Finishing",
+"fr": {
+"t": "Finition",
+"s": "Mettre un revêtement sur la surface du bois pour la protéger et lui donner un bel aspect.",
+"e": "En anglais courant : « finishing » veut dire terminer quelque chose.",
+"x": "La finition comprend le ponçage et le vernissage."
+}
+},
+{
+"k": "Practical Woodworking|Firmer chisel",
+"fr": {
+"t": "Ciseau à bois",
+"s": "Un ciseau solide, à section carrée, pour un usage général.",
+"e": "En anglais courant : « firm » veut dire dur, et « firmer » veut dire plus dur.",
+"x": "Utiliser un ciseau à bois pour enlever les déchets."
+}
+},
+{
+"k": "Practical Woodworking|Flat-frame construction",
+"fr": {
+"t": "Construction en cadre plat",
+"s": "Fabriquer un cadre avec des pièces étroites assemblées aux extrémités, comme une porte.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un cadre de tableau est une construction en cadre plat."
+}
+},
+{
+"k": "Practical Woodworking|Fluidiser",
+"fr": {
+"t": "Fluidiseur",
+"s": "Une machine qui souffle de l'air vers le haut à travers une poudre pour qu'elle se comporte comme un liquide. Elle sert au thermolaquage.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Le fluidiseur contient la poudre de plastique."
+}
+},
+{
+"k": "Practical Woodworking|Forstner bit",
+"fr": {
+"t": "Mèche Forstner",
+"s": "Une mèche de perçage qui fait un trou à fond plat avec un bord rond bien net.",
+"e": "En anglais courant : ce n'est pas un mot courant. Il se dit « forst-ner ».",
+"x": "Utiliser une mèche Forstner pour un trou de charnière."
+}
+},
+{
+"k": "Practical Woodworking|G-cramp",
+"fr": {
+"t": "Serre-joint en C",
+"s": "Un serre-joint en forme de C. Une vis le serre pour tenir la pièce.",
+"e": "En anglais courant : « to cramp » veut dire faire mal par manque de place.",
+"x": "Utiliser un serre-joint en C pour tenir le bois sur l'établi."
+}
+},
+{
+"k": "Practical Woodworking|Glasspaper (Abrasive paper)",
+"fr": {
+"t": "Papier de verre (papier abrasif)",
+"s": "Du papier avec du grain rugueux collé dessus, utilisé pour adoucir le bois.",
+"e": "En anglais courant : « glass » est le matériau d'une fenêtre.",
+"x": "Frotter avec du papier de verre dans le sens du fil."
+}
+},
+{
+"k": "Practical Woodworking|Grain",
+"fr": {
+"t": "Fil du bois",
+"s": "Les lignes du bois dues à la direction des fibres.",
+"e": "En anglais courant : « grain » est une graine, comme le blé ou le riz.",
+"x": "Raboter dans le sens du fil du bois."
+}
+},
+{
+"k": "Practical Woodworking|Grain raising",
+"fr": {
+"t": "Relevage du fil",
+"s": "Quand les fibres du bois se redressent après avoir été mouillées, et que la surface devient rugueuse.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Une teinture à l'eau peut provoquer un relevage du fil."
+}
+},
+{
+"k": "Practical Woodworking|Hardboard",
+"fr": {
+"t": "Panneau de fibres dures",
+"s": "Un panneau mince et dur fait de fibres de bois pressées.",
+"e": "En anglais courant : « hard » veut dire pas mou.",
+"x": "Le dos d'un meuble est fait en panneau de fibres dures."
+}
+},
+{
+"k": "Practical Woodworking|Hardwood",
+"fr": {
+"t": "Bois feuillu",
+"s": "Du bois d'arbres à feuilles larges, comme le chêne ou le hêtre. Il est généralement dur et lourd.",
+"e": "En anglais courant : « hard wood », du bois dur, mais pas toujours difficile à couper.",
+"x": "Une chaise est souvent faite en bois feuillu."
+}
+},
+{
+"k": "Practical Woodworking|Haunched mortise and tenon",
+"fr": {
+"t": "Assemblage à tenon et mortaise avec talon",
+"s": "Un assemblage à tenon et mortaise avec un petit gradin (talon) sur le tenon pour l'empêcher de tourner.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un cadre de porte utilise un assemblage à tenon et mortaise avec talon."
+}
+},
+{
+"k": "Practical Woodworking|Hidden detail",
+"fr": {
+"t": "Détail caché",
+"s": "Des traits en pointillés sur un dessin qui montrent une arête que l'on ne peut pas voir.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le trait en pointillés est un détail caché."
+}
+},
+{
+"k": "Practical Woodworking|Housing joint",
+"fr": {
+"t": "Assemblage à rainure",
+"s": "Un assemblage où une pièce entre dans une rainure en travers d'une autre, comme une étagère dans un côté.",
+"e": "En anglais courant : « housing » veut dire une maison.",
+"x": "Une étagère repose dans un assemblage à rainure."
+}
+},
+{
+"k": "Practical Woodworking|Jack plane",
+"fr": {
+"t": "Riflard",
+"s": "Un rabot de taille moyenne pour rendre le bois plat et droit.",
+"e": "En anglais courant : « Jack » est un prénom d'homme.",
+"x": "Utiliser un riflard pour aplanir la planche."
+}
+},
+{
+"k": "Practical Woodworking|Kerf",
+"fr": {
+"t": "Trait de scie",
+"s": "La largeur de bois enlevée par la lame de la scie.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Tenir compte du trait de scie en marquant la ligne."
+}
+},
+{
+"k": "Practical Woodworking|Knot",
+"fr": {
+"t": "Nœud",
+"s": "Une partie dure, sombre et ronde dans le bois, là où une branche a poussé.",
+"e": "En anglais courant : « a knot » est un nœud dans une corde.",
+"x": "Le nœud rend le bois fragile."
+}
+},
+{
+"k": "Practical Woodworking|Lacquer",
+"fr": {
+"t": "Laque",
+"s": "Un revêtement qui sèche en un film dur et brillant.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Pulvériser de la laque sur la guitare."
+}
+},
+{
+"k": "Practical Woodworking|Lap joint",
+"fr": {
+"t": "Assemblage à mi-bois",
+"s": "Un assemblage où une pièce recouvre une autre.",
+"e": "En anglais courant : « lap » est le dessus de vos cuisses quand vous êtes assis.",
+"x": "Un assemblage à mi-bois est utilisé pour un cadre."
+}
+},
+{
+"k": "Practical Woodworking|Larch",
+"fr": {
+"t": "Mélèze",
+"s": "Un bois résineux solide qui résiste bien dehors.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Le mélèze est utilisé pour les clôtures."
+}
+},
+{
+"k": "Practical Woodworking|Mallet",
+"fr": {
+"t": "Maillet",
+"s": "Un marteau à tête en bois. Il sert à frapper les ciseaux.",
+"e": "En anglais courant : un marteau.",
+"x": "Frapper le ciseau avec un maillet."
+}
+},
+{
+"k": "Practical Woodworking|Manufactured board",
+"fr": {
+"t": "Panneau dérivé du bois",
+"s": "Un panneau plat fait de fibres, de copeaux ou de couches de bois collés ensemble.",
+"e": "En anglais courant : « manufactured » veut dire fabriqué en usine.",
+"x": "Le MDF et le contreplaqué sont des panneaux dérivés du bois."
+}
+},
+{
+"k": "Practical Woodworking|Marking gauge",
+"fr": {
+"t": "Trusquin",
+"s": "Un outil qui trace une ligne parallèle à un bord, à une distance réglée.",
+"e": "En anglais courant : « a gauge » mesure quelque chose.",
+"x": "Utiliser un trusquin pour tracer l'épaisseur."
+}
+},
+{
+"k": "Practical Woodworking|Marking knife",
+"fr": {
+"t": "Couteau à tracer",
+"s": "Un couteau tranchant qui coupe une ligne fine sur le bois pour guider une scie ou un ciseau.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Utiliser un couteau à tracer pour marquer la ligne d'épaulement."
+}
+},
+{
+"k": "Practical Woodworking|MDF",
+"fr": {
+"t": "MDF",
+"s": "Un panneau lisse fait de fines fibres de bois pressées. Son nom complet est panneau de fibres à densité moyenne.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Le MDF est utilisé pour les meubles peints."
+}
+},
+{
+"k": "Practical Woodworking|Meranti",
+"fr": {
+"t": "Méranti",
+"s": "Un bois feuillu brun-rouge utilisé pour les fenêtres et les meubles.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Le méranti est utilisé pour les cadres de fenêtres."
+}
+},
+{
+"k": "Practical Woodworking|Mitre cramp",
+"fr": {
+"t": "Serre-joint à onglets",
+"s": "Un serre-joint qui tient deux pièces coupées à 45 degrés pour qu'elles forment un angle droit.",
+"e": "En anglais courant : « a mitre » est le chapeau d'un évêque.",
+"x": "Utiliser un serre-joint à onglets pour un cadre de tableau."
+}
+},
+{
+"k": "Practical Woodworking|Mitre joint",
+"fr": {
+"t": "Assemblage à onglet",
+"s": "Un assemblage d'angle où les deux pièces sont coupées à 45 degrés.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Un cadre de tableau a des assemblages à onglet."
+}
+},
+{
+"k": "Practical Woodworking|Mortise and tenon joint",
+"fr": {
+"t": "Assemblage à tenon et mortaise",
+"s": "Un assemblage solide où une languette (tenon) entre dans une fente (mortaise).",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Une chaise utilise des assemblages à tenon et mortaise."
+}
+},
+{
+"k": "Practical Woodworking|Mortise chisel",
+"fr": {
+"t": "Bédane",
+"s": "Un ciseau épais et solide pour couper des mortaises.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser un bédane et un maillet pour couper la fente."
+}
+},
+{
+"k": "Practical Woodworking|Mortise gauge",
+"fr": {
+"t": "Trusquin à mortaiser",
+"s": "Un trusquin avec deux pointes pour tracer les deux côtés d'une mortaise en une fois.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser un trusquin à mortaiser pour tracer une mortaise de 10 mm."
+}
+},
+{
+"k": "Practical Woodworking|Mortise machine",
+"fr": {
+"t": "Mortaiseuse",
+"s": "Une machine qui coupe une fente carrée dans le bois.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "La mortaiseuse coupe la fente rapidement."
+}
+},
+{
+"k": "Practical Woodworking|Nail punch",
+"fr": {
+"t": "Chasse-clou",
+"s": "Un petit outil qui enfonce la tête d'un clou sous la surface.",
+"e": "En anglais courant : « to punch » veut dire frapper avec le poing.",
+"x": "Utiliser un chasse-clou pour enfoncer les clous."
+}
+},
+{
+"k": "Practical Woodworking|Outside calipers",
+"fr": {
+"t": "Compas d'épaisseur",
+"s": "Un outil pour mesurer la largeur extérieure de pièces rondes ou plates.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser un compas d'épaisseur pour mesurer le diamètre de l'axe."
+}
+},
+{
+"k": "Practical Woodworking|Panel saw",
+"fr": {
+"t": "Scie égoïne",
+"s": "Une scie à main pour couper des panneaux et de grandes feuilles.",
+"e": "En anglais courant : « a panel » est une pièce plate.",
+"x": "Utiliser une scie égoïne pour couper le contreplaqué."
+}
+},
+{
+"k": "Practical Woodworking|Personal protective equipment",
+"fr": {
+"t": "Équipement de protection individuelle",
+"s": "Des vêtements et du matériel de sécurité, comme des lunettes de protection et des casques antibruit.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Porter un équipement de protection individuelle quand on utilise une scie."
+}
+},
+{
+"k": "Practical Woodworking|Pictorial drawing",
+"fr": {
+"t": "Dessin en perspective",
+"s": "Un dessin qui montre un objet en 3D pour voir son aspect.",
+"e": "En anglais courant : « pictorial » veut dire fait avec des images.",
+"x": "Un dessin isométrique est un dessin en perspective."
+}
+},
+{
+"k": "Practical Woodworking|Pillar drill",
+"fr": {
+"t": "Perceuse à colonne",
+"s": "Une machine à percer montée sur une colonne verticale. Elle fait des trous droits et précis.",
+"e": "En anglais courant : « a pillar » est une colonne haute.",
+"x": "Utiliser la perceuse à colonne pour percer un trou droit."
+}
+},
+{
+"k": "Practical Woodworking|Pincers",
+"fr": {
+"t": "Tenailles",
+"s": "Un outil à mâchoires pour saisir et arracher les clous.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser des tenailles pour arracher le clou."
+}
+},
+{
+"k": "Practical Woodworking|Plough plane",
+"fr": {
+"t": "Rabot à rainer",
+"s": "Un rabot qui coupe une rainure le long du bord d'une planche.",
+"e": "En anglais courant : « a plough » est un outil agricole.",
+"x": "Utiliser un rabot à rainer pour couper une rainure pour le panneau arrière."
+}
+},
+{
+"k": "Practical Woodworking|Plywood",
+"fr": {
+"t": "Contreplaqué",
+"s": "Un panneau fait de fines couches de bois collées avec les fibres à 90 degrés.",
+"e": "En anglais courant : « ply » veut dire une couche.",
+"x": "Le contreplaqué est solide et se déforme peu."
+}
+},
+{
+"k": "Practical Woodworking|PVA adhesive",
+"fr": {
+"t": "Colle PVA",
+"s": "Une colle à bois blanche à base d'eau.",
+"e": "En anglais courant : « adhesive » veut dire colle.",
+"x": "Utiliser de la colle PVA pour coller l'assemblage."
+}
+},
+{
+"k": "Practical Woodworking|Radial dimension",
+"fr": {
+"t": "Cote de rayon",
+"s": "Une mesure sur un dessin qui indique le rayon d'une courbe.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La cote de rayon est R20."
+}
+},
+{
+"k": "Practical Woodworking|Ratio dimension",
+"fr": {
+"t": "Cote proportionnelle",
+"s": "Une mesure indiquée comme une fraction d'une autre, comme la moitié de l'épaisseur.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le tenon fait un tiers de l'épaisseur, donc la proportion est 1:3."
+}
+},
+{
+"k": "Practical Woodworking|Rebate joint",
+"fr": {
+"t": "Assemblage à feuillure",
+"s": "Un assemblage où un gradin est coupé le long d'un bord pour recevoir une autre pièce.",
+"e": "En anglais courant : « a rebate » est un remboursement d'argent.",
+"x": "Le dos du meuble s'insère dans un assemblage à feuillure."
+}
+},
+{
+"k": "Practical Woodworking|Rebate plane",
+"fr": {
+"t": "Feuilleret",
+"s": "Un rabot qui coupe un gradin le long du bord d'une pièce de bois.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser un feuilleret pour couper le gradin."
+}
+},
+{
+"k": "Practical Woodworking|Rip saw",
+"fr": {
+"t": "Scie à refendre",
+"s": "Une scie dont les dents servent à couper dans le sens du fil.",
+"e": "En anglais courant : « to rip » veut dire déchirer.",
+"x": "Utiliser une scie à refendre pour couper dans la longueur de la planche."
+}
+},
+{
+"k": "Practical Woodworking|Rubbed joint",
+"fr": {
+"t": "Assemblage collé à frottement",
+"s": "Un assemblage collé fait en frottant deux pièces l'une contre l'autre pour étaler la colle.",
+"e": "En anglais courant : « to rub » veut dire déplacer une chose contre une autre.",
+"x": "Frotter les deux planches encollées l'une contre l'autre pour faire un assemblage collé à frottement."
+}
+},
+{
+"k": "Practical Woodworking|Sash cramp",
+"fr": {
+"t": "Serre-joint à barre",
+"s": "Un long serre-joint qui maintient ensemble de grands cadres ou des planches.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser des serre-joints à barre pour serrer le plateau de table."
+}
+},
+{
+"k": "Practical Woodworking|Scroll saw",
+"fr": {
+"t": "Scie à chantourner électrique",
+"s": "Une scie de machine à lame fine. Elle coupe des courbes et de petits détails.",
+"e": "En anglais courant : « a scroll » est un rouleau de papier.",
+"x": "Découper le motif avec la scie à chantourner."
+}
+},
+{
+"k": "Practical Woodworking|Seasoning",
+"fr": {
+"t": "Séchage du bois",
+"s": "Faire sécher lentement du bois fraîchement coupé pour qu'il ne se courbe pas et ne se fende pas.",
+"e": "En anglais courant : « seasoning » veut dire ajouter du sel ou des épices à un plat.",
+"x": "Le séchage dure quelques années à l'air ou quelques jours en séchoir."
+}
+},
+{
+"k": "Practical Woodworking|Shooting board",
+"fr": {
+"t": "Planchette de rabotage",
+"s": "Un gabarit en bois qui tient le bois pendant qu'on rabote le bout d'équerre.",
+"e": "En anglais courant : « shooting » veut dire tirer avec une arme.",
+"x": "Utiliser une planchette de rabotage pour raboter le bois de bout à 90 degrés."
+}
+},
+{
+"k": "Practical Woodworking|Sliding bevel",
+"fr": {
+"t": "Fausse équerre",
+"s": "Un outil à lame réglable. Il copie et trace des angles.",
+"e": "En anglais courant : « to slide » veut dire se déplacer en douceur.",
+"x": "Régler la fausse équerre à 75 degrés."
+}
+},
+{
+"k": "Practical Woodworking|Smoothing plane",
+"fr": {
+"t": "Rabot de finition",
+"s": "Un petit rabot pour la dernière coupe lisse avant le ponçage.",
+"e": "En anglais courant : « to smooth » veut dire rendre plat.",
+"x": "Utiliser un rabot de finition pour les dernières coupes."
+}
+},
+{
+"k": "Practical Woodworking|Softwood",
+"fr": {
+"t": "Bois résineux",
+"s": "Du bois d'arbres à aiguilles, comme le pin. Il pousse vite et il est souvent plus tendre.",
+"e": "En anglais courant : « soft wood », du bois mou, mais pas toujours facile à couper.",
+"x": "Le bois résineux est utilisé pour la construction."
+}
+},
+{
+"k": "Practical Woodworking|Spokeshave",
+"fr": {
+"t": "Plane",
+"s": "Un outil à main à lame courte pour façonner le bois courbe.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser une plane pour lisser le pied de chaise courbe."
+}
+},
+{
+"k": "Practical Woodworking|Stopped housing",
+"fr": {
+"t": "Assemblage à rainure borgne",
+"s": "Une rainure qui n'arrive pas jusqu'au bord.",
+"e": "En anglais courant : « stopped » veut dire qui ne bouge pas.",
+"x": "Une rainure borgne cache le bout de l'étagère."
+}
+},
+{
+"k": "Practical Woodworking|Stopping",
+"fr": {
+"t": "Masticage",
+"s": "Boucher les petits trous ou les creux dans le bois avant la finition.",
+"e": "En anglais courant : « stopping » veut dire ne plus bouger.",
+"x": "Faire le masticage pour boucher les trous de clous."
+}
+},
+{
+"k": "Practical Woodworking|Strip heater",
+"fr": {
+"t": "Plieuse à fil chauffant",
+"s": "Un fil chaud dans un cadre qui chauffe une ligne sur une feuille de plastique pour qu'on puisse la plier.",
+"e": "En anglais courant : « a heater » chauffe une pièce.",
+"x": "Utiliser une plieuse à fil chauffant pour plier de l'acrylique."
+}
+},
+{
+"k": "Practical Woodworking|Tailstock",
+"fr": {
+"t": "Contre-pointe",
+"s": "La partie d'un tour qui soutient le bout du bois.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "La contre-pointe tient le bout de la pièce."
+}
+},
+{
+"k": "Practical Woodworking|Tenon saw",
+"fr": {
+"t": "Scie à dos",
+"s": "Une scie à dos rigide pour couper droit et avec précision.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser une scie à dos pour couper l'épaulement."
+}
+},
+{
+"k": "Practical Woodworking|Through housing",
+"fr": {
+"t": "Assemblage à rainure traversante",
+"s": "Une rainure qui traverse toute la largeur de la planche.",
+"e": "En anglais courant : « through » veut dire d'un côté à l'autre.",
+"x": "Une étagère repose dans une rainure traversante."
+}
+},
+{
+"k": "Practical Woodworking|Tool rest",
+"fr": {
+"t": "Support d'outil",
+"s": "Le support d'un tour qui tient l'outil de tournage.",
+"e": "En anglais courant : « to rest » veut dire se reposer.",
+"x": "Garder le support d'outil près du bois."
+}
+},
+{
+"k": "Practical Woodworking|Try square",
+"fr": {
+"t": "Équerre à chapeau",
+"s": "Un outil avec un manche et une lame à 90 degrés. Il vérifie et trace les angles droits.",
+"e": "En anglais courant : « try » veut dire essayer, « square » veut dire une forme.",
+"x": "Utiliser une équerre à chapeau pour tracer une ligne en travers de la planche."
+}
+},
+{
+"k": "Practical Woodworking|Varnish",
+"fr": {
+"t": "Vernis",
+"s": "Un revêtement transparent qui durcit sur le bois.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Passer deux couches de vernis sur la table."
+}
+},
+{
+"k": "Practical Woodworking|Veneered board",
+"fr": {
+"t": "Panneau plaqué",
+"s": "Un panneau recouvert d'une fine couche de vrai bois.",
+"e": "En anglais courant : « a veneer » est une fine surface.",
+"x": "Le panneau plaqué ressemble à du chêne."
+}
+},
+{
+"k": "Practical Woodworking|White pine",
+"fr": {
+"t": "Pin blanc",
+"s": "Un bois résineux utilisé en menuiserie.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le pin blanc est facile à couper."
+}
+},
+{
+"k": "Practical Woodworking|Wood stain",
+"fr": {
+"t": "Teinte pour bois",
+"s": "Un liquide qui change la couleur du bois et laisse voir le fil.",
+"e": "En anglais courant : « a stain » est une tache sale.",
+"x": "Passer de la teinte pour bois sur l'étagère."
+}
+},
+{
+"k": "Practical Woodworking|Working drawing",
+"fr": {
+"t": "Dessin d'exécution",
+"s": "Un dessin technique avec des dimensions qui indique comment fabriquer la pièce.",
+"e": "En anglais courant : « working » veut dire faire un travail.",
+"x": "Le dessin d'exécution montre toutes les dimensions."
+}
+},
+{
+"k": "Graphic Communication|Boundary representation (B-rep)",
+"fr": {
+"t": "Représentation par frontières (B-rep)",
+"s": "Une façon de stocker un solide 3D en décrivant ses faces, ses arêtes et ses sommets.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un modèle B-rep stocke chaque face et chaque arête de la pièce."
+}
+},
+{
+"k": "Graphic Communication|Parametric surface patching",
+"fr": {
+"t": "Patch de surface paramétrique",
+"s": "Créer une surface courbe lisse à partir de quatre courbes de bord ou plus. On peut modifier les courbes pour changer la forme.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le concepteur utilise un patch de surface pour créer un capot de voiture lisse."
+}
+},
+{
+"k": "Graphic Communication|Multi-section lofting",
+"fr": {
+"t": "Lissage multi-sections",
+"s": "Créer une forme 3D qui passe en douceur par trois profils ou plus.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Utiliser le lissage multi-sections pour modéliser une bouteille à partir de trois profils."
+}
+},
+{
+"k": "Graphic Communication|Spatial path sweeping",
+"fr": {
+"t": "Balayage sur trajectoire spatiale",
+"s": "Déplacer un profil fermé le long d'une courbe 3D, comme une hélice, pour créer une forme comme un ressort ou un tuyau.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Utiliser le balayage sur trajectoire spatiale pour modéliser un ressort."
+}
+},
+{
+"k": "Graphic Communication|Stitch / knit surfaces",
+"fr": {
+"t": "Coudre / assembler des surfaces",
+"s": "Une opération de CAO qui joint des surfaces voisines le long de leurs arêtes communes pour faire une surface ou un solide complet.",
+"e": "En anglais courant : « to sew » ou « to knit » veut dire coudre ou tricoter avec du fil.",
+"x": "Coudre les surfaces ensemble pour faire un solide."
+}
+},
+{
+"k": "Graphic Communication|NURBS curve",
+"fr": {
+"t": "Courbe NURBS",
+"s": "Une courbe mathématique lisse contrôlée par des points. Elle sert à concevoir des formes courbes lisses.",
+"e": "En anglais courant : ce n'est pas un mot courant. Il se dit « nerbs ».",
+"x": "Le concepteur dessine une courbe NURBS pour la forme de la poignée."
+}
+},
+{
+"k": "Graphic Communication|Curvature continuity (G2)",
+"fr": {
+"t": "Continuité de courbure (G2)",
+"s": "Un raccord très lisse entre deux surfaces. Elles ont la même direction et la même quantité de courbure au raccord.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La continuité G2 rend le raccord entre les deux surfaces lisse dans un reflet."
+}
+},
+{
+"k": "Graphic Communication|Tangency continuity (G1)",
+"fr": {
+"t": "Continuité de tangence (G1)",
+"s": "Un raccord entre deux surfaces ou courbes où elles se rejoignent et ont la même direction, sans angle vif.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La continuité G1 fait glisser la ligne en douceur dans l'arc."
+}
+},
+{
+"k": "Graphic Communication|Draft angle analysis",
+"fr": {
+"t": "Analyse de l'angle de dépouille",
+"s": "Un contrôle de CAO qui colore les faces d'un modèle. Il montre si les parois ont assez de pente pour sortir du moule.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "L'analyse de l'angle de dépouille montre du rouge sur une paroi sans pente."
+}
+},
+{
+"k": "Graphic Communication|Assembly constraint hierarchy",
+"fr": {
+"t": "Hiérarchie des contraintes d'assemblage",
+"s": "L'ordre parent et enfant des coïncidences, alignements, insertions et sous-ensembles dans un assemblage.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La hiérarchie des contraintes d'assemblage montre quelle pièce est fixée en premier."
+}
+},
+{
+"k": "Graphic Communication|Insert constraint",
+"fr": {
+"t": "Contrainte d'insertion",
+"s": "Une relation d'assemblage qui aligne les axes de deux pièces rondes et rapproche aussi leurs faces.",
+"e": "En anglais courant : « insert » veut dire mettre une chose dans une autre.",
+"x": "Une contrainte d'insertion met le boulon dans le trou et la tête sur la surface."
+}
+},
+{
+"k": "Graphic Communication|Rotational constraint",
+"fr": {
+"t": "Contrainte de rotation",
+"s": "Une relation d'assemblage qui lie la rotation de deux pièces rondes, comme des roues dentées.",
+"e": "En anglais courant : « a constraint » est une limite.",
+"x": "Une contrainte de rotation fait tourner la deuxième roue dentée quand la première tourne."
+}
+},
+{
+"k": "Graphic Communication|Degrees of freedom (DOF)",
+"fr": {
+"t": "Degrés de liberté (DOF)",
+"s": "Les six façons dont une pièce peut bouger dans l'espace : trois déplacements en ligne droite et trois rotations. Les contraintes les enlèvent.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Une contrainte de coïncidence enlève certains degrés de liberté."
+}
+},
+{
+"k": "Graphic Communication|Kinematic simulation",
+"fr": {
+"t": "Simulation cinématique",
+"s": "Un test sur ordinateur de la façon dont les pièces d'un mécanisme bougent. Il vérifie si des pièces se touchent.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La simulation cinématique montre que le bras heurte la base."
+}
+},
+{
+"k": "Graphic Communication|FEA stress mesh",
+"fr": {
+"t": "Maillage de contraintes FEA",
+"s": "Un réseau de petites formes ajouté à un modèle 3D pour que le logiciel FEA calcule la contrainte dans chacune.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un maillage plus fin donne des résultats plus précis."
+}
+},
+{
+"k": "Graphic Communication|Constraint fixing point",
+"fr": {
+"t": "Point de fixation",
+"s": "Un endroit dans un test FEA où la pièce est maintenue immobile, comme une face ou un trou de boulon.",
+"e": "En anglais courant : « a constraint » est une limite.",
+"x": "Les trous de boulons sont les points de fixation."
+}
+},
+{
+"k": "Graphic Communication|Load / force application",
+"fr": {
+"t": "Application de charge / force",
+"s": "Régler les forces, les pressions ou les poids sur un modèle en FEA pour copier les conditions réelles.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Appliquer une charge de 200 N sur la face supérieure de l'équerre."
+}
+},
+{
+"k": "Graphic Communication|Factor of safety (FoS)",
+"fr": {
+"t": "Coefficient de sécurité (FoS)",
+"s": "Un nombre qui compare la résistance du matériau à la plus grande contrainte dans la pièce. Une valeur supérieure à 1 veut dire que la pièce ne devrait pas céder.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un coefficient de sécurité de 2 veut dire que la pièce est deux fois plus solide que nécessaire."
+}
+},
+{
+"k": "Graphic Communication|Geometrical Product Specification (GPS)",
+"fr": {
+"t": "Spécification géométrique des produits (GPS)",
+"s": "Un ensemble international de règles pour les dimensions, les limites, les ajustements et les tolérances sur les dessins.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le GPS explique comment indiquer les tolérances sur un dessin."
+}
+},
+{
+"k": "Graphic Communication|Geometric tolerancing control frame",
+"fr": {
+"t": "Cadre de tolérancement géométrique",
+"s": "Un rectangle divisé sur un dessin. Il indique le type de tolérance, la valeur et la référence.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le cadre de tolérancement indique une tolérance de planéité de 0,1 mm."
+}
+},
+{
+"k": "Graphic Communication|Transition fit",
+"fr": {
+"t": "Ajustement incertain",
+"s": "Un ajustement où les dimensions de l'arbre et de l'alésage se recouvrent, donc les pièces peuvent être un peu libres ou un peu serrées.",
+"e": "En anglais courant : « a transition » est un changement.",
+"x": "Un ajustement incertain est utilisé pour une roue dentée sur un arbre."
+}
+},
+{
+"k": "Graphic Communication|Surface texture symbol",
+"fr": {
+"t": "Symbole d'état de surface",
+"s": "Un symbole en forme de coche sur un dessin qui indique le degré de finesse d'une surface usinée.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le symbole d'état de surface indique une finition fine."
+}
+},
+{
+"k": "Graphic Communication|Perpendicularity tolerance",
+"fr": {
+"t": "Tolérance de perpendicularité",
+"s": "Une tolérance qui indique à quel point un élément doit être proche de 90 degrés par rapport à une référence.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La tolérance de perpendicularité est de 0,05 mm."
+}
+},
+{
+"k": "Graphic Communication|Concentricity tolerance",
+"fr": {
+"t": "Tolérance de concentricité",
+"s": "Une tolérance qui indique à quel point deux éléments ronds doivent partager le même centre.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La tolérance de concentricité garde l'arbre et l'alésage sur le même centre."
+}
+},
+{
+"k": "Graphic Communication|Flatness tolerance",
+"fr": {
+"t": "Tolérance de planéité",
+"s": "Une tolérance qui indique à quel point une surface doit être plane. La surface doit être entre deux plans parallèles.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La tolérance de planéité est de 0,02 mm."
+}
+},
+{
+"k": "Graphic Communication|Bill of Materials (BOM)",
+"fr": {
+"t": "Nomenclature (BOM)",
+"s": "Un tableau sur un dessin d'ensemble qui liste les pièces numérotées, leurs noms et leur nombre.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La nomenclature liste quatre boulons et une plaque."
+}
+},
+{
+"k": "Practical Woodworking|Face side and face edge",
+"fr": {
+"t": "Face repère et chant repère",
+"s": "Les deux surfaces plates et droites voisines, à 90 degrés. Toutes les mesures partent d'elles.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Marquer la face repère et le chant repère au crayon."
+}
+},
+{
+"k": "Practical Woodworking|Shoulder line",
+"fr": {
+"t": "Ligne d'épaulement",
+"s": "Une ligne coupée au couteau en travers du bois. Elle indique où le tenon se termine.",
+"e": "En anglais courant : « a shoulder » est une partie du corps.",
+"x": "Couper la ligne d'épaulement avec un couteau à tracer."
+}
+},
+{
+"k": "Practical Woodworking|Cheek (tenon cheek)",
+"fr": {
+"t": "Joue (du tenon)",
+"s": "Le côté plat et large d'un tenon.",
+"e": "En anglais courant : « a cheek » est le côté du visage.",
+"x": "Couper la joue du tenon dans le sens du fil."
+}
+},
+{
+"k": "Practical Woodworking|Haunch",
+"fr": {
+"t": "Talon",
+"s": "Un petit gradin sur un tenon. Il empêche la traverse de tourner.",
+"e": "En anglais courant : « a haunch » est le haut d'une jambe.",
+"x": "Couper le talon sur le tenon."
+}
+}
+]

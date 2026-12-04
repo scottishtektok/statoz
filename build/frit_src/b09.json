@@ -1,0 +1,802 @@
+[
+{
+"k": "Practical Metalworking|Hardening",
+"term": "Hardening",
+"s": "Heating steel and cooling it quickly to make it hard.",
+"e": "In everyday English: becoming hard.",
+"x": "Hardening makes the chisel hard.",
+"es_ref": "Temple"
+},
+{
+"k": "Practical Metalworking|Hazard",
+"term": "Hazard",
+"s": "Something that could cause harm, such as a sharp edge or a hot surface.",
+"e": "Same as everyday English: a danger.",
+"x": "Swarf is a hazard because it is sharp.",
+"es_ref": "Peligro (riesgo)"
+},
+{
+"k": "Practical Metalworking|Heat treatment",
+"term": "Heat treatment",
+"s": "Heating and cooling metal in a controlled way to change its properties.",
+"e": "In everyday English: a treatment is medical care.",
+"x": "Hardening is a heat treatment that makes steel harder.",
+"es_ref": "Tratamiento térmico"
+},
+{
+"k": "Practical Metalworking|Heat-affected zone",
+"term": "Heat-affected zone",
+"s": "The area of metal next to a weld that has changed because of heat but has not melted.",
+"e": "Not an everyday phrase.",
+"x": "The heat-affected zone can be weaker.",
+"es_ref": "Zona afectada por el calor"
+},
+{
+"k": "Practical Metalworking|High-carbon steel",
+"term": "High-carbon steel",
+"s": "Steel with a lot of carbon. It can be made very hard.",
+"e": "In everyday English: carbon is in pencil lead.",
+"x": "A chisel is made from high-carbon steel.",
+"es_ref": "Acero de alto carbono"
+},
+{
+"k": "Practical Metalworking|Junior hacksaw",
+"term": "Junior hacksaw",
+"s": "A small hacksaw for cutting thin metal.",
+"e": "In everyday English: junior means younger.",
+"x": "Use a junior hacksaw for a thin rod.",
+"es_ref": "Sierra de arco pequeña"
+},
+{
+"k": "Practical Metalworking|Knurling",
+"term": "Knurling",
+"s": "Pressing a pattern of small ridges on a round surface to give grip.",
+"e": "Not an everyday word. It is said \"nurling\".",
+"x": "The handle is knurled so it does not slip.",
+"es_ref": "Moleteado"
+},
+{
+"k": "Practical Metalworking|Lathe",
+"term": "Lathe",
+"s": "A machine that spins the work while a cutting tool shapes it.",
+"e": "Not an everyday word.",
+"x": "Turn the round bar on the lathe.",
+"es_ref": "Torno"
+},
+{
+"k": "Practical Metalworking|Mandrel",
+"term": "Mandrel",
+"s": "The thin pin that is pulled through a blind rivet to set it.",
+"e": "Not an everyday word.",
+"x": "The mandrel snaps off when the rivet is set.",
+"es_ref": "Mandril (del remache)"
+},
+{
+"k": "Practical Metalworking|Marking out",
+"term": "Marking out",
+"s": "Drawing lines and marks on metal before you cut or shape it.",
+"e": "In everyday English: marking is correcting homework.",
+"x": "Do the marking out with a scriber.",
+"es_ref": "Trazado"
+},
+{
+"k": "Practical Metalworking|Micrometer",
+"term": "Micrometer",
+"s": "A precise tool that measures very small sizes using a screw.",
+"e": "Not an everyday word.",
+"x": "Use a micrometer to measure the 5 mm rod.",
+"es_ref": "Micrómetro"
+},
+{
+"k": "Practical Metalworking|MIG welding",
+"term": "MIG welding",
+"s": "Welding that uses a wire fed through a gun and a shielding gas.",
+"e": "MIG means metal inert gas.",
+"x": "MIG welding is fast for steel.",
+"es_ref": "Soldadura MIG"
+},
+{
+"k": "Practical Metalworking|Mild steel",
+"term": "Mild steel",
+"s": "A common steel with low carbon. It is easy to cut, bend and weld.",
+"e": "In everyday English: mild means not strong.",
+"x": "The frame is made from mild steel.",
+"es_ref": "Acero dulce"
+},
+{
+"k": "Practical Metalworking|MMA welding",
+"term": "MMA welding",
+"s": "Welding with a coated stick (electrode) that melts. It is also called stick welding.",
+"e": "MMA means manual metal arc.",
+"x": "MMA welding is used outdoors.",
+"es_ref": "Soldadura MMA"
+},
+{
+"k": "Practical Metalworking|Non-ferrous metal",
+"term": "Non-ferrous metal",
+"s": "A metal without iron, such as copper or aluminium.",
+"e": "Not an everyday word.",
+"x": "Copper is a non-ferrous metal.",
+"es_ref": "Metal no ferroso"
+},
+{
+"k": "Practical Metalworking|Normalising",
+"term": "Normalising",
+"s": "Heating steel and letting it cool in air to make the structure even.",
+"e": "Not an everyday word.",
+"x": "Normalising removes stress in the steel.",
+"es_ref": "Normalizado"
+},
+{
+"k": "Practical Metalworking|Odd-leg calipers",
+"term": "Odd-leg calipers",
+"s": "A marking tool with one bent leg that scribes a line parallel to an edge.",
+"e": "Not an everyday word.",
+"x": "Use odd-leg calipers to mark a line 10 mm from the edge.",
+"es_ref": "Compás hermafrodita (odd-leg calipers)"
+},
+{
+"k": "Practical Metalworking|Parallel turning",
+"term": "Parallel turning",
+"s": "Cutting a lathe bar so the diameter is the same along its length.",
+"e": "In everyday English: parallel lines never meet.",
+"x": "Parallel turning makes a smooth cylinder.",
+"es_ref": "Cilindrado"
+},
+{
+"k": "Practical Metalworking|Parent metal",
+"term": "Parent metal",
+"s": "The metal that is being joined.",
+"e": "In everyday English: a parent is a mother or father.",
+"x": "The parent metal does not melt during brazing.",
+"es_ref": "Metal base"
+},
+{
+"k": "Practical Metalworking|Parting off",
+"term": "Parting off",
+"s": "Cutting through the work in a lathe to separate the finished part.",
+"e": "In everyday English: to part is to separate.",
+"x": "Use parting off to cut the part from the bar.",
+"es_ref": "Tronzado"
+},
+{
+"k": "Practical Metalworking|Personal protective equipment",
+"term": "Personal protective equipment",
+"s": "Safety gear such as goggles, gloves and boots.",
+"e": "Not an everyday phrase.",
+"x": "Wear personal protective equipment when you use the grinder.",
+"es_ref": "Equipo de protección individual"
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"term": "Pickling (Acid bath)",
+"s": "Putting hot metal in a weak acid to remove scale and flux.",
+"e": "In everyday English: preserving food in vinegar.",
+"x": "Pickling cleans the brazed copper.",
+"es_ref": "Decapado (baño de ácido)"
+},
+{
+"k": "Practical Metalworking|Pillar drill",
+"term": "Pillar drill",
+"s": "A drilling machine on a vertical column. It drills accurate straight holes.",
+"e": "In everyday English: a pillar is a tall column.",
+"x": "Use the pillar drill to make the hole.",
+"es_ref": "Taladro de columna"
+},
+{
+"k": "Practical Metalworking|Polishing compound",
+"term": "Polishing compound",
+"s": "A paste with very fine grit used to make metal shiny.",
+"e": "In everyday English: a compound is a mixture.",
+"x": "Rub polishing compound on the buffing wheel.",
+"es_ref": "Pasta de pulir"
+},
+{
+"k": "Practical Metalworking|Pop-rivet gun",
+"term": "Pop-rivet gun",
+"s": "A tool that pulls the mandrel to set a blind rivet.",
+"e": "In everyday English: to pop is to burst.",
+"x": "Squeeze the pop-rivet gun to set the rivet.",
+"es_ref": "Remachadora pop"
+},
+{
+"k": "Practical Metalworking|PPE",
+"term": "PPE",
+"s": "Safety gear such as goggles and gloves. It means personal protective equipment.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Always wear PPE in the workshop.",
+"es_ref": "EPI"
+},
+{
+"k": "Practical Metalworking|Quenching",
+"term": "Quenching",
+"s": "Cooling hot metal quickly by putting it in water or oil.",
+"e": "Not an everyday word.",
+"x": "Quench the steel in oil after heating.",
+"es_ref": "Enfriamiento rápido"
+},
+{
+"k": "Practical Metalworking|Reaming",
+"term": "Reaming",
+"s": "Making a drilled hole slightly bigger and smoother with a reamer.",
+"e": "Not an everyday word.",
+"x": "Reaming makes the hole accurate.",
+"es_ref": "Escariado"
+},
+{
+"k": "Practical Metalworking|Risk assessment",
+"term": "Risk assessment",
+"s": "Looking for hazards and deciding how to stay safe before work.",
+"e": "Not an everyday phrase.",
+"x": "The risk assessment says wear goggles when drilling.",
+"es_ref": "Evaluación de riesgos"
+},
+{
+"k": "Practical Metalworking|Rivet",
+"term": "Rivet",
+"s": "A metal pin used to join parts permanently.",
+"e": "Same as everyday English.",
+"x": "Join the two plates with a rivet.",
+"es_ref": "Remache"
+},
+{
+"k": "Practical Metalworking|Scriber",
+"term": "Scriber",
+"s": "A pointed tool for scratching lines on metal.",
+"e": "Not an everyday word.",
+"x": "Use a scriber to mark the line.",
+"es_ref": "Punta de trazar"
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"term": "Silver soldering",
+"s": "Joining metals with a strong silver-based filler metal at high temperature.",
+"e": "In everyday English: silver is a metal.",
+"x": "Silver soldering joins brass parts.",
+"es_ref": "Soldadura de plata"
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"term": "Snap-head rivet",
+"s": "A solid rivet with a round head. Its tail is hammered into a dome.",
+"e": "In everyday English: to snap is to break.",
+"x": "Use a snap-head rivet to join two plates.",
+"es_ref": "Remache de cabeza redonda"
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"term": "Soft soldering",
+"s": "Joining metals with a low-melting alloy and a soldering iron.",
+"e": "In everyday English: soft means not hard.",
+"x": "Soft soldering joins wires.",
+"es_ref": "Soldadura blanda"
+},
+{
+"k": "Practical Metalworking|Soldering",
+"term": "Soldering",
+"s": "Joining metals with a melted filler metal that flows into the joint.",
+"e": "Not an everyday word.",
+"x": "Soldering joins the copper pipes.",
+"es_ref": "Soldadura (con aportación)"
+},
+{
+"k": "Practical Metalworking|Spelter",
+"term": "Spelter",
+"s": "A brass filler rod used for brazing.",
+"e": "Not an everyday word.",
+"x": "Use spelter with flux to braze the steel.",
+"es_ref": "Varilla de latón (spelter)"
+},
+{
+"k": "Practical Metalworking|Steel rule",
+"term": "Steel rule",
+"s": "A metal ruler for measuring and marking straight lines.",
+"e": "In everyday English: a rule is a law.",
+"x": "Use a steel rule to measure 100 mm.",
+"es_ref": "Regla de acero"
+},
+{
+"k": "Practical Metalworking|Step turning",
+"term": "Step turning",
+"s": "Cutting a lathe bar to make two or more diameters.",
+"e": "In everyday English: a step is a stair.",
+"x": "Step turning makes a shoulder on the shaft.",
+"es_ref": "Cilindrado escalonado"
+},
+{
+"k": "Practical Metalworking|Surface finish",
+"term": "Surface finish",
+"s": "How the surface of a metal part looks and feels, for example filed, polished, brushed or painted.",
+"e": "In everyday English: finish means the end.",
+"x": "Polishing the bracket gives it a shiny surface finish.",
+"es_ref": "Acabado superficial"
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"term": "Surface plate",
+"s": "A very flat block of cast iron or granite that is used as a reference when marking out.",
+"e": "In everyday English: a plate is for food.",
+"x": "Put the metal on the surface plate to mark it out.",
+"es_ref": "Mármol de trazado (placa de superficie)"
+},
+{
+"k": "Practical Metalworking|Tap",
+"term": "Tap",
+"s": "A tool for cutting a thread inside a hole.",
+"e": "In everyday English: a tap gives water.",
+"x": "Use a tap to cut a thread in the hole.",
+"es_ref": "Macho de roscar"
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"term": "Tap wrench",
+"s": "A handle that holds the tap and turns it.",
+"e": "In everyday English: a wrench is a spanner.",
+"x": "Hold the tap in the tap wrench.",
+"es_ref": "Giramachos"
+},
+{
+"k": "Practical Metalworking|Taper turning",
+"term": "Taper turning",
+"s": "Cutting a lathe bar so one end is thinner than the other.",
+"e": "In everyday English: to taper is to become thinner.",
+"x": "Taper turning makes a cone shape.",
+"es_ref": "Cilindrado cónico"
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"term": "Tapping drill size",
+"s": "The drill size you use before cutting a thread. For M6 it is 5 mm.",
+"e": "Not an everyday word.",
+"x": "Drill a 5 mm hole before tapping an M6 thread.",
+"es_ref": "Broca para roscar"
+},
+{
+"k": "Practical Metalworking|Tempering",
+"term": "Tempering",
+"s": "Heating hardened steel gently to make it less brittle.",
+"e": "Not an everyday word.",
+"x": "Temper the chisel after hardening it.",
+"es_ref": "Revenido"
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"term": "Three-jaw chuck",
+"s": "A lathe chuck with three jaws that move together to hold round bar.",
+"e": "In everyday English: a jaw is part of your face.",
+"x": "Hold the bar in the three-jaw chuck.",
+"es_ref": "Plato de tres garras"
+},
+{
+"k": "Practical Metalworking|TIG welding",
+"term": "TIG welding",
+"s": "Welding with a tungsten electrode that does not melt, and a shielding gas.",
+"e": "TIG means tungsten inert gas.",
+"x": "TIG welding makes neat welds on thin steel.",
+"es_ref": "Soldadura TIG"
+},
+{
+"k": "Practical Metalworking|Tin snips",
+"term": "Tin snips",
+"s": "Hand shears for cutting thin sheet metal.",
+"e": "Not an everyday word.",
+"x": "Cut the sheet with tin snips.",
+"es_ref": "Tijeras de hojalatero"
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"term": "Tolerance",
+"s": "The allowed difference from the exact size.",
+"e": "In everyday English: patience.",
+"x": "The tolerance is plus or minus 0.2 mm.",
+"es_ref": "Tolerancia"
+},
+{
+"k": "Practical Metalworking|Tool post",
+"term": "Tool post",
+"s": "The part on the lathe that holds the cutting tool.",
+"e": "In everyday English: a post is a pole, or a letter service.",
+"x": "Tighten the tool in the tool post.",
+"es_ref": "Portaherramientas del torno"
+},
+{
+"k": "Practical Metalworking|Turning",
+"term": "Turning",
+"s": "Cutting a spinning piece of metal on a lathe to make a round shape.",
+"e": "In everyday English: to turn is to change direction.",
+"x": "Turning reduces the diameter of the bar.",
+"es_ref": "Torneado"
+},
+{
+"k": "Practical Metalworking|Vernier calipers",
+"term": "Vernier calipers",
+"s": "A tool that measures outside, inside and depth very accurately.",
+"e": "Not an everyday word.",
+"x": "Use vernier calipers to measure the diameter.",
+"es_ref": "Calibre pie de rey"
+},
+{
+"k": "Practical Metalworking|Weld bead",
+"term": "Weld bead",
+"s": "The line of metal made when you weld.",
+"e": "In everyday English: a bead is a small round ball.",
+"x": "The weld bead should be smooth and even.",
+"es_ref": "Cordón de soldadura"
+},
+{
+"k": "Practical Metalworking|Weld distortion",
+"term": "Weld distortion",
+"s": "When a part changes shape because of the heat from welding.",
+"e": "In everyday English: distortion means a change of shape.",
+"x": "Tack welds help to reduce weld distortion.",
+"es_ref": "Deformación por soldadura"
+},
+{
+"k": "Practical Metalworking|Weld penetration",
+"term": "Weld penetration",
+"s": "How deep the weld goes into the metal.",
+"e": "In everyday English: to penetrate is to go into.",
+"x": "Good weld penetration makes a strong joint.",
+"es_ref": "Penetración de la soldadura"
+},
+{
+"k": "Practical Metalworking|Welding",
+"term": "Welding",
+"s": "Joining metals by melting them together, often with a filler.",
+"e": "In everyday English: joining.",
+"x": "Welding joins two steel plates.",
+"es_ref": "Soldadura (por fusión)"
+},
+{
+"k": "Practical Metalworking|Wet-and-dry paper",
+"term": "Wet-and-dry paper",
+"s": "A waterproof sandpaper that you can use with water.",
+"e": "In everyday English: wet is with water and dry is without.",
+"x": "Use wet-and-dry paper to smooth the metal.",
+"es_ref": "Papel de lija al agua"
+},
+{
+"k": "Practical Metalworking|Work holding",
+"term": "Work holding",
+"s": "Holding the work firmly so it cannot move while you work on it.",
+"e": "In everyday English: work is a job.",
+"x": "Work holding in a vice is safer.",
+"es_ref": "Sujeción de la pieza"
+},
+{
+"k": "Practical Metalworking|Working drawing",
+"term": "Working drawing",
+"s": "A technical drawing with sizes that tells you how to make the part.",
+"e": "In everyday English: working means doing a job.",
+"x": "The working drawing shows the hole sizes.",
+"es_ref": "Plano de taller"
+},
+{
+"k": "Practical Woodworking|Abrasion",
+"term": "Abrasion",
+"s": "Rubbing a surface with something rough, such as glasspaper, to smooth it.",
+"e": "In everyday English: a scrape on skin.",
+"x": "Abrasion removes the marks left by the plane.",
+"es_ref": "Abrasión (lijado)"
+},
+{
+"k": "Practical Woodworking|Adjusting lever",
+"term": "Adjusting lever",
+"s": "The part of a plane that moves the cutting iron sideways to level the blade.",
+"e": "In everyday English: a lever is a bar you push to move something.",
+"x": "Move the adjusting lever to make the cut level.",
+"es_ref": "Palanca de ajuste"
+},
+{
+"k": "Practical Woodworking|Band saw",
+"term": "Band saw",
+"s": "A machine saw with a long loop of toothed steel that runs round two wheels. It cuts curves.",
+"e": "In everyday English: a band is also a group of musicians.",
+"x": "Use the band saw to cut a curve in the board.",
+"es_ref": "Sierra de cinta"
+},
+{
+"k": "Practical Woodworking|Belt sander",
+"term": "Belt sander",
+"s": "A machine with a moving loop of sandpaper that quickly smooths wood.",
+"e": "In everyday English: a belt holds up trousers.",
+"x": "The belt sander smooths the table top.",
+"es_ref": "Lijadora de banda"
+},
+{
+"k": "Practical Woodworking|Bench hook",
+"term": "Bench hook",
+"s": "A flat board that hooks onto the edge of the bench. It holds wood still while you saw it.",
+"e": "Not an everyday phrase.",
+"x": "Put the wood against the bench hook and saw.",
+"es_ref": "Tope de banco (bench hook)"
+},
+{
+"k": "Practical Woodworking|Bench vice",
+"term": "Bench vice",
+"s": "A tool fixed to the bench. Its jaws hold the wood tightly.",
+"e": "In everyday English: a vice is a bad habit.",
+"x": "Hold the wood in the bench vice.",
+"es_ref": "Tornillo de banco"
+},
+{
+"k": "Practical Woodworking|Between-centres turning",
+"term": "Between-centres turning",
+"s": "Turning wood on a lathe with the wood held between two points, the headstock and the tailstock.",
+"e": "Not an everyday phrase.",
+"x": "Table legs are made by between-centres turning.",
+"es_ref": "Torneado entre puntos"
+},
+{
+"k": "Practical Woodworking|Bevel-edged chisel",
+"term": "Bevel-edged chisel",
+"s": "A chisel with sloping sides so it can reach into corners.",
+"e": "In everyday English: a chisel is a tool for carving stone.",
+"x": "Use a bevel-edged chisel to clean out a corner.",
+"es_ref": "Formón de cantos biselados"
+},
+{
+"k": "Practical Woodworking|Biscuit joint",
+"term": "Biscuit joint",
+"s": "A joint where a flat oval piece of wood (biscuit) fits into slots in two boards. Glue makes it swell and hold.",
+"e": "In everyday English: a biscuit is something you eat.",
+"x": "Use biscuit joints to join two boards edge to edge.",
+"es_ref": "Unión con galleta"
+},
+{
+"k": "Practical Woodworking|Block plane",
+"term": "Block plane",
+"s": "A small plane used for end grain, edges and small surfaces.",
+"e": "In everyday English: a plane is also an aeroplane.",
+"x": "Use a block plane to trim the end of the board.",
+"es_ref": "Cepillo de contrafibra (block plane)"
+},
+{
+"k": "Practical Woodworking|Blockboard",
+"term": "Blockboard",
+"s": "A thick board with strips of wood in the middle and thin wood on the outside.",
+"e": "Not an everyday word.",
+"x": "Blockboard is used for a strong shelf.",
+"es_ref": "Tablero alistonado"
+},
+{
+"k": "Practical Woodworking|Bradawl",
+"term": "Bradawl",
+"s": "A small pointed tool that makes a starting hole for a screw.",
+"e": "Not an everyday word.",
+"x": "Make a hole with a bradawl before you screw.",
+"es_ref": "Lezna"
+},
+{
+"k": "Practical Woodworking|Bridle joint",
+"term": "Bridle joint",
+"s": "A joint where a slot in one piece takes a tongue on the end of another piece.",
+"e": "In everyday English: a bridle is part of a horse's harness.",
+"x": "A bridle joint is used for a frame corner.",
+"es_ref": "Unión de caja y espiga abierta"
+},
+{
+"k": "Practical Woodworking|Bull-nose plane",
+"term": "Bull-nose plane",
+"s": "A short plane with the front blade close to the front. It can plane close to a corner.",
+"e": "In everyday English: a bull is a male cow.",
+"x": "Use a bull-nose plane to clean up inside a rebate.",
+"es_ref": "Cepillo de nariz roma (bull-nose plane)"
+},
+{
+"k": "Practical Woodworking|Cap iron",
+"term": "Cap iron",
+"s": "A metal part that sits on the blade of a plane. It controls the shaving.",
+"e": "In everyday English: a cap is a hat or a lid.",
+"x": "Fit the cap iron close to the edge of the blade.",
+"es_ref": "Contrahierro"
+},
+{
+"k": "Practical Woodworking|Carcase construction",
+"term": "Carcase construction",
+"s": "Making a box shape from panels joined together, such as a cupboard.",
+"e": "In everyday English: a carcass is the body of a dead animal.",
+"x": "A drawer unit uses carcase construction.",
+"es_ref": "Construcción de cuerpo (carcase)"
+},
+{
+"k": "Practical Woodworking|Cedar",
+"term": "Cedar",
+"s": "A softwood that smells nice and lasts well outdoors.",
+"e": "Not an everyday word.",
+"x": "Cedar is used for garden sheds.",
+"es_ref": "Cedro"
+},
+{
+"k": "Practical Woodworking|Chipboard",
+"term": "Chipboard",
+"s": "A board made from small chips of wood stuck together with glue and pressed.",
+"e": "In everyday English: a chip is a small piece, or a French fry.",
+"x": "Cheap flat-pack furniture is made from chipboard.",
+"es_ref": "Aglomerado"
+},
+{
+"k": "Practical Woodworking|Combination plane",
+"term": "Combination plane",
+"s": "A plane with many different cutters, used to make grooves and shapes.",
+"e": "In everyday English: a combination is a mix.",
+"x": "Use a combination plane to cut a moulding.",
+"es_ref": "Cepillo combinado"
+},
+{
+"k": "Practical Woodworking|Coping saw",
+"term": "Coping saw",
+"s": "A saw with a thin blade in a frame. It cuts curves.",
+"e": "Not an everyday word.",
+"x": "Use a coping saw to cut a curve.",
+"es_ref": "Sierra de marquetería (coping saw)"
+},
+{
+"k": "Practical Woodworking|Corner rebate joint",
+"term": "Corner rebate joint",
+"s": "A corner joint where one piece has a step cut in the edge to take the other piece.",
+"e": "In everyday English: a rebate is a refund of money.",
+"x": "A drawer back can use a corner rebate joint.",
+"es_ref": "Unión de esquina con rebaje"
+},
+{
+"k": "Practical Woodworking|Countersink bit",
+"term": "Countersink bit",
+"s": "A drill bit that makes a cone-shaped hole so the screw head sits flush.",
+"e": "Not an everyday word.",
+"x": "Use a countersink bit so the screw head is flat.",
+"es_ref": "Broca avellanadora"
+},
+{
+"k": "Practical Woodworking|Cramping blocks (Scrap blocks)",
+"term": "Cramping blocks (Scrap blocks)",
+"s": "Small pieces of scrap wood between the cramp and your work. They stop the cramp from marking the surface.",
+"e": "In everyday English: a block is a lump of wood.",
+"x": "Put cramping blocks under the G-cramp to stop dents.",
+"es_ref": "Tacos de protección"
+},
+{
+"k": "Practical Woodworking|Cross halving joint",
+"term": "Cross halving joint",
+"s": "A joint where two pieces cross. Half the thickness is removed from each piece so they sit flat.",
+"e": "In everyday English: halving means dividing by two.",
+"x": "A cross halving joint is used in a lattice.",
+"es_ref": "Unión a media madera en cruz"
+},
+{
+"k": "Practical Woodworking|Cross-cut saw",
+"term": "Cross-cut saw",
+"s": "A saw with teeth for cutting across the grain.",
+"e": "In everyday English: a cross is an X shape, or an angry person.",
+"x": "Use a cross-cut saw to cut the board to length.",
+"es_ref": "Serrucho de corte transversal"
+},
+{
+"k": "Practical Woodworking|Cupping / Warping",
+"term": "Cupping / Warping",
+"s": "When a board bends because it dries unevenly. Cupping is bending across the width.",
+"e": "In everyday English: a cup is for a drink.",
+"x": "The board shows cupping, so it is not flat.",
+"es_ref": "Alabeo (combado)"
+},
+{
+"k": "Practical Woodworking|Cutting gauge",
+"term": "Cutting gauge",
+"s": "A tool with a small knife blade. It marks a line along or across the grain.",
+"e": "In everyday English: a gauge is a measuring tool.",
+"x": "Use a cutting gauge to mark a line across the grain.",
+"es_ref": "Gramil de cuchilla"
+},
+{
+"k": "Practical Woodworking|Cutting iron",
+"term": "Cutting iron",
+"s": "The sharp blade in a plane that cuts thin shavings.",
+"e": "In everyday English: iron is a metal, or a tool for pressing clothes.",
+"x": "Sharpen the cutting iron on a stone.",
+"es_ref": "Hierro de corte"
+},
+{
+"k": "Practical Woodworking|Cutting list",
+"term": "Cutting list",
+"s": "A list of all the parts you need, with sizes and numbers.",
+"e": "In everyday English: a list of things.",
+"x": "The cutting list says four legs, 400 mm long.",
+"es_ref": "Lista de corte"
+},
+{
+"k": "Practical Woodworking|Danish oil",
+"term": "Danish oil",
+"s": "A thin oil that soaks into the wood. It protects it and shows the grain.",
+"e": "Not an everyday phrase.",
+"x": "Wipe Danish oil on the table with a cloth.",
+"es_ref": "Aceite danés"
+},
+{
+"k": "Practical Woodworking|Diametric dimension",
+"term": "Diametric dimension",
+"s": "A measurement on a drawing that shows the diameter of a circle.",
+"e": "Not an everyday phrase.",
+"x": "The diametric dimension of the dowel is 10 mm.",
+"es_ref": "Cota de diámetro"
+},
+{
+"k": "Practical Woodworking|Dip coating",
+"term": "Dip coating",
+"s": "A finish where an item is dipped into a liquid coating and lifted out.",
+"e": "In everyday English: to dip is to put something quickly into a liquid.",
+"x": "A tool handle can be dip coated.",
+"es_ref": "Recubrimiento por inmersión"
+},
+{
+"k": "Practical Woodworking|Disc sander",
+"term": "Disc sander",
+"s": "A machine with a round spinning sandpaper disc.",
+"e": "In everyday English: a disc is a flat circle.",
+"x": "Use a disc sander to smooth a curved edge.",
+"es_ref": "Lijadora de disco"
+},
+{
+"k": "Practical Woodworking|Dovetail halving",
+"term": "Dovetail halving",
+"s": "A halving joint with angled sides that stops the two pieces from pulling apart.",
+"e": "Not an everyday phrase.",
+"x": "A dovetail halving joint holds a frame together.",
+"es_ref": "Media madera en cola de milano"
+},
+{
+"k": "Practical Woodworking|Dovetail joint",
+"term": "Dovetail joint",
+"s": "A strong joint with wedge-shaped tails and pins that lock together.",
+"e": "Not an everyday word.",
+"x": "Drawers often have dovetail joints.",
+"es_ref": "Unión en cola de milano"
+},
+{
+"k": "Practical Woodworking|Dovetail template",
+"term": "Dovetail template",
+"s": "A guide for marking the angle of a dovetail.",
+"e": "Not an everyday phrase.",
+"x": "Use the dovetail template to mark the tails.",
+"es_ref": "Plantilla de cola de milano"
+},
+{
+"k": "Practical Woodworking|Dowel",
+"term": "Dowel",
+"s": "A short round wooden pin that lines up and strengthens a joint.",
+"e": "Not an everyday word.",
+"x": "Push a dowel into the hole with glue.",
+"es_ref": "Espiga (clavija)"
+},
+{
+"k": "Practical Woodworking|Dowel joint",
+"term": "Dowel joint",
+"s": "A joint where round wooden pins fit into holes in both pieces.",
+"e": "Not an everyday phrase.",
+"x": "A dowel joint joins the rail to the leg.",
+"es_ref": "Unión con espigas"
+},
+{
+"k": "Practical Woodworking|Dowel rod",
+"term": "Dowel rod",
+"s": "A long wooden round stick that is cut into dowels.",
+"e": "Not an everyday phrase.",
+"x": "Cut the dowel rod into 30 mm lengths.",
+"es_ref": "Varilla de espiga"
+},
+{
+"k": "Practical Woodworking|Dry cramping",
+"term": "Dry cramping",
+"s": "Putting the joint together with cramps and no glue to check that it fits.",
+"e": "In everyday English: dry means not wet.",
+"x": "Do a dry cramp before gluing.",
+"es_ref": "Montaje en seco con sargentos"
+},
+{
+"k": "Practical Woodworking|Epoxy resin",
+"term": "Epoxy resin",
+"s": "A strong two-part glue. You mix two liquids and it sets hard.",
+"e": "Not an everyday word.",
+"x": "Mix the epoxy resin and spread it on the joint.",
+"es_ref": "Resina epoxi"
+}
+]

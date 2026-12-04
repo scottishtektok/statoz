@@ -1,0 +1,144 @@
+## Engineering Science|Pawl and ratchet
+zh: 棘爪与棘轮 ¦ 一个带齿的轮子和一个卡爪，让轮子只能朝一个方向转动。 ¦  ¦ 棘轮扳手靠棘爪工作。
+pl: Zapadka i koło zapadkowe ¦ Koło z zębami i zapadka, która pozwala kołu obracać się tylko w jedną stronę. ¦  ¦ Klucz z grzechotką działa dzięki zapadce.
+ur: پال اور ریچیٹ (Pawl and ratchet) ¦ دندانے دار پہیہ اور ایک اڑنگا (pawl) جو پہیے کو صرف ایک طرف گھومنے دیتا ہے۔ ¦  ¦ ریچیٹ اسپینر پال کی مدد سے کام کرتا ہے۔
+ar: السقاطة والمسنن (Pawl and ratchet) ¦ عجلة مسننة ومزلاج يسمح للعجلة بالدوران في اتجاه واحد فقط. ¦  ¦ يعمل مفتاح السقاطة بواسطة المزلاج (pawl).
+uk: Собачка й храповик ¦ Зубчасте колесо й засувка, що дозволяє колесу обертатися лише в один бік. ¦  ¦ Ключ-тріскачка працює завдяки собачці.
+## Engineering Science|Power
+zh: 功率 ¦ 能量被使用或做功的快慢。单位是瓦特。 ¦ 日常英语中：力量，或者控制权。 ¦ 一盏 60 W 的灯每秒用 60 焦耳。
+pl: Moc ¦ Jak szybko zużywana jest energia lub wykonywana praca. Mierzy się ją w watach. ¦ W zwykłym angielskim: siła albo władza. ¦ Lampa 60 W zużywa 60 dżuli na sekundę.
+ur: پاور / طاقت (Power) ¦ توانائی کتنی تیزی سے استعمال ہوتی ہے یا کام کتنی تیزی سے ہوتا ہے۔ اسے واٹ میں ناپا جاتا ہے۔ ¦ عام انگریزی میں: طاقت یا اختیار۔ ¦ 60 واٹ کا لیمپ ہر سیکنڈ میں 60 جول استعمال کرتا ہے۔
+ar: القدرة (Power) ¦ سرعة استهلاك الطاقة أو إنجاز الشغل. تُقاس بالواط. ¦ في الإنجليزية اليومية: القوة أو السيطرة. ¦ مصباح 60 واط يستهلك 60 جولًا كل ثانية.
+uk: Потужність ¦ Як швидко витрачається енергія або виконується робота. Вимірюється у ватах. ¦ У звичайній англійській: сила або влада. ¦ Лампа 60 Вт витрачає 60 джоулів за секунду.
+## Engineering Science|Process
+zh: 处理（过程） ¦ 系统中把输入变成输出的动作。 ¦ 日常英语中：一系列步骤（过程）。 ¦ 微控制器是处理部分。
+pl: Przetwarzanie (process) ¦ Działanie w układzie, które zmienia wejście w wyjście. ¦ W zwykłym angielskim: ciąg kroków, proces. ¦ Mikrokontroler jest częścią przetwarzającą.
+ur: پراسیس (Process) ¦ سسٹم میں وہ عمل جو ان پٹ کو آؤٹ پٹ میں بدلتا ہے۔ ¦ عام انگریزی میں: مراحل کا سلسلہ۔ ¦ مائیکروکنٹرولر پراسیس ہے۔
+ar: المعالجة (Process) ¦ الفعل في النظام الذي يحوّل المدخل إلى مخرج. ¦ في الإنجليزية اليومية: سلسلة من الخطوات (عملية). ¦ المتحكم الدقيق هو المعالجة.
+uk: Обробка (process) ¦ Дія в системі, що перетворює вхід на вихід. ¦ У звичайній англійській: послідовність кроків, процес. ¦ Мікроконтролер — це обробка.
+## Engineering Science|Reaction force
+zh: 支反力 ¦ 支座产生的、与载荷平衡的力。 ¦ 日常英语中：reaction 是你的反应。 ¦ 梁的每一端都有一个支反力。
+pl: Siła reakcji (reakcja podpory) ¦ Siła od podpory, która równoważy obciążenia. ¦ W zwykłym angielskim: „reaction” to czyjaś reakcja. ¦ Każdy koniec belki ma siłę reakcji.
+ur: ردعمل قوت (Reaction force) ¦ سہارے کی طرف سے لگنے والی قوت جو بوجھ کو متوازن کرتی ہے۔ ¦ عام انگریزی میں: reaction کا مطلب آپ کا جواب یا ردعمل ہے۔ ¦ شہتیر کے ہر سرے پر ردعمل قوت ہے۔
+ar: قوة رد الفعل (Reaction force) ¦ القوة الصادرة عن المسند والتي توازن الأحمال. ¦ في الإنجليزية اليومية: «reaction» هي طريقة استجابتك. ¦ لكل طرف من العارضة قوة رد فعل.
+uk: Сила реакції (реакція опори) ¦ Сила від опори, що врівноважує навантаження. ¦ У звичайній англійській: reaction — це ваша реакція. ¦ Кожен кінець балки має силу реакції.
+## Engineering Science|Relay
+zh: 继电器 ¦ 一种电开关，用小电流去控制较大的电流。 ¦  ¦ 继电器让一个小电路控制电机。
+pl: Przekaźnik ¦ Wyłącznik elektryczny, który używa małego prądu do włączania większego prądu. ¦  ¦ Przekaźnik pozwala małemu obwodowi włączyć silnik.
+ur: ریلے (Relay) ¦ برقی سوئچ جو چھوٹے کرنٹ سے بڑے کرنٹ کو آن آف کرتا ہے۔ ¦  ¦ ریلے چھوٹے سرکٹ کو موٹر چلانے دیتا ہے۔
+ar: المرحّل (Relay) ¦ مفتاح كهربائي يستخدم تيارًا صغيرًا لتشغيل تيار أكبر. ¦  ¦ يتيح المرحّل لدائرة صغيرة تشغيل محرك.
+uk: Реле ¦ Електричний перемикач, що малим струмом вмикає більший струм. ¦  ¦ Реле дозволяє малій схемі вмикати двигун.
+## Engineering Science|Sankey diagram
+zh: 桑基图 ¦ 带箭头的图。每个箭头的宽度表示有多少能量是有用的或损失的。 ¦  ¦ 桑基图显示 80% 是有用能量，20% 是热损失。
+pl: Wykres Sankeya ¦ Diagram ze strzałkami. Szerokość każdej strzałki pokazuje, ile energii jest użyteczne lub stracone. ¦  ¦ Wykres Sankeya pokazuje 80% energii użytecznej i 20% strat ciepła.
+ur: سینکی ڈایاگرام (Sankey diagram) ¦ تیروں والا خاکہ۔ ہر تیر کی چوڑائی دکھاتی ہے کہ کتنی توانائی مفید ہے یا ضائع ہوئی۔ ¦  ¦ سینکی ڈایاگرام 80 فیصد مفید توانائی اور 20 فیصد حرارتی ضیاع دکھاتا ہے۔
+ar: مخطط سانكي (Sankey diagram) ¦ مخطط بأسهم. يُظهر عرض كل سهم مقدار الطاقة المفيدة أو المفقودة. ¦  ¦ يُظهر مخطط سانكي 80% طاقة مفيدة و20% فقد حراري.
+uk: Діаграма Санкея ¦ Діаграма зі стрілками. Ширина кожної стрілки показує, скільки енергії корисної або втраченої. ¦  ¦ Діаграма Санкея показує 80% корисної енергії та 20% втрат тепла.
+## Engineering Science|Saturation (Transistor / Op-amp)
+zh: 饱和（晶体管／运算放大器） ¦ 晶体管完全导通，或者运放的输出达到最大电压时的状态。 ¦ 日常英语中：完全被水浸透。 ¦ 灯全亮时，晶体管处于饱和状态。
+pl: Nasycenie (tranzystor / wzmacniacz operacyjny) ¦ Stan, gdy tranzystor jest całkowicie włączony albo wyjście wzmacniacza operacyjnego ma największe napięcie. ¦ W zwykłym angielskim: całkowicie przesiąknięty wodą. ¦ Tranzystor jest w nasyceniu, gdy lampa świeci pełną jasnością.
+ur: سیچوریشن (Saturation) — ٹرانزسٹر / اوپ ایمپ ¦ جب ٹرانزسٹر پوری طرح آن ہو، یا اوپ ایمپ کا آؤٹ پٹ اپنی زیادہ سے زیادہ وولٹیج پر ہو۔ ¦ عام انگریزی میں: پانی میں پوری طرح بھیگا ہوا۔ ¦ جب لیمپ پوری چمک پر ہو تو ٹرانزسٹر سیچوریشن میں ہے۔
+ar: التشبّع (ترانزستور / مضخّم عملي) ¦ عندما يكون الترانزستور في حالة تشغيل كاملة، أو يصل خرج المضخّم العملي إلى أقصى جهد. ¦ في الإنجليزية اليومية: مشبع تمامًا بالماء. ¦ يكون الترانزستور في حالة تشبّع عندما يكون المصباح بكامل سطوعه.
+uk: Насичення (транзистор / операційний підсилювач) ¦ Коли транзистор повністю відкритий або вихід операційного підсилювача має максимальну напругу. ¦ У звичайній англійській: повністю просякнутий водою. ¦ Транзистор у насиченні, коли лампа світить на повну яскравість.
+## Engineering Science|Shuttle valve (OR gate)
+zh: 梭阀（“或”门） ¦ 一种有两个进气口和一个出气口的气阀。任何一个进气口的空气都能到达出气口。它是“或”功能。 ¦ 日常英语中：shuttle 指班车或航天飞机。 ¦ 梭阀让任何一个按钮都能启动气缸。
+pl: Zawór wahadłowy (bramka OR) ¦ Zawór pneumatyczny z dwoma wlotami i jednym wylotem. Powietrze z dowolnego wlotu dociera do wylotu. To funkcja OR (LUB). ¦ W zwykłym angielskim: „shuttle” to autobus wahadłowy albo prom kosmiczny. ¦ Zawór wahadłowy pozwala uruchomić siłownik dowolnym z dwóch przycisków.
+ur: شٹل والو (OR گیٹ) ¦ ہوا کا والو جس میں دو داخلی راستے اور ایک خارجی راستہ ہوتا ہے۔ کسی بھی داخلی راستے سے ہوا خارجی راستے تک پہنچ جاتی ہے۔ یہ OR فنکشن ہے۔ ¦ عام انگریزی میں: shuttle کا مطلب بس یا خلائی جہاز ہے۔ ¦ شٹل والو کسی بھی بٹن کو سلنڈر چلانے دیتا ہے۔
+ar: صمام المكّوك (بوابة OR) ¦ صمام هواء له مدخلان ومخرج واحد. يصل الهواء من أي مدخل إلى المخرج. وهو وظيفة OR (أو). ¦ في الإنجليزية اليومية: «shuttle» حافلة نقل أو مكوك فضائي. ¦ يتيح صمام المكّوك لأي زر تشغيل الأسطوانة.
+uk: Човниковий клапан (елемент АБО) ¦ Пневматичний клапан із двома входами й одним виходом. Повітря з будь-якого входу потрапляє на вихід. Це функція OR (АБО). ¦ У звичайній англійській: shuttle — човниковий автобус чи космічний човник. ¦ Човниковий клапан дозволяє запустити циліндр будь-якою з двох кнопок.
+## Engineering Science|Single-acting cylinder
+zh: 单作用气缸 ¦ 空气把活塞推出去，弹簧把它推回来的气缸。 ¦ 日常英语中：cylinder 指管状的形状（圆柱）。 ¦ 单作用气缸只有一个气口。
+pl: Siłownik jednostronnego działania ¦ Siłownik, w którym powietrze wypycha tłok, a sprężyna go cofa. ¦ W zwykłym angielskim: „cylinder” to kształt walca, rury. ¦ Siłownik jednostronnego działania ma jedno przyłącze powietrza.
+ur: سنگل ایکٹنگ سلنڈر (Single-acting cylinder) ¦ ایسا سلنڈر جس میں ہوا پسٹن کو باہر دھکیلتی ہے اور اسپرنگ اسے واپس دھکیلتا ہے۔ ¦ عام انگریزی میں: cylinder کا مطلب نلکی نما شکل ہے۔ ¦ سنگل ایکٹنگ سلنڈر میں ہوا کا ایک ہی پورٹ ہوتا ہے۔
+ar: أسطوانة أحادية الفعل (Single-acting cylinder) ¦ أسطوانة يدفع فيها الهواء المكبس للخارج ويدفعه نابض للداخل. ¦ في الإنجليزية اليومية: «cylinder» شكل أنبوبي (أسطوانة). ¦ للأسطوانة أحادية الفعل منفذ هواء واحد.
+uk: Циліндр односторонньої дії ¦ Циліндр, у якому повітря виштовхує поршень, а пружина повертає його назад. ¦ У звичайній англійській: cylinder — форма труби (циліндр). ¦ Циліндр одностороннього дії має один порт для повітря.
+## Engineering Science|Strain
+zh: 应变 ¦ 材料与它原来的长度相比被拉伸了多少。 ¦ 日常英语中：strain 的意思是非常用力地尝试（使劲）。 ¦ 应变为 0.01 表示拉伸了 1%。
+pl: Odkształcenie względne ¦ O ile materiał się wydłuża w porównaniu z długością początkową. ¦ W zwykłym angielskim: „strain” to bardzo się starać, wysilać się. ¦ Odkształcenie 0,01 oznacza wydłużenie o 1%.
+ur: اسٹرین (Strain) ¦ کوئی مواد اپنی اصل لمبائی کے مقابلے میں کتنا کھنچتا ہے۔ ¦ عام انگریزی میں: strain کا مطلب بہت زور لگا کر کوشش کرنا ہے۔ ¦ 0.01 کی اسٹرین کا مطلب 1 فیصد کھنچاؤ ہے۔
+ar: الانفعال (Strain) ¦ مقدار استطالة المادة مقارنةً بطولها الأصلي. ¦ في الإنجليزية اليومية: «strain» تعني بذل جهد كبير. ¦ انفعال 0.01 يعني استطالة بنسبة 1%.
+uk: Деформація (strain) ¦ Наскільки матеріал розтягується порівняно з початковою довжиною. ¦ У звичайній англійській: strain означає дуже напружено намагатися. ¦ Деформація 0,01 означає розтягнення на 1%.
+## Engineering Science|Stress
+zh: 应力 ¦ 作用在材料上的力除以它的面积。 ¦ 日常英语中：感到焦虑（压力）。 ¦ 应力 = 力除以面积。
+pl: Naprężenie ¦ Siła działająca na materiał podzielona przez jego pole przekroju. ¦ W zwykłym angielskim: odczuwanie niepokoju, stres. ¦ Naprężenie = siła podzielona przez pole.
+ur: اسٹریس / تناؤ (Stress) ¦ مواد پر لگنے والی قوت کو اس کے رقبے سے تقسیم کرنا۔ ¦ عام انگریزی میں: فکر مند محسوس کرنا (ذہنی دباؤ)۔ ¦ اسٹریس = قوت تقسیم رقبہ۔
+ar: الإجهاد (Stress) ¦ القوة المؤثرة على مادة مقسومة على مساحتها. ¦ في الإنجليزية اليومية: الشعور بالقلق (التوتر). ¦ الإجهاد = القوة ÷ المساحة.
+uk: Напруження (stress) ¦ Сила, що діє на матеріал, поділена на його площу. ¦ У звичайній англійській: відчуття тривоги (стрес). ¦ Напруження = сила, поділена на площу.
+## Engineering Science|Subroutine
+zh: 子程序 ¦ 单独存放的小程序，在主程序需要时被调用。 ¦  ¦ 这个子程序让 LED 闪烁。
+pl: Podprogram ¦ Mały program przechowywany osobno i wywoływany przez program główny, gdy jest potrzebny. ¦  ¦ Podprogram miga diodą LED.
+ur: سب روٹین (Subroutine) ¦ ایک چھوٹا پروگرام جو الگ محفوظ ہوتا ہے اور مرکزی پروگرام ضرورت پڑنے پر اسے بلاتا ہے۔ ¦  ¦ سب روٹین LED کو جھپکاتی ہے۔
+ar: الإجراء الفرعي (Subroutine) ¦ برنامج صغير يُخزَّن منفصلًا ويستدعيه البرنامج الرئيسي عند الحاجة. ¦  ¦ يجعل الإجراء الفرعي مصباح LED يومض.
+uk: Підпрограма ¦ Маленька програма, що зберігається окремо й викликається головною програмою, коли потрібно. ¦  ¦ Підпрограма блимає світлодіодом.
+## Engineering Science|Subsystem
+zh: 子系统 ¦ 属于更大系统一部分的较小系统。 ¦  ¦ 传感器是报警器的一个子系统。
+pl: Podsystem ¦ Mniejszy układ, który jest częścią większego układu. ¦  ¦ Czujnik jest podsystemem alarmu.
+ur: سب سسٹم (Subsystem) ¦ ایک چھوٹا سسٹم جو بڑے سسٹم کا حصہ ہوتا ہے۔ ¦  ¦ سینسر الارم کا ایک سب سسٹم ہے۔
+ar: النظام الفرعي (Subsystem) ¦ نظام أصغر هو جزء من نظام أكبر. ¦  ¦ الحساس نظام فرعي من نظام الإنذار.
+uk: Підсистема ¦ Менша система, що є частиною більшої системи. ¦  ¦ Датчик — це підсистема сигналізації.
+## Engineering Science|System
+zh: 系统 ¦ 一起工作来完成一项任务的各个部分。 ¦ 日常英语中：与日常英语相同。 ¦ 供暖系统有传感器、控制器和锅炉。
+pl: Układ (system) ¦ Części, które współpracują, aby wykonać zadanie. ¦ W zwykłym angielskim: tak samo jak w codziennym angielskim. ¦ System ogrzewania ma czujnik, sterownik i kocioł.
+ur: سسٹم (System) ¦ ایسے پرزے جو مل کر کوئی کام کرتے ہیں۔ ¦ عام انگریزی میں: وہی جو روزمرہ انگریزی میں ہے۔ ¦ ہیٹنگ سسٹم میں سینسر، کنٹرولر اور بوائلر ہوتے ہیں۔
+ar: النظام (System) ¦ أجزاء تعمل معًا لأداء مهمة. ¦ في الإنجليزية اليومية: مثل الإنجليزية اليومية. ¦ نظام التدفئة فيه حساس ومتحكم ومرجل.
+uk: Система ¦ Частини, що працюють разом, щоб виконати завдання. ¦ У звичайній англійській: так само, як у повсякденній англійській. ¦ Система опалення має датчик, контролер і котел.
+## Engineering Science|Torque
+zh: 扭矩 ¦ 作用在轴上的转动力。单位是牛顿米。 ¦  ¦ 电机提供 5 N·m 的扭矩。
+pl: Moment obrotowy ¦ Siła obracająca wał. Mierzy się ją w niutonometrach. ¦  ¦ Silnik daje moment obrotowy 5 Nm.
+ur: ٹارک (Torque) ¦ شافٹ پر لگنے والی گھمانے والی قوت۔ اسے نیوٹن میٹر میں ناپا جاتا ہے۔ ¦  ¦ موٹر 5 Nm کا ٹارک دیتی ہے۔
+ar: عزم الدوران (Torque) ¦ قوة الدوران المؤثرة على عمود. تُقاس بالنيوتن متر. ¦  ¦ يعطي المحرك عزم دوران مقداره 5 نيوتن·متر.
+uk: Крутний момент ¦ Обертальна сила на валу. Вимірюється в ньютон-метрах. ¦  ¦ Двигун дає крутний момент 5 Н·м.
+## Engineering Science|Transducer
+zh: 换能器（传感转换器） ¦ 把一种能量或信号变成另一种的装置。 ¦  ¦ 麦克风是一种换能器。
+pl: Przetwornik ¦ Urządzenie, które zamienia jeden rodzaj energii lub sygnału na inny. ¦  ¦ Mikrofon jest przetwornikiem.
+ur: ٹرانسڈیوسر (Transducer) ¦ ایسا آلہ جو ایک قسم کی توانائی یا سگنل کو دوسری میں بدلتا ہے۔ ¦  ¦ مائیکروفون ایک ٹرانسڈیوسر ہے۔
+ar: المحوّل (Transducer) ¦ جهاز يحوّل نوعًا من الطاقة أو الإشارة إلى نوع آخر. ¦  ¦ الميكروفون محوّل.
+uk: Перетворювач (transducer) ¦ Пристрій, що перетворює один вид енергії чи сигналу на інший. ¦  ¦ Мікрофон — це перетворювач.
+## Engineering Science|Ultimate tensile strength (UTS)
+zh: 极限抗拉强度（UTS） ¦ 材料在断裂之前能承受的最大拉应力。 ¦ 日常英语中：ultimate 的意思是最大的、最终的。 ¦ 钢的极限抗拉强度很高。
+pl: Wytrzymałość na rozciąganie (UTS) ¦ Największe naprężenie rozciągające, jakie materiał wytrzymuje przed zerwaniem. ¦ W zwykłym angielskim: „ultimate” oznacza największy, ostateczny. ¦ Stal ma wysoką wytrzymałość na rozciąganie.
+ur: حتمی کھنچاؤ کی طاقت (UTS) ¦ سب سے زیادہ کھینچنے والا تناؤ جو مواد ٹوٹنے سے پہلے سہہ سکتا ہے۔ ¦ عام انگریزی میں: ultimate کا مطلب سب سے بڑا یا آخری ہے۔ ¦ اسٹیل کی UTS زیادہ ہوتی ہے۔
+ar: مقاومة الشد القصوى (UTS) ¦ أعلى إجهاد شدّ تتحمله المادة قبل أن تنكسر. ¦ في الإنجليزية اليومية: «ultimate» تعني الأعظم أو النهائي. ¦ للفولاذ مقاومة شد قصوى عالية.
+uk: Межа міцності на розтяг (UTS) ¦ Найбільше розтягувальне напруження, яке матеріал витримує до розриву. ¦ У звичайній англійській: ultimate означає найбільший, остаточний. ¦ Сталь має високу межу міцності на розтяг.
+## Engineering Science|Unidirectional restrictor
+zh: 单向节流阀 ¦ 一种气阀，在一个方向上减慢气流，在另一个方向上让空气自由流动。 ¦  ¦ 单向节流阀让气缸伸出的速度变慢。
+pl: Zawór dławiąco-zwrotny ¦ Zawór pneumatyczny, który spowalnia powietrze w jedną stronę i pozwala mu swobodnie płynąć w drugą. ¦  ¦ Zawór dławiąco-zwrotny spowalnia wysuw siłownika.
+ur: یونی ڈائریکشنل ریسٹرکٹر (Unidirectional restrictor) ¦ ہوا کا والو جو ایک طرف ہوا کو سست کرتا ہے اور دوسری طرف اسے آزادی سے بہنے دیتا ہے۔ ¦  ¦ ریسٹرکٹر سلنڈر کے باہر نکلنے کو سست کرتا ہے۔
+ar: مقيّد أحادي الاتجاه (Unidirectional restrictor) ¦ صمام هواء يبطّئ الهواء في اتجاه ويتركه يتدفق بحرية في الاتجاه الآخر. ¦  ¦ يبطّئ المقيّد شوط خروج الأسطوانة.
+uk: Дросель зі зворотним клапаном (unidirectional restrictor) ¦ Пневматичний клапан, що уповільнює повітря в один бік і дозволяє йому вільно текти в інший. ¦  ¦ Дросель уповільнює вихід штока циліндра.
+## Engineering Science|Velocity ratio
+zh: 速度比 ¦ 力（动力）移动的距离除以负载移动的距离。 ¦ 日常英语中：velocity 的意思是速度。 ¦ 速度比为 4 表示用力的一端要移动 4 倍的距离。
+pl: Przełożenie prędkości (velocity ratio) ¦ Odległość, o jaką porusza się siła napędowa, podzielona przez odległość, o jaką porusza się obciążenie. ¦ W zwykłym angielskim: „velocity” oznacza prędkość. ¦ Przełożenie prędkości 4 oznacza, że siła napędowa przemieszcza się 4 razy dalej.
+ur: ولاسٹی ریشو (Velocity ratio) ¦ زور لگانے والی چیز (effort) کا طے کردہ فاصلہ تقسیم بوجھ کا طے کردہ فاصلہ۔ ¦ عام انگریزی میں: velocity کا مطلب رفتار ہے۔ ¦ ولاسٹی ریشو 4 کا مطلب ہے کہ زور 4 گنا زیادہ فاصلہ طے کرتا ہے۔
+ar: نسبة السرعة (Velocity ratio) ¦ المسافة التي يتحركها الجهد مقسومة على المسافة التي يتحركها الحِمل. ¦ في الإنجليزية اليومية: «velocity» تعني السرعة. ¦ نسبة سرعة 4 تعني أن الجهد يتحرك مسافة أكبر بأربع مرات.
+uk: Передавальне відношення за швидкістю (velocity ratio) ¦ Відстань, на яку рухається зусилля, поділена на відстань, на яку рухається вантаж. ¦ У звичайній англійській: velocity означає швидкість. ¦ Відношення 4 означає, що зусилля рухається в 4 рази далі.
+## Engineering Science|Voltage
+zh: 电压 ¦ 推动电流在电路中流动的“推力”。单位是伏特。 ¦  ¦ 电池电压是 9 V。
+pl: Napięcie ¦ „Popychanie”, które napędza prąd w obwodzie. Mierzy się je w woltach. ¦  ¦ Napięcie baterii wynosi 9 V.
+ur: وولٹیج (Voltage) ¦ وہ دھکا جو کرنٹ کو سرکٹ میں چلاتا ہے۔ اسے وولٹ میں ناپا جاتا ہے۔ ¦  ¦ بیٹری کی وولٹیج 9 V ہے۔
+ar: الجهد (Voltage) ¦ الدفع الذي يحرّك التيار في الدائرة. يُقاس بالفولت. ¦  ¦ جهد البطارية 9 فولت.
+uk: Напруга ¦ «Поштовх», що рухає струм у колі. Вимірюється у вольтах. ¦  ¦ Напруга батареї — 9 В.
+## Engineering Science|Yield stress
+zh: 屈服应力 ¦ 材料开始弯曲且不能恢复原来形状时的应力。 ¦ 日常英语中：yield 的意思是屈服、让步。 ¦ 回形针被弯过屈服应力就会保持弯曲。
+pl: Granica plastyczności (naprężenie uplastyczniające) ¦ Naprężenie, przy którym materiał zaczyna się odkształcać i nie wraca do pierwotnego kształtu. ¦ W zwykłym angielskim: „yield” oznacza ustąpić. ¦ Spinacz wygięty poza granicę plastyczności pozostaje wygięty.
+ur: ییلڈ اسٹریس (Yield stress) ¦ وہ تناؤ جہاں مواد مڑنا شروع کر دیتا ہے اور اپنی شکل پر واپس نہیں آتا۔ ¦ عام انگریزی میں: yield کا مطلب ہار مان لینا یا ہٹ جانا ہے۔ ¦ ییلڈ اسٹریس سے آگے مڑا ہوا پیپر کلپ مڑا ہی رہتا ہے۔
+ar: إجهاد الخضوع (Yield stress) ¦ الإجهاد الذي تبدأ عنده المادة بالانحناء ولا تعود إلى شكلها. ¦ في الإنجليزية اليومية: «yield» تعني الاستسلام أو الرضوخ. ¦ مشبك الورق المثني فوق إجهاد الخضوع يبقى مثنيًّا.
+uk: Межа текучості ¦ Напруження, за якого матеріал починає згинатися й не повертається до своєї форми. ¦ У звичайній англійській: yield означає поступатися. ¦ Скріпка, зігнута за межу текучості, залишається зігнутою.
+## Design & Manufacture|5th to 95th percentile
+zh: 第 5 到第 95 百分位 ¦ 适合 90% 的人的身体尺寸范围。最小的 5% 和最大的 5% 不包括在内。 ¦ 日常英语中：percent（百分之）表示每 100 中的多少。 ¦ 桌子的高度是按第 5 到第 95 百分位来设计的。
+pl: Od 5. do 95. centyla ¦ Zakres wymiarów ciała, który pasuje do 90% ludzi. Najmniejsze 5% i największe 5% są pominięte. ¦ W zwykłym angielskim: „percent” oznacza na 100. ¦ Wysokość stołu jest zaprojektowana dla zakresu od 5. do 95. centyla.
+ur: 5ویں سے 95ویں پرسنٹائل (5th to 95th percentile) ¦ جسمانی سائز کی وہ حد جو 90 فیصد لوگوں کے لیے موزوں ہو۔ سب سے چھوٹے 5 فیصد اور سب سے بڑے 5 فیصد کو چھوڑ دیا جاتا ہے۔ ¦ عام انگریزی میں: percent کا مطلب فی سو ہے۔ ¦ میز کی اونچائی 5ویں سے 95ویں پرسنٹائل کے لیے ڈیزائن کی گئی ہے۔
+ar: من المئين 5 إلى المئين 95 ¦ نطاق مقاسات الجسم الذي يناسب 90% من الناس. يُستبعد أصغر 5% وأكبر 5%. ¦ في الإنجليزية اليومية: «percent» تعني من كل مئة. ¦ صُمّم ارتفاع الطاولة للمدى من المئين 5 إلى المئين 95.
+uk: Від 5-го до 95-го процентиля ¦ Діапазон розмірів тіла, що підходить 90% людей. Найменші 5% і найбільші 5% не враховуються. ¦ У звичайній англійській: percent означає зі ста. ¦ Висота столу розрахована на діапазон від 5-го до 95-го процентиля.
+## Design & Manufacture|Anthropometrics
+zh: 人体测量学 ¦ 研究人体各种尺寸测量的学科。 ¦  ¦ 人体测量学用于设计学校的课桌。
+pl: Antropometria ¦ Nauka o pomiarach ludzkiego ciała. ¦  ¦ Antropometrię stosuje się przy projektowaniu szkolnych ławek.
+ur: انتھروپومیٹرکس (Anthropometrics) ¦ انسانی جسم کی پیمائشوں کا مطالعہ۔ ¦  ¦ اسکول کی میزیں ڈیزائن کرنے میں انتھروپومیٹرکس استعمال ہوتی ہے۔
+ar: القياسات الجسمية (Anthropometrics) ¦ دراسة قياسات جسم الإنسان. ¦  ¦ تُستخدم القياسات الجسمية لتصميم مقاعد المدرسة.
+uk: Антропометрія ¦ Вивчення вимірів людського тіла. ¦  ¦ Антропометрію використовують для проєктування шкільних парт.
+## Design & Manufacture|Blow moulding
+zh: 吹塑成型 ¦ 制作中空塑料制品的方法。热的塑料管在模具里被空气吹胀。 ¦ 日常英语中：blow 的意思是用嘴吹气。 ¦ 塑料瓶是用吹塑成型制成的。
+pl: Formowanie z rozdmuchem ¦ Sposób wytwarzania pustych w środku wyrobów z plastiku. Gorąca rura z tworzywa jest rozdmuchiwana powietrzem wewnątrz formy. ¦ W zwykłym angielskim: „blow” oznacza dmuchać ustami. ¦ Plastikowe butelki są wytwarzane przez formowanie z rozdmuchem.
+ur: بلو مولڈنگ (Blow moulding) ¦ کھوکھلی پلاسٹک کی چیزیں بنانے کا طریقہ۔ گرم پلاسٹک کی نلکی کو سانچے کے اندر ہوا سے پھلایا جاتا ہے۔ ¦ عام انگریزی میں: blow کا مطلب منہ سے ہوا نکالنا ہے۔ ¦ پلاسٹک کی بوتلیں بلو مولڈنگ سے بنتی ہیں۔
+ar: القولبة بالنفخ (Blow moulding) ¦ طريقة لصنع أدوات بلاستيكية مجوّفة. يُنفخ أنبوب بلاستيكي ساخن بالهواء داخل قالب. ¦ في الإنجليزية اليومية: «blow» تعني إخراج الهواء من الفم. ¦ تُصنع الزجاجات البلاستيكية بالقولبة بالنفخ.
+uk: Видувне формування ¦ Спосіб виготовлення порожнистих пластикових виробів. Гарячу пластикову трубку надувають повітрям усередині форми. ¦ У звичайній англійській: blow означає видихати повітря ротом. ¦ Пластикові пляшки виготовляють видувним формуванням.

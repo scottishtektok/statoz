@@ -1,0 +1,107 @@
+{
+ "Practical Woodworking|G clamp": {
+  "simple": "A clamp shaped like a G. You turn the screw to hold wood tight.",
+  "everyday": "In everyday English, a clamp holds things tight. The G describes its shape.",
+  "example": "Use a G clamp to hold the glued joint while it dries."
+ },
+ "Practical Woodworking|Band clamp": {
+  "simple": "A strap that goes round a frame and is tightened to hold it together while the glue dries.",
+  "everyday": "In everyday English, a band is a strip of material, or a group of musicians.",
+  "example": "A band clamp holds the four sides of a picture frame together."
+ },
+ "Practical Woodworking|Knifing and notching": {
+  "simple": "Marking a line with a knife, then cutting a small V groove so the saw starts in exactly the right place.",
+  "everyday": "In everyday English, a notch is a small cut or a level on a scale.",
+  "example": "He knifed the shoulder line and cut a notch before sawing the tenon."
+ },
+ "Practical Woodworking|Squareness": {
+  "simple": "How exactly two edges meet at 90°. You check it with a try square.",
+  "everyday": "In everyday English, square is a shape with four equal sides. Squareness here means a true right angle.",
+  "example": "She checked the squareness of the end with a try square."
+ },
+ "Practical Woodworking|Granny's tooth": {
+  "simple": "A hand tool with a small cutter that makes the bottom of a groove flat and an even depth.",
+  "everyday": "In everyday English, this is not a body part. The name is an old nickname for the tool.",
+  "example": "Use a granny's tooth to make the bottom of the housing flat."
+ },
+ "Practical Woodworking|Turning blank": {
+  "simple": "A piece of wood prepared so it can be turned on a lathe.",
+  "everyday": "In everyday English, blank means empty.",
+  "example": "Plane the corners off the turning blank before it goes on the lathe."
+ },
+ "Practical Woodworking|Twist drill bit": {
+  "simple": "A drill bit with spiral grooves that cuts round holes.",
+  "everyday": "In everyday English, to twist means to turn. Here it describes the spiral shape.",
+  "example": "A twist drill bit makes the hole for the screw."
+ },
+ "Practical Woodworking|Tee halving joint": {
+  "simple": "A T-shaped joint where each piece has half its thickness cut away so they fit flush.",
+  "everyday": "In everyday English, a tee is the letter T, or a peg used in golf.",
+  "example": "A tee halving joint joins the rail to the middle of the leg."
+ },
+ "Practical Woodworking|Corner halving joint": {
+  "simple": "A joint where two pieces meet at a corner, each with half its thickness cut away.",
+  "everyday": "In everyday English, a corner is where two edges meet.",
+  "example": "The corner halving joint joins the two top rails of the frame."
+ },
+ "Practical Metalworking|Machine vice": {
+  "simple": "A strong vice fixed to a machine table. It holds the metal still while it is cut or drilled.",
+  "everyday": "In everyday English, vice can also mean a bad habit.",
+  "example": "Clamp the bar in the machine vice before drilling."
+ },
+ "Practical Metalworking|Through hole": {
+  "simple": "A hole that goes all the way through the material.",
+  "everyday": "In everyday English, a hole is a gap. Through means from one side to the other.",
+  "example": "A through hole lets the bolt pass through the plate."
+ },
+ "Practical Metalworking|Twist drill bit": {
+  "simple": "A drill bit with spiral grooves that cuts round holes.",
+  "everyday": "In everyday English, to twist means to turn. Here it describes the spiral shape.",
+  "example": "A twist drill bit makes the hole for the screw."
+ },
+ "Engineering Science|Pitch circle diameter": {
+  "simple": "The size of the imaginary circle halfway up the gear teeth, used to measure gears.",
+  "everyday": "In everyday English, pitch can mean the tone of a sound, or a sales talk.",
+  "example": "Two gears mesh correctly when their pitch circles touch."
+ },
+ "Graphic Communication|Blueprint": {
+  "simple": "A technical drawing, traditionally white lines on blue paper, that shows how to make or build something.",
+  "everyday": "In everyday English, a blueprint can mean a detailed plan or idea for something.",
+  "example": "The builder worked from the blueprint of the extension."
+ },
+ "Graphic Communication|Ray tracing": {
+  "simple": "A way for the computer to make realistic images by following the paths of light.",
+  "everyday": "In everyday English, a ray is a beam of light and tracing means following a line.",
+  "example": "Ray tracing makes the glass look see-through, with real reflections."
+ },
+ "Graphic Communication|Projection line": {
+  "simple": "A thin line that joins the same point in two different views of a drawing.",
+  "everyday": "In everyday English, projection can mean a guess about the future, or showing a film on a screen.",
+  "example": "Projection lines connect the front view to the plan."
+ },
+ "Graphic Communication|Engineering drawing": {
+  "simple": "A drawing that tells the maker exactly how to make a part, with sizes and notes.",
+  "everyday": "In everyday English, a drawing can be a sketch or a picture.",
+  "example": "The engineering drawing shows the hole diameter and its tolerance."
+ },
+ "Graphic Communication|Dimension": {
+  "simple": "A measurement on a drawing, such as length, width or diameter.",
+  "everyday": "In everyday English, dimension can also mean an aspect, as in \"a new dimension\".",
+  "example": "The dimension shows that the plate is 80 mm long."
+ },
+ "Graphic Communication|BSI (British Standards Institute)": {
+  "simple": "The UK organisation that writes the agreed rules for drawings and products.",
+  "everyday": "In everyday English, standard can mean a level of quality.",
+  "example": "The drawing follows the BSI standard for line types and dimensions."
+ },
+ "Graphic Communication|Architecture": {
+  "simple": "Designing buildings and drawing the plans for them.",
+  "everyday": "In everyday English, architecture can also mean the style of buildings, or the structure of a computer system.",
+  "example": "An architecture student drew floor plans of the library."
+ },
+ "Graphic Communication|CAD modelling": {
+  "simple": "Making a 3D model on a computer, usually by drawing a sketch and then extruding it.",
+  "everyday": "In everyday English, modelling can mean wearing clothes for a photo, or making a small model by hand.",
+  "example": "In CAD modelling, you extrude the sketch to make a block."
+ }
+}

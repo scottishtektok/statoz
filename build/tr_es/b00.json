@@ -1,0 +1,902 @@
+[
+{
+"k": "Design & Manufacture|Blow moulding",
+"es": {
+"t": "Moldeo por soplado",
+"s": "Una forma de fabricar objetos de plástico huecos. Un tubo de plástico caliente se infla con aire dentro de un molde.",
+"e": "En inglés cotidiano: «to blow» es echar aire por la boca.",
+"x": "Las botellas de plástico se fabrican por moldeo por soplado."
+}
+},
+{
+"k": "Design & Manufacture|Injection moulding",
+"es": {
+"t": "Moldeo por inyección",
+"s": "Una forma de fabricar piezas de plástico. El plástico fundido se empuja a alta presión dentro de un molde de acero.",
+"e": "En inglés cotidiano: «injection» es una inyección con aguja médica.",
+"x": "Los ladrillos de LEGO se fabrican por moldeo por inyección."
+}
+},
+{
+"k": "Design & Manufacture|Vacuum forming",
+"es": {
+"t": "Conformado al vacío",
+"s": "Una forma de dar forma a una lámina de plástico caliente. Se extrae el aire y el plástico queda pegado con fuerza al molde.",
+"e": "En inglés cotidiano: «vacuum cleaner» es una aspiradora que absorbe la suciedad.",
+"x": "Un envase de yogur se puede fabricar por conformado al vacío."
+}
+},
+{
+"k": "Design & Manufacture|Toughness",
+"es": {
+"t": "Tenacidad",
+"s": "Lo bien que un material aguanta un golpe fuerte sin romperse.",
+"e": "En inglés cotidiano: «tough» significa fuerte o difícil de manejar.",
+"x": "La cabeza de un martillo necesita tenacidad."
+}
+},
+{
+"k": "Design & Manufacture|Hardness",
+"es": {
+"t": "Dureza",
+"s": "Lo bien que un material resiste los arañazos y las abolladuras.",
+"e": "En inglés cotidiano: «hard» significa difícil.",
+"x": "El acero tiene más dureza que el aluminio."
+}
+},
+{
+"k": "Design & Manufacture|Malleability",
+"es": {
+"t": "Maleabilidad",
+"s": "Lo fácilmente que un material se puede martillar o laminar para darle forma sin que se agriete.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El oro tiene una maleabilidad alta."
+}
+},
+{
+"k": "Design & Manufacture|Ductility",
+"es": {
+"t": "Ductilidad",
+"s": "Lo fácilmente que un material se puede estirar hasta formar un hilo fino.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El cobre tiene buena ductilidad, así que se puede convertir en alambre."
+}
+},
+{
+"k": "Design & Manufacture|Planned obsolescence",
+"es": {
+"t": "Obsolescencia programada",
+"s": "Diseñar un producto para que deje de funcionar o pase de moda al poco tiempo, de modo que los clientes compren uno nuevo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una batería de teléfono que no se puede cambiar es un ejemplo de obsolescencia programada."
+}
+},
+{
+"k": "Design & Manufacture|Design for disassembly",
+"es": {
+"t": "Diseño para el desmontaje",
+"s": "Diseñar un producto para que sea fácil de desmontar y repararlo o reciclarlo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usar tornillos en lugar de pegamento hace que un producto sea fácil de desmontar."
+}
+},
+{
+"k": "Design & Manufacture|5th to 95th percentile",
+"es": {
+"t": "Del percentil 5 al percentil 95",
+"s": "El intervalo de tallas corporales que se ajusta al 90 % de las personas. Se deja fuera al 5 % más pequeño y al 5 % más grande.",
+"e": "En inglés cotidiano: «percent» significa de cada 100.",
+"x": "La altura de la mesa está diseñada para el intervalo del percentil 5 al 95."
+}
+},
+{
+"k": "Graphic Communication|Pre-press colour management",
+"es": {
+"t": "Gestión del color de preimpresión",
+"s": "Ajustar y comprobar los colores para que los de la pantalla (RGB) se parezcan lo más posible a los impresos (CMYK).",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La gestión del color evita que el rojo de la pantalla se vea apagado al imprimirlo."
+}
+},
+{
+"k": "Graphic Communication|ICC profile",
+"es": {
+"t": "Perfil ICC",
+"s": "Un archivo de datos que describe los colores que puede mostrar un dispositivo, como una pantalla o una impresora. Ayuda a que los colores se mantengan iguales en distintos dispositivos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Aplica el perfil ICC de la impresora para que los colores impresos coincidan."
+}
+},
+{
+"k": "Graphic Communication|Trapping",
+"es": {
+"t": "Trapping (solapado de colores)",
+"s": "Imprimir dos colores contiguos de modo que se solapen una cantidad mínima. Así se evitan huecos blancos si las planchas están un poco desalineadas.",
+"e": "En inglés cotidiano: atrapar a un animal o a una persona en una trampa.",
+"x": "El amarillo se solapa bajo el rojo para evitar un hueco blanco."
+}
+},
+{
+"k": "Graphic Communication|Imposition",
+"es": {
+"t": "Imposición",
+"s": "Colocar las páginas en un pliego grande de impresión para que, al plegarlo, las páginas queden en el orden correcto.",
+"e": "En inglés cotidiano: «imposition» es imponer una norma o una carga a alguien.",
+"x": "La imposición coloca las páginas 1 y 8 en la misma cara del pliego."
+}
+},
+{
+"k": "Graphic Communication|Halftone",
+"es": {
+"t": "Semitono",
+"s": "Una forma de imprimir una fotografía con puntos diminutos de distintos tamaños. Los puntos pequeños se ven claros y los grandes se ven oscuros.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La fotografía del periódico es un semitono formado por puntos diminutos."
+}
+},
+{
+"k": "Graphic Communication|Typography metrics",
+"es": {
+"t": "Métricas tipográficas",
+"s": "Las medidas de la letra: línea base, altura de las mayúsculas, altura de la x, ascendente, descendente y tamaño en puntos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Las métricas tipográficas muestran que la letra b tiene ascendente y la letra p tiene descendente."
+}
+},
+{
+"k": "Graphic Communication|Print production workflow",
+"es": {
+"t": "Flujo de trabajo de producción de impresión",
+"s": "Los pasos desde el diseño hasta la impresión terminada: maquetación, preimpresión, prueba, fabricación de planchas, impresión y acabado.",
+"e": "No es una expresión de uso cotidiano. Un «workflow» es el orden de los pasos de un trabajo.",
+"x": "El flujo de trabajo de producción de impresión termina con el acabado, por ejemplo el plegado."
+}
+},
+{
+"k": "Graphic Communication|Offset lithography",
+"es": {
+"t": "Litografía offset",
+"s": "Un método de impresión para grandes tiradas. La tinta pasa de una plancha de impresión a una mantilla de caucho y de ahí al papel.",
+"e": "En inglés cotidiano: «offset» significa compensar una cosa con otra.",
+"x": "Las revistas se imprimen por litografía offset."
+}
+},
+{
+"k": "Graphic Communication|Pre-flighting",
+"es": {
+"t": "Revisión previa (pre-flight)",
+"s": "Comprobar un archivo digital antes de enviarlo a la imprenta. Se comprueba que las fuentes, las imágenes, el sangrado, las marcas de corte y los colores sean correctos.",
+"e": "En inglés cotidiano: «before a flight» es antes de un vuelo en avión.",
+"x": "La revisión previa detectó que una imagen tenía poca resolución."
+}
+},
+{
+"k": "Graphic Communication|Collation",
+"es": {
+"t": "Alzado de pliegos (collation)",
+"s": "Poner en el orden correcto los pliegos o cuadernillos impresos antes de encuadernarlos.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El alzado coloca en orden los cuadernillos impresos del libro."
+}
+},
+{
+"k": "Design & Manufacture|ABS",
+"es": {
+"t": "ABS",
+"s": "Un termoplástico resistente que se usa en productos moldeados, como juguetes y fundas de teléfono.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Los ladrillos de LEGO están hechos de ABS."
+}
+},
+{
+"k": "Design & Manufacture|Acrylic",
+"es": {
+"t": "Acrílico",
+"s": "Un plástico transparente que se usa a menudo en lugar del vidrio.",
+"e": "En inglés cotidiano: «acrylic» también puede ser un tipo de pintura.",
+"x": "Un cartel de tienda está hecho de acrílico."
+}
+},
+{
+"k": "Design & Manufacture|Aesthetics",
+"es": {
+"t": "Estética",
+"s": "Cómo se ve, se siente y suena un producto. Tiene que ver con el estilo y el aspecto.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «ess-thet-ics».",
+"x": "La forma curva mejora la estética de la lámpara."
+}
+},
+{
+"k": "Design & Manufacture|Aluminium",
+"es": {
+"t": "Aluminio",
+"s": "Un metal plateado y ligero que no se oxida.",
+"e": "Igual que en inglés cotidiano: el metal de las latas de bebida.",
+"x": "El aluminio se usa para los cuadros de bicicleta."
+}
+},
+{
+"k": "Design & Manufacture|Anthropometric data",
+"es": {
+"t": "Datos antropométricos",
+"s": "Medidas de los cuerpos humanos, como la altura y la longitud del brazo, que se usan para decidir el tamaño de un producto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Los datos antropométricos ayudan a decidir la altura de una silla."
+}
+},
+{
+"k": "Design & Manufacture|Anthropometrics",
+"es": {
+"t": "Antropometría",
+"s": "El estudio de las medidas del cuerpo humano.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La antropometría se usa para diseñar pupitres escolares."
+}
+},
+{
+"k": "Design & Manufacture|Ash",
+"es": {
+"t": "Fresno",
+"s": "Una madera dura y resistente que aguanta bien los golpes. Se usa para los mangos de herramientas.",
+"e": "En inglés cotidiano: «ash» es la ceniza gris que queda después de un fuego.",
+"x": "El mango de un martillo puede ser de fresno."
+}
+},
+{
+"k": "Design & Manufacture|Assembly feature",
+"es": {
+"t": "Elemento de ensamblaje",
+"s": "Una forma incorporada a una pieza para ayudar a que encaje o se sujete con otras piezas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un pequeño pasador es un elemento de ensamblaje que ayuda a alinear dos piezas."
+}
+},
+{
+"k": "Design & Manufacture|Batch production",
+"es": {
+"t": "Producción por lotes",
+"s": "Fabricar de una vez un grupo del mismo producto, por ejemplo 100 sillas.",
+"e": "En inglés cotidiano: «batch» es un grupo, como una hornada de galletas.",
+"x": "Una panadería usa la producción por lotes para hacer 200 barras de pan."
+}
+},
+{
+"k": "Design & Manufacture|Beech",
+"es": {
+"t": "Haya",
+"s": "Una madera dura de grano fino y uniforme, que se usa en muebles y juguetes.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una tabla de cortar puede ser de haya."
+}
+},
+{
+"k": "Design & Manufacture|Block model",
+"es": {
+"t": "Maqueta de bloques",
+"s": "Un modelo sencillo hecho con formas básicas, como espuma, para comprobar el tamaño y la forma.",
+"e": "En inglés cotidiano: «block» es un trozo de madera o un grupo de edificios.",
+"x": "Una maqueta de bloques de espuma muestra la forma del teléfono."
+}
+},
+{
+"k": "Design & Manufacture|Brainstorming",
+"es": {
+"t": "Lluvia de ideas",
+"s": "Una forma de generar muchas ideas rápidamente, sin juzgarlas todavía.",
+"e": "En inglés cotidiano: «storm» es mal tiempo, pero «brainstorming» trata de ideas.",
+"x": "El grupo usó una lluvia de ideas para encontrar ideas para una papelera nueva."
+}
+},
+{
+"k": "Design & Manufacture|Brand identity",
+"es": {
+"t": "Identidad de marca",
+"s": "El aspecto y el estilo de una empresa: su nombre, su logotipo y sus colores.",
+"e": "En inglés cotidiano: «identity» significa quién eres.",
+"x": "El logotipo y los colores forman parte de la identidad de marca."
+}
+},
+{
+"k": "Design & Manufacture|Brass",
+"es": {
+"t": "Latón",
+"s": "Un metal amarillo hecho de cobre y cinc.",
+"e": "En inglés cotidiano: «brass» son los instrumentos de metal de una banda.",
+"x": "Un tirador de puerta es de latón."
+}
+},
+{
+"k": "Design & Manufacture|Carbon footprint",
+"es": {
+"t": "Huella de carbono",
+"s": "La cantidad total de gases de efecto invernadero que causa un producto durante toda su vida.",
+"e": "En inglés cotidiano: «footprint» es la marca que deja un pie.",
+"x": "Un vuelo en avión tiene una gran huella de carbono."
+}
+},
+{
+"k": "Design & Manufacture|Cast iron",
+"es": {
+"t": "Hierro fundido",
+"s": "Un hierro duro con mucho carbono. Se le da forma vertiendo metal fundido en un molde.",
+"e": "En inglés cotidiano: «cast» también es una escayola para un brazo roto.",
+"x": "Una sartén puede ser de hierro fundido."
+}
+},
+{
+"k": "Design & Manufacture|Commercial manufacture",
+"es": {
+"t": "Fabricación comercial",
+"s": "Fabricar productos para venderlos a los clientes.",
+"e": "En inglés cotidiano: «commercial» puede ser un anuncio.",
+"x": "La fabricación comercial de teléfonos se hace en fábricas."
+}
+},
+{
+"k": "Design & Manufacture|Comparison against specification",
+"es": {
+"t": "Comparación con la especificación",
+"s": "Comprobar un diseño frente a cada punto de la especificación.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La comparación con la especificación muestra que el producto pesa menos de 500 g."
+}
+},
+{
+"k": "Design & Manufacture|Composite material",
+"es": {
+"t": "Material compuesto",
+"s": "Un material hecho combinando dos o más materiales distintos para conseguir mejores propiedades.",
+"e": "En inglés cotidiano: hecho de partes diferentes.",
+"x": "La fibra de carbono es un material compuesto."
+}
+},
+{
+"k": "Design & Manufacture|Compression moulding",
+"es": {
+"t": "Moldeo por compresión",
+"s": "Una forma de fabricar piezas de plástico termoestable prensándolo en un molde caliente.",
+"e": "En inglés cotidiano: «compression» significa apretar.",
+"x": "Los enchufes eléctricos se pueden fabricar por moldeo por compresión."
+}
+},
+{
+"k": "Design & Manufacture|Compressive strength",
+"es": {
+"t": "Resistencia a la compresión",
+"s": "La mayor fuerza de empuje que un material puede soportar antes de fallar.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El hormigón tiene una resistencia a la compresión alta."
+}
+},
+{
+"k": "Design & Manufacture|Computer-aided manufacture",
+"es": {
+"t": "Fabricación asistida por ordenador",
+"s": "Usar máquinas controladas por ordenador para fabricar productos. A menudo se llama CAM.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una fresadora CNC se usa en la fabricación asistida por ordenador."
+}
+},
+{
+"k": "Design & Manufacture|Computer-generated model",
+"es": {
+"t": "Modelo generado por ordenador",
+"s": "Un modelo 3D hecho con un programa informático para probar y mostrar un diseño.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El modelo generado por ordenador muestra la botella desde todos los lados."
+}
+},
+{
+"k": "Design & Manufacture|Concept generation",
+"es": {
+"t": "Generación de conceptos",
+"s": "Crear muchas ideas distintas antes de elegir una.",
+"e": "En inglés cotidiano: «concept» es una idea.",
+"x": "La generación de conceptos produjo diez diseños."
+}
+},
+{
+"k": "Design & Manufacture|Concept screening",
+"es": {
+"t": "Selección de conceptos",
+"s": "Comparar las primeras ideas con unos criterios para encontrar las mejores.",
+"e": "En inglés cotidiano: «screen» es una pantalla que muestra imágenes.",
+"x": "La selección de conceptos eliminó tres ideas débiles."
+}
+},
+{
+"k": "Design & Manufacture|Constraint",
+"es": {
+"t": "Restricción",
+"s": "Un límite del diseño, como el coste, el tamaño, el tiempo o los materiales.",
+"e": "En inglés cotidiano: algo que te detiene.",
+"x": "Un presupuesto de 5 £ es una restricción."
+}
+},
+{
+"k": "Design & Manufacture|Consumer",
+"es": {
+"t": "Consumidor",
+"s": "Una persona que compra o usa un producto.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El consumidor quiere una bolsa barata y resistente."
+}
+},
+{
+"k": "Design & Manufacture|Continuous production",
+"es": {
+"t": "Producción continua",
+"s": "Fabricar un producto sin parar, las 24 horas del día, en grandes cantidades.",
+"e": "En inglés cotidiano: «continuous» significa sin parar.",
+"x": "La gasolina se produce por producción continua en una refinería."
+}
+},
+{
+"k": "Design & Manufacture|Copper",
+"es": {
+"t": "Cobre",
+"s": "Un metal rojizo que conduce muy bien la electricidad y el calor.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Los cables eléctricos son de cobre."
+}
+},
+{
+"k": "Design & Manufacture|Criterion",
+"es": {
+"t": "Criterio",
+"s": "Un estándar que se usa para juzgar un diseño. El plural es «criteria» en inglés.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un criterio es que la silla debe aguantar 100 kg."
+}
+},
+{
+"k": "Design & Manufacture|Design brief",
+"es": {
+"t": "Planteamiento del diseño (design brief)",
+"s": "Una declaración corta que describe el problema o la necesidad que debe resolver un diseño.",
+"e": "En inglés cotidiano: «brief» significa corto.",
+"x": "El planteamiento del diseño pide una lámpara para el escritorio de un estudiante."
+}
+},
+{
+"k": "Design & Manufacture|Design development",
+"es": {
+"t": "Desarrollo del diseño",
+"s": "Mejorar una idea elegida concretando los detalles, las medidas, los materiales y cómo fabricarla.",
+"e": "En inglés cotidiano: «development» significa crecimiento.",
+"x": "El desarrollo del diseño incluye elegir los tornillos."
+}
+},
+{
+"k": "Design & Manufacture|Design factor",
+"es": {
+"t": "Factor de diseño",
+"s": "Algo que afecta al diseño, como la función, el aspecto, los materiales o la ergonomía.",
+"e": "En inglés cotidiano: un «factor» es algo que tiene un efecto.",
+"x": "El coste es un factor de diseño."
+}
+},
+{
+"k": "Design & Manufacture|Design loop",
+"es": {
+"t": "Bucle de diseño",
+"s": "Repetir los pasos de diseñar, fabricar, probar y mejorar.",
+"e": "En inglés cotidiano: un «loop» es una forma circular.",
+"x": "El bucle de diseño continúa hasta que el producto funciona bien."
+}
+},
+{
+"k": "Design & Manufacture|Design specification",
+"es": {
+"t": "Especificación de diseño",
+"s": "Una lista de requisitos medibles que el producto debe cumplir.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La especificación de diseño dice que el peso debe ser inferior a 1 kg."
+}
+},
+{
+"k": "Design & Manufacture|Design validation",
+"es": {
+"t": "Validación del diseño",
+"s": "Comprobar que el producto terminado hace lo que necesita el usuario.",
+"e": "En inglés cotidiano: «to validate» significa confirmar.",
+"x": "La validación del diseño demuestra que los usuarios pueden abrir la caja con facilidad."
+}
+},
+{
+"k": "Design & Manufacture|Design/make/test",
+"es": {
+"t": "Diseñar/fabricar/probar",
+"s": "Un ciclo: diseñar una solución, fabricar un modelo, probarlo y mejorarlo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Los estudiantes usaron el ciclo diseñar/fabricar/probar para mejorar el puente."
+}
+},
+{
+"k": "Design & Manufacture|Die casting",
+"es": {
+"t": "Fundición a presión",
+"s": "Una forma de fabricar piezas de metal introduciendo metal fundido a presión en un molde de acero (una matriz).",
+"e": "En inglés cotidiano: «to die» significa morir.",
+"x": "Los coches de juguete se fabrican por fundición a presión."
+}
+},
+{
+"k": "Design & Manufacture|Disassembly",
+"es": {
+"t": "Desmontaje",
+"s": "Separar las piezas de un producto para ver cómo está hecho.",
+"e": "En inglés cotidiano: lo contrario de montar.",
+"x": "Al desmontar una linterna se ven las piezas de dentro."
+}
+},
+{
+"k": "Design & Manufacture|Elasticity",
+"es": {
+"t": "Elasticidad",
+"s": "La capacidad de un material de recuperar su forma original después de estirarlo o empujarlo.",
+"e": "En inglés cotidiano: lo elástico que es algo.",
+"x": "Un muelle tiene una elasticidad alta."
+}
+},
+{
+"k": "Design & Manufacture|Ergonomics",
+"es": {
+"t": "Ergonomía",
+"s": "Diseñar productos que se adapten al cuerpo humano para que sean cómodos y seguros.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «er-go-nom-ics».",
+"x": "Un mango que se ajusta bien a la mano muestra una buena ergonomía."
+}
+},
+{
+"k": "Design & Manufacture|Evaluation",
+"es": {
+"t": "Evaluación",
+"s": "Juzgar un producto terminado frente al planteamiento del diseño y la especificación.",
+"e": "Igual que en inglés cotidiano: juzgar lo bueno que es algo.",
+"x": "La evaluación dice que el producto pesa demasiado."
+}
+},
+{
+"k": "Design & Manufacture|Extrusion moulding",
+"es": {
+"t": "Moldeo por extrusión",
+"s": "Una forma de fabricar piezas largas empujando plástico blando o metal por un orificio con forma (una matriz).",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Los tubos de plástico se fabrican por moldeo por extrusión."
+}
+},
+{
+"k": "Design & Manufacture|Fitness for purpose",
+"es": {
+"t": "Adecuación a su finalidad",
+"s": "Lo bien que un producto hace el trabajo para el que está hecho.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un cuchillo afilado tiene buena adecuación a su finalidad."
+}
+},
+{
+"k": "Design & Manufacture|Fixture",
+"es": {
+"t": "Utillaje de sujeción",
+"s": "Una herramienta que sujeta la pieza en su posición mientras se fabrica.",
+"e": "En inglés cotidiano: algo fijo en un edificio, como una lámpara.",
+"x": "Un utillaje de sujeción sujeta la placa mientras se taladra."
+}
+},
+{
+"k": "Design & Manufacture|Flexi-ply",
+"es": {
+"t": "Contrachapado flexible",
+"s": "Un contrachapado fino que se puede doblar para formar curvas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El contrachapado flexible se usa para hacer un asiento curvo."
+}
+},
+{
+"k": "Design & Manufacture|Form",
+"es": {
+"t": "Forma",
+"s": "El aspecto general y la estructura de un producto.",
+"e": "En inglés cotidiano: un formulario que se rellena, o un grupo de curso en el colegio.",
+"x": "La forma de la silla es redonda."
+}
+},
+{
+"k": "Design & Manufacture|Function",
+"es": {
+"t": "Función",
+"s": "Para qué sirve un producto y qué hace.",
+"e": "En inglés cotidiano: un propósito, o una fiesta.",
+"x": "La función de un hervidor es hervir agua."
+}
+},
+{
+"k": "Design & Manufacture|Gantt chart",
+"es": {
+"t": "Diagrama de Gantt",
+"s": "Un gráfico de barras que muestra las tareas y cuándo se hacen en una línea de tiempo.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «gant».",
+"x": "El diagrama de Gantt muestra cuándo cortar, taladrar y pintar."
+}
+},
+{
+"k": "Design & Manufacture|High-carbon steel",
+"es": {
+"t": "Acero de alto carbono",
+"s": "Acero con más carbono que el acero dulce. Se puede endurecer mucho.",
+"e": "En inglés cotidiano: el carbono está en la mina del lápiz.",
+"x": "Los cinceles se fabrican con acero de alto carbono."
+}
+},
+{
+"k": "Design & Manufacture|Inclusive design",
+"es": {
+"t": "Diseño inclusivo",
+"s": "Diseñar un producto para que lo pueda usar mucha gente, incluidas las personas con distintas capacidades.",
+"e": "En inglés cotidiano: «inclusive» significa que incluye a todos.",
+"x": "Una puerta con una abertura ancha es un diseño inclusivo."
+}
+},
+{
+"k": "Design & Manufacture|Intellectual property (IP)",
+"es": {
+"t": "Propiedad intelectual (IP)",
+"s": "Protección legal de una idea o un diseño, como una patente, un diseño registrado, una marca comercial o los derechos de autor.",
+"e": "En inglés cotidiano: «property» es algo que posees.",
+"x": "La propiedad intelectual impide que otras empresas copien el diseño."
+}
+},
+{
+"k": "Design & Manufacture|Investment casting",
+"es": {
+"t": "Fundición a la cera perdida",
+"s": "Una forma de fabricar piezas de metal con mucho detalle. Se cubre una forma de cera con cerámica, se derrite la cera y se vierte el metal.",
+"e": "En inglés cotidiano: «investment» es poner dinero en algo.",
+"x": "Las joyas se pueden fabricar por fundición a la cera perdida."
+}
+},
+{
+"k": "Design & Manufacture|Iterative design",
+"es": {
+"t": "Diseño iterativo",
+"s": "Diseñar repitiendo: desarrollar, probar y mejorar una y otra vez.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El diseño iterativo mejoró el prototipo cinco veces."
+}
+},
+{
+"k": "Design & Manufacture|Jig",
+"es": {
+"t": "Plantilla de guiado (jig)",
+"s": "Una herramienta que guía una herramienta de corte o sujeta piezas para que todas se fabriquen igual.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una plantilla de taladrado hace los agujeros siempre en el mismo sitio."
+}
+},
+{
+"k": "Design & Manufacture|Knock-down fitting",
+"es": {
+"t": "Herraje desmontable",
+"s": "Un herraje que permite montar y desmontar un mueble muchas veces, usado en los muebles en kit.",
+"e": "En inglés cotidiano: «to knock down» significa derribar.",
+"x": "Un tornillo de excéntrica es un herraje desmontable."
+}
+},
+{
+"k": "Design & Manufacture|Laser cutter",
+"es": {
+"t": "Cortadora láser",
+"s": "Una máquina que usa un rayo láser para cortar o grabar un material a partir de un archivo digital.",
+"e": "En inglés cotidiano: un láser es un rayo de luz intenso.",
+"x": "Una cortadora láser corta acrílico con la forma de un llavero."
+}
+},
+{
+"k": "Design & Manufacture|Life-cycle analysis",
+"es": {
+"t": "Análisis del ciclo de vida",
+"s": "Estudiar el efecto de un producto en todas sus etapas: materiales, fabricación, uso y eliminación.",
+"e": "En inglés cotidiano: un «cycle» es una bicicleta o un patrón que se repite.",
+"x": "El análisis del ciclo de vida muestra que la mayor parte de la energía se usa al fabricar el producto."
+}
+},
+{
+"k": "Design & Manufacture|Life-cycle assessment",
+"es": {
+"t": "Evaluación del ciclo de vida",
+"s": "Un estudio de cómo afecta un producto al medio ambiente desde la materia prima hasta su eliminación.",
+"e": "En inglés cotidiano: un «assessment» es una prueba.",
+"x": "La evaluación del ciclo de vida compara las bolsas de papel y de plástico."
+}
+},
+{
+"k": "Design & Manufacture|Mahogany",
+"es": {
+"t": "Caoba",
+"s": "Una madera dura de color rojizo que se usa en muebles.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La caoba se usa para una mesa de alta calidad."
+}
+},
+{
+"k": "Design & Manufacture|Maintenance",
+"es": {
+"t": "Mantenimiento",
+"s": "Trabajo que se hace para que un producto siga funcionando de forma segura.",
+"e": "Igual que en inglés cotidiano: mantener algo en buen estado.",
+"x": "Engrasar la cadena forma parte del mantenimiento."
+}
+},
+{
+"k": "Design & Manufacture|Market pull",
+"es": {
+"t": "Demanda del mercado (market pull)",
+"s": "Cuando la demanda de los clientes da lugar a un producto nuevo.",
+"e": "En inglés cotidiano: «pull» significa tirar hacia ti.",
+"x": "Los clientes querían un portátil más ligero, así que la demanda del mercado creó un diseño nuevo."
+}
+},
+{
+"k": "Design & Manufacture|Market research",
+"es": {
+"t": "Estudio de mercado",
+"s": "Averiguar qué quieren los clientes y qué otros productos hay disponibles.",
+"e": "En inglés cotidiano: un «market» es un lugar donde comprar cosas.",
+"x": "El estudio de mercado muestra que la gente quiere un altavoz más pequeño."
+}
+},
+{
+"k": "Design & Manufacture|Mass production",
+"es": {
+"t": "Producción en serie",
+"s": "Fabricar un número muy grande del mismo producto, a menudo en una cadena de producción.",
+"e": "En inglés cotidiano: «mass» significa mucho.",
+"x": "Los coches se fabrican por producción en serie."
+}
+},
+{
+"k": "Design & Manufacture|Melamine formaldehyde",
+"es": {
+"t": "Melamina-formaldehído",
+"s": "Un plástico termoestable duro que se usa en encimeras de cocina y en platos.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Algunos platos de picnic son de melamina-formaldehído."
+}
+},
+{
+"k": "Design & Manufacture|Mild steel",
+"es": {
+"t": "Acero dulce",
+"s": "Un acero común con poco carbono. Es fácil de doblar, cortar y soldar.",
+"e": "En inglés cotidiano: «mild» significa poco fuerte.",
+"x": "La carrocería de un coche es de acero dulce."
+}
+},
+{
+"k": "Design & Manufacture|Mock-up",
+"es": {
+"t": "Maqueta a tamaño real (mock-up)",
+"s": "Un modelo a tamaño real, a menudo de cartón o espuma, que se usa para probar el tamaño y la forma.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una maqueta de cartón de la silla muestra si es cómoda."
+}
+},
+{
+"k": "Design & Manufacture|Model",
+"es": {
+"t": "Modelo",
+"s": "Una copia en 3D de un diseño, digital o física, que se usa para probar y mostrar ideas.",
+"e": "En inglés cotidiano: un modelo de moda, o una copia pequeña de juguete.",
+"x": "Un modelo de espuma del teléfono muestra su tamaño."
+}
+},
+{
+"k": "Design & Manufacture|Modular design",
+"es": {
+"t": "Diseño modular",
+"s": "Diseñar un producto con piezas estándar (módulos) que se pueden cambiar o sustituir por separado.",
+"e": "En inglés cotidiano: «modular» significa hecho en partes.",
+"x": "Un teléfono modular permite cambiar la cámara."
+}
+},
+{
+"k": "Design & Manufacture|Morphological analysis",
+"es": {
+"t": "Análisis morfológico",
+"s": "Un método para generar ideas: se enumeran las características principales y luego se combinan opciones distintas para cada una.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El análisis morfológico combinó tres tipos de mango con tres materiales."
+}
+},
+{
+"k": "Design & Manufacture|One-off production",
+"es": {
+"t": "Producción unitaria",
+"s": "Fabricar un solo producto, a menudo según las necesidades de un cliente.",
+"e": "En inglés cotidiano: «one-off» significa una sola vez.",
+"x": "Un vestido de novia es una producción unitaria."
+}
+},
+{
+"k": "Design & Manufacture|Over-moulding",
+"es": {
+"t": "Sobremoldeo",
+"s": "Moldear un plástico blando sobre una pieza de plástico duro, como el agarre de goma de un mango.",
+"e": "En inglés cotidiano: «over» significa encima.",
+"x": "Un cepillo de dientes tiene un agarre sobremoldeado."
+}
+},
+{
+"k": "Design & Manufacture|Patent",
+"es": {
+"t": "Patente",
+"s": "Un derecho legal que impide que otras personas fabriquen o vendan tu nuevo invento durante varios años.",
+"e": "En inglés cotidiano: «patent» puede significar evidente, o charol brillante.",
+"x": "El inventor tiene una patente sobre la nueva cerradura."
+}
+},
+{
+"k": "Design & Manufacture|Physiology",
+"es": {
+"t": "Fisiología",
+"s": "Cómo funciona el cuerpo humano, por ejemplo la fuerza de los músculos y el cansancio, cuando usa un producto.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La fisiología muestra que la gente se cansa al empujar una palanca pesada."
+}
+},
+{
+"k": "Design & Manufacture|Plasticity",
+"es": {
+"t": "Plasticidad",
+"s": "La capacidad de un material de cambiar de forma de manera permanente sin romperse.",
+"e": "En inglés cotidiano: «plastic» es un material.",
+"x": "La arcilla tiene una plasticidad alta."
+}
+},
+{
+"k": "Design & Manufacture|Polypropylene",
+"es": {
+"t": "Polipropileno",
+"s": "Un termoplástico ligero y flexible que se usa en recipientes y envases.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Las cajas de comida suelen ser de polipropileno."
+}
+},
+{
+"k": "Design & Manufacture|Polystyrene",
+"es": {
+"t": "Poliestireno",
+"s": "Un plástico que se vende macizo o en espuma. Se usa en embalajes.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El poliestireno expandido protege un televisor dentro de su caja."
+}
+},
+{
+"k": "Design & Manufacture|Press forming",
+"es": {
+"t": "Conformado por prensa",
+"s": "Dar forma a una chapa de metal entre dos piezas que encajan (un punzón y una matriz) con mucha fuerza.",
+"e": "En inglés cotidiano: «to press» significa empujar.",
+"x": "Las puertas de los coches se fabrican por conformado por prensa."
+}
+},
+{
+"k": "Design & Manufacture|Primary function",
+"es": {
+"t": "Función principal",
+"s": "El trabajo principal de un producto.",
+"e": "En inglés cotidiano: «primary» significa primero.",
+"x": "La función principal de una linterna es dar luz."
+}
+},
+{
+"k": "Design & Manufacture|Product analysis",
+"es": {
+"t": "Análisis de producto",
+"s": "Examinar un producto existente para entender sus piezas, sus materiales y lo bien que funciona.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El análisis de producto de una grapadora muestra que usa un muelle."
+}
+}
+]

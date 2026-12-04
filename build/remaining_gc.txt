@@ -1,0 +1,328 @@
+## Commercial and visual media (42)
+Advantage | A positive benefit or strength of a graphic method, software tool, or manufacturing process compared
+Annotation | Brief, clear explanatory notes added to sketches, drawings, or layouts to explain dimensions, materi
+Colour picker | An eyedropper software tool used to sample and copy an exact colour value (RGB/CMYK/Hex) from an exi
+Computer system | The combined hardware (processor, monitor, input/output devices) and software used to create, edit, 
+Copyright | The exclusive statutory legal right automatically granted to the creator of an original graphic desi
+Digital camera | An electronic input device that captures real-world photographs as digital pixel arrays for use in D
+Digital input device | Hardware that sends user actions or external images into a computer—such as a keyboard, mouse, graph
+Digital output device | Hardware that displays or produces physical copies from computer files—such as a monitor, laser prin
+Digital rights management | Technical controls and licensing locks used to restrict unauthorized copying, editing, or sharing of
+Environmental impact | The ecological effect of graphic production—covering paper sourcing, ink chemicals, energy use, e-wa
+Fair dealing | A statutory exception under UK copyright law permitting limited lawful reproduction of copyrighted g
+Frame rate | The number of individual frames displayed or rendered per second in moving-image media.
+Full crop | Cropping an image cleanly right up to the main subject or frame boundary without leaving a decorativ
+Graphics tablet | A pressure-sensitive flat input pad used with a stylus pen for natural freehand sketching and digita
+Hardware | The physical electronic and mechanical components of a computer system (monitor, CPU, mouse, scanner
+Industry | Commercial sectors (such as architecture, product design, engineering, and print publishing) that re
+Input | Data, commands, or images entered into a computer system via devices like a mouse, keyboard, scanner
+International communication | Sharing standardised technical drawings and graphics across countries without language barriers usin
+Keyframe | A frame that defines a particular state or position in an animation, with intermediate frames genera
+Limitation | A practical drawback or restriction of a software tool, file format, or printing process.
+Manufacturing industry | Businesses and factories that design, engineer, and mass-produce physical products.
+Monitor | A visual display screen output device used to view CAD models, DTP layouts, and colour proofs.
+Network | Connected computers and servers allowing design teams to share CAD files, libraries, cloud storage, 
+Nutritional traffic light label | A standardised front-of-pack (FoP) food packaging information graphic using green, amber, and red co
+Output | The finished drawing, rendered image, PDF file, or 3D-printed model produced from a computer system.
+Paperless office | A digital workflow where drawings, approvals, and documents are shared electronically rather than pr
+Plotter | A wide-format output printer that uses inkjet heads or pens to print large A1/A0 architectural and e
+Point of sale (POS) | In retail marketing and packaging design, the physical checkout or retail location where consumers m
+Printer | An output device (such as a laser or inkjet printer) that transfers digital text and graphics onto p
+Promotional activity | Marketing actions—such as posters, flyers, packaging, and vehicle wraps—used to advertise a product 
+Recycled material | Paper, card, or polymer packaging made from reprocessed waste materials to reduce environmental impa
+Remote working | Collaborating on CAD and DTP projects from different locations using cloud storage and online commun
+Rotate | To turn a 2D object, 3D model, or view around a chosen centre point or axis by a specified angle.
+Scanner | An optical input device that converts physical paper drawings, sketches, or photographs into digital
+Snap | In CAD software, a drawing assist feature that automatically pulls and locks the user's cursor onto 
+Society | The wider public and communities affected by graphic communication, advertising ethics, accessibilit
+Software | Computer programs and applications—such as CAD, DTP, and image-editing suites—used to create digital
+Square crop | Cropping an image into an equal-sided 1:1 square frame.
+Thumbnail | A small, rapid, rough preliminary sketch used to explore multiple layout ideas and compositions quic
+Title | The main headline or name of a publication, poster, or technical drawing.
+Vehicle wrap | A large-format outdoor commercial promotional graphic printed on conformable cast vinyl and heat-shr
+Visual | In DTP and layout design, an intermediate semi-detailed mock-up/sketch between thumbnail sketches an
+## Drawing standards and conventions (62)
+Angular dimension | A dimension that specifies the angle between two lines, edges or surfaces.
+Blind hole | In manufacturing and technical drawing, a drilled, reamed, or tapped hole that penetrates to a speci
+Boss | In mechanical design and plastic moulding/casting, a raised cylindrical projection or pillar on a su
+Break line | A continuous thin wavy or zigzag line used on engineering drawings to truncate a long, uniform compo
+Building construction | The methods, materials, and structural details (such as foundations, cavity walls, lintels, and roof
+Building standards | Statutory local government regulations and technical specifications governing structural integrity, 
+Bush (Bushing) | In mechanical assemblies, an independent removable cylindrical sleeve or plain bearing inserted into
+Cavity wall | A modern building exterior wall construction consisting of two separate masonry leaves (inner and ou
+Clearance fit | In mechanical tolerancing (BS 8888), a fit between mating parts where the hole is always larger than
+Contour line | On architectural site plans and geographic surveys, a line drawn connecting points of equal ground e
+Detail | A magnified or close-up technical drawing showing complex small features, joints, or fixings at a la
+Detail view | An enlarged view of a small or complex area of a drawing to make its features clearer.
+Diameter | The straight-line distance passing right across the centre of a circle from one side to the other (s
+Diametric dimension | A dimension that specifies the diameter of a circle or cylindrical feature.
+Dimensioning | Adding numerical measurements, extension lines, dimension lines, and symbols to a technical drawing 
+DPC (Damp Proof Course) | In masonry construction (scale 1:20), a horizontal impervious layer (bitumen, heavy polymer sheet) l
+DPM (Damp Proof Membrane) | In solid ground floor construction, a heavy-duty continuous polyethylene membrane laid beneath concr
+Drainage run | The continuous straight path or piping route shown on a site plan conveying wastewater and rainwater
+Drawing convention | A standard agreed way of representing features—such as hidden detail lines, centre lines, and sectio
+Drawing protocol | The agreed set of rules, templates, layers, and standards followed by a design team when producing t
+Drawing standard | Published national or international rules (such as BS 8888) ensuring technical drawings are unambigu
+Enlargement | Representing a small object or detail larger than its real physical size on a drawing (e.g. scale 2:
+Facia board (Fascia) | In architectural eaves details (scale 1:20), the horizontal timber or UPVC board fixed to the ends o
+Floor plan | An architectural horizontal cross-sectional view cut at window sill height (scale 1:50), showing roo
+Fold line | A line indicating where a flat pattern or sheet material is intended to be folded.
+Full size | Drawing an object at its exact real-world dimensions using a 1:1 scale.
+Interference fit | In mechanical tolerancing (BS 8888), a precision fit between mating parts where the shaft is intenti
+Interrupted view | In technical drafting, a view of a long, uniform component (e.g. 3m store shelf) where the central r
+Knurling | In manufacturing and lathe machining, a cross-hatched diamond or straight ridged pattern pressed int
+Limit of size | The maximum and minimum permissible dimensions allowed for a manufactured part after applying its to
+Line of symmetry | In BS 8888, a thin long-dash-dot centre line extended beyond an object with two short parallel ident
+Line type | Standardised line styles defined in BS 8888—such as continuous thick (outlines), dashed (hidden deta
+Linear dimension | A straight-line measurement showing the horizontal, vertical, or aligned distance between two featur
+Lintel | A horizontal load-bearing structural beam (steel, reinforced concrete, or Catnic) spanning over a wi
+Location plan | An architectural drawing drawn to a large scale (1:1250 or 1:2500) based on Ordnance Survey maps, hi
+Manhole | In civil drainage and site plans, an inspection chamber with a removable cover giving maintenance ac
+Nominal size | In engineering tolerancing, the baseline designated reference dimension (e.g. Ø6mm) from which permi
+Open web joist | In floor and roof construction, an engineered timber truss joist with diagonal steel metal struts fo
+Ordnance Survey (OS) map | The official national geographic mapping agency survey of Great Britain, producing standardised 1:12
+Parallel dimensioning | A dimensioning system where multiple dimensions are placed parallel to each other, all measured orig
+Pivot window | In architectural elevations and BS symbols, a window sash that opens by rotating horizontally or ver
+Planning department | The municipal authority responsible for assessing building elevations and location plans against zon
+Radial dimension | A dimension that specifies the radius of an arc or circle.
+Radius | The straight-line distance from the centre of a circle or arc to its circumference (symbol R; equal 
+Reduction | Drawing a large object (such as a house or machine) smaller than its real physical size using a redu
+Running dimensioning | In BS 8888, a streamlined form of parallel dimensioning where all dimensions are measured from a sin
+Section symbol | Standardised arrowheads and letters (e.g. A–A) placed at the ends of a cutting plane line to show th
+Sedum roof (Green roof) | A sustainable flat roof covered with a waterproof membrane, drainage layer, growing medium, and livi
+Site plan (Block plan) | An architectural drawing (1:200 or 1:500) detailing the exact position of a building within its prop
+Symbol | A simplified graphic icon or standardised BS 8888 sign (such as first/third-angle projection or arch
+Tolerance dimension | A dimension that includes the permitted variation from the stated size.
+Tongue and groove (T&G) | A joinery joint system for wooden floorboards and wall panelling where a projecting ridge ('tongue')
+Wall tie | A corrosion-resistant stainless-steel wire or strip bridging the cavity between inner and outer maso
+Web (Rib) | In engineering components and casting/moulding, a thin structural strengthening plate or wall design
+Window sill | A horizontal precast concrete or timber shelf forming the bottom of a window frame, projecting outwa
+Geometrical Product Specification (GPS) | The international BS EN ISO / BS 8888 framework governing dimensioning, limits, fits, geometrical to
+Geometric tolerancing control frame | A rectangular divided box on a BS 8888 drawing containing a geometric characteristic symbol (e.g., f
+Surface texture symbol | A tick-shaped BS 8888 symbol placed on a surface line indicating required machining finish, roughnes
+Perpendicularity tolerance | A BS 8888 orientation tolerance specifying two parallel planes within which a feature axis or surfac
+Concentricity tolerance | A BS 8888 location tolerance requiring the median points of all diametrically opposed elements of a 
+Flatness tolerance | A BS 8888 form tolerance specifying two parallel planes separated by the tolerance value within whic
+Bill of Materials (BOM) | A structured parts table on an assembly drawing listing item balloon numbers, part names, quantities
+## Technical graphics (64)
+Appropriate scale | Choosing a drawing scale ratio (such as 1:2, 1:50, or 2:1) so the object fits clearly on the sheet w
+Assembly drawing | A technical drawing showing how separate components fit together to form a complete product, often w
+Auxiliary elevation | A supplementary orthographic projection projected at an angle from a Plan onto an inclined viewing p
+Auxiliary plan | A supplementary orthographic projection projected directly from an Elevation at 90° to an inclined f
+Bounce line | In manual 3rd-angle orthographic projection, a 45° construction line drawn from the corner of a plan
+Coloured pencil | A manual rendering medium with a wax- or oil-based pigmented core used to apply smooth tonal shading
+Compass | A manual technical drawing instrument with two hinged legs (a needle point and a lead holder) used t
+Cutting plane | An imaginary plane used to indicate where an object is cut to create a sectional view.
+Development | In technical drawing, the complete 2D flat unfolded pattern layout of all connected surfaces of a 3D
+Device | Any piece of physical hardware equipment (such as a scanner, graphics tablet, plotter, or 3D printer
+Divider | A two-pointed compass-like drafting instrument used to step off equal distances or transfer measurem
+Drawing board | A flat, smooth board with a parallel-motion straightedge used to hold paper square during manual tec
+Drawing instrument | A precision manual drafting tool—such as a compass, set square, protractor, or scale rule—used to co
+Electronic method | Creating, storing, or transmitting graphic work digitally using computers and networks instead of pa
+Electronic technique | Any computer-based graphic operation, such as digital rendering, photo retouching, vector tracing, o
+End elevation | An orthographic projection showing the side or end face of an object, aligned horizontally with the 
+Equipment | The tools, machines, and hardware required to produce manual or digital graphic communication.
+Ergonomics | Designing computer workstations, seating, lighting, and tools to fit human body dimensions and preve
+Exploded view | A pictorial assembly drawing where individual parts are shown separated along their assembly axes to
+Front view | Informal term for the principal Elevation looking directly at the front face of an object; in SQA Gr
+Full exploded view | An exploded assembly drawing in which every single component is separated along its assembly axis.
+Full section | A sectional view created by passing an imaginary cutting plane completely through the entire object 
+Graphic media | The physical or digital materials and tools (pencils, markers, paper, CAD, DTP) used to create graph
+Hazard | Anything in a studio or workshop (such as trailing cables, glare, poor posture, or sharp craft knive
+Housekeeping | Keeping desks, drawing boards, cables, and studio walkways tidy and free of clutter to prevent accid
+Isometric ellipse | A circle drawn in isometric projection, appearing as an ellipse oriented at 30° angles, plotted usin
+Isometric view | A 3D pictorial view drawn with vertical lines upright and receding horizontal axes angled at 30° to 
+Manual process | Creating drawings or renderings by hand using physical tools (pencils, markers, drawing boards) with
+Manual technique | A hand-drawing skill such as crating, tonal shading, thick-and-thin line enhancement, or instrument 
+Marker | A spirit- or water-based felt-tip rendering pen used by designers to apply rapid, streak-free colour
+Oblique view | A 3D pictorial drawing showing the front face in true shape with depth lines receding at 45°.
+Orthographic projection | A method of representing a 3D object with separate 2D views projected at right angles to one another
+Orthographic view | A flat 2D technical view—strictly termed Elevation, Plan, or End Elevation in SQA courses—projected 
+Paper | Drawing or printing sheet media available in standard ISO A-series sizes and varying weights (gsm) a
+Part section | A sectional view where only a small broken-out region is cut away to expose an internal feature such
+Pencil | A manual drawing tool available in graded lead hardnesses—from hard H/2H leads for crisp constructio
+Perspective drawing | A realistic 3D pictorial drawing in which parallel receding edges appear to converge toward one or m
+Pictorial view | Any 3D-style drawing (isometric, oblique, planometric, or perspective) showing three faces of an obj
+Plan view | Informal term for the Plan—the orthographic view looking straight down from above; in SQA Graphic Co
+Planometric drawing | An architectural pictorial drawing projected vertically upwards from a true scale plan rotated at 45
+Planometric view | An architectural 3D pictorial view projected vertically upward from a true-shape plan rotated at 45°
+Projection | The geometric method of transferring points and edges from a 3D object onto a 2D drawing plane using
+Projector | A thin construction line used to align features between adjacent orthographic views (e.g. projecting
+Protractor | A semicircular or circular transparent drafting instrument marked in degrees (0°–180°/360°) for meas
+Related orthographic views | Two or more orthographic views (Elevation, Plan, and End Elevation) aligned horizontally and vertica
+Rendering marker | A professional alcohol- or water-based art marker used to apply smooth, layered tonal colour to pres
+Risk | The likelihood that a studio or workshop hazard will actually cause harm, combined with the severity
+Risk assessment | Identifying workplace hazards, evaluating the level of risk, and putting safety controls in place be
+Ruler | A straight graduated measuring edge used to measure lengths and draw straight lines.
+Safe working | Following ergonomic, electrical, and tool-handling procedures in a design studio or workshop to prev
+Safe working practice | Established safety routines—such as adjusting monitor height, taking screen breaks, and using cuttin
+Scale rule | A special triangular or flat ruler marked with multiple calibrated scale ratios (e.g. 1:20, 1:50, 1:
+Sectional view | A view showing internal detail as if an object has been cut by a plane.
+Sectioned exploded view | An assembly illustration combining an exploded view with a cut-away section to show both part order 
+Set square | A right-angled triangular drafting tool (45° or 30°/60°) used with a parallel straightedge to draw v
+Side view | Informal term for an End Elevation showing an object from its left or right side; in SQA Graphic Com
+Single-point perspective | A perspective drawing where one face is parallel to the picture plane and all depth lines converge t
+Studio | A design workspace equipped with drawing boards, computers, printers, and rendering tools.
+Surface development | A flat pattern showing the surfaces of a 3D form unfolded, often for manufacture.
+Technical pen | A precision drafting pen with a tubular nib that draws lines of exact, uniform width (e.g. 0.25 mm, 
+Tracing paper | Semi-transparent drafting paper placed over an existing drawing to trace, overlay, or develop design
+Viewing direction | The direction from which an observer looks at an object to produce a specific orthographic or sectio
+Work environment | The physical conditions of a studio or workshop—including lighting, ventilation, noise levels, and d
+Workplace | Any studio, classroom, workshop, or office where design and manufacturing tasks are carried out.
+## Geometric construction and tangency (4)
+Arc of contact | A curved segment that forms part of a circle and may be used when constructing a tangent transition.
+External tangency | A tangent condition where two circles or curves touch externally at one point.
+Internal tangency | A tangent condition where one circle touches another from inside at exactly one point.
+Locus | The path or set of points that satisfies a stated geometric condition.
+## Graphic types and presentation (38)
+Audience | The specific target group of people (defined by age, interests, or needs) for whom a graphic communi
+Barrel nut | A circular cylindrical metal fastener containing a crosswise threaded hole or internal cam, inserted
+Brief | A formal written document detailing project requirements, constraints, target audience, and delivera
+CAM bolt | In knock-down furniture (IKEA style), a steel fastening bolt with an enlarged head that screws into 
+Client group | The intended client or audience for whom a graphic presentation is developed.
+Communication | Conveying technical, promotional, or instructional information clearly to an audience using drawings
+Convention | An agreed standard rule or symbol (such as BS 8888 line types or third-angle projection) understood 
+Creativity | Generating original, imaginative, and effective visual ideas and layout solutions in response to a d
+Evaluation | Critically judging a finished graphic solution against the original brief and specification, identif
+Graphic awareness | Understanding how visual elements, layout principles, and colour choices influence an audience's res
+Graphic communication | Using drawings, diagrams, typography, and digital media to convey technical, commercial, or instruct
+Graphic communication standards | Agreed rules and conventions (such as BS 8888) that ensure drawings and graphics are accurate and cl
+Graphic communication technology | The digital software, CAD/CAM tools, and printing equipment used in modern graphic design and engine
+Graphic display | A visual presentation board, poster, or screen layout arranged to showcase design work clearly to an
+Graphic form | The visual style or medium chosen to present information—such as an orthographic drawing, exploded v
+Graphic item | Any individual visual element on a page—such as a heading, body text frame, photograph, logo, or rul
+Graphic type | A category of graphic communication output, such as preliminary, production, promotional or informat
+Improvement | A justified refinement made to a graphic layout or 3D model after evaluation to better meet the brie
+Information | Facts, dimensions, instructions, or data communicated clearly through drawings, charts, and text.
+Informational graphic | A graphic designed to communicate facts, instructions or data clearly to an audience.
+Investigation | Researching existing products, user needs, target markets, and design constraints at the start of a 
+Manufacturing | The industrial production of physical goods from raw materials, guided by production drawings and CA
+Marketing | Promoting and presenting products to target customers through branding, packaging, posters, and prom
+Preliminary graphic | Early freehand sketches, thumbnails, and mood boards created to explore ideas before producing final
+Presentation | Visually communicating a finished design proposal to a client or audience using rendered illustratio
+Product | A manufactured item or graphic publication designed to meet a specific user need and commercial brie
+Production graphic | Detailed technical drawings—such as dimensioned orthographic views, sections, and assembly drawings—
+Promotional display | A visual arrangement intended to advertise or draw attention to a product, event or message.
+Promotional graphic | Eye-catching visual media (such as rendered posters, packaging, and adverts) designed to persuade an
+Proposal | A developed design concept presented with sketches, CAD models, and annotations to show how it solve
+Protocol | An agreed set of rules and procedures for naming, storing, and formatting shared digital design file
+Publication | A printed or digital multi-page DTP work such as a magazine, brochure, leaflet, or book.
+Purpose | The intended function of a graphic—whether preliminary (exploring), production (making), promotional
+Research | Gathering factual information on users, ergonomics, materials, and competing graphics to inform desi
+Review | Checking a drawing or layout during development to spot errors and ensure all brief requirements are
+Spatial awareness | The mental ability to visualise 3D objects, rotate them in your mind, and understand how 2D orthogra
+Visual impact | How strongly and immediately a graphic grabs the viewer's attention through contrast, scale, colour,
+Visual literacy | The ability to read, interpret, and create effective visual messages using graphic conventions, symb
+## Sectional and auxiliary views (6)
+Auxiliary view | An additional projected view used to show the true shape of a surface inclined to the principal proj
+Linear section | A sectional drawing made by imagining a single straight cutting plane passing through an object.
+Partial section | A sectional view showing only a selected portion as cut away to reveal internal detail.
+Revolved section | A section in which the cut profile is rotated into the plane of the drawing to show its cross-sectio
+Section hatching | Patterned lines used to identify material exposed by a cutting plane in a sectional view.
+Stepped section | A sectional view using a cutting plane that changes direction to pass through several important feat
+## Digital graphics and image types (5)
+Bitmap | A raster image represented as a grid of pixels.
+Image resolution | The amount of image detail represented, often expressed as pixels per unit or total pixel dimensions
+Pixel | The smallest addressable picture element in a raster image.
+Resolution independence | The ability of vector artwork to be resized without becoming pixelated.
+Vector graphic | An image built from mathematically defined paths and shapes rather than a fixed pixel grid.
+## Geometric construction (35)
+Branch pipe | In intersections and sheet-metal development, the subsidiary or intersecting pipe that terminates at
+Conic section | A curve produced by the intersection of a plane and a cone.
+Connecting arc | In manual and 2D CAD tangency construction, an arc of specified radius drawn to blend smoothly into 
+Cross-section | A view showing the internal shape of an object or structural member as if sliced straight across at 
+Curved surface | A non-flat 3D surface that bends smoothly in one or more directions, such as the side of a cylinder,
+Cut-away | A pictorial illustration where part of the outer casing is removed to reveal internal components and
+Cylinder | A 3D geometric prism with two parallel, equal circular ends connected by a single curved surface.
+External radius | A rounded convex arc on the outside corner or outer edge of a component.
+Frustum | In 3D geometry, the remaining portion of a cone or pyramid that lies between its base and a cutting 
+Geometric form | A 3D solid shape with measurable volume, such as a cube, cylinder, cone, pyramid, or sphere.
+Geometric shape | A 2D flat enclosed area defined by straight lines or curves, such as a circle, triangle, square, or 
+Hexagon across corners (A/C) | In engineering drafting, the maximum diameter or dimension measured tip-to-tip across opposing apex 
+Hexagon across flats (A/F) | In engineering and fastener specifications, the perpendicular measurement across opposing flat paral
+Hyperbola | A conic section formed when a plane cuts both halves of a double cone.
+Internal radius | A rounded concave arc on an inside corner or internal junction between two surfaces.
+Intersecting surfaces | Two 3D surfaces or geometric forms that meet and pass into each other, creating a line of intersecti
+Intersection | The exact point or plotted curve where two lines, surfaces, or 3D solids meet.
+Involute | A curve traced by the end of a taut string as it is unwound from another curve, commonly used in gea
+Line of intersection | The plotted 2D curve or straight-line boundary formed on orthographic views where two intersecting 3
+Normal | A line perpendicular to a tangent at the point of contact with a curve.
+Parabola | A conic section formed by the intersection of a plane with a cone parallel to one of its sloping sid
+Partial cut | Removing only a portion of a 3D model or view to show internal detail while keeping the exterior vis
+Plane surface | A completely flat surface on a 3D geometric solid.
+Profile | A closed 2D outline or cross-sectional shape sketched in CAD before extruding, revolving, or sweepin
+Pyramid | A 3D polyhedron with a polygonal base and triangular side faces that meet at a single top point (ape
+Right prism | A 3D prism whose side edges are perpendicular (at 90°) to its parallel top and bottom polygonal base
+Sectional shape | The true 2D cross-sectional shape revealed where a cutting plane slices through a 3D solid.
+Sphere | A perfectly round 3D geometric solid where every point on the surface is equidistant from the centre
+Spiral | A plane curve that winds around a fixed point while moving progressively closer to or farther from i
+Surface | The outer skin or face of a 3D object, which may be flat or curved.
+Surface generator | In geometric development and projection, an imaginary straight line drawn on a curved surface (cylin
+Tangency | A smooth meeting of curves or a curve and line at a shared point, without a corner.
+Tangent | A straight line that touches a curve at a point and has the same direction as the curve at that poin
+True length | The actual, unforeshortened physical length of an inclined edge or line, found by auxiliary projecti
+Vertices | The plural of vertex: the sharp corner points where edges meet on a 2D polygon or 3D solid.
+## Technical graphics standards and conventions (6)
+BS 8888 | The British Standard framework for technical product documentation, including conventions for techni
+Centre line | A line convention marking the centre or axis of a circular or symmetrical feature.
+Construction line | A light guide line used to establish geometry or alignment and not normally intended as a final visi
+Hidden detail line | A broken line convention used to show an edge or feature that is not visible in the current view.
+Projection symbol | A standard symbol on a drawing that identifies the projection convention used for its views.
+Title block | A defined area on a technical drawing carrying identification and drawing information such as title,
+## Pictorial and spatial graphics (6)
+Cabinet projection | An oblique projection in which receding lengths are commonly drawn at half scale to reduce distortio
+Cavalier projection | An oblique projection in which receding lengths are drawn at full scale.
+Isometric axis | One of three axes in an isometric drawing, separated by equal angles in the drawing plane.
+Isometric scale | A scale used to construct isometric drawings with lengths reduced along the isometric axes.
+Perspective convergence | The apparent meeting of parallel lines at a vanishing point in a perspective drawing.
+Station point | The position of the observer's eye used to construct a perspective drawing.
+## Digital graphics (2)
+CAG | Computer-aided graphics: using digital tools to create and communicate graphic work.
+Raster graphic | An image represented by a grid of pixels; significant enlargement can reveal pixel structure.
+## Intersections and surface developments (4)
+Cone | A solid with a circular base that narrows to a single apex.
+Interpenetration | A condition where two 3D forms pass into or intersect one another, producing a shared boundary to re
+Prism | A solid with matching parallel polygonal ends and side faces joining corresponding edges.
+True shape | The actual shape and size of a face or feature, shown without foreshortening.
+## Design elements and principles (4)
+Design element | A basic visual building block used to construct any graphic—such as line, shape, form, colour, textu
+Design principle | A guideline for arranging design elements effectively—such as balance, alignment, contrast, dominanc
+Line | A fundamental design element connecting two points; used in technical drawings for outlines and in D
+Shape | A flat 2D enclosed area defined by lines or curves, serving as a fundamental design element.
+## Dimensioning (10)
+Dimension line | A thin line with arrowheads or terminators showing the extent and direction of a measured distance.
+Enlargement scale | A scale that represents an object larger than its actual size to show detail.
+Extension line | A thin line extending from a feature to show the limits of a dimension.
+Full-size scale | A scale where the drawing representation is the same size as the actual object.
+General dimensioning | The use of dimension lines, values, symbols and conventions to communicate the size and position of 
+General tolerance | A stated acceptable variation that applies to dimensions where no individual tolerance is specified.
+Leader line | A thin line connecting a note or symbol to the feature it describes.
+Reduction scale | A scale that represents an object smaller than its actual size.
+Transition fit | A shaft-and-hole engineering fit where tolerance zones overlap, resulting in either a small clearanc
+Hole basis system | A standard limits-and-fits system where the hole size is kept constant (e.g., H7) and the shaft limi
+## Projection conventions (1)
+First-angle projection | An orthographic projection convention where the object lies between the viewer and the projection pl
+## Pictorial drawing and perspective (8)
+Foreshortening | The apparent shortening of a dimension when it is represented along a receding direction in a pictor
+Horizon line | The eye-level line in a perspective construction on which vanishing points are located.
+Isometric projection | A pictorial projection in which the three principal axes are equally foreshortened.
+Measured perspective | A perspective drawing constructed using measured dimensions and a defined projection method to keep 
+Oblique projection | A pictorial method with a front face shown in true shape and depth receding at an angle.
+One-point perspective | A perspective method where horizontal receding lines converge towards one vanishing point.
+Planometric projection | A pictorial drawing method showing a plan view with vertical features projected from it.
+Two-point perspective | A perspective method where two sets of horizontal receding edges converge towards two vanishing poin
+## Orthographic views and drawing conventions (4)
+Hidden detail | Dashed linework showing edges or features that cannot be seen in the current view.
+Orthographic sketch | A freehand or instrument-produced sketch communicating an object through aligned orthographic views.
+Third-angle projection | The standard UK/SQA orthographic projection convention where the projection plane lies between the v
+Visible outline | A continuous thick line representing visible edges and boundaries of an object in a view.
+## Pictorial graphics (3)
+Isometric drawing | A pictorial drawing using three principal axes with equal foreshortening; two receding axes are comm
+Oblique drawing | A pictorial method showing a front face in true shape with depth receding obliquely.
+Perspective | A pictorial method that represents depth using receding lines and one or more vanishing points.
+## Assignment graphics (3)
+Preliminary graphics | Early graphics exploring and developing ideas in response to an assignment brief.
+Production graphics | Graphics that communicate information needed to make or produce a design.
+Promotional graphics | Graphics designed to promote or present a product, service or idea to an audience.
+## Illustration (1)
+Rendering | Applying tone, colour, highlight and shadow to communicate form, material or surface appearance.

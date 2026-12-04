@@ -1,0 +1,902 @@
+[
+{
+"k": "Design & Manufacture|Product life expectancy",
+"fr": {
+"t": "Durée de vie prévue du produit",
+"s": "Durée pendant laquelle un produit doit durer.",
+"e": "Pas une expression courante.",
+"x": "Un téléphone portable a une durée de vie prévue de trois ans."
+}
+},
+{
+"k": "Design & Manufacture|Prototype",
+"fr": {
+"t": "Prototype",
+"s": "Une première version d'un produit, faite pour tester la conception.",
+"e": "Pas un mot courant.",
+"x": "Le prototype de la chaise s'est cassé, alors nous l'avons renforcé."
+}
+},
+{
+"k": "Design & Manufacture|Psychology (Design)",
+"fr": {
+"t": "Psychologie (conception)",
+"s": "Façon dont les utilisateurs pensent et ressentent quand ils utilisent un produit, par exemple l'effet des couleurs et des sons sur eux.",
+"e": "En anglais courant : l'étude de l'esprit.",
+"x": "Les boutons rouges signifient stop. Cela utilise la psychologie."
+}
+},
+{
+"k": "Design & Manufacture|Quality assurance",
+"fr": {
+"t": "Assurance qualité",
+"s": "Étapes prévues pendant la fabrication qui évitent les défauts avant qu'ils n'arrivent.",
+"e": "En anglais courant : « assurance » veut dire une promesse.",
+"x": "L'assurance qualité comprend la formation des ouvriers."
+}
+},
+{
+"k": "Design & Manufacture|Quality control",
+"fr": {
+"t": "Contrôle qualité",
+"s": "Vérification des produits pour trouver les défauts ou les produits hors tolérance.",
+"e": "En anglais courant : « control » veut dire être responsable de quelque chose.",
+"x": "Le contrôle qualité mesure chaque pièce avec un calibre."
+}
+},
+{
+"k": "Design & Manufacture|Questionnaire",
+"fr": {
+"t": "Questionnaire",
+"s": "Série de questions pour savoir ce que les gens pensent.",
+"e": "Même sens qu'en anglais courant.",
+"x": "Un questionnaire est donné à 20 utilisateurs."
+}
+},
+{
+"k": "Design & Manufacture|Red pine",
+"fr": {
+"t": "Pin rouge",
+"s": "Un bois résineux utilisé pour la construction et la menuiserie.",
+"e": "En anglais courant : « pine » est un arbre (le pin).",
+"x": "Le pin rouge est utilisé pour les cadres de porte."
+}
+},
+{
+"k": "Design & Manufacture|Registered design",
+"fr": {
+"t": "Dessin et modèle déposé",
+"s": "Protection légale de l'aspect d'un produit, comme sa forme ou son motif.",
+"e": "Pas une expression courante.",
+"x": "Un dessin et modèle déposé empêche les autres de copier la forme de la bouteille."
+}
+},
+{
+"k": "Design & Manufacture|Retailer",
+"fr": {
+"t": "Détaillant",
+"s": "Entreprise qui vend des produits aux clients en magasin ou en ligne.",
+"e": "Pas un mot courant.",
+"x": "Un magasin est un détaillant."
+}
+},
+{
+"k": "Design & Manufacture|Rotational moulding",
+"fr": {
+"t": "Rotomoulage",
+"s": "Fabrication de produits creux en plastique en chauffant le plastique dans un moule qui tourne dans toutes les directions.",
+"e": "En anglais courant : « rotational » veut dire qui tourne.",
+"x": "Un réservoir d'eau en plastique est fabriqué par rotomoulage."
+}
+},
+{
+"k": "Design & Manufacture|Sand casting",
+"fr": {
+"t": "Moulage au sable",
+"s": "Façon de fabriquer des pièces en métal en versant du métal fondu dans un moule fait de sable.",
+"e": "En anglais courant : « sand » se trouve sur une plage.",
+"x": "De grosses pièces de moteur peuvent être fabriquées par moulage au sable."
+}
+},
+{
+"k": "Design & Manufacture|Secondary function",
+"fr": {
+"t": "Fonction secondaire",
+"s": "Tâche supplémentaire d'un produit, en plus de la tâche principale.",
+"e": "En anglais courant : « secondary » veut dire deuxième.",
+"x": "Un téléphone a une lampe torche comme fonction secondaire."
+}
+},
+{
+"k": "Design & Manufacture|Sketch model",
+"fr": {
+"t": "Maquette d'étude",
+"s": "Maquette rapide et simple pour tester la forme et les idées au début de la conception.",
+"e": "En anglais courant : « sketch » est un dessin rapide.",
+"x": "Une maquette d'étude en carton montre la forme du support."
+}
+},
+{
+"k": "Design & Manufacture|Smart material",
+"fr": {
+"t": "Matériau intelligent",
+"s": "Matériau dont une propriété change quand quelque chose autour de lui change, comme la chaleur ou la lumière.",
+"e": "En anglais courant : « smart » veut dire malin, intelligent.",
+"x": "L'encre thermochromique est un matériau intelligent qui change de couleur avec la chaleur."
+}
+},
+{
+"k": "Design & Manufacture|Specification",
+"fr": {
+"t": "Cahier des charges",
+"s": "Liste d'exigences mesurables que le produit doit respecter.",
+"e": "En anglais courant : une description détaillée.",
+"x": "Le cahier des charges indique que la dimension doit être de 200 mm."
+}
+},
+{
+"k": "Design & Manufacture|Spruce",
+"fr": {
+"t": "Épicéa",
+"s": "Un bois résineux utilisé pour la construction et la menuiserie. Il est solide pour son poids.",
+"e": "En anglais courant : « spruce » veut dire élégant et soigné, ou c'est un arbre.",
+"x": "L'épicéa est utilisé pour les charpentes de toit."
+}
+},
+{
+"k": "Design & Manufacture|Stainless steel",
+"fr": {
+"t": "Acier inoxydable",
+"s": "Un acier avec du chrome qui ne rouille pas facilement.",
+"e": "En anglais courant : « stain » est une tache difficile à enlever.",
+"x": "Les éviers de cuisine sont en acier inoxydable."
+}
+},
+{
+"k": "Design & Manufacture|Standard component",
+"fr": {
+"t": "Composant standard",
+"s": "Pièce prête à l'emploi, fabriquée à une dimension courante, comme une vis ou un boulon.",
+"e": "En anglais courant : « standard » veut dire normal.",
+"x": "Les boulons M6 sont des composants standard."
+}
+},
+{
+"k": "Design & Manufacture|Target market",
+"fr": {
+"t": "Marché cible",
+"s": "Groupe de personnes pour qui un produit est fabriqué.",
+"e": "En anglais courant : « target » est quelque chose que l'on vise.",
+"x": "Le marché cible du jeu est les adolescents."
+}
+},
+{
+"k": "Design & Manufacture|Technology push",
+"fr": {
+"t": "Poussée technologique",
+"s": "Situation où une nouvelle technologie crée un nouveau produit, même si les clients ne l'ont pas encore demandé.",
+"e": "En anglais courant : « to push » veut dire éloigner quelque chose de soi.",
+"x": "L'invention de l'écran tactile a conduit à une poussée technologique."
+}
+},
+{
+"k": "Design & Manufacture|Tensile strength",
+"fr": {
+"t": "Résistance à la traction",
+"s": "Force de traction maximale qu'un matériau peut supporter avant de casser.",
+"e": "Pas une expression courante.",
+"x": "L'acier a une grande résistance à la traction."
+}
+},
+{
+"k": "Design & Manufacture|Thermoplastic",
+"fr": {
+"t": "Thermoplastique",
+"s": "Plastique qui ramollit à la chaleur et peut être remis en forme.",
+"e": "Pas un mot courant.",
+"x": "L'acrylique est un thermoplastique. Il peut être chauffé et plié."
+}
+},
+{
+"k": "Design & Manufacture|Thermosetting plastic",
+"fr": {
+"t": "Plastique thermodurcissable",
+"s": "Plastique qui durcit à la chaleur. Il ne peut plus être ramolli.",
+"e": "Pas un mot courant.",
+"x": "Une prise électrique est faite en plastique thermodurcissable."
+}
+},
+{
+"k": "Design & Manufacture|Tolerance",
+"fr": {
+"t": "Tolérance",
+"s": "Écart permis par rapport à la dimension exacte.",
+"e": "En anglais courant : la patience, ou la capacité d'accepter quelque chose.",
+"x": "Le trou fait 10 mm avec une tolérance de plus ou moins 0,1 mm."
+}
+},
+{
+"k": "Design & Manufacture|Ultrasonic welding",
+"fr": {
+"t": "Soudage par ultrasons",
+"s": "Assemblage de pièces en plastique avec des vibrations rapides qui créent de la chaleur au niveau du joint.",
+"e": "En anglais courant : « ultrasonic » veut dire un son trop aigu pour être entendu.",
+"x": "Le soudage par ultrasons assemble les deux moitiés d'un boîtier en plastique."
+}
+},
+{
+"k": "Design & Manufacture|Urea formaldehyde",
+"fr": {
+"t": "Urée-formaldéhyde",
+"s": "Un plastique thermodurcissable utilisé comme colle et dans des panneaux comme l'aggloméré.",
+"e": "Pas un mot courant.",
+"x": "L'aggloméré utilise de l'urée-formaldéhyde comme colle."
+}
+},
+{
+"k": "Design & Manufacture|User profile",
+"fr": {
+"t": "Profil d'utilisateur",
+"s": "Description de la personne qui utilisera le produit : âge, besoins et situation.",
+"e": "En anglais courant : un profil sur les réseaux sociaux.",
+"x": "Le profil d'utilisateur indique que l'utilisateur est un enfant de huit ans."
+}
+},
+{
+"k": "Design & Manufacture|User trial",
+"fr": {
+"t": "Essai utilisateur",
+"s": "Test où de vrais utilisateurs essaient un produit et donnent leur avis.",
+"e": "En anglais courant : « trial » peut être un procès.",
+"x": "Pendant l'essai utilisateur, des enfants ont ouvert la bouteille."
+}
+},
+{
+"k": "Design & Manufacture|User trip",
+"fr": {
+"t": "Parcours utilisateur",
+"s": "Enregistrement des étapes que suit un utilisateur quand il utilise un produit.",
+"e": "En anglais courant : « trip » est un voyage.",
+"x": "Le parcours utilisateur montre où l'utilisateur a des difficultés."
+}
+},
+{
+"k": "Design & Manufacture|User-centred design",
+"fr": {
+"t": "Conception centrée sur l'utilisateur",
+"s": "Conception d'un produit en pensant d'abord aux besoins de l'utilisateur.",
+"e": "Pas une expression courante.",
+"x": "La conception centrée sur l'utilisateur demande aux utilisateurs ce qu'ils veulent."
+}
+},
+{
+"k": "Design & Manufacture|Value for money",
+"fr": {
+"t": "Rapport qualité-prix",
+"s": "Qualité du produit par rapport à son prix.",
+"e": "Même sens qu'en anglais courant.",
+"x": "Le stylo bon marché a un bon rapport qualité-prix."
+}
+},
+{
+"k": "Engineering Science|3/2 valve",
+"fr": {
+"t": "Distributeur 3/2",
+"s": "Un distributeur pneumatique à 3 orifices et 2 positions. Il commande un vérin simple effet.",
+"e": "Pas une expression courante. Les chiffres veulent dire 3 orifices et 2 positions.",
+"x": "Un distributeur 3/2 laisse entrer l'air dans le vérin ou le laisse sortir."
+}
+},
+{
+"k": "Engineering Science|5/2 valve",
+"fr": {
+"t": "Distributeur 5/2",
+"s": "Un distributeur pneumatique à 5 orifices et 2 positions. Il commande un vérin double effet.",
+"e": "Pas une expression courante. Les chiffres veulent dire 5 orifices et 2 positions.",
+"x": "Un distributeur 5/2 envoie l'air d'un côté du piston, puis de l'autre."
+}
+},
+{
+"k": "Engineering Science|Actuator",
+"fr": {
+"t": "Actionneur",
+"s": "Pièce qui transforme un signal ou de l'énergie en mouvement, comme un moteur ou un vérin.",
+"e": "Pas un mot courant.",
+"x": "Un moteur est un actionneur qui fait tourner le ventilateur."
+}
+},
+{
+"k": "Engineering Science|Analogue signal",
+"fr": {
+"t": "Signal analogique",
+"s": "Signal électrique qui varie de façon continue et peut avoir n'importe quelle valeur dans une plage.",
+"e": "En anglais courant : « analogue » veut dire non numérique, comme une vieille horloge à aiguilles.",
+"x": "Un capteur de température donne un signal analogique."
+}
+},
+{
+"k": "Engineering Science|Back-EMF",
+"fr": {
+"t": "Force contre-électromotrice (FCEM)",
+"s": "Tension créée dans un moteur ou dans une bobine de relais, qui s'oppose au courant. Un moteur qui tourne en produit tout le temps. Quand la bobine est coupée, elle produit un pic de tension soudain, donc une diode protège le circuit.",
+"e": "Pas une expression courante.",
+"x": "Une diode placée aux bornes de la bobine du relais évite les dégâts dus à la FCEM."
+}
+},
+{
+"k": "Engineering Science|Bearing",
+"fr": {
+"t": "Palier",
+"s": "Pièce qui maintient un arbre en rotation et réduit le frottement.",
+"e": "En anglais courant : « bearing » est la direction dans laquelle on avance, ou la façon de se comporter.",
+"x": "Un palier permet à la roue de tourner facilement sur l'essieu."
+}
+},
+{
+"k": "Engineering Science|Belt drive",
+"fr": {
+"t": "Transmission par courroie",
+"s": "Mécanisme où une courroie passe autour de deux poulies et transmet le mouvement de rotation de l'une à l'autre.",
+"e": "En anglais courant : « belt » est une ceinture qui tient un pantalon.",
+"x": "Une transmission par courroie relie le moteur au ventilateur."
+}
+},
+{
+"k": "Engineering Science|Bending moment",
+"fr": {
+"t": "Moment fléchissant",
+"s": "Effet de rotation à l'intérieur d'une poutre qui la fait plier.",
+"e": "En anglais courant : « moment » est un très court instant.",
+"x": "Le moment fléchissant est le plus grand au milieu de la poutre."
+}
+},
+{
+"k": "Engineering Science|Bending stress",
+"fr": {
+"t": "Contrainte de flexion",
+"s": "Contrainte à l'intérieur d'une poutre quand elle plie. Un côté est tiré et l'autre côté est comprimé.",
+"e": "En anglais courant : « stress » veut dire se sentir inquiet.",
+"x": "Le bas de la poutre subit une contrainte de flexion en traction."
+}
+},
+{
+"k": "Engineering Science|Bipolar junction transistor (BJT)",
+"fr": {
+"t": "Transistor bipolaire (BJT)",
+"s": "Transistor à trois broches. Un petit courant dans la base commande un courant plus grand. Il est utilisé comme interrupteur ou comme amplificateur.",
+"e": "Pas une expression courante.",
+"x": "Un petit courant de base met le BJT en marche et la lampe s'allume."
+}
+},
+{
+"k": "Engineering Science|Boolean expression",
+"fr": {
+"t": "Expression booléenne",
+"s": "Courte formule avec des symboles logiques, comme A ET B, qui montre comment les entrées donnent une sortie.",
+"e": "Pas un mot courant.",
+"x": "L'expression booléenne Q = A ET B veut dire que les deux entrées doivent être activées."
+}
+},
+{
+"k": "Engineering Science|Brake",
+"fr": {
+"t": "Frein",
+"s": "Pièce qui utilise le frottement pour ralentir ou arrêter un mouvement.",
+"e": "Même sens qu'en anglais courant : la pièce qui arrête un vélo ou une voiture.",
+"x": "Un frein à disque arrête la roue."
+}
+},
+{
+"k": "Engineering Science|Cam and follower",
+"fr": {
+"t": "Came et poussoir",
+"s": "Mécanisme où une roue de forme spéciale qui tourne (came) pousse une tige (poussoir) de haut en bas.",
+"e": "En anglais courant : « cam » est aussi une caméra.",
+"x": "La came tourne et le poussoir monte et descend."
+}
+},
+{
+"k": "Engineering Science|Capacitor",
+"fr": {
+"t": "Condensateur",
+"s": "Pièce qui stocke une charge électrique. Elle est utilisée dans les circuits de temporisation et pour lisser la tension.",
+"e": "Pas un mot courant.",
+"x": "Un condensateur et une résistance créent un retard."
+}
+},
+{
+"k": "Engineering Science|Chain drive",
+"fr": {
+"t": "Transmission par chaîne",
+"s": "Mécanisme où une chaîne passe autour de deux roues dentées (pignons) et transmet le mouvement de rotation.",
+"e": "En anglais courant : « chain » peut être un collier de bijouterie, ou une série de magasins.",
+"x": "Un vélo a une transmission par chaîne."
+}
+},
+{
+"k": "Engineering Science|Closed-loop control",
+"fr": {
+"t": "Commande en boucle fermée",
+"s": "Système de commande qui mesure la sortie et s'en sert pour se corriger.",
+"e": "En anglais courant : « loop » est une forme en cercle.",
+"x": "Un chauffage avec thermostat est une commande en boucle fermée."
+}
+},
+{
+"k": "Engineering Science|Clutch",
+"fr": {
+"t": "Embrayage",
+"s": "Pièce qui relie ou sépare deux arbres, pour que la force de rotation soit transmise ou non.",
+"e": "Même sens qu'en anglais courant : la pédale d'une voiture à boîte manuelle.",
+"x": "L'embrayage déconnecte le moteur des roues."
+}
+},
+{
+"k": "Engineering Science|Combinational logic",
+"fr": {
+"t": "Logique combinatoire",
+"s": "Circuit de portes logiques où la sortie dépend seulement des entrées du moment.",
+"e": "Pas un mot courant.",
+"x": "Une porte ET et une porte NON ensemble forment une logique combinatoire."
+}
+},
+{
+"k": "Engineering Science|Comparator",
+"fr": {
+"t": "Comparateur",
+"s": "Circuit qui compare deux tensions et active ou coupe sa sortie selon la plus grande.",
+"e": "Pas un mot courant.",
+"x": "Un comparateur allume la lampe quand le niveau de lumière est bas."
+}
+},
+{
+"k": "Engineering Science|Compound gear train",
+"fr": {
+"t": "Train d'engrenages composé",
+"s": "Ensemble de roues dentées où un arbre porte deux roues dentées. Il donne un grand changement de vitesse.",
+"e": "En anglais courant : « compound » est un mélange, ou une zone entourée d'une clôture.",
+"x": "Un train d'engrenages composé réduit beaucoup la vitesse."
+}
+},
+{
+"k": "Engineering Science|Compression",
+"fr": {
+"t": "Compression",
+"s": "Force de poussée qui écrase une pièce et la raccourcit.",
+"e": "En anglais courant : rendre quelque chose plus petit, comme un fichier zip.",
+"x": "La colonne est en compression."
+}
+},
+{
+"k": "Engineering Science|Compressive member",
+"fr": {
+"t": "Élément comprimé",
+"s": "Partie d'une structure qui supporte une force de poussée.",
+"e": "Pas une expression courante.",
+"x": "La barre du haut du cadre est un élément comprimé."
+}
+},
+{
+"k": "Engineering Science|Control diagram",
+"fr": {
+"t": "Schéma de commande",
+"s": "Schéma de cases et de flèches qui montre les parties d'un système de commande et les signaux entre elles.",
+"e": "Pas une expression courante.",
+"x": "Le schéma de commande montre le capteur, le processeur et la sortie."
+}
+},
+{
+"k": "Engineering Science|Control routine",
+"fr": {
+"t": "Routine de commande",
+"s": "Ensemble d'instructions de programme qui lit les entrées, prend des décisions et active les sorties.",
+"e": "En anglais courant : « routine » est ce que l'on fait chaque jour.",
+"x": "La routine de commande allume le chauffage s'il fait froid."
+}
+},
+{
+"k": "Engineering Science|Crank and slider",
+"fr": {
+"t": "Système bielle-manivelle",
+"s": "Mécanisme qui transforme un mouvement de rotation continue en mouvement de va-et-vient.",
+"e": "En anglais courant : « crank » est une personne bizarre, ou une manivelle que l'on tourne.",
+"x": "Un moteur de voiture a un système bielle-manivelle."
+}
+},
+{
+"k": "Engineering Science|Current",
+"fr": {
+"t": "Courant",
+"s": "Flux de charge électrique dans un circuit. Il se mesure en ampères (A).",
+"e": "En anglais courant : « current » veut dire qui se passe maintenant, ou l'eau qui coule dans une rivière.",
+"x": "Le courant dans le circuit est de 2 A."
+}
+},
+{
+"k": "Engineering Science|Current gain",
+"fr": {
+"t": "Gain en courant",
+"s": "Nombre de fois que le courant de sortie est plus grand que le courant d'entrée.",
+"e": "Pas une expression courante.",
+"x": "Un gain en courant de 100 veut dire qu'une entrée de 1 mA donne 100 mA en sortie."
+}
+},
+{
+"k": "Engineering Science|Difference amplifier",
+"fr": {
+"t": "Amplificateur différentiel",
+"s": "Circuit à amplificateur opérationnel qui donne une sortie basée sur la différence entre deux tensions d'entrée.",
+"e": "Pas une expression courante.",
+"x": "Un amplificateur différentiel compare deux capteurs."
+}
+},
+{
+"k": "Engineering Science|Digital signal",
+"fr": {
+"t": "Signal numérique",
+"s": "Signal qui n'a que deux états : haut (1) ou bas (0).",
+"e": "En anglais courant : « digital » veut dire qui utilise des ordinateurs.",
+"x": "Un interrupteur donne un signal numérique."
+}
+},
+{
+"k": "Engineering Science|Diode",
+"fr": {
+"t": "Diode",
+"s": "Pièce qui laisse passer le courant dans un seul sens.",
+"e": "Pas un mot courant.",
+"x": "Une diode protège le circuit si la pile est mise à l'envers."
+}
+},
+{
+"k": "Engineering Science|Distributed load",
+"fr": {
+"t": "Charge répartie",
+"s": "Charge étalée sur une longueur ou sur une surface au lieu d'un seul point.",
+"e": "En anglais courant : « to distribute » veut dire distribuer.",
+"x": "La neige sur un toit est une charge répartie."
+}
+},
+{
+"k": "Engineering Science|Double-acting cylinder",
+"fr": {
+"t": "Vérin double effet",
+"s": "Vérin où l'air pousse le piston vers l'extérieur, puis le repousse vers l'intérieur.",
+"e": "En anglais courant : « cylinder » est une forme de tube.",
+"x": "Un vérin double effet utilise l'air pour les deux mouvements."
+}
+},
+{
+"k": "Engineering Science|Efficiency",
+"fr": {
+"t": "Rendement",
+"s": "Part de l'énergie fournie qui donne une sortie utile. Il est souvent donné en pourcentage.",
+"e": "Même sens qu'en anglais courant : bien fonctionner sans gaspillage.",
+"x": "Le moteur a un rendement de 80%."
+}
+},
+{
+"k": "Engineering Science|Electrical energy",
+"fr": {
+"t": "Énergie électrique",
+"s": "Énergie transportée par un courant électrique.",
+"e": "Même sens qu'en anglais courant.",
+"x": "La lampe transforme l'énergie électrique en lumière et en chaleur."
+}
+},
+{
+"k": "Engineering Science|Energy audit",
+"fr": {
+"t": "Bilan énergétique",
+"s": "Vérification de l'endroit où va l'énergie dans un système : combien est utilisée, combien est utile et combien est perdue.",
+"e": "En anglais courant : « audit » est un contrôle officiel de l'argent.",
+"x": "Le bilan énergétique montre que la plus grande partie de l'énergie est perdue sous forme de chaleur."
+}
+},
+{
+"k": "Engineering Science|Energy input",
+"fr": {
+"t": "Énergie d'entrée",
+"s": "Énergie totale fournie à un système.",
+"e": "Même sens qu'en anglais courant.",
+"x": "L'énergie d'entrée du moteur est de 100 J."
+}
+},
+{
+"k": "Engineering Science|Energy loss",
+"fr": {
+"t": "Perte d'énergie",
+"s": "Énergie qui part dans l'environnement et n'est pas utile, comme la chaleur due au frottement.",
+"e": "Même sens qu'en anglais courant.",
+"x": "La perte d'énergie dans la boîte de vitesses est de la chaleur."
+}
+},
+{
+"k": "Engineering Science|EOR gate",
+"fr": {
+"t": "Porte OU exclusif (EOR)",
+"s": "Porte logique qui donne la sortie 1 seulement quand ses deux entrées sont différentes. Elle est identique à la porte XOR.",
+"e": "Pas une expression courante.",
+"x": "Avec les entrées 1 et 0, la sortie de la porte EOR est 1."
+}
+},
+{
+"k": "Engineering Science|Equilibrant",
+"fr": {
+"t": "Équilibrante",
+"s": "Force de même valeur que la résultante mais de sens opposé. Elle compense les autres forces.",
+"e": "Pas un mot courant.",
+"x": "L'équilibrante empêche l'objet de bouger."
+}
+},
+{
+"k": "Engineering Science|Equilibrium",
+"fr": {
+"t": "Équilibre",
+"s": "État où les forces et les moments se compensent. L'objet ne bouge pas et ne tourne pas.",
+"e": "En anglais courant : un équilibre.",
+"x": "La poutre est en équilibre."
+}
+},
+{
+"k": "Engineering Science|Error detection",
+"fr": {
+"t": "Détection d'erreur",
+"s": "Recherche de l'écart entre la valeur voulue et la valeur réelle mesurée.",
+"e": "En anglais courant : trouver une erreur.",
+"x": "Le comparateur fait la détection d'erreur en comparant les températures."
+}
+},
+{
+"k": "Engineering Science|Error signal",
+"fr": {
+"t": "Signal d'erreur",
+"s": "Écart entre la valeur voulue et la valeur mesurée.",
+"e": "En anglais courant : « error » est une faute.",
+"x": "Le signal d'erreur est de 5 degrés."
+}
+},
+{
+"k": "Engineering Science|Exclusive OR (XOR)",
+"fr": {
+"t": "OU exclusif (XOR)",
+"s": "Fonction logique qui donne 1 seulement quand ses deux entrées sont différentes.",
+"e": "Pas une expression courante.",
+"x": "Le XOR donne 0 quand les deux entrées sont à 1."
+}
+},
+{
+"k": "Engineering Science|Factor of safety",
+"fr": {
+"t": "Coefficient de sécurité",
+"s": "Nombre de fois qu'une pièce est faite plus solide que la charge qu'elle supporte, pour la sécurité.",
+"e": "Même sens qu'en anglais courant : être en sécurité.",
+"x": "Avec un coefficient de sécurité de 3, la pièce pourrait supporter 3 fois la charge."
+}
+},
+{
+"k": "Engineering Science|Feedback",
+"fr": {
+"t": "Rétroaction",
+"s": "Information sur la sortie qui est renvoyée à l'entrée pour changer ce qui se passe ensuite.",
+"e": "En anglais courant : des commentaires sur son travail.",
+"x": "Le capteur envoie une rétroaction au contrôleur."
+}
+},
+{
+"k": "Engineering Science|Finite loop",
+"fr": {
+"t": "Boucle finie",
+"s": "Boucle de programme qui se répète un nombre fixé de fois, puis s'arrête.",
+"e": "En anglais courant : « finite » veut dire qui a une fin.",
+"x": "La boucle finie fait clignoter la LED cinq fois."
+}
+},
+{
+"k": "Engineering Science|Flexible coupling",
+"fr": {
+"t": "Accouplement flexible",
+"s": "Pièce qui relie deux arbres et permet un petit désalignement.",
+"e": "En anglais courant : « flexible » veut dire capable de plier.",
+"x": "Un accouplement flexible relie le moteur et la pompe."
+}
+},
+{
+"k": "Engineering Science|Flowchart",
+"fr": {
+"t": "Organigramme",
+"s": "Schéma d'un programme avec des formes standard reliées par des flèches.",
+"e": "Pas un mot courant.",
+"x": "L'organigramme a un losange pour une décision."
+}
+},
+{
+"k": "Engineering Science|Free-body diagram",
+"fr": {
+"t": "Diagramme du corps libre",
+"s": "Croquis simple d'une pièce qui montre toutes les forces qui s'exercent sur elle, y compris les réactions d'appui.",
+"e": "Pas une expression courante.",
+"x": "Le diagramme du corps libre de la poutre montre deux réactions et une charge ponctuelle."
+}
+},
+{
+"k": "Engineering Science|Gear ratio",
+"fr": {
+"t": "Rapport de transmission",
+"s": "Relation entre le nombre de dents, ou entre les vitesses, de deux roues dentées.",
+"e": "En anglais courant : « ratio » compare deux nombres.",
+"x": "Le rapport de transmission est de 3:1."
+}
+},
+{
+"k": "Engineering Science|Gravitational potential energy",
+"fr": {
+"t": "Énergie potentielle de pesanteur",
+"s": "Énergie stockée dans un objet à cause de sa hauteur.",
+"e": "En anglais courant : « potential » veut dire possible.",
+"x": "Un livre sur une étagère a de l'énergie potentielle de pesanteur."
+}
+},
+{
+"k": "Engineering Science|Hydraulic system",
+"fr": {
+"t": "Système hydraulique",
+"s": "Système qui utilise un liquide sous pression, en général de l'huile, pour transmettre la puissance.",
+"e": "Pas un mot courant.",
+"x": "Un cric de voiture est un système hydraulique."
+}
+},
+{
+"k": "Engineering Science|Idler gear",
+"fr": {
+"t": "Roue intermédiaire",
+"s": "Roue dentée placée entre deux roues dentées, qui change le sens de rotation mais pas le rapport de transmission.",
+"e": "En anglais courant : « idler » est une personne paresseuse.",
+"x": "Une roue intermédiaire fait tourner les deux roues dans le même sens."
+}
+},
+{
+"k": "Engineering Science|Infinite loop",
+"fr": {
+"t": "Boucle infinie",
+"s": "Boucle de programme qui ne s'arrête jamais.",
+"e": "En anglais courant : « infinite » veut dire sans fin.",
+"x": "Le programme vérifie sans cesse le capteur dans une boucle infinie."
+}
+},
+{
+"k": "Engineering Science|Input",
+"fr": {
+"t": "Entrée",
+"s": "Dans le cadre du cours, signal ou énergie qui entre dans un système, comme un interrupteur ou un signal de capteur.",
+"e": "Même sens qu'en anglais courant : ce que l'on met dedans.",
+"x": "Le capteur de lumière est l'entrée."
+}
+},
+{
+"k": "Engineering Science|Input-process-output",
+"fr": {
+"t": "Entrée-traitement-sortie",
+"s": "Façon de décrire un système : ce qui entre, ce qui se passe et ce qui sort.",
+"e": "Pas une expression courante.",
+"x": "Entrée : interrupteur. Traitement : microcontrôleur. Sortie : lampe."
+}
+},
+{
+"k": "Engineering Science|Inverting amplifier",
+"fr": {
+"t": "Amplificateur inverseur",
+"s": "Circuit à amplificateur opérationnel qui agrandit le signal et le retourne.",
+"e": "Pas une expression courante.",
+"x": "La sortie d'un amplificateur inverseur a le signe opposé à celui de l'entrée."
+}
+},
+{
+"k": "Engineering Science|Journal bearing",
+"fr": {
+"t": "Palier lisse",
+"s": "Palier simple où un arbre tourne dans un trou lisse et huilé.",
+"e": "Pas une expression courante.",
+"x": "Le vilebrequin tourne dans un palier lisse."
+}
+},
+{
+"k": "Engineering Science|Kinetic energy",
+"fr": {
+"t": "Énergie cinétique",
+"s": "Énergie qu'un objet possède parce qu'il bouge.",
+"e": "Pas un mot courant.",
+"x": "Une voiture en mouvement a de l'énergie cinétique."
+}
+},
+{
+"k": "Engineering Science|Light-dependent resistor (LDR)",
+"fr": {
+"t": "Photorésistance (LDR)",
+"s": "Résistance dont la valeur baisse quand elle reçoit plus de lumière.",
+"e": "Pas une expression courante.",
+"x": "Une LDR peut allumer un lampadaire la nuit."
+}
+},
+{
+"k": "Engineering Science|Light-emitting diode (LED)",
+"fr": {
+"t": "Diode électroluminescente (LED)",
+"s": "Diode qui émet de la lumière. Elle a besoin d'une résistance en série pour la protéger.",
+"e": "Pas une expression courante.",
+"x": "La LED a besoin d'une résistance de 330 ohms."
+}
+},
+{
+"k": "Engineering Science|Logic gate",
+"fr": {
+"t": "Porte logique",
+"s": "Circuit qui suit une règle logique comme ET, OU ou NON.",
+"e": "En anglais courant : « gate » est un portail dans une clôture.",
+"x": "Une porte ET donne 1 seulement si les deux entrées sont à 1."
+}
+},
+{
+"k": "Engineering Science|Mechanical advantage",
+"fr": {
+"t": "Avantage mécanique",
+"s": "Nombre de fois qu'un mécanisme multiplie la force fournie.",
+"e": "En anglais courant : « advantage » veut dire un point positif.",
+"x": "Un avantage mécanique de 4 veut dire qu'il faut pousser avec 1 N pour soulever 4 N."
+}
+},
+{
+"k": "Engineering Science|Member force",
+"fr": {
+"t": "Effort dans une barre",
+"s": "Force de traction ou de poussée dans une barre d'un cadre.",
+"e": "En anglais courant : « member » est une personne dans un groupe.",
+"x": "L'effort dans la barre du haut est de 10 kN en compression."
+}
+},
+{
+"k": "Engineering Science|Microcontroller",
+"fr": {
+"t": "Microcontrôleur",
+"s": "Petit ordinateur sur une seule puce qui lit les entrées et commande les sorties.",
+"e": "Pas un mot courant.",
+"x": "Le microcontrôleur met le moteur en marche."
+}
+},
+{
+"k": "Engineering Science|Moment",
+"fr": {
+"t": "Moment",
+"s": "Effet de rotation d'une force. Moment = force x distance perpendiculaire.",
+"e": "En anglais courant : un très court instant.",
+"x": "Une clé donne un moment de 20 Nm."
+}
+},
+{
+"k": "Engineering Science|MOSFET",
+"fr": {
+"t": "MOSFET",
+"s": "Transistor utilisé comme interrupteur. Une tension sur la grille le met en marche.",
+"e": "Pas un mot courant. Il se prononce « moss-fet ».",
+"x": "Le MOSFET commute le moteur."
+}
+},
+{
+"k": "Engineering Science|N-channel enhancement MOSFET",
+"fr": {
+"t": "MOSFET à enrichissement à canal N",
+"s": "MOSFET qui conduit quand la tension de grille est plus haute que la tension de source.",
+"e": "Pas une expression courante.",
+"x": "Le MOSFET à canal N conduit quand la grille est à l'état haut."
+}
+},
+{
+"k": "Engineering Science|NAND equivalent",
+"fr": {
+"t": "Équivalent NAND",
+"s": "Le même circuit logique fabriqué seulement avec des portes NAND.",
+"e": "Pas une expression courante.",
+"x": "Une porte ET peut être construite sous forme d'équivalent NAND."
+}
+}
+]

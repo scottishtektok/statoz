@@ -1,0 +1,272 @@
+[
+ {
+  "k": "Graphic Communication|Advancing colour",
+  "gd": {
+   "t": "Dath a tha a’ coimhead nas fhaisge (advancing colour)",
+   "s": "Dath blàth, leithid dearg no orains, a tha coltach ri bhith a’ tighinn nas fhaisge air an neach-coimhid.",
+   "e": "Chan e abairt làitheil a th’ ann.",
+   "x": "Tha am putan dearg a’ coimhead nas fhaisge oir tha dearg na dhath adhartach."
+  }
+ },
+ {
+  "k": "Graphic Communication|Alignment",
+  "gd": {
+   "t": "Co-thaobhadh (alignment)",
+   "s": "A’ cur teacsa is grafaigean ann an sreath air an aon oir no air an aon loidhne mheadhanach. Faodar teacsa a cho-thaobhadh air an taobh chlì, air an taobh dheas, sa mheadhan no air gach taobh (justified).",
+   "e": "Anns a’ Bheurla làitheil: aonta dlùth eadar buidhnean.",
+   "x": "Tha co-thaobhadh clì a’ cumail a h-uile ceann-sgrìobhaidh agus an teacsa air an aon oir."
+  }
+ },
+ {
+  "k": "Graphic Communication|Array",
+  "gd": {
+   "t": "Rèite (array)",
+   "s": "Feart CAD a nì lethbhric de fheart ann am pàtran, ann an loidhne no timcheall meadhain.",
+   "e": "Anns a’ Bheurla làitheil: buidheann mhòr no cruinneachadh de rudan.",
+   "x": "Dèan rèite de shia tuill timcheall a’ chearcaill."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ascender",
+  "gd": {
+   "t": "Ascender (pàirt litreach os cionn x-height)",
+   "s": "A’ chuid àrd de litir bheag a dh’èiricheas os cionn an x-height, mar ann am b, d, f, h, k agus l.",
+   "e": "Chan e facal làitheil a th’ ann.",
+   "x": "Tha sìnteag suas aig an litir d."
+  }
+ },
+ {
+  "k": "Graphic Communication|Assembly",
+  "gd": {
+   "t": "Co-chruinneachadh (assembly)",
+   "s": "Modail CAD de dhà phàirt no barrachd air an cur ri chèile.",
+   "e": "Anns a’ Bheurla làitheil: coinneamh na sgoile air fad, no a bhith a’ cur rudeigin ri chèile.",
+   "x": "Tha an co-chruinneachadh a’ sealltainn a’ chaip, a’ bhogsa agus an lùdag còmhla."
+  }
+ },
+ {
+  "k": "Graphic Communication|Assembly constraint hierarchy",
+  "gd": {
+   "t": "Rangachd nan cuingealachaidhean co-chruinneachaidh (assembly constraint hierarchy)",
+   "s": "An t-òrdugh pàrant is leanabh de mates, aligns, inserts agus fo-cho-chruinneachaidhean ann an co-chruinneachadh.",
+   "e": "Chan e abairt làitheil a th’ ann.",
+   "x": "Tha òrdugh nam cuingealachaidhean a’ sealltainn dè am pàirt a thèid a shuidheachadh an toiseach."
+  }
+ },
+ {
+  "k": "Graphic Communication|Auxiliary elevation",
+  "gd": {
+   "t": "Àirde-sheallaidh taiceil (auxiliary elevation)",
+   "s": "Sealladh a bharrachd a thèid a thilgeil on phlana air plèana claonach gus fìor chumadh aghaidh chlaonaich a shealltainn.",
+   "e": "Anns a’ Bheurla làitheil: tha auxiliary a’ ciallachadh a bharrachd.",
+   "x": "Tha an àirde-sheallaidh thaiceil a’ sealltainn fìor chumadh na h-aghaidh claonaich."
+  }
+ },
+ {
+  "k": "Graphic Communication|Auxiliary plan",
+  "gd": {
+   "t": "Plana taiceil (auxiliary plan)",
+   "s": "Sealladh a bharrachd a thèid a thilgeil on àirde-sheallaidh air plèana claonach gus fìor chumadh aghaidh chlaonaich a shealltainn.",
+   "e": "Anns a’ Bheurla làitheil: tha auxiliary a’ ciallachadh a bharrachd.",
+   "x": "Tha am plana taiceil a’ sealltainn fìor chumadh na h-aghaidh claonaich."
+  }
+ },
+ {
+  "k": "Graphic Communication|Auxiliary view",
+  "gd": {
+   "t": "Sealladh taiceil (auxiliary view)",
+   "s": "Sealladh a bharrachd a’ coimhead air an nì aig ceart-cheàrnan bho aghaidh chlaonach.",
+   "e": "Anns a’ Bheurla làitheil: tha auxiliary a’ ciallachadh a bharrachd.",
+   "x": "Tha sealladh taiceil air a tharraing le bhith a’ coimhead dìreach air an aghaidh chlaonach, agus mar sin chan eil an aghaidh air a mhilleadh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Barrel nut",
+  "gd": {
+   "t": "Cnò baraille (barrel nut)",
+   "s": "Ceangal cruinn meatailt le toll snàthaichte tro thaobh. Bidh bolt a’ sgrìubhadh a-steach ann. Thathar ga chleachdadh ann an àirneis flat-pack.",
+   "e": "Anns a’ Bheurla làitheil: is e baraille soitheach mòr cruinn.",
+   "x": "Bidh am bolt a’ sgrìubhadh a-steach dhan chnò bharaille."
+  }
+ },
+ {
+  "k": "Graphic Communication|Bill of Materials (BOM)",
+  "gd": {
+   "t": "Liosta stuthan (Bill of Materials, BOM)",
+   "s": "Clàr air dealbh co-chruinneachaidh a tha a’ liostadh nam pàirtean àireamhaichte, an ainmean, agus cia mheud a tha a dhìth.",
+   "e": "Chan e abairt làitheil a th’ ann.",
+   "x": "Tha am bile-stuthan a’ liostadh ceithir boltaichean agus aon phlàta."
+  }
+ },
+ {
+  "k": "Graphic Communication|Bleed",
+  "gd": {
+   "t": "Bleed (iomall a bharrachd airson gearradh)",
+   "s": "Obair-ealain a bharrachd a tha a’ dol seachad air oir na duilleige. Às dèidh clò-bhualadh, thèid am pàipear a thrimeadh a rèir nan comharran-bearraidh (crop marks) agus thèid a’ chuid a bharrachd a thoirt air falbh. Bidh seo a’ stad oirean geala caola.",
+   "e": "Anns a’ Bheurla làitheil: a bhith a’ call fala.",
+   "x": "Tha cùl gorm air postair. Bidh an gorm a’ dol 3 mm seachad air na comharran-bearraidh, agus mar sin chan eil oir gheal ann às dèidh dhan phàipear a bhith air a thrimeadh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Blind hole",
+  "gd": {
+   "t": "Toll dall (blind hole)",
+   "s": "Toll nach eil a’ dol tron stuth gu lèir.",
+   "e": "Anns a’ Bheurla làitheil: tha blind a’ ciallachadh nach eil e comasach fradharc a bhith agad.",
+   "x": "Bor toll dall 10 mm a dhoimhne."
+  }
+ },
+ {
+  "k": "Graphic Communication|Boss",
+  "gd": {
+   "t": "Boss (pàirt chruinn àrdaichte)",
+   "s": "Pàirt chruinn àrdaichte air uachdar, mar phìos a chumas sgriubha.",
+   "e": "Anns a’ Bheurla làitheil: an neach a tha os cionn àite-obrach.",
+   "x": "Tha ceithir bosan air a’ chèis airson nan sgriubhaichean."
+  }
+ },
+ {
+  "k": "Graphic Communication|Bounce line",
+  "gd": {
+   "t": "Loidhne-leum (bounce line)",
+   "s": "Loidhne togail 45 ceum a thathar a’ cleachdadh gus tilgeil on phlana a thionndadh chun na h-àirde-sheallaidh-deiridh (end elevation).",
+   "e": "Anns a’ Bheurla làitheil: leum air ais às dèidh bualadh air rudeigin.",
+   "x": "Tarraing an loidhne-leum aig 45 ceum gus na tilgearan a ghluasad tarsainn."
+  }
+ },
+ {
+  "k": "Graphic Communication|Boundary representation (B-rep)",
+  "gd": {
+   "t": "B-rep (riochdachadh le aghaidhean, oirean is oiseanan)",
+   "s": "Dòigh air solid 3D a stòradh le bhith a’ toirt cunntas air aghaidhean, oirean is oiseanan.",
+   "e": "Chan e abairt làitheil a th’ ann.",
+   "x": "Bidh modail B-rep a’ stòradh gach aghaidh agus oir den phàirt."
+  }
+ },
+ {
+  "k": "Graphic Communication|Brief",
+  "gd": {
+   "t": "Brath-obrach (brief)",
+   "s": "Sgrìobhainn sgrìobhte a shuidhicheas na tha a dhìth air pròiseact, leithid an luchd-èisteachd agus na crìochan.",
+   "e": "Anns a’ Bheurla làitheil: goirid.",
+   "x": "Tha am brath-obrach ag ràdh gum feum am postair a bhith A3."
+  }
+ },
+ {
+  "k": "Graphic Communication|Bump map",
+  "gd": {
+   "t": "Mapa cnapachd (bump map)",
+   "s": "Dealbh glas a tha a’ toirt air uachdar coimhead cnapach ann an render gun chumadh a’ mhodail atharrachadh.",
+   "e": "Anns a’ Bheurla làitheil: is e bump pìos beag àrdaichte air rathad no air do cheann.",
+   "x": "Tha mapa-bumpaidh a’ toirt air an leathar coimhead garbh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Bush (Bushing)",
+  "gd": {
+   "t": "Muinchill (bush, bushing)",
+   "s": "Muinchill chruinn a ghabhas toirt air falbh a thèid a chur ann an toll gus caitheamh a lùghdachadh no seafta a stiùireadh.",
+   "e": "Anns a’ Bheurla làitheil: lus beag preasach.",
+   "x": "Leigidh bush sa phulaidh leis an t-seafta tionndadh gu rèidh."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD/CAM",
+  "gd": {
+   "t": "CAD/CAM",
+   "s": "A’ cleachdadh aon mhodail didseatach airson dealbhadh (CAD) agus dèanamh (CAM). Thathar a’ cleachdadh a’ mhodail gus an inneal a tha a’ dèanamh na pàirt a smachdachadh.",
+   "e": "Chan e facal làitheil a th’ ann.",
+   "x": "Bidh an siostam CAD/CAM a’ cur am modail 3D chun an inneal CNC."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAM bolt",
+  "gd": {
+   "t": "Bolt CAM (CAM bolt)",
+   "s": "Ceangal airson àirneis flat-pack. Tha toll aig aon taobh den cheann, agus mar sin tha e a’ tarraing phàirtean ri chèile nuair a thionndaidhear e.",
+   "e": "Anns a’ Bheurla làitheil: faodaidh cam a bhith na ghoirid airson camera.",
+   "x": "Tha am bolt CAM a’ tarraing nam panalan ri chèile."
+  }
+ },
+ {
+  "k": "Graphic Communication|Cap height",
+  "gd": {
+   "t": "Àirde litrichean mòra (cap height)",
+   "s": "Àirde litrichean mòra ann an clò-sheòrsa, air a thomhas on loidhne-bhunait (baseline).",
+   "e": "Chan e abairt làitheil a th’ ann. Is e “Cap” goirid airson “capital letter”.",
+   "x": "Tha àirde litrichean mòra na litreach H nas àirde na an x-height."
+  }
+ },
+ {
+  "k": "Graphic Communication|Cavity wall",
+  "gd": {
+   "t": "Balla le beàrn (cavity wall)",
+   "s": "Balla air a thogail le dà shreath de bhrice no de bhloc agus beàrn eatorra.",
+   "e": "Anns a’ Bheurla làitheil: faodaidh cavity a bhith na tholl ann am fiacail.",
+   "x": "Tha insuleachadh anns a’ bheàrn aig a’ bhalla chuasach."
+  }
+ },
+ {
+  "k": "Graphic Communication|Chamfer",
+  "gd": {
+   "t": "Oir-chlaon (chamfer)",
+   "s": "Oir claonach a thèid a dhèanamh le stuth a thoirt air falbh aig ceàrn bho oisean no oir.",
+   "e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “sham-fer”.",
+   "x": "Cuir oir-chlaon 2 mm ri oir a’ phlàta."
+  }
+ },
+ {
+  "k": "Graphic Communication|Clearance fit",
+  "gd": {
+   "t": "Freagarrachd le beàrn (clearance fit)",
+   "s": "Freagarrachd far a bheil an toll an-còmhnaidh nas motha na an seafta, agus mar sin faodaidh na pàirtean gluasad gu furasta.",
+   "e": "Anns a’ Bheurla làitheil: faodaidh clearance a bhith na àite fosgailte.",
+   "x": "Tha seafta a thionndaidheas gu saor ann am bush na fhreagarrachd fosglaidh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Collation",
+  "gd": {
+   "t": "Cur nan duilleagan san òrdugh (collation)",
+   "s": "A’ cur shiotaichean clò-bhuailte no earrannan san òrdugh cheart mus tèid an ceangal.",
+   "e": "Chan e facal làitheil a th’ ann.",
+   "x": "Bidh cur an òrdugh a’ cur earrannan clò-bhuailte an leabhair san òrdugh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Computational fluid dynamics (CFD)",
+  "gd": {
+   "t": "Dinamaigs lionntan coimpiutaireachd (computational fluid dynamics, CFD)",
+   "s": "Bathar-bog coimpiutair a tha a’ sealltainn mar a bhios èadhar no lionn a’ sruthadh timcheall modail, mar eisimpleir èadhar timcheall càr.",
+   "e": "Chan e facal làitheil a th’ ann.",
+   "x": "Tha CFD a’ sealltainn mar a bhios èadhar a’ sruthadh thairis air clogaid baidhsagail."
+  }
+ },
+ {
+  "k": "Graphic Communication|Computer numeric control (CNC)",
+  "gd": {
+   "t": "Smachd àireamhach coimpiutair (computer numeric control, CNC)",
+   "s": "Innealan leithid muilleanan, lathaichean, routers agus gearradairean laser a tha air an smachdachadh le prògram coimpiutair.",
+   "e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh le bhith ag ràdh gach litir.",
+   "x": "Bidh an router CNC a’ gearradh a’ chumaidh on fhaidhle CAD."
+  }
+ },
+ {
+  "k": "Graphic Communication|Concentricity tolerance",
+  "gd": {
+   "t": "Fulangas co-mheadhanachd (concentricity tolerance)",
+   "s": "Fulangas a tha ag innse dè cho dlùth ’s a dh’fheumas dà fheart cruinn an aon mheadhan a cho-roinn.",
+   "e": "Chan e abairt làitheil a th’ ann.",
+   "x": "Bidh am fulangas co-mheadhanachd a’ cumail an t-seafta agus an tuill air an aon mheadhan."
+  }
+ },
+ {
+  "k": "Graphic Communication|Constraint fixing point",
+  "gd": {
+   "t": "Puing shocrachaidh (constraint fixing point)",
+   "s": "Àite ann an deuchainn FEA far a bheil am pàirt air a chumail gun ghluasad, leithid aghaidh no toll boilt.",
+   "e": "Anns a’ Bheurla làitheil: is e crìoch a th’ ann an constraint.",
+   "x": "Is e na tuill bholtaichean na puingean stèidheachaidh cuingealachaidh."
+  }
+ }
+]

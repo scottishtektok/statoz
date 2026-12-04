@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Environmental impact",
+"term": "Environmental impact",
+"simple": "The effect of making graphics on the environment, such as paper, inks, energy and waste.",
+"everyday": "Same as everyday English: how something affects nature.",
+"example": "Using recycled paper reduces the environmental impact of printing."
+},
+{
+"k": "Graphic Communication|Equipment",
+"term": "Equipment",
+"simple": "The tools, machines and hardware used to make graphics by hand or on a computer.",
+"everyday": "Same as everyday English.",
+"example": "A drawing board and a set square are equipment."
+},
+{
+"k": "Graphic Communication|Ergonomics",
+"term": "Ergonomics",
+"simple": "Designing workstations, seats, lighting and tools to fit the human body and to avoid pain or injury.",
+"everyday": "Not an everyday word. It is said \"er-go-nom-ics\".",
+"example": "Adjust the height of the monitor for good ergonomics."
+},
+{
+"k": "Graphic Communication|Evaluation",
+"term": "Evaluation",
+"simple": "Judging a finished graphic against the brief and the specification.",
+"everyday": "Same as everyday English: judging how good something is.",
+"example": "The evaluation says the poster meets the brief."
+},
+{
+"k": "Graphic Communication|Exploded view",
+"term": "Exploded view",
+"simple": "A 3D drawing that shows parts pulled apart along lines, so you can see how they fit together.",
+"everyday": "In everyday English: exploded means blew up.",
+"example": "The exploded view shows the order of assembly."
+},
+{
+"k": "Graphic Communication|Export",
+"term": "Export",
+"simple": "Saving or converting a file so that another program or machine can use it.",
+"everyday": "In everyday English: to send goods to another country.",
+"example": "Export the model as an STL file."
+},
+{
+"k": "Graphic Communication|Extend",
+"term": "Extend",
+"simple": "A CAD command that makes a line longer until it meets another line or boundary.",
+"everyday": "Same as everyday English: to make longer.",
+"example": "Extend the line until it touches the circle."
+},
+{
+"k": "Graphic Communication|Extended text",
+"term": "Extended text",
+"simple": "Long passages of body text, such as a magazine article or a report.",
+"everyday": "In everyday English: \"extended\" means made longer.",
+"example": "Use columns and enough leading to make extended text easy to read."
+},
+{
+"k": "Graphic Communication|Extension line",
+"term": "Extension line",
+"simple": "A thin line that goes out from a feature to show where a dimension starts and ends.",
+"everyday": "In everyday English: an extension can be an extra time or part added to a building.",
+"example": "The extension lines show the length of the edge."
+},
+{
+"k": "Graphic Communication|External radius",
+"term": "External radius",
+"simple": "A rounded outside corner or edge of a part.",
+"everyday": "Not an everyday phrase.",
+"example": "The external radius rounds the outside corner of the bracket."
+},
+{
+"k": "Graphic Communication|External tangency",
+"term": "External tangency",
+"simple": "Two circles or curves that touch each other once on the outside.",
+"everyday": "Not an everyday phrase.",
+"example": "Two wheels that touch at one point show external tangency."
+},
+{
+"k": "Graphic Communication|Extrude",
+"term": "Extrude",
+"simple": "A CAD operation that pulls a flat 2D shape in a straight line to make a 3D form.",
+"everyday": "Not an everyday word. It means to push out, for example toothpaste from a tube.",
+"example": "Extrude the circle by 30 mm to make a cylinder."
+},
+{
+"k": "Graphic Communication|Extrusion",
+"term": "Extrusion",
+"simple": "A CAD operation that pulls a flat 2D shape in a straight direction to make a 3D form.",
+"everyday": "Not an everyday word.",
+"example": "The extrusion of a square makes a square bar."
+},
+{
+"k": "Graphic Communication|FEA",
+"term": "FEA",
+"simple": "Finite element analysis: a computer method that shows how a model reacts to forces, heat or other conditions.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "FEA shows where the part will bend."
+},
+{
+"k": "Graphic Communication|Face",
+"term": "Face",
+"simple": "A flat or curved surface of a 3D model.",
+"everyday": "In everyday English: the front of your head.",
+"example": "Select the top face and start a new sketch."
+},
+{
+"k": "Graphic Communication|Feature",
+"term": "Feature",
+"simple": "One single modelling operation in CAD, such as an extrude, a revolve, a hole, a fillet or a shell.",
+"everyday": "In everyday English: an important part or quality of something.",
+"example": "The hole is the last feature in the model tree."
+},
+{
+"k": "Graphic Communication|File format",
+"term": "File format",
+"simple": "The type of a digital file, such as .stl, .dxf, .step, .pdf or .png. It decides which software can open it.",
+"everyday": "Not an everyday phrase.",
+"example": "Save the model in STL file format for the 3D printer."
+},
+{
+"k": "Graphic Communication|File management",
+"term": "File management",
+"simple": "Naming, storing and organising digital files so you can find and use them easily.",
+"everyday": "Not an everyday phrase.",
+"example": "Use clear file names and save a new version each day for good file management."
+},
+{
+"k": "Graphic Communication|First-angle projection",
+"term": "First-angle projection",
+"simple": "A way of arranging views where the plan is below the elevation. It is not the UK standard.",
+"everyday": "In everyday English: an angle is the space between two lines.",
+"example": "In first-angle projection the plan is drawn below the elevation."
+},
+{
+"k": "Graphic Communication|Fixed",
+"term": "Fixed",
+"simple": "A CAD constraint that locks a point or line in position so it cannot move.",
+"everyday": "In everyday English: repaired, or not able to move.",
+"example": "Make the centre point fixed so the sketch does not move."
+},
+{
+"k": "Graphic Communication|Fixed constraint",
+"term": "Fixed constraint",
+"simple": "A sketch rule that stops chosen shapes from moving or changing size.",
+"everyday": "In everyday English: fixed means repaired, or not able to move.",
+"example": "Apply a fixed constraint to the centre point."
+},
+{
+"k": "Graphic Communication|Floor plan",
+"term": "Floor plan",
+"simple": "A drawing of a building seen from above, as if cut through at window height. It shows rooms, walls, doors and windows.",
+"everyday": "Same as everyday English: a plan of a floor.",
+"example": "The floor plan shows the kitchen and the living room."
+},
+{
+"k": "Graphic Communication|Flow text along a path",
+"term": "Flow text along a path",
+"simple": "Making a line of text follow a curve, such as an arc or a wave.",
+"everyday": "Not an everyday phrase.",
+"example": "Flow the title along a circular path around the logo."
+},
+{
+"k": "Graphic Communication|Fold line",
+"term": "Fold line",
+"simple": "A line that shows where flat sheet material will be folded.",
+"everyday": "Same as everyday English.",
+"example": "Draw a chain line for the fold line."
+},
+{
+"k": "Graphic Communication|Font style",
+"term": "Font style",
+"simple": "A version of a font, such as bold or italic.",
+"everyday": "In everyday English: a person's fashion style.",
+"example": "Use an italic font style for the caption."
+},
+{
+"k": "Graphic Communication|Footer",
+"term": "Footer",
+"simple": "A line of text or a page number at the bottom of a page. It is repeated on every page.",
+"everyday": "Not a common everyday word.",
+"example": "The footer shows the page number and the date."
+},
+{
+"k": "Graphic Communication|Foreshortening",
+"term": "Foreshortening",
+"simple": "The way a length looks shorter when it goes away from you or is sloping.",
+"everyday": "Not an everyday word.",
+"example": "The lines going back in an isometric drawing show foreshortening."
+},
+{
+"k": "Graphic Communication|Frame rate",
+"term": "Frame rate",
+"simple": "The number of pictures (frames) shown each second in a moving image.",
+"everyday": "Not an everyday phrase.",
+"example": "A frame rate of 24 frames per second is used for films."
+},
+{
+"k": "Graphic Communication|Freehand sketch",
+"term": "Freehand sketch",
+"simple": "A quick drawing made by hand with no instruments, to try out ideas and proportions.",
+"everyday": "Same as everyday English: a drawing by hand.",
+"example": "Make a freehand sketch of the chair."
+},
+{
+"k": "Graphic Communication|Full crop",
+"term": "Full crop",
+"simple": "Cropping a picture so that it is cut right up to the main subject.",
+"everyday": "In everyday English: a crop is a plant that a farmer grows.",
+"example": "A full crop of the face removes the background."
+}
+]

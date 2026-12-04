@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Woodworking|Stile and rail",
+"fr": {
+"t": "Montant et traverse",
+"s": "Dans un cadre, le montant est le côté vertical et la traverse est la pièce horizontale.",
+"e": "En anglais courant : « stile » désigne des marches pour passer par-dessus une clôture.",
+"x": "Une porte a deux montants et trois traverses."
+}
+},
+{
+"k": "Practical Woodworking|Through mortise and tenon",
+"fr": {
+"t": "Tenon et mortaise traversants",
+"s": "Un assemblage où la mortaise traverse toute la pièce et où l'on voit le bout du tenon.",
+"e": "En anglais courant : « through » veut dire d'un bout à l'autre.",
+"x": "Le tenon dépasse à l'extérieur d'un assemblage à tenon et mortaise traversants."
+}
+},
+{
+"k": "Practical Woodworking|Stopped mortise (blind mortise)",
+"fr": {
+"t": "Mortaise borgne",
+"s": "Une rainure qui ne traverse pas toute la pièce, donc l'assemblage est caché.",
+"e": "En anglais courant : « blind » veut dire qui ne peut pas voir.",
+"x": "Une mortaise borgne est cachée sur le devant."
+}
+},
+{
+"k": "Practical Woodworking|Paring",
+"fr": {
+"t": "Parage au ciseau",
+"s": "Enlever de fines tranches de bois avec un ciseau bien aiguisé, en poussant seulement avec la main.",
+"e": "En anglais courant : « to pare » veut dire couper de fines tranches d'un fruit.",
+"x": "Parer l'épaulement avec un ciseau à bois à bords biseautés."
+}
+},
+{
+"k": "Practical Woodworking|Chopping (mortise chopping)",
+"fr": {
+"t": "Mortaisage au bédane",
+"s": "Creuser une rainure profonde en frappant un bédane avec un maillet.",
+"e": "En anglais courant : « to chop » veut dire couper avec une hache.",
+"x": "Le mortaisage au bédane enlève les déchets de la mortaise."
+}
+},
+{
+"k": "Practical Woodworking|Sole (plane sole)",
+"fr": {
+"t": "Semelle (du rabot)",
+"s": "Le dessous plat d'un rabot.",
+"e": "En anglais courant : le dessous d'une chaussure, ou un type de poisson.",
+"x": "Garder la semelle du rabot bien plane."
+}
+},
+{
+"k": "Practical Woodworking|Mouth (plane mouth)",
+"fr": {
+"t": "Lumière (du rabot)",
+"s": "L'ouverture étroite dans la semelle d'un rabot par où sort le fer.",
+"e": "En anglais courant : l'ouverture du visage, la bouche.",
+"x": "Les copeaux sortent par la lumière du rabot."
+}
+},
+{
+"k": "Practical Woodworking|Tear-out (spelching)",
+"fr": {
+"t": "Arrachement des fibres",
+"s": "Éclatement irrégulier des fibres du bois quand on rabote à contre-fil ou quand l'outil fait éclater le bois en bout de pièce.",
+"e": "En anglais courant : « to tear » veut dire déchirer du papier.",
+"x": "Raboter dans l'autre sens pour éviter l'arrachement des fibres."
+}
+},
+{
+"k": "Practical Woodworking|Winding sticks",
+"fr": {
+"t": "Règles à dégauchir",
+"s": "Deux règles droites que l'on pose en travers d'une planche pour voir si elle est vrillée.",
+"e": "En anglais courant : « winding » veut dire tourner en rond sans arrêt.",
+"x": "Utiliser les règles à dégauchir pour contrôler le vrillage."
+}
+},
+{
+"k": "Practical Woodworking|Wasting (waste wood)",
+"fr": {
+"t": "Élimination du déchet",
+"s": "Enlever le bois en trop entre les traits de scie.",
+"e": "En anglais courant : « wasting » veut dire mal utiliser quelque chose.",
+"x": "Marquer le déchet d'une croix, puis l'enlever."
+}
+},
+{
+"k": "Practical Woodworking|Pin and tail (dovetail joint)",
+"fr": {
+"t": "Queues et tenons (queue d'aronde)",
+"s": "Les queues et les tenons sont les formes en coin qui s'emboîtent dans un assemblage à queue d'aronde.",
+"e": "En anglais courant : « pin » est une fine pointe en métal, et « tail » est une partie du corps d'un animal.",
+"x": "Couper d'abord les queues, puis tracer les tenons."
+}
+},
+{
+"k": "Practical Woodworking|Lapped dovetail",
+"fr": {
+"t": "Queue d'aronde à recouvrement",
+"s": "Une queue d'aronde dont les queues ne traversent pas le devant, donc le bois de bout est caché.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un devant de tiroir a une queue d'aronde à recouvrement."
+}
+},
+{
+"k": "Practical Woodworking|Gouge (woodturning gouge)",
+"fr": {
+"t": "Gouge",
+"s": "Un ciseau courbe utilisé sur un tour ou pour la sculpture.",
+"e": "Ce n'est pas un mot courant. En anglais, il se prononce « gowj ».",
+"x": "Utiliser une gouge pour dégrossir un bol."
+}
+},
+{
+"k": "Practical Woodworking|Skew chisel",
+"fr": {
+"t": "Ciseau biais",
+"s": "Un ciseau plat de tour avec un tranchant en biais pour des coupes lisses et des perles.",
+"e": "En anglais courant : « skew » veut dire de travers.",
+"x": "Utiliser un ciseau biais pour rendre le cylindre lisse."
+}
+},
+{
+"k": "Practical Woodworking|Denibbing",
+"fr": {
+"t": "Égrenage",
+"s": "Poncer légèrement une couche de vernis sèche avec du papier fin pour enlever les grains de poussière.",
+"e": "Ce n'est pas un mot courant.",
+"x": "L'égrenage rend la surface lisse avant la couche suivante."
+}
+},
+{
+"k": "Practical Woodworking|Beeswax finish",
+"fr": {
+"t": "Finition à la cire d'abeille",
+"s": "Une cire naturelle appliquée en frottant puis lustrée pour protéger le bois avec un léger éclat.",
+"e": "En anglais courant : cire produite par les abeilles.",
+"x": "Lustrer la finition à la cire d'abeille avec un chiffon doux."
+}
+},
+{
+"k": "Practical Metalworking|Engineer's blue (marking-out fluid)",
+"fr": {
+"t": "Bleu de traçage",
+"s": "Un liquide bleu étalé sur le métal pour que les traits tracés à la pointe se voient bien.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Étaler du bleu de traçage sur le métal avant le traçage."
+}
+},
+{
+"k": "Practical Metalworking|Vernier height gauge",
+"fr": {
+"t": "Trusquin à vernier",
+"s": "Un outil sur une lourde base qui trace des lignes précises à une hauteur réglée.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Utiliser un trusquin à vernier sur le marbre."
+}
+},
+{
+"k": "Practical Metalworking|Vee block (V-block)",
+"fr": {
+"t": "Prisme en V",
+"s": "Un bloc d'acier avec une rainure en V qui maintient une barre ronde.",
+"e": "En anglais courant : un « V » a la forme de la lettre V.",
+"x": "Poser la barre dans un prisme en V pour marquer le centre."
+}
+},
+{
+"k": "Practical Metalworking|Pinning (file pinning)",
+"fr": {
+"t": "Colmatage de la lime",
+"s": "Quand de petits morceaux de métal restent coincés dans les dents de la lime et rayent la surface.",
+"e": "En anglais courant : « pin » est une fine pièce de métal pointue.",
+"x": "Le colmatage laisse des rayures sur la pièce."
+}
+},
+{
+"k": "Practical Metalworking|File card",
+"fr": {
+"t": "Brosse à limes",
+"s": "Une brosse métallique qui nettoie les dents d'une lime.",
+"e": "En anglais courant : « card » est un morceau de papier rigide.",
+"x": "Nettoyer la lime avec une brosse à limes."
+}
+},
+{
+"k": "Practical Metalworking|Pilot hole",
+"fr": {
+"t": "Avant-trou",
+"s": "Un petit premier trou qui guide un foret plus gros.",
+"e": "En anglais courant : « pilot » veut dire pilote d'avion.",
+"x": "Percer un avant-trou avant le grand trou."
+}
+},
+{
+"k": "Practical Metalworking|Centre drill (combined drill and countersink)",
+"fr": {
+"t": "Foret à centrer",
+"s": "Un foret court et robuste qui fait un petit trou de départ en forme de cône.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Utiliser un foret à centrer pour amorcer le trou avec précision."
+}
+},
+{
+"k": "Practical Metalworking|Blind hole",
+"fr": {
+"t": "Trou borgne",
+"s": "Un trou qui ne traverse pas toute la pièce.",
+"e": "En anglais courant : « blind » veut dire qui ne peut pas voir.",
+"x": "Percer un trou borgne de 10 mm de profondeur."
+}
+},
+{
+"k": "Practical Metalworking|Swarf",
+"fr": {
+"t": "Copeaux métalliques",
+"s": "Petits morceaux et spirales de métal produits par le perçage ou le tournage. Ils sont coupants.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Enlever les copeaux de la machine avec une brosse, pas avec la main."
+}
+},
+{
+"k": "Practical Metalworking|Cutting fluid (coolant)",
+"fr": {
+"t": "Fluide de coupe (lubrifiant)",
+"s": "Un liquide qui refroidit l'outil et réduit le frottement pendant la coupe.",
+"e": "En anglais courant : « fluid » veut dire liquide.",
+"x": "Utiliser du fluide de coupe pour percer l'acier."
+}
+},
+{
+"k": "Practical Metalworking|Spindle speed (RPM)",
+"fr": {
+"t": "Vitesse de broche (tr/min)",
+"s": "La vitesse de rotation du foret ou du tour, en tours par minute.",
+"e": "En anglais courant : « spindle » est une fine tige pour le fil.",
+"x": "Utiliser une vitesse de broche plus basse pour les gros forets."
+}
+},
+{
+"k": "Practical Metalworking|Chuck key",
+"fr": {
+"t": "Clé de mandrin",
+"s": "Une clé qui serre ou desserre le mandrin. Toujours la retirer avant de commencer.",
+"e": "En anglais courant : une « key » ouvre une serrure.",
+"x": "Retirer la clé de mandrin avant d'allumer la machine."
+}
+},
+{
+"k": "Practical Metalworking|Compound slide (top slide)",
+"fr": {
+"t": "Chariot supérieur (orientable)",
+"s": "Une partie du tour qu'on peut incliner pour faire de courtes conicités.",
+"e": "En anglais courant : une « slide » est un toboggan dans une aire de jeux.",
+"x": "Régler le chariot supérieur à 15 degrés."
+}
+},
+{
+"k": "Practical Metalworking|Cross slide",
+"fr": {
+"t": "Chariot transversal",
+"s": "La partie du tour qui déplace l'outil vers la pièce ou loin d'elle.",
+"e": "En anglais courant : une « slide » est un toboggan dans une aire de jeux.",
+"x": "Déplacer le chariot transversal pour régler la profondeur de passe."
+}
+},
+{
+"k": "Practical Metalworking|Taper tap, second tap, and plug tap",
+"fr": {
+"t": "Tarauds ébaucheur, intermédiaire et finisseur",
+"s": "Trois tarauds utilisés dans l'ordre pour couper un filetage : ébaucheur, intermédiaire, puis finisseur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Commencer par le taraud ébaucheur, puis utiliser l'intermédiaire et finir avec le finisseur."
+}
+},
+{
+"k": "Practical Metalworking|Capillary action (brazing & soldering)",
+"fr": {
+"t": "Action capillaire (brasage)",
+"s": "La façon dont la soudure fondue est attirée dans un petit espace de l'assemblage.",
+"e": "En anglais courant : « capillary » est lié à de minuscules tubes.",
+"x": "L'action capillaire attire la soudure dans l'assemblage."
+}
+},
+{
+"k": "Practical Metalworking|Tinning",
+"fr": {
+"t": "Étamage",
+"s": "Recouvrir la panne du fer à souder ou le métal d'une fine couche de soudure fondue.",
+"e": "En anglais courant : « tin » est un métal, ou une boîte de conserve.",
+"x": "Étamer le fer avant de souder."
+}
+},
+{
+"k": "Practical Metalworking|Tack weld",
+"fr": {
+"t": "Point de soudure",
+"s": "Une petite soudure provisoire qui maintient les pièces en place avant la soudure complète.",
+"e": "En anglais courant : une « tack » est un petit clou.",
+"x": "Faire un point de soudure à chaque coin avant de souder le joint."
+}
+},
+{
+"k": "Practical Metalworking|Slag",
+"fr": {
+"t": "Laitier",
+"s": "La croûte vitreuse sur une soudure, venant de l'enrobage de l'électrode. On l'enlève en la piquant.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Piquer le laitier après une soudure MMA."
+}
+},
+{
+"k": "Practical Metalworking|Planishing",
+"fr": {
+"t": "Planage au marteau",
+"s": "Frapper légèrement avec un marteau une tôle mise en forme, sur un tas lisse, pour effacer les marques.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Planer le bol pour le rendre lisse."
+}
+},
+{
+"k": "Design & Manufacture|3D printing",
+"fr": {
+"t": "Impression 3D",
+"s": "Une machine construit un objet solide couche par couche à partir d'un modèle 3D sur ordinateur.",
+"e": "Ce n'est pas imprimer des mots sur du papier ; la machine fabrique un objet solide.",
+"x": "Une imprimante 3D d'école fabrique en plastique un prototype de support de téléphone."
+}
+},
+{
+"k": "Design & Manufacture|Trademark",
+"fr": {
+"t": "Marque déposée",
+"s": "Un nom, un logo ou un symbole protégé par la loi pour que personne d'autre ne puisse l'utiliser.",
+"e": "Dans l'usage courant, cela veut dire un signe de marque ; en droit, il est protégé pour que les autres ne puissent pas le copier.",
+"x": "Le logo de l'entreprise est une marque déposée, donc ses concurrents ne peuvent pas le copier."
+}
+},
+{
+"k": "Design & Manufacture|Design right",
+"fr": {
+"t": "Droit sur le dessin ou modèle",
+"s": "Un droit légal qui empêche les autres de copier la forme et l'aspect d'un produit.",
+"e": "Ce n'est pas le droit de concevoir quelque chose ; il protège un modèle qui existe déjà.",
+"x": "Une conceptrice détient le droit sur le modèle d'une nouvelle lampe, donc les autres entreprises ne peuvent pas copier sa forme."
+}
+},
+{
+"k": "Design & Manufacture|Mood board",
+"fr": {
+"t": "Planche d'ambiance",
+"s": "Un collage d'images, de couleurs et de matériaux qui montre le style d'un projet.",
+"e": "Ce n'est pas un panneau qui montre son humeur ; c'est un outil de conception.",
+"x": "Une planche d'ambiance pour une chaise de café montre du bois, des plantes vertes et des couleurs chaudes."
+}
+},
+{
+"k": "Design & Manufacture|Branding",
+"fr": {
+"t": "Branding",
+"s": "Donner à un produit ou à une entreprise un nom, un logo et un style que les gens reconnaissent.",
+"e": "Ce n'est pas marquer des animaux au fer rouge ; ici, cela veut dire créer une identité pour un produit.",
+"x": "Le même logo et les mêmes couleurs apparaissent sur la bouteille, la boîte et le site web."
+}
+},
+{
+"k": "Design & Manufacture|Test rig",
+"fr": {
+"t": "Banc d'essai",
+"s": "Un montage construit pour tester un produit de la même façon à chaque fois.",
+"e": "Ce n'est pas une plate-forme pétrolière ; ici, un « rig » est un montage d'essai.",
+"x": "Un banc d'essai laisse tomber le même poids sur une coque de téléphone pour voir si elle se fissure."
+}
+},
+{
+"k": "Design & Manufacture|Just-in-time production",
+"fr": {
+"t": "Production en juste-à-temps",
+"s": "Les pièces arrivent juste au moment où on en a besoin, donc l'usine stocke très peu.",
+"e": "Cela ne veut pas dire arriver à l'heure à une réunion ; c'est une méthode de production.",
+"x": "Une usine automobile reçoit les sièges quelques heures avant de les monter."
+}
+},
+{
+"k": "Design & Manufacture|Drop forging",
+"fr": {
+"t": "Forgeage par estampage",
+"s": "Du métal chaud est frappé entre deux matrices pour faire une pièce solide de forme précise.",
+"e": "Ce n'est pas falsifier une signature ; « forging » veut dire donner forme à du métal chaud.",
+"x": "Les clés plates sont forgées par estampage pour être plus solides."
+}
+},
+{
+"k": "Design & Manufacture|Piercing",
+"fr": {
+"t": "Poinçonnage",
+"s": "Un poinçon traverse une tôle pour faire un trou.",
+"e": "Ce n'est pas percer une oreille ; c'est un procédé de travail des métaux.",
+"x": "Le poinçonnage fait les trous d'une équerre en métal."
+}
+},
+{
+"k": "Design & Manufacture|Thermoforming",
+"fr": {
+"t": "Thermoformage",
+"s": "Une feuille de plastique est chauffée jusqu'à devenir molle, puis mise en forme sur un moule.",
+"e": "« Thermo » veut dire chaleur ; « forming » veut dire donner une forme.",
+"x": "Une barquette alimentaire est thermoformée à partir d'une feuille de plastique."
+}
+},
+{
+"k": "Design & Manufacture|Injection blow moulding",
+"fr": {
+"t": "Injection-soufflage",
+"s": "Un petit tube de plastique est moulé par injection, puis de l'air le gonfle en forme de bouteille.",
+"e": "Deux étapes dans une seule machine : d'abord l'injection, puis le soufflage.",
+"x": "Les petits flacons de médicaments sont fabriqués par injection-soufflage."
+}
+},
+{
+"k": "Design & Manufacture|Extrusion blow moulding",
+"fr": {
+"t": "Extrusion-soufflage",
+"s": "Un tube de plastique chaud est enfermé dans un moule et gonflé avec de l'air.",
+"e": "Le tube est fait par extrusion, puis gonflé comme un ballon dans un moule.",
+"x": "Les bouteilles de lait et de détergent sont fabriquées par extrusion-soufflage."
+}
+},
+{
+"k": "Design & Manufacture|Biomimicry",
+"fr": {
+"t": "Biomimétisme",
+"s": "Copier des idées de la nature pour résoudre des problèmes de conception.",
+"e": "Ce n'est pas faire semblant d'être un animal ; cela veut dire apprendre des solutions de la nature.",
+"x": "Le système autoagrippant s'est inspiré des bardanes qui s'accrochent aux vêtements."
+}
+},
+{
+"k": "Design & Manufacture|Technology transfer",
+"fr": {
+"t": "Transfert de technologie",
+"s": "Utiliser la technologie d'un produit ou d'une industrie dans un autre.",
+"e": "Ce n'est pas déplacer un ordinateur ; cela veut dire qu'une technologie est réutilisée ailleurs.",
+"x": "La fibre de carbone des avions sert maintenant à fabriquer des cadres de vélo."
+}
+},
+{
+"k": "Design & Manufacture|Biodegradable polymer",
+"fr": {
+"t": "Polymère biodégradable",
+"s": "Un plastique que les microbes peuvent décomposer en substances naturelles.",
+"e": "La plupart des plastiques ne se décomposent pas naturellement ; celui-ci, si.",
+"x": "Un sac biodégradable se décompose dans un tas de compost."
+}
+},
+{
+"k": "Design & Manufacture|Interview",
+"fr": {
+"t": "Entretien",
+"s": "Poser des questions à une personne dans une conversation pour savoir ce qu'elle pense.",
+"e": "Ce n'est pas un entretien d'embauche ; ici, on l'utilise pour étudier les utilisateurs.",
+"x": "Un concepteur mène un entretien avec un utilisateur en fauteuil roulant sur les problèmes d'une cuisine."
+}
+},
+{
+"k": "Design & Manufacture|Observation",
+"fr": {
+"t": "Observation",
+"s": "Regarder des personnes utiliser un produit et noter ce qu'elles font.",
+"e": "Ce n'est pas seulement regarder ; cela veut dire observer avec soin et noter.",
+"x": "Un concepteur regarde des enfants ouvrir un carton de jus et note où ils ont du mal."
+}
+},
+{
+"k": "Design & Manufacture|Deep drawing",
+"fr": {
+"t": "Emboutissage profond",
+"s": "Un poinçon tire une tôle plane pour lui donner une forme creuse, comme une tasse ou un évier.",
+"e": "Ce n'est pas dessiner une image ; ici, « drawing » veut dire étirer du métal.",
+"x": "Un évier en acier inoxydable est fabriqué par emboutissage profond."
+}
+},
+{
+"k": "Design & Manufacture|Sequence of operations",
+"fr": {
+"t": "Gamme de fabrication",
+"s": "Une liste des étapes pour fabriquer un produit, dans le bon ordre.",
+"e": "Ce n'est pas une suite en maths ; c'est un plan de fabrication.",
+"x": "La gamme de fabrication dit : tracer, couper, limer, percer, contrôler."
+}
+},
+{
+"k": "Design & Manufacture|Flexible manufacturing system",
+"fr": {
+"t": "Système de fabrication flexible",
+"s": "Une ligne d'usine pilotée par ordinateur qui peut passer vite de la fabrication d'un produit à un autre.",
+"e": "Ici, « flexible » veut dire capable de changer ce qui est fabriqué, pas souple.",
+"x": "Une ligne flexible fabrique trois modèles de coque de téléphone dans la même journée."
+}
+},
+{
+"k": "Design & Manufacture|Standardisation",
+"fr": {
+"t": "Standardisation",
+"s": "Se mettre d'accord sur des dimensions et des règles communes pour que les pièces de différents fabricants s'assemblent.",
+"e": "Dans l'usage courant, cela peut simplement vouloir dire rendre les choses identiques.",
+"x": "L'USB-C est normalisé, donc n'importe quelle fiche USB-C va dans n'importe quel port USB-C."
+}
+},
+{
+"k": "Design & Manufacture|Sub-contracting",
+"fr": {
+"t": "Sous-traitance",
+"s": "Payer une autre entreprise pour fabriquer une pièce ou faire une partie du travail.",
+"e": "Ce n'est pas un contrat sous un autre contrat ; cela veut dire faire faire le travail par une autre entreprise.",
+"x": "Une entreprise de vélos sous-traite la fabrication de ses pneus."
+}
+},
+{
+"k": "Design & Manufacture|Lifestyle board",
+"fr": {
+"t": "Planche de style de vie",
+"s": "Un collage d'images montrant les personnes qui utiliseront un produit et leur mode de vie.",
+"e": "Ce n'est pas un panneau sur les choix de vie ; il montre l'utilisateur visé.",
+"x": "Une planche de style de vie pour une gourde de sport montre des coureurs, des cyclistes et des cours de gym."
+}
+},
+{
+"k": "Design & Manufacture|Gas-assisted injection moulding",
+"fr": {
+"t": "Injection assistée par gaz",
+"s": "Du gaz est soufflé dans le plastique fondu du moule pour rendre creuses les pièces épaisses.",
+"e": "Le gaz est de l'azote, pas un carburant.",
+"x": "Une poignée de chaise en plastique creuse est fabriquée par injection assistée par gaz."
+}
+},
+{
+"k": "Design & Manufacture|Flow chart",
+"fr": {
+"t": "Logigramme",
+"s": "Un schéma de formes et de flèches qui montre dans l'ordre les étapes d'un procédé.",
+"e": "Ce n'est pas un graphique d'eau qui coule.",
+"x": "Un logigramme montre chaque étape de la fabrication d'une trousse, avec un contrôle qualité."
+}
+},
+{
+"k": "Design & Manufacture|Automation",
+"fr": {
+"t": "Automatisation",
+"s": "Des machines et des robots font le travail avec peu d'aide humaine.",
+"e": "Dans l'usage courant, cela veut dire quelque chose qui se fait tout seul.",
+"x": "Des robots soudent des carrosseries de voiture sur la chaîne de montage."
+}
+},
+{
+"k": "Design & Manufacture|Mind map",
+"fr": {
+"t": "Carte mentale",
+"s": "Un schéma avec une idée au centre et des branches d'idées liées qui en partent.",
+"e": "En anglais courant, une « map » montre des lieux. Une « mind map » montre des idées.",
+"x": "Elle a dessiné une carte mentale avec « feu de vélo » au centre et des branches pour le coût, la sécurité et les matériaux."
+}
+},
+{
+"k": "Design & Manufacture|Lateral thinking",
+"fr": {
+"t": "Pensée latérale",
+"s": "Résoudre un problème en essayant des idées inhabituelles et créatives plutôt que l'idée évidente.",
+"e": "En anglais courant, « lateral » veut dire de côté.",
+"x": "Grâce à la pensée latérale, il s'est demandé comment éviter les déchets sans poubelles, et a conçu un jeu."
+}
+},
+{
+"k": "Design & Manufacture|SCAMPER",
+"fr": {
+"t": "SCAMPER",
+"s": "Une liste de contrôle de sept questions qui aide à améliorer un produit ou à trouver de nouvelles idées.",
+"e": "Ce n'est pas un mot qui a un autre sens ; c'est un nom inventé à partir de sept premières lettres.",
+"x": "Avec SCAMPER, l'équipe s'est demandé : « Peut-on supprimer la poignée ? » et a conçu une tasse sans poignée."
+}
+},
+{
+"k": "Design & Manufacture|Celebrity endorsement",
+"fr": {
+"t": "Recommandation par une célébrité",
+"s": "Une personne célèbre est payée pour dire qu'elle aime un produit afin que plus de gens l'achètent.",
+"e": "En anglais courant, « to endorse » veut dire dire qu'on soutient quelque chose.",
+"x": "Un footballeur qui porte une marque de baskets dans une publicité, c'est de la recommandation par une célébrité."
+}
+},
+{
+"k": "Design & Manufacture|Focus group",
+"fr": {
+"t": "Focus group",
+"s": "Un petit groupe d'utilisateurs visés qui discutent d'un produit et donnent leur avis.",
+"e": "En anglais courant, un « focus » est le centre de l'attention.",
+"x": "Le concepteur a montré trois prototypes de sac à un focus group et noté leurs remarques."
+}
+},
+{
+"k": "Design & Manufacture|Lean manufacturing",
+"fr": {
+"t": "Fabrication allégée (lean)",
+"s": "Fabriquer des produits en gaspillant le moins possible de temps, de matériaux et de stock.",
+"e": "En anglais courant, « lean » peut vouloir dire maigre ou sans graisse.",
+"x": "Une usine allégée commande seulement les pièces dont elle a besoin, donc aucun stock ne reste inutilisé."
+}
+},
+{
+"k": "Design & Manufacture|Metal spinning",
+"fr": {
+"t": "Repoussage sur tour",
+"s": "Un disque de métal plat tourne sur un tour et est pressé sur une forme pour faire une pièce creuse et ronde.",
+"e": "En anglais courant, « spinning » veut dire tourner en rond, ou fabriquer du fil.",
+"x": "Un bol est fabriqué par repoussage sur tour à partir d'un disque d'aluminium."
+}
+},
+{
+"k": "Design & Manufacture|Stamping",
+"fr": {
+"t": "Estampage",
+"s": "Une presse enfonce un outil formé dans une tôle pour couper ou former beaucoup de pièces identiques.",
+"e": "En anglais courant, « to stamp » peut vouloir dire frapper du pied ou marquer avec un tampon encreur.",
+"x": "Les panneaux de carrosserie sont fabriqués par estampage de tôle d'acier."
+}
+},
+{
+"k": "Design & Manufacture|Fair trade",
+"fr": {
+"t": "Commerce équitable",
+"s": "Acheter et vendre de façon que les personnes qui fabriquent le produit reçoivent un prix juste.",
+"e": "En anglais courant, « fair » veut dire juste et égal, et « trade » veut dire acheter et vendre.",
+"x": "Le chocolat porte un label Commerce équitable, donc les agriculteurs ont reçu un prix juste."
+}
+},
+{
+"k": "Design & Manufacture|6Rs",
+"fr": {
+"t": "Les 6R",
+"s": "Six mots d'action commençant par R, comme réduire, réutiliser et recycler, qui aident les concepteurs à limiter les déchets.",
+"e": "Ce ne sont pas six lettres de l'alphabet ; ce sont six mots d'action qui commencent tous par R.",
+"x": "Avec les 6R, le concepteur a fait une lampe qu'on peut réparer au lieu de la jeter."
+}
+},
+{
+"k": "Graphic Communication|Tint",
+"fr": {
+"t": "Teinte claire",
+"s": "Une couleur à laquelle on a ajouté du blanc. La couleur paraît plus claire et plus pâle que la couleur pure.",
+"e": "En anglais courant : une légère touche de couleur, comme du verre teinté ou des cheveux teints.",
+"x": "Ajouter du blanc au rouge pur donne une teinte claire de rouge, qui est le rose."
+}
+},
+{
+"k": "Graphic Communication|Parallel constraint",
+"fr": {
+"t": "Contrainte de parallélisme",
+"s": "Une règle dans une esquisse CAO qui garde deux lignes côte à côte, toujours à la même distance.",
+"e": "En anglais courant, « parallel » veut dire côte à côte. En CAO, le logiciel force les lignes à rester ainsi.",
+"x": "Les deux grands côtés du rectangle sont maintenus parallèles par une contrainte."
+}
+},
+{
+"k": "Graphic Communication|Rendered model",
+"fr": {
+"t": "Modèle rendu",
+"s": "Un modèle 3D montré avec des couleurs, des matières, de la lumière et des ombres réalistes.",
+"e": "En anglais courant, « rendered » peut vouloir dire donné ou fait. En CAO, cela veut dire montré de façon réaliste.",
+"x": "Le modèle rendu de la chaise montre des pieds en métal brillant et une assise en bois."
+}
+},
+{
+"k": "Graphic Communication|Wireframe",
+"fr": {
+"t": "Modèle filaire",
+"s": "Un modèle 3D montré seulement par les lignes de ses arêtes, sans surfaces colorées.",
+"e": "En anglais courant, une armature faite de fil de fer.",
+"x": "Le modèle filaire du cube montre les douze arêtes, devant et derrière."
+}
+},
+{
+"k": "Graphic Communication|Intersecting features",
+"fr": {
+"t": "Éléments sécants",
+"s": "Des formes d'un modèle 3D qui se traversent et se rejoignent le long d'une ligne.",
+"e": "En anglais courant, « intersect » veut dire se croiser, comme deux routes.",
+"x": "Un tuyau qui traverse un bloc crée des éléments sécants."
+}
+},
+{
+"k": "Graphic Communication|CAD animation",
+"fr": {
+"t": "Animation CAO",
+"s": "Un court film en mouvement fait à partir d'un modèle 3D de CAO, par exemple un produit qui tourne ou des pièces qui s'assemblent.",
+"e": "En anglais courant, « animation » veut généralement dire un dessin animé.",
+"x": "L'animation montre la lampe tourner lentement pour qu'on voie tous les côtés."
+}
+},
+{
+"k": "Graphic Communication|CAD simulation",
+"fr": {
+"t": "Simulation CAO",
+"s": "Tester un modèle 3D de CAO à l'écran pour voir comment le vrai produit se comporterait.",
+"e": "En anglais courant, une « simulation » est une version pour faire semblant, comme un simulateur de vol.",
+"x": "Une simulation montre que le support plie quand on lui met une lourde charge."
+}
+},
+{
+"k": "Graphic Communication|CAD illustration",
+"fr": {
+"t": "Illustration CAO",
+"s": "Une image de présentation d'un produit faite à partir de son modèle 3D de CAO.",
+"e": "En anglais courant, une « illustration » est une image dessinée dans un livre ou un magazine.",
+"x": "Une illustration CAO du casque audio est utilisée sur l'affiche."
+}
+},
+{
+"k": "Graphic Communication|Half section",
+"fr": {
+"t": "Demi-coupe",
+"s": "Une vue d'un objet symétrique. Une moitié est coupée pour montrer l'intérieur et l'autre moitié montre l'extérieur.",
+"e": "En anglais courant, « half » veut dire l'une de deux parties égales.",
+"x": "La demi-coupe de la poulie montre l'intérieur d'un côté et l'extérieur de l'autre."
+}
+},
+{
+"k": "Graphic Communication|Removed section",
+"fr": {
+"t": "Section sortie",
+"s": "Une coupe dessinée à côté de la vue principale, et non sur elle, pour montrer la forme à un endroit de coupe.",
+"e": "En anglais courant, « removed » veut dire enlevé.",
+"x": "Une section sortie montre la forme de l'arbre au plan de coupe A-A."
+}
+},
+{
+"k": "Graphic Communication|Screw threads",
+"fr": {
+"t": "Filetages",
+"s": "Une arête en spirale sur un boulon, ou dans un trou, qui permet de visser des pièces ensemble.",
+"e": "En anglais courant, « thread » peut vouloir dire le fil de coton pour coudre.",
+"x": "Le dessin montre un filetage extérieur sur le boulon et un filetage intérieur dans l'écrou."
+}
+},
+{
+"k": "Graphic Communication|Construction drawings",
+"fr": {
+"t": "Plans de construction",
+"s": "Des plans qui montrent aux constructeurs comment construire un bâtiment, comme les plans d'étage et les plans de situation.",
+"e": "En anglais courant, « construction » veut dire construire quelque chose.",
+"x": "Le plan d'étage montre la taille et la position des murs, des portes et des fenêtres."
+}
+},
+{
+"k": "Graphic Communication|Drawing scales",
+"fr": {
+"t": "Échelles de dessin",
+"s": "Des rapports normalisés qui rendent un dessin plus petit ou plus grand que l'objet réel.",
+"e": "En anglais courant, une « scale » peut être une balance pour peser ou une gamme en musique.",
+"x": "Un plan de maison est dessiné à l'échelle 1:50, donc 1 mm sur le papier fait 50 mm dans la réalité."
+}
+},
+{
+"k": "Graphic Communication|Pictorial sketching",
+"fr": {
+"t": "Croquis en perspective",
+"s": "Des croquis rapides à main levée qui montrent un objet en 3D, par exemple en isométrique ou en perspective.",
+"e": "En anglais courant, « pictorial » veut dire relatif aux images.",
+"x": "Elle a fait un croquis rapide en perspective de la chaise pour montrer son idée."
+}
+},
+{
+"k": "Graphic Communication|Cut and paste",
+"fr": {
+"t": "Couper-coller",
+"s": "Enlever quelque chose d'un endroit et le mettre à un autre endroit dans un document.",
+"e": "En anglais courant, « cutting and pasting » peut vouloir dire utiliser des ciseaux et de la colle.",
+"x": "Elle a coupé le logo de la page 1 et l'a collé sur la page 2."
+}
+},
+{
+"k": "Graphic Communication|GIF",
+"fr": {
+"t": "GIF",
+"s": "Un petit fichier image avec un nombre limité de couleurs qui peut montrer une courte animation en boucle.",
+"e": "Ce n'est pas un prénom ni une marque ; c'est un type de fichier image.",
+"x": "Un GIF de logo qui tourne se répète sans fin sur le site web."
+}
+},
+{
+"k": "Graphic Communication|Colour wheel",
+"fr": {
+"t": "Cercle chromatique",
+"s": "Un cercle de couleurs dans l'ordre. Il montre quelles couleurs vont bien ensemble et lesquelles jurent.",
+"e": "En anglais courant, une « wheel » est une pièce ronde qui tourne. Un « colour wheel » ne tourne pas : c'est un tableau.",
+"x": "Le rouge et le vert sont opposés sur le cercle chromatique, donc ils contrastent fortement."
+}
+},
+{
+"k": "Graphic Communication|Primary colour",
+"fr": {
+"t": "Couleur primaire",
+"s": "Une couleur de base qu'on ne peut pas obtenir en mélangeant d'autres couleurs, par exemple le rouge, le jaune ou le bleu.",
+"e": "En anglais courant, « primary » peut vouloir dire premier ou le plus important.",
+"x": "Mélanger les couleurs primaires bleu et jaune donne du vert."
+}
+},
+{
+"k": "Graphic Communication|Secondary colour",
+"fr": {
+"t": "Couleur secondaire",
+"s": "Une couleur obtenue en mélangeant deux couleurs primaires, par exemple l'orange ou le vert.",
+"e": "En anglais courant, « secondary » peut vouloir dire deuxième en importance.",
+"x": "Le rouge mélangé au jaune donne de l'orange, une couleur secondaire."
+}
+},
+{
+"k": "Graphic Communication|Tertiary colour",
+"fr": {
+"t": "Couleur tertiaire",
+"s": "Une couleur obtenue en mélangeant une couleur primaire avec la couleur secondaire voisine, par exemple le bleu-vert.",
+"e": "En anglais courant, « tertiary » veut dire troisième.",
+"x": "Le bleu mélangé au vert donne du bleu-vert, une couleur tertiaire."
+}
+},
+{
+"k": "Graphic Communication|Colour mood",
+"fr": {
+"t": "Ambiance colorée",
+"s": "Le sentiment que les couleurs donnent à la personne qui les regarde, comme le calme ou l'excitation.",
+"e": "En anglais courant, « mood » veut dire ce que ressent une personne.",
+"x": "Le bleu et le vert donnent une ambiance colorée calme pour une affiche de spa."
+}
+},
+{
+"k": "Graphic Communication|Focal point",
+"fr": {
+"t": "Point focal",
+"s": "La partie d'un projet que l'œil voit en premier parce qu'elle ressort.",
+"e": "En anglais courant, « focal » peut vouloir dire central ou le plus important.",
+"x": "Le grand bouton rouge est le point focal de la publicité."
+}
+},
+{
+"k": "Graphic Communication|Silhouette",
+"fr": {
+"t": "Silhouette",
+"s": "La forme pleine et sombre d'un objet, sans aucun détail à l'intérieur.",
+"e": "En anglais courant, une « silhouette » est la forme sombre de quelqu'un devant un fond clair.",
+"x": "Le logo utilise la silhouette d'une montagne."
+}
+},
+{
+"k": "Graphic Communication|Golden ratio",
+"fr": {
+"t": "Nombre d'or",
+"s": "Une proportion spéciale, d'environ 1 pour 1,6, qui paraît équilibrée et agréable.",
+"e": "En anglais courant, un « ratio » compare deux quantités. Celui-ci est une proportion spéciale utilisée en conception.",
+"x": "L'affiche mesure 16 cm de large et 10 cm de haut, près du nombre d'or."
+}
+},
+{
+"k": "Graphic Communication|Dynamic effects",
+"fr": {
+"t": "Effets dynamiques",
+"s": "Des moyens de donner à un projet l'air de bouger, comme des lignes diagonales ou des formes inclinées.",
+"e": "En anglais courant, « dynamic » veut dire plein d'énergie et de changement.",
+"x": "Les lignes diagonales donnent des effets dynamiques à l'affiche de sport."
+}
+},
+{
+"k": "Graphic Communication|Radial balance",
+"fr": {
+"t": "Équilibre radial",
+"s": "Un équilibre où les éléments rayonnent en cercle à partir d'un point central.",
+"e": "En anglais courant, « radial » veut dire qui part d'un centre, comme les rayons d'une roue.",
+"x": "Les pétales d'un logo en forme de fleur montrent un équilibre radial."
+}
+},
+{
+"k": "Graphic Communication|Negative space",
+"fr": {
+"t": "Espace négatif",
+"s": "La zone vide autour et entre les formes principales d'un projet.",
+"e": "En anglais courant, « negative » veut dire mauvais. En conception, non : cela veut simplement dire l'espace vide.",
+"x": "L'espace blanc entre les deux visages forme aussi la forme d'un vase."
+}
+},
+{
+"k": "Graphic Communication|Manual illustration",
+"fr": {
+"t": "Illustration manuelle",
+"s": "Un dessin fait à la main avec des crayons, des feutres ou des stylos, pas sur ordinateur.",
+"e": "En anglais courant, « manual » veut dire fait à la main.",
+"x": "Elle a utilisé des feutres pour faire une illustration manuelle de la basket."
+}
+}
+]

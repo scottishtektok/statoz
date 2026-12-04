@@ -1,0 +1,272 @@
+[
+{
+"k": "Engineering Science|Yield stress",
+"gd": {
+"t": "Yield stress (cuideam far am bi cromadh maireannach a’ tòiseachadh)",
+"s": "An cuideam aig a bheil stuth a’ tòiseachadh a’ lùbadh agus nach till e dha chumadh.",
+"e": "Anns a’ Bheurla làitheil: tha yield a’ ciallachadh toirt seachad.",
+"x": "Fanaidh pìne-pàipeir a chaidh a lùbadh seachad air a’ chuideam-lùbaidh lùbte."
+}
+},
+{
+"k": "Design & Manufacture|5th to 95th percentile",
+"gd": {
+"t": "5mh gu 95mh ceudadan (5th to 95th percentile)",
+"s": "An raon de mheudan cuirp a tha freagarrach do 90% de dhaoine. Thathar a’ fàgail a-mach an 5% as lugha agus an 5% as motha.",
+"e": "Anns a’ Bheurla làitheil: tha percent a’ ciallachadh a-mach à 100.",
+"x": "Tha àirde a’ bhùird air a dhealbhadh airson a’ 5mh gu 95mh ceudad."
+}
+},
+{
+"k": "Design & Manufacture|Anthropometrics",
+"gd": {
+"t": "Antropometraidh (anthropometrics)",
+"s": "Sgrùdadh air tomhasan corp an duine.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh antropometraidh gus deasgaichean sgoile a dhealbhadh."
+}
+},
+{
+"k": "Design & Manufacture|Blow moulding",
+"gd": {
+"t": "Mùldadh sèididh (blow moulding)",
+"s": "Dòigh air nithean plastaig falamh a dhèanamh. Thèid tiùb plastaig teth a shèideadh suas le èadhar a-staigh ann am mùld (mould).",
+"e": "Anns a’ Bheurla làitheil: is e sèideadh a bhith a’ putadh èadhair a-mach às do bheul.",
+"x": "Thèid botail phlastaig a dhèanamh le mùldadh sèideadh."
+}
+},
+{
+"k": "Design & Manufacture|Compression moulding",
+"gd": {
+"t": "Mùldadh teannachaidh (compression moulding)",
+"s": "Dòigh air pàirtean a dhèanamh à plastaig teas-shuidhichte le bhith ga bhrùthadh ann am mùld teth.",
+"e": "Anns a’ Bheurla làitheil: tha compression a’ ciallachadh brùthadh.",
+"x": "Faodar socaidean dealain a dhèanamh le mùldadh teannachaidh."
+}
+},
+{
+"k": "Design & Manufacture|Compressive strength",
+"gd": {
+"t": "Neart teannachaidh (compressive strength)",
+"s": "An fheachd bhrùthaidh as motha as urrainn do stuth a ghiùlan mus fàillig e.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha neart teannachaidh àrd aig cruadhtan."
+}
+},
+{
+"k": "Design & Manufacture|Constraint",
+"gd": {
+"t": "Cuingealachadh (constraint)",
+"s": "Crìoch air an dealbhadh, leithid cosgais, meud, ùine no stuthan.",
+"e": "Anns a’ Bheurla làitheil: rudeigin a tha gad stad.",
+"x": "Is e cuingealachadh a th’ ann an buidseat de 5 not."
+}
+},
+{
+"k": "Design & Manufacture|Criterion",
+"gd": {
+"t": "Slat-tomhais (criterion)",
+"s": "Inbhe a thathar a’ cleachdadh gus dealbhadh a bhreithneachadh. Is e criteria an iolra.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e aon slat-tomhais gum feum an cathair 100 kg a ghiùlan."
+}
+},
+{
+"k": "Design & Manufacture|Design for disassembly",
+"gd": {
+"t": "Dealbhadh airson dì-chur-ri-chèile (design for disassembly)",
+"s": "A’ dealbhadh toraidh gus am bi e furasta a thoirt às a chèile airson càradh no ath-chleachdadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Le sgriubhaichean an àite glaodh bidh toradh furasta a thoirt às a chèile."
+}
+},
+{
+"k": "Design & Manufacture|Ductility",
+"gd": {
+"t": "Ductility (comas a bhith air a tharraing gu uèir)",
+"s": "Dè cho furasta ’s a ghabhas stuth a shìneadh gu uèir tana.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha deagh shìneadh-uèir aig copar, agus mar sin gabhaidh a dhèanamh na uèir."
+}
+},
+{
+"k": "Design & Manufacture|Elasticity",
+"gd": {
+"t": "Sùbailteachd (elasticity)",
+"s": "Comas stuth tilleadh dha chiad chumadh às dèidh a shìneadh no a bhrùthadh.",
+"e": "Anns a’ Bheurla làitheil: dè cho sìnteach ’s a tha rudeigin.",
+"x": "Tha sùbailteachd àrd aig fuaran."
+}
+},
+{
+"k": "Design & Manufacture|Ergonomics",
+"gd": {
+"t": "Ergonomachd (ergonomics)",
+"s": "A’ dealbhadh thoraidhean gus freagairt do chorp an duine gus am bi iad cofhurtail agus sàbhailte.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “er-go-nom-ics”.",
+"x": "Tha làmh le cumadh lùbte math airson ergonomachd."
+}
+},
+{
+"k": "Design & Manufacture|Extrusion moulding",
+"gd": {
+"t": "Mùldadh sparraidh (extrusion moulding)",
+"s": "Dòigh air cumaidhean fada a dhèanamh le bhith a’ putadh plastaig bog no meatailt tro tholl cumte (die).",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thèid pìoban plastaig a dhèanamh le mùldadh sparraidh."
+}
+},
+{
+"k": "Design & Manufacture|Fixture",
+"gd": {
+"t": "Inneal-socrachaidh (fixture)",
+"s": "Inneal a chumas an obair ann an suidheachadh fhad ’s a tha i air a dèanamh.",
+"e": "Anns a’ Bheurla làitheil: rudeigin stèidhichte ann an togalach, leithid solas.",
+"x": "Bidh greimiche a’ cumail a’ phlàta fhad ’s a thèid a tholl."
+}
+},
+{
+"k": "Design & Manufacture|Form",
+"gd": {
+"t": "Cruth (form)",
+"s": "Cumadh agus structar iomlan toraidh.",
+"e": "Anns a’ Bheurla làitheil: pàipear a lìonas tu a-steach, no buidheann bliadhna sgoile.",
+"x": "Tha cruth na cathrach cruinn."
+}
+},
+{
+"k": "Design & Manufacture|Function",
+"gd": {
+"t": "Gnìomh (function)",
+"s": "Dè airson a bheil toradh agus dè a nì e.",
+"e": "Anns a’ Bheurla làitheil: adhbhar, no pàrtaidh.",
+"x": "Is e gnìomh coire-teth uisge a ghoil."
+}
+},
+{
+"k": "Design & Manufacture|Gantt chart",
+"gd": {
+"t": "Cairt Gantt (Gantt chart)",
+"s": "Cairt bhàr a tha a’ sealltainn thaisgean agus cuin a thachras iad air loidhne-ùine.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “gant”.",
+"x": "Tha a’ chairt Gantt a’ sealltainn cuin a ghearradh, a tholl agus a pheantadh."
+}
+},
+{
+"k": "Design & Manufacture|Hardness",
+"gd": {
+"t": "Cruas (hardness)",
+"s": "Dè cho math ’s as urrainn do stuth cur an aghaidh sgrìobadh is bearraidhean.",
+"e": "Anns a’ Bheurla làitheil: tha hard a’ ciallachadh duilich.",
+"x": "Tha barrachd cruais aig stàilinn na alùmanum."
+}
+},
+{
+"k": "Design & Manufacture|Injection moulding",
+"gd": {
+"t": "Mùldadh in-stealladh (injection moulding)",
+"s": "Dòigh air pàirtean plastaig a dhèanamh. Thèid plastaig leaghte a bhrùthadh fo bhrùthadh àrd a-steach do mhùld stàilinn.",
+"e": "Anns a’ Bheurla làitheil: is e snàthad mheidigeach a th’ ann an injection.",
+"x": "Thèid breigean LEGO a dhèanamh le mùldadh in-stealladh."
+}
+},
+{
+"k": "Design & Manufacture|Intellectual property (IP)",
+"gd": {
+"t": "Seilbh inntleachdail (intellectual property, IP)",
+"s": "Dìon laghail airson beachd no dealbhadh, leithid patent, dealbhadh clàraichte, comharra-malairt no dlighe-sgrìobhaidh.",
+"e": "Anns a’ Bheurla làitheil: tha property a’ ciallachadh rudeigin a tha agad.",
+"x": "Bidh IP a’ stad chompanaidhean eile bho bhith a’ lethbhreacadh an dealbhaidh."
+}
+},
+{
+"k": "Design & Manufacture|Investment casting",
+"gd": {
+"t": "Tilgeadh bhon chèir (investment casting)",
+"s": "Dòigh air pàirtean meatailt mionaideach a dhèanamh. Thèid cumadh cèire a chòmhdachadh le ceirmeag, thèid a’ chèir a leaghadh a-mach, agus an uair sin thèid meatailt a dhòrtadh a-steach.",
+"e": "Anns a’ Bheurla làitheil: tha investment a’ ciallachadh airgead a chur ann an rudeigin.",
+"x": "Faodar seudan a dhèanamh le tilgeadh bhon chèir."
+}
+},
+{
+"k": "Design & Manufacture|Jig",
+"gd": {
+"t": "Jig (inneal-stiùiridh)",
+"s": "Inneal a stiùireas inneal-gearraidh no a chumas phàirtean gus am bi gach pàirt air a dhèanamh an aon dòigh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh jig drileadh a’ dèanamh nan tuill san aon àite gach turas."
+}
+},
+{
+"k": "Design & Manufacture|Malleability",
+"gd": {
+"t": "Malleability (comas a bhith air a chumadh le òrd no roiligeadh)",
+"s": "Dè cho furasta ’s a ghabhas stuth a bhualadh no a rolladh gu cumadh gun a bhith a’ sgàineadh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha comas bualaidh àrd aig òr."
+}
+},
+{
+"k": "Design & Manufacture|Mock-up",
+"gd": {
+"t": "Mock-up (modail làn-mheud)",
+"s": "Modail làn-mheud, gu tric à cairt no foam, a thathar a’ cleachdadh gus meud is cumadh a dheuchainn.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha mock-up cairt den chathair a’ sealltainn a bheil i cofhurtail."
+}
+},
+{
+"k": "Design & Manufacture|Model",
+"gd": {
+"t": "Modail (model)",
+"s": "Lethbhreac 3D de dhealbhadh, didseatach no corporra, a thathar a’ cleachdadh gus beachdan a dheuchainn is a shealltainn.",
+"e": "Anns a’ Bheurla làitheil: modail fasain, no lethbhreac beag dèideag.",
+"x": "Tha modail foam den fhòn a’ sealltainn a mheud."
+}
+},
+{
+"k": "Design & Manufacture|Over-moulding",
+"gd": {
+"t": "Os-mhùldadh (over-moulding)",
+"s": "A’ mùldadh plastaig bog thairis air pàirt phlastaig chruaidh, leithid grèim rubair air làimh.",
+"e": "Anns a’ Bheurla làitheil: tha over a’ ciallachadh os cionn.",
+"x": "Tha grèim os-mhùldaichte air bruis-fhiaclan."
+}
+},
+{
+"k": "Design & Manufacture|Patent",
+"gd": {
+"t": "Patent (patent)",
+"s": "Còir laghail a tha a’ stad dhaoine eile bho bhith a’ dèanamh no a’ reic innleachd ùr agad airson grunn bhliadhnaichean.",
+"e": "Anns a’ Bheurla làitheil: faodaidh patent a bhith a’ ciallachadh soilleir, no leathar lainnireach.",
+"x": "Tha patent aig an tùsaire air a’ ghlas ùr."
+}
+},
+{
+"k": "Design & Manufacture|Physiology",
+"gd": {
+"t": "Fiseòlas (physiology)",
+"s": "Mar a tha corp an duine ag obair, leithid neart fèithean agus sgìths, nuair a chleachdas e toradh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha fiosaleòighidh a’ sealltainn gum fàs daoine sgìth nuair a phutas iad luamhan trom."
+}
+},
+{
+"k": "Design & Manufacture|Planned obsolescence",
+"gd": {
+"t": "Obsolesachd dhealbhaichte (planned obsolescence)",
+"s": "A’ dealbhadh toraidh gus an stad e ag obair no gun tèid e à fasan an ceann ùine ghoirid, gus am ceannaich luchd-ceannaich fear ùr.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha bataraidh fòn nach gabh atharrachadh na eisimpleir de sheann-aimsireachadh dealbhaichte."
+}
+},
+{
+"k": "Design & Manufacture|Plasticity",
+"gd": {
+"t": "Plastachd (plasticity)",
+"s": "Comas stuth cumadh atharrachadh gu maireannach gun bhriseadh.",
+"e": "Anns a’ Bheurla làitheil: is e stuth a th’ ann am plastaig.",
+"x": "Tha plastachd àrd aig crèadh."
+}
+}
+]

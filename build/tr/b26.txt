@@ -1,0 +1,240 @@
+## Graphic Communication|Sectional shape
+zh: 剖面形状 ¦ 剖切面穿过实体时，被切开的那个面的形状。 ¦  ¦ 圆柱体的剖面形状是圆。
+pl: Kształt przekroju ¦ Kształt przeciętej ściany tam, gdzie płaszczyzna cięcia przechodzi przez bryłę. ¦  ¦ Kształt przekroju walca to okrąg.
+ur: تراش کی شکل (Sectional shape) ¦ کٹے ہوئے رخ کی شکل جہاں کاٹنے والی سطح ٹھوس چیز سے گزرتی ہے۔ ¦  ¦ بیلن کی تراش کی شکل دائرہ ہے۔
+ar: شكل المقطع (Sectional shape) ¦ شكل الوجه المقطوع حيث يمر مستوى القطع عبر جسم صلب. ¦  ¦ شكل مقطع الأسطوانة دائرة.
+uk: Форма розрізу ¦ Форма розрізаної грані там, де січна площина проходить крізь тіло. ¦  ¦ Форма розрізу циліндра — коло.
+## Graphic Communication|Sectional view
+zh: 剖视图 ¦ 显示物体内部的视图，就像它被剖切面切开了。 ¦ 日常英语中：section 是某物的一部分。 ¦ 剖视图显示了墙的厚度。
+pl: Widok w przekroju (sectional view) ¦ Widok pokazujący wnętrze przedmiotu, jakby został przecięty płaszczyzną cięcia. ¦ W zwykłym angielskim: „section” to część czegoś. ¦ Widok w przekroju pokazuje grubość ścian.
+ur: تراشی منظر (Sectional view) ¦ وہ منظر جو چیز کا اندرونی حصہ دکھاتا ہے گویا اسے کاٹنے والی سطح (cutting plane) سے کاٹا گیا ہو۔ ¦ عام انگریزی میں: section کسی چیز کا ایک حصہ ہے۔ ¦ تراشی منظر دیواروں کی موٹائی دکھاتا ہے۔
+ar: المنظر المقطعي (Sectional view) ¦ منظر يُظهر داخل جسم كما لو قُطع بمستوى قطع. ¦ في الإنجليزية اليومية: «section» جزء من شيء. ¦ يُظهر المنظر المقطعي سُمك الجدران.
+uk: Вигляд у розрізі ¦ Вигляд, що показує внутрішню частину предмета, наче його розрізала січна площина. ¦ У звичайній англійській: section — частина чогось. ¦ Вигляд у розрізі показує товщину стінок.
+## Graphic Communication|Sectioned exploded view
+zh: 剖切爆炸图 ¦ 把外面一部分剖掉的爆炸图，既显示零件的顺序，也显示内部。 ¦  ¦ 剖切爆炸图显示外壳里面的零件。
+pl: Rysunek rozstrzelony w przekroju ¦ Rysunek rozstrzelony z odciętą częścią zewnętrzną, pokazujący i kolejność części, i wnętrze. ¦  ¦ Rysunek rozstrzelony w przekroju pokazuje części wewnątrz obudowy.
+ur: تراشی ایکسپلوڈڈ ویو (Sectioned exploded view) ¦ ایکسپلوڈڈ ویو جس میں باہر کا کچھ حصہ کاٹ دیا گیا ہو تاکہ پرزوں کی ترتیب اور اندر کا حصہ دونوں نظر آئیں۔ ¦  ¦ تراشی ایکسپلوڈڈ ویو خول کے اندر کے پرزے دکھاتا ہے۔
+ar: المنظر المفكَّك المقطعي (Sectioned exploded view) ¦ منظر مفكَّك قُطع فيه جزء من الخارج ليُظهر ترتيب الأجزاء والداخل معًا. ¦  ¦ يُظهر المنظر المفكَّك المقطعي الأجزاء داخل الغلاف.
+uk: Розібраний вигляд у розрізі ¦ Розібраний вигляд із частково знятою зовнішньою частиною, що показує і порядок деталей, і внутрішню частину. ¦  ¦ Розібраний вигляд у розрізі показує деталі всередині корпусу.
+## Graphic Communication|Serif
+zh: 衬线 ¦ 字母主笔画末端的小笔画。Times New Roman 是带衬线的字体。 ¦ 日常英语中：不是常用词。 ¦ 报纸上的字母笔画末端常有衬线。
+pl: Szeryf (serif) ¦ Mała kreska na końcu głównej kreski litery. Times New Roman to krój pisma z szeryfami. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Litery w gazecie często mają szeryfy na końcach kresek.
+ur: سیرف (Serif) ¦ حرف کی اصل لکیر کے سرے پر چھوٹی سی لکیر۔ Times New Roman سیرف والا ٹائپ فیس ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اخبار کے حروف کی لکیروں کے سروں پر اکثر سیرف ہوتے ہیں۔
+ar: الزائدة (Serif) ¦ الخط الصغير في نهاية الخط الرئيسي للحرف. Times New Roman خط ذو زوائد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ كثيرًا ما تكون لحروف الجريدة زوائد (serifs) في نهايات خطوطها.
+uk: Засічка (serif) ¦ Маленький штрих наприкінці основного штриха літери. Times New Roman — гарнітура із засічками. ¦ У звичайній англійській: це не повсякденне слово. ¦ Літери в газеті часто мають засічки на кінцях штрихів.
+## Graphic Communication|Serif font
+zh: 衬线字体 ¦ 带有衬线的字体，衬线是字母末端的小笔画。Times New Roman 是衬线字体。 ¦ 日常英语中：不是常用词。 ¦ 报告的正文使用衬线字体。
+pl: Czcionka szeryfowa ¦ Czcionka z szeryfami, czyli małymi kreskami na końcach liter. Times New Roman jest czcionką szeryfową. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj czcionki szeryfowej do tekstu zasadniczego raportu.
+ur: سیرف فونٹ (Serif font) ¦ ایسا فونٹ جس میں سیرف ہوں، یعنی حروف کے سروں پر چھوٹی لکیریں۔ Times New Roman سیرف فونٹ ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ رپورٹ کے بنیادی متن کے لیے سیرف فونٹ استعمال کریں۔
+ar: الخط ذو الزوائد (Serif font) ¦ خط له زوائد (serifs)، وهي خطوط صغيرة في نهايات الحروف. Times New Roman خط ذو زوائد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم خطًا ذا زوائد لنص التقرير الأساسي.
+uk: Шрифт із засічками ¦ Шрифт, що має засічки — маленькі штрихи на кінцях літер. Times New Roman — шрифт із засічками. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте шрифт із засічками для основного тексту звіту.
+## Graphic Communication|Serif type
+zh: 衬线字型 ¦ 带有衬线的字型，衬线是字母末端的小笔画。Times New Roman 是衬线字体。 ¦ 日常英语中：不是常用词。 ¦ 书中的长篇文字常用衬线字型。
+pl: Pismo szeryfowe ¦ Pismo z szeryfami, czyli małymi kreskami na końcach liter. Times New Roman jest krojem szeryfowym. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Pismo szeryfowe często używa się do długich fragmentów tekstu w książkach.
+ur: سیرف ٹائپ (Serif type) ¦ ایسا ٹائپ جس میں سیرف ہوں، یعنی حروف کے سروں پر چھوٹی لکیریں۔ Times New Roman سیرف ٹائپ فیس ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کتابوں میں لمبی تحریر کے لیے اکثر سیرف ٹائپ استعمال ہوتا ہے۔
+ar: الحروف ذات الزوائد (Serif type) ¦ حروف لها زوائد (serifs)، وهي خطوط صغيرة في نهايات الحروف. Times New Roman خط ذو زوائد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم الحرف ذو الزوائد كثيرًا للنصوص الطويلة في الكتب.
+uk: Шрифт із засічками (type) ¦ Шрифт, що має засічки — маленькі штрихи на кінцях літер. Times New Roman — гарнітура із засічками. ¦ У звичайній англійській: це не повсякденне слово. ¦ Шрифт із засічками часто використовують для довгих текстів у книжках.
+## Graphic Communication|Set square
+zh: 三角板 ¦ 一种三角形的绘图工具，有一个直角，用来画 90、45、30 或 60 度的线。 ¦ 日常英语中：square 可以是正方形，也可以是城镇里的广场。 ¦ 用 30-60 度三角板画等轴测轴。
+pl: Ekierka (set square) ¦ Trójkątne narzędzie kreślarskie z kątem prostym, do rysowania linii pod kątem 90, 45, 30 lub 60 stopni. ¦ W zwykłym angielskim: „square” to kwadrat albo plac w mieście. ¦ Użyj ekierki 30-60, aby narysować osie izometryczne.
+ur: سیٹ اسکوائر / تکونی فٹا (Set square) ¦ تکون نما ڈرائنگ کا اوزار جس میں قائمہ زاویہ ہوتا ہے، 90، 45، 30 یا 60 ڈگری کی لکیریں بنانے کے لیے۔ ¦ عام انگریزی میں: square ایک شکل (مربع) یا شہر کا کھلا چوک ہو سکتا ہے۔ ¦ آئسومیٹرک محور بنانے کے لیے 30-60 سیٹ اسکوائر استعمال کریں۔
+ar: المثلث (Set square) ¦ أداة رسم على شكل مثلث بزاوية قائمة، تُستخدم لرسم خطوط بزاوية 90 أو 45 أو 30 أو 60 درجة. ¦ في الإنجليزية اليومية: «square» قد يكون شكلًا (مربع) أو ساحة في بلدة. ¦ استخدم مثلث 30-60 لرسم المحاور الأيزومترية.
+uk: Косинець (set square) ¦ Трикутний креслярський інструмент із прямим кутом для проведення ліній під 90, 45, 30 чи 60 градусів. ¦ У звичайній англійській: square — квадрат або площа в місті. ¦ Використайте косинець 30-60, щоб накреслити ізометричні осі.
+## Graphic Communication|Shadow
+zh: 阴影 ¦ 物体挡住光线形成的暗区。它增加深度和真实感。 ¦ 日常英语中：与日常含义相同。 ¦ 在产品下面加阴影，这样它看起来就不会像悬浮着。
+pl: Cień (shadow) ¦ Ciemny obszar tam, gdzie przedmiot zasłania światło. Dodaje głębi i realizmu. ¦ Tak samo jak w zwykłym angielskim. ¦ Dodaj cień pod produktem, aby nie wyglądał, jakby unosił się w powietrzu.
+ur: سایہ (Shadow) ¦ تاریک حصہ جہاں کوئی چیز روشنی کو روکتی ہے۔ یہ گہرائی اور حقیقت پسندی بڑھاتا ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ مصنوعہ کے نیچے سایہ ڈالیں تاکہ وہ ہوا میں تیرتا نہ لگے۔
+ar: الظل (Shadow) ¦ منطقة داكنة حيث يحجب جسم الضوء. يضيف عمقًا وواقعية. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ أضف ظلًّا تحت المنتج حتى لا يبدو كأنه عائم.
+uk: Тінь ¦ Темна ділянка там, де предмет затуляє світло. Додає глибини й реалістичності. ¦ У звичайній англійській: те саме. ¦ Додайте тінь під виробом, щоб він не виглядав так, наче висить у повітрі.
+## Graphic Communication|Shape
+zh: 形状（平面形） ¦ 由线或曲线围成的平面封闭区域，例如圆或正方形。 ¦ 日常英语中：与日常含义相同。 ¦ 圆是一种形状。
+pl: Figura (shape) ¦ Płaski, zamknięty obszar ograniczony liniami lub krzywymi, na przykład koło lub kwadrat. ¦ Tak samo jak w zwykłym angielskim. ¦ Koło jest figurą.
+ur: شکل (Shape) ¦ لکیروں یا منحنیوں سے بنا چپٹا بند علاقہ، جیسے دائرہ یا مربع۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ دائرہ ایک شکل ہے۔
+ar: الشكل (Shape) ¦ منطقة مسطحة مغلقة تكوّنها خطوط أو منحنيات، مثل الدائرة أو المربع. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ الدائرة شكل.
+uk: Фігура (shape) ¦ Плоска замкнена ділянка, утворена лініями чи кривими, наприклад коло чи квадрат. ¦ У звичайній англійській: те саме. ¦ Коло — фігура.
+## Graphic Communication|Shell feature
+zh: 抽壳特征 ¦ 一种 CAD 操作，把实体掏空，只留下一定厚度的壁。可以去掉一个面使它开口。 ¦ 日常英语中：硬的外壳，例如蛋壳。 ¦ 用抽壳特征把盒子掏空，壁厚 2 毫米。
+pl: Operacja wydrążenia (shell feature) ¦ Operacja CAD, która drąży bryłę, zostawiając ścianki o zadanej grubości. Można usunąć ścianę, aby otworzyć bryłę. ¦ W zwykłym angielskim: twarda zewnętrzna osłona, na przykład skorupka jajka. ¦ Użyj wydrążenia, aby zrobić puste pudełko o ściankach 2 mm.
+ur: شیل فیچر (Shell feature) ¦ CAD کا عمل جو ٹھوس چیز کو کھوکھلا کر دیتا ہے اور مقررہ موٹائی کی دیواریں چھوڑ دیتا ہے۔ آپ ایک رخ ہٹا کر اسے کھلا بنا سکتے ہیں۔ ¦ عام انگریزی میں: سخت بیرونی غلاف، جیسے انڈے کا چھلکا۔ ¦ 2 ملی میٹر کی دیواروں والا کھوکھلا ڈبہ بنانے کے لیے شیل فیچر استعمال کریں۔
+ar: ميزة التجويف (Shell feature) ¦ عملية في CAD تفرّغ جسمًا صلبًا وتترك جدرانًا بسُمك محدد. يمكنك إزالة وجه لجعله مفتوحًا. ¦ في الإنجليزية اليومية: غلاف خارجي صلب، مثل قشرة البيضة. ¦ استخدم ميزة التجويف لجعل الصندوق مجوّفًا بجدران 2 ملم.
+uk: Оболонка (shell feature) ¦ Операція CAD, що робить тіло порожнистим, залишаючи стінки заданої товщини. Можна видалити грань, щоб зробити його відкритим. ¦ У звичайній англійській: тверде зовнішнє покриття, наприклад шкаралупа яйця. ¦ Використайте оболонку, щоб зробити коробку порожнистою зі стінками 2 мм.
+## Graphic Communication|Single-page format
+zh: 单页格式 ¦ 设计在一页上的版面，例如海报、传单或广告。 ¦ 日常英语中：与日常含义相同：一页。 ¦ 传单是单页格式。
+pl: Format jednostronicowy ¦ Układ zaprojektowany na jednej stronie, na przykład plakat, ulotka lub reklama. ¦ Tak samo jak w zwykłym angielskim: jedna strona. ¦ Ulotka jest formatem jednostronicowym.
+ur: ایک صفحے کی شکل (Single-page format) ¦ ایک ہی صفحے پر بنایا گیا لے آؤٹ، جیسے پوسٹر، فلائر یا اشتہار۔ ¦ عام انگریزی میں: وہی مطلب: ایک صفحہ۔ ¦ فلائر ایک صفحے کی شکل ہے۔
+ar: التنسيق أحادي الصفحة (Single-page format) ¦ تخطيط مصمَّم على صفحة واحدة، مثل ملصق أو نشرة أو إعلان. ¦ في الإنجليزية اليومية: المعنى نفسه: صفحة واحدة. ¦ النشرة تنسيق أحادي الصفحة.
+uk: Односторінковий формат ¦ Макет, розроблений на одній сторінці, наприклад плакат, листівка чи оголошення. ¦ У звичайній англійській: те саме: одна сторінка. ¦ Листівка — односторінковий формат.
+## Graphic Communication|Single-point perspective
+zh: 单点透视 ¦ 一种透视图，有一个面与画面平行，所有向远处延伸的线都交于一个灭点。 ¦  ¦ 走廊的单点透视有一个灭点。
+pl: Perspektywa jednopunktowa (single-point) ¦ Rysunek perspektywiczny, w którym jedna ściana jest równoległa do obrazu. Wszystkie linie oddalające się zbiegają się w jednym punkcie zbiegu. ¦  ¦ Perspektywa jednopunktowa korytarza ma jeden punkt zbiegu.
+ur: ایک نقطے کی پرسپیکٹو (Single-point perspective) ¦ پرسپیکٹو ڈرائنگ جس میں ایک رخ تصویر کے متوازی ہوتا ہے۔ دور جاتی تمام لکیریں ایک ہی غائب ہونے والے نقطے پر ملتی ہیں۔ ¦  ¦ راہداری کی ایک نقطے کی پرسپیکٹو میں ایک غائب ہونے والا نقطہ ہوتا ہے۔
+ar: المنظور بنقطة واحدة (Single-point perspective) ¦ رسم منظوري يكون فيه وجه واحد موازيًا للصورة. تلتقي كل الخطوط الذاهبة بعيدًا عند نقطة تلاشٍ واحدة. ¦  ¦ للمنظور بنقطة واحدة للممر نقطة تلاشٍ واحدة.
+uk: Одноточкова перспектива (single-point) ¦ Перспективне креслення, де одна грань паралельна картині. Усі лінії, що йдуть удалину, сходяться в одній точці сходу. ¦  ¦ Одноточкова перспектива коридору має одну точку сходу.
+## Graphic Communication|Site plan (Block plan)
+zh: 总平面图（总图） ¦ 显示建筑在其土地上位置的图。 ¦  ¦ 总平面图显示房子、花园和道路。
+pl: Plan zagospodarowania działki (site plan / block plan) ¦ Rysunek pokazujący położenie budynku na działce. ¦  ¦ Plan zagospodarowania pokazuje dom, ogród i drogę.
+ur: سائٹ پلان / بلاک پلان (Site plan) ¦ ڈرائنگ جو عمارت کی جگہ اس کی زمین پر دکھاتی ہے۔ ¦  ¦ سائٹ پلان گھر، باغ اور سڑک دکھاتا ہے۔
+ar: مخطط الموقع العام (Site plan / Block plan) ¦ رسم يُظهر موضع مبنى على أرضه. ¦  ¦ يُظهر مخطط الموقع المنزل والحديقة والطريق.
+uk: Генплан ділянки (site plan / block plan) ¦ Креслення, що показує розташування будівлі на її ділянці. ¦  ¦ Генплан показує будинок, сад і дорогу.
+## Graphic Communication|Sketch
+zh: 草图（CAD 草图） ¦ 一个二维形状或一组线条，是 CAD 特征的起点。 ¦ 日常英语中：一幅快速画成的画，或者一个短小的喜剧小品。 ¦ 画出轮廓的草图，再把它拉伸。
+pl: Szkic (sketch) ¦ Kształt 2D lub zestaw linii, który jest punktem wyjścia dla operacji CAD. ¦ W zwykłym angielskim: szybki rysunek albo krótka scenka komediowa. ¦ Narysuj szkic profilu, a potem go wyciągnij.
+ur: اسکیچ (Sketch) ¦ 2D شکل یا لکیروں کا مجموعہ جو CAD فیچر کا نقطۂ آغاز ہو۔ ¦ عام انگریزی میں: تیزی سے بنائی گئی ڈرائنگ، یا چھوٹا مزاحیہ منظر۔ ¦ پروفائل کا اسکیچ بنائیں اور پھر اسے ایکسٹروڈ کریں۔
+ar: المخطط (Sketch) ¦ شكل ثنائي الأبعاد أو مجموعة خطوط هي نقطة البداية لميزة CAD. ¦ في الإنجليزية اليومية: رسم سريع، أو مشهد كوميدي قصير. ¦ ارسم مخططًا للمقطع ثم ابثقه.
+uk: Ескіз (sketch) ¦ 2D-форма чи набір ліній, що є відправною точкою для елемента CAD. ¦ У звичайній англійській: швидкий малюнок або короткий комедійний скетч. ¦ Накресліть ескіз профілю, а потім видавіть його.
+## Graphic Communication|Sketch plane
+zh: 草图平面 ¦ 在三维 CAD 中选来绘制新的二维草图的平面。 ¦ 日常英语中：plane 也指飞机。 ¦ 选择前面作为草图平面。
+pl: Płaszczyzna szkicu ¦ Płaska powierzchnia wybrana w 3D CAD do narysowania nowego szkicu 2D. ¦ W zwykłym angielskim: „plane” to też samolot. ¦ Wybierz przednią ścianę jako płaszczyznę szkicu.
+ur: اسکیچ پلین (Sketch plane) ¦ 3D CAD میں وہ چپٹی سطح جو نیا 2D اسکیچ بنانے کے لیے چنی جاتی ہے۔ ¦ عام انگریزی میں: plane کا مطلب ہوائی جہاز بھی ہے۔ ¦ سامنے کے رخ کو اسکیچ پلین کے طور پر منتخب کریں۔
+ar: مستوى المخطط (Sketch plane) ¦ السطح المستوية المختارة في CAD ثلاثي الأبعاد لرسم مخطط ثنائي الأبعاد جديد. ¦ في الإنجليزية اليومية: «plane» تعني أيضًا طائرة. ¦ اختر الوجه الأمامي مستوى للمخطط.
+uk: Площина ескіза ¦ Плоска поверхня, обрана в 3D CAD для малювання нового 2D-ескіза. ¦ У звичайній англійській: plane — також літак. ¦ Виберіть передню грань як площину ескіза.
+## Graphic Communication|Society
+zh: 社会 ¦ 受图形、广告和易用性影响的更广泛的人群。 ¦ 日常英语中：有共同兴趣的一群人（协会），或者一般的人群。 ¦ 广告通过影响人们买什么来影响社会。
+pl: Społeczeństwo ¦ Szersza społeczność ludzi, na które wpływa grafika, reklama i łatwość użytkowania. ¦ W zwykłym angielskim: grupa ludzi o wspólnym zainteresowaniu (towarzystwo) albo ludzie w ogóle. ¦ Reklama może wpływać na społeczeństwo, kształtując to, co ludzie kupują.
+ur: معاشرہ (Society) ¦ لوگوں کی وسیع برادری جو گرافکس، اشتہارات اور چیزوں کے استعمال میں آسانی سے متاثر ہوتی ہے۔ ¦ عام انگریزی میں: مشترک دلچسپی رکھنے والے لوگوں کا گروہ (انجمن)، یا عام لوگ۔ ¦ اشتہار لوگوں کی خریداری کو ڈھال کر معاشرے پر اثر ڈال سکتا ہے۔
+ar: المجتمع (Society) ¦ المجتمع الأوسع من الناس الذين تؤثر فيهم الرسوم والإعلان وسهولة استخدام الأشياء. ¦ في الإنجليزية اليومية: مجموعة من الناس تجمعهم هواية (جمعية)، أو الناس عمومًا. ¦ يمكن أن يؤثر الإعلان في المجتمع بتشكيل ما يشتريه الناس.
+uk: Суспільство ¦ Ширша спільнота людей, на яких впливають графіка, реклама й зручність користування речами. ¦ У звичайній англійській: товариство — група людей зі спільними інтересами, або люди загалом. ¦ Реклама може впливати на суспільство, формуючи те, що люди купують.
+## Graphic Communication|Software
+zh: 软件 ¦ 计算机程序，例如 CAD、桌面排版和图像编辑程序。 ¦ 日常英语中：与日常含义相同：程序，而不是实体部件。 ¦ 用 CAD 软件给产品建模。
+pl: Oprogramowanie (software) ¦ Programy komputerowe, na przykład CAD, DTP i programy do edycji obrazów. ¦ Tak samo jak w zwykłym angielskim: programy, a nie fizyczne części. ¦ Oprogramowanie CAD służy do modelowania produktu.
+ur: سافٹ ویئر (Software) ¦ کمپیوٹر پروگرام، جیسے CAD، DTP اور تصویر ایڈٹ کرنے کے پروگرام۔ ¦ عام انگریزی میں: وہی مطلب: پروگرام، نہ کہ مادی پرزے۔ ¦ مصنوعہ کا ماڈل بنانے کے لیے CAD سافٹ ویئر استعمال ہوتا ہے۔
+ar: البرمجيات (Software) ¦ برامج الحاسوب، مثل برامج CAD والنشر المكتبي وتحرير الصور. ¦ في الإنجليزية اليومية: المعنى نفسه: برامج لا أجزاء مادية. ¦ يُستخدم برنامج CAD لنمذجة المنتج.
+uk: Програмне забезпечення (software) ¦ Комп'ютерні програми, наприклад CAD, DTP і програми для редагування зображень. ¦ У звичайній англійській: те саме: програми, а не фізичні частини. ¦ Програму CAD використовують для моделювання виробу.
+## Graphic Communication|Solid model
+zh: 实体模型 ¦ 既有外部又有内部体积的三维模型，是一个完整的实心物体。 ¦ 日常英语中：与日常含义相同：不是空心的，也不是液体。 ¦ 实体模型可以用来计算零件的质量。
+pl: Model bryłowy (solid model) ¦ Model 3D, który ma objętość wewnątrz, nie tylko powierzchnię zewnętrzną. Jest kompletnym obiektem bryłowym. ¦ Tak samo jak w zwykłym angielskim: nie pusty i nie płynny. ¦ Model bryłowy pozwala obliczyć masę części.
+ur: ٹھوس ماڈل (Solid model) ¦ 3D ماڈل جس کا باہر کے ساتھ اندر کا حجم بھی ہو۔ یہ مکمل ٹھوس چیز ہے۔ ¦ عام انگریزی میں: وہی مطلب: کھوکھلا نہیں، مائع نہیں۔ ¦ ٹھوس ماڈل سے پرزے کی کمیت (mass) نکالی جا سکتی ہے۔
+ar: النموذج الصلب (Solid model) ¦ نموذج ثلاثي الأبعاد له حجم داخلي إضافة إلى الخارج. هو جسم صلب كامل. ¦ في الإنجليزية اليومية: المعنى نفسه: ليس مجوّفًا ولا سائلًا. ¦ يمكن استخدام النموذج الصلب لحساب كتلة القطعة.
+uk: Суцільна модель (solid model) ¦ 3D-модель, що має внутрішній об'єм, а не лише зовнішню поверхню. Це повноцінний суцільний предмет. ¦ У звичайній англійській: те саме: не порожній і не рідина. ¦ За суцільною моделлю можна обчислити масу деталі.
+## Graphic Communication|Spatial awareness
+zh: 空间意识 ¦ 在脑海中想象三维物体、转动它们并理解各部分如何配合的能力。 ¦ 日常英语中：spatial 的意思是与空间有关的。 ¦ 空间意识帮助你从立面图想象出平面图。
+pl: Orientacja przestrzenna (spatial awareness) ¦ Umiejętność wyobrażania sobie przedmiotów 3D, obracania ich w myślach i rozumienia, jak części do siebie pasują. ¦ W zwykłym angielskim: „spatial” znaczy związany z przestrzenią. ¦ Orientacja przestrzenna pomaga wyobrazić sobie plan na podstawie widoku z przodu.
+ur: مکانی آگاہی (Spatial awareness) ¦ 3D چیزوں کا تصور کرنے، انہیں ذہن میں گھمانے اور سمجھنے کی صلاحیت کہ پرزے کیسے جڑتے ہیں۔ ¦ عام انگریزی میں: spatial کا مطلب جگہ (space) سے متعلق۔ ¦ مکانی آگاہی ایلیویشن (elevation) سے پلان کا تصور کرنے میں مدد دیتی ہے۔
+ar: الوعي المكاني (Spatial awareness) ¦ القدرة على تخيّل أجسام ثلاثية الأبعاد وتدويرها في ذهنك وفهم كيف تتركّب الأجزاء معًا. ¦ في الإنجليزية اليومية: «spatial» تعني متعلق بالفضاء أو المكان. ¦ يساعدك الوعي المكاني على تخيّل المسقط الأفقي من المسقط الأمامي (elevation).
+uk: Просторове мислення (spatial awareness) ¦ Здатність уявляти 3D-предмети, обертати їх подумки й розуміти, як деталі з'єднуються. ¦ У звичайній англійській: spatial означає «пов'язаний із простором». ¦ Просторове мислення допомагає уявити план за виглядом спереду (elevation).
+## Graphic Communication|Sphere
+zh: 球体 ¦ 完全圆的三维形状。表面上每一点到球心的距离都相同。 ¦ 日常英语中：与日常含义相同：球的形状。 ¦ 足球是球体。
+pl: Kula (sphere) ¦ Idealnie okrągła bryła 3D. Każdy punkt powierzchni jest w tej samej odległości od środka. ¦ Tak samo jak w zwykłym angielskim: kształt piłki. ¦ Piłka nożna jest kulą.
+ur: کرہ (Sphere) ¦ بالکل گول 3D شکل۔ سطح کا ہر نقطہ مرکز سے ایک ہی فاصلے پر ہوتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: گیند کی شکل۔ ¦ فٹبال کرہ ہے۔
+ar: الكرة (Sphere) ¦ شكل ثلاثي الأبعاد مستدير تمامًا. كل نقطة على السطح على المسافة نفسها من المركز. ¦ في الإنجليزية اليومية: المعنى نفسه: شكل الكرة. ¦ كرة القدم كرة (sphere).
+uk: Куля (sphere) ¦ Ідеально кругла 3D-форма. Кожна точка поверхні однаково віддалена від центра. ¦ У звичайній англійській: те саме: форма м'яча. ¦ Футбольний м'яч — куля.
+## Graphic Communication|Spiral
+zh: 平面螺线 ¦ 一条平面曲线，围绕一点盘旋并越来越远离它。三维的弹簧形状叫 helix（螺旋线），不是 spiral。 ¦ 日常英语中：与日常含义相同：一圈一圈绕着转的形状。 ¦ 手表的发条是平面螺线，圈簧是螺旋线（helix）。
+pl: Spirala (spiral) ¦ Płaska krzywa, która owija się wokół punktu i coraz bardziej się od niego oddala. Przestrzenny kształt sprężyny nazywa się helisą (helix), a nie spiralą. ¦ Tak samo jak w zwykłym angielskim: kształt, który kręci się coraz dalej. ¦ Sprężyna zegarka jest spiralą płaską. Sprężyna śrubowa jest helisą.
+ur: سرپل / سپائرل (Spiral) ¦ چپٹی منحنی جو ایک نقطے کے گرد لپٹتی ہے اور اس سے دور ہوتی جاتی ہے۔ تین ابعادی اسپرنگ شکل کو ہیلکس (helix) کہتے ہیں، سپائرل نہیں۔ ¦ عام انگریزی میں: وہی مطلب: گول گول گھومتی شکل۔ ¦ گھڑی کا اسپرنگ چپٹا سپائرل ہے۔ کوائل اسپرنگ ہیلکس ہے۔
+ar: الحلزون المسطح (Spiral) ¦ منحنى مسطح يلتف حول نقطة ويبتعد عنها أكثر فأكثر. شكل النابض ثلاثي الأبعاد يُسمى لولبًا (helix) لا spiral. ¦ في الإنجليزية اليومية: المعنى نفسه: شكل يلتف دورة بعد دورة. ¦ نابض الساعة حلزون مسطح. النابض الملفوف لولب (helix).
+uk: Спіраль (spiral) ¦ Плоска крива, що обвивається навколо точки й дедалі віддаляється від неї. Просторова форма пружини називається гвинтовою лінією (helix), а не спіраллю. ¦ У звичайній англійській: те саме: форма, що витком за витком обвивається. ¦ Пружина годинника — плоска спіраль. Гвинтова пружина — це helix.
+## Graphic Communication|Square crop
+zh: 方形裁切 ¦ 把图片裁成四边相等的正方形（1:1）。 ¦ 日常英语中：crop 是农民种的农作物。 ¦ 社交媒体图片使用方形裁切。
+pl: Kadr kwadratowy (square crop) ¦ Przycięcie obrazu do kwadratu o równych bokach (1:1). ¦ W zwykłym angielskim: „crop” to uprawa rolnika. ¦ Użyj kadru kwadratowego do obrazu w mediach społecznościowych.
+ur: مربع کراپ (Square crop) ¦ تصویر کو برابر اطراف والے مربع (1:1) میں کاٹنا۔ ¦ عام انگریزی میں: crop کا مطلب کسان کی اگائی ہوئی فصل ہے۔ ¦ سوشل میڈیا کی تصویر کے لیے مربع کراپ استعمال کریں۔
+ar: القص المربع (Square crop) ¦ قصّ الصورة إلى مربع متساوي الأضلاع (1:1). ¦ في الإنجليزية اليومية: «crop» محصول يزرعه المزارع. ¦ استخدم القص المربع لصورة وسائل التواصل الاجتماعي.
+uk: Квадратне кадрування (square crop) ¦ Обрізання зображення до квадрата з рівними сторонами (1:1). ¦ У звичайній англійській: crop — врожай, який вирощує фермер. ¦ Використайте квадратне кадрування для зображення в соцмережах.
+## Graphic Communication|Station point
+zh: 视点（站点） ¦ 用来作透视图的观察者眼睛的位置。 ¦ 日常英语中：station 是火车站或公交站。 ¦ 在平面图下方标出视点。
+pl: Punkt stania (station point) ¦ Położenie oka obserwatora użyte do skonstruowania rysunku perspektywicznego. ¦ W zwykłym angielskim: „station” to stacja kolejowa lub przystanek autobusowy. ¦ Zaznacz punkt stania poniżej planu.
+ur: اسٹیشن پوائنٹ (Station point) ¦ دیکھنے والے کی آنکھ کی جگہ جو پرسپیکٹو ڈرائنگ بنانے کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: station ریلوے یا بس کا اسٹاپ ہے۔ ¦ پلان کے نیچے اسٹیشن پوائنٹ نشان زد کریں۔
+ar: نقطة الوقوف (Station point) ¦ موضع عين المشاهد المستخدم لإنشاء رسم منظوري. ¦ في الإنجليزية اليومية: «station» محطة قطار أو حافلة. ¦ علّم نقطة الوقوف أسفل المسقط الأفقي.
+uk: Точка стояння (station point) ¦ Положення ока глядача, що використовується для побудови перспективного креслення. ¦ У звичайній англійській: station — залізнична чи автобусна станція. ¦ Позначте точку стояння під планом.
+## Graphic Communication|Stepped section
+zh: 阶梯剖视 ¦ 剖切面分阶梯改变方向的剖视，用来穿过好几个特征。 ¦ 日常英语中：step 是脚的一步。 ¦ 阶梯剖视穿过两个深度不同的孔。
+pl: Przekrój schodkowy ¦ Przekrój, w którym płaszczyzna cięcia zmienia kierunek schodkowo, aby przejść przez kilka elementów. ¦ W zwykłym angielskim: „step” to krok. ¦ Przekrój schodkowy przechodzi przez dwa otwory o różnej głębokości.
+ur: سیڑھی دار تراش (Stepped section) ¦ ایسی تراش جس میں کاٹنے والی سطح کئی خصوصیات سے گزرنے کے لیے زینوں کی طرح سمت بدلتی ہے۔ ¦ عام انگریزی میں: step پاؤں کی حرکت (قدم) ہے۔ ¦ سیڑھی دار تراش مختلف گہرائی والے دو سوراخوں سے گزرتی ہے۔
+ar: المقطع المتدرّج (Stepped section) ¦ مقطع يغيّر فيه مستوى القطع اتجاهه على شكل درجات ليمر عبر عدة ميزات. ¦ في الإنجليزية اليومية: «step» حركة القدم (خطوة). ¦ يمر المقطع المتدرّج عبر ثقبين بعمقين مختلفين.
+uk: Східчастий розріз ¦ Розріз, де січна площина змінює напрямок сходинками, щоб пройти крізь кілька елементів. ¦ У звичайній англійській: step — рух ноги (крок). ¦ Східчастий розріз проходить крізь два отвори різної глибини.
+## Graphic Communication|Stock component
+zh: 标准件（库存件） ¦ 外购的标准零件，例如螺钉、轴承或合页。你从零件库中插入它，而不是自己建模。 ¦ 日常英语中：stock 的意思是为销售而存放的货物（库存）。 ¦ 合页使用标准件。
+pl: Element standardowy (stock component) ¦ Standardowa część kupowana gotowa, na przykład śruba, łożysko lub zawias. Wstawiasz ją z biblioteki zamiast modelować. ¦ W zwykłym angielskim: „stock” to towar przechowywany na sprzedaż (zapas). ¦ Użyj elementu standardowego dla zawiasu.
+ur: اسٹاک کمپوننٹ (Stock component) ¦ معیاری پرزہ جو خرید کر لایا جاتا ہے، جیسے پیچ، بیئرنگ یا قبضہ۔ آپ اسے ماڈل بنانے کی بجائے لائبریری سے ڈالتے ہیں۔ ¦ عام انگریزی میں: stock کا مطلب بیچنے کے لیے رکھا ہوا سامان (ذخیرہ)۔ ¦ قبضے کے لیے اسٹاک کمپوننٹ استعمال کریں۔
+ar: مكوّن جاهز (Stock component) ¦ قطعة قياسية تُشترى جاهزة، مثل مسمار أو محمل أو مفصلة. تُدرجها من مكتبة بدل نمذجتها. ¦ في الإنجليزية اليومية: «stock» بضائع مخزّنة للبيع (مخزون). ¦ استخدم مكوّنًا جاهزًا للمفصلة.
+uk: Стандартний компонент (stock component) ¦ Стандартна деталь, що закуповується, наприклад гвинт, підшипник чи завіса. Її вставляють із бібліотеки замість моделювання. ¦ У звичайній англійській: stock — товари, що зберігаються для продажу (запас). ¦ Використайте стандартний компонент для завіси.
+## Graphic Communication|Stock model
+zh: 现成模型（库存模型） ¦ 现成的三维模型，用作装配体的基础或参考。 ¦ 日常英语中：stock 的意思是为销售而存放的货物（库存）。 ¦ 把螺钉的现成模型插入装配体。
+pl: Model standardowy (stock model) ¦ Gotowy model 3D używany jako baza lub odniesienie w złożeniu. ¦ W zwykłym angielskim: „stock” to towar przechowywany na sprzedaż (zapas). ¦ Wstaw do złożenia model standardowy śruby.
+ur: اسٹاک ماڈل (Stock model) ¦ تیار 3D ماڈل جو اسمبلی میں بنیاد یا حوالے کے طور پر استعمال ہو۔ ¦ عام انگریزی میں: stock کا مطلب بیچنے کے لیے رکھا ہوا سامان (ذخیرہ)۔ ¦ اسمبلی میں پیچ کا اسٹاک ماڈل ڈالیں۔
+ar: نموذج جاهز (Stock model) ¦ نموذج ثلاثي الأبعاد جاهز يُستخدم أساسًا أو مرجعًا في تجميع. ¦ في الإنجليزية اليومية: «stock» بضائع مخزّنة للبيع (مخزون). ¦ أدرج نموذجًا جاهزًا لمسمار في التجميع.
+uk: Стандартна модель (stock model) ¦ Готова 3D-модель, що використовується як основа чи довідка у складанні. ¦ У звичайній англійській: stock — товари, що зберігаються для продажу (запас). ¦ Вставте стандартну модель гвинта у складання.
+## Graphic Communication|Storyboard
+zh: 故事板（分镜头脚本） ¦ 一组按顺序排列的小图，显示动画或视频计划中的各个场景。 ¦ 日常英语中：用图画展示的故事计划。 ¦ 给这个动画画一个六格的故事板。
+pl: Scenorys (storyboard) ¦ Zestaw małych rysunków w kolejności, pokazujących zaplanowane sceny animacji lub filmu. ¦ W zwykłym angielskim: plan opowieści pokazany w obrazkach. ¦ Narysuj scenorys z sześciu kadrów do animacji.
+ur: اسٹوری بورڈ (Storyboard) ¦ ترتیب سے چھوٹی ڈرائنگز کا مجموعہ جو اینیمیشن یا ویڈیو کے منصوبہ بند مناظر دکھاتا ہے۔ ¦ عام انگریزی میں: کہانی کا منصوبہ جو تصویروں میں دکھایا جائے۔ ¦ اینیمیشن کے لیے چھ فریموں کا اسٹوری بورڈ بنائیں۔
+ar: اللوحة القصصية (Storyboard) ¦ مجموعة رسوم صغيرة بالترتيب تُظهر مشاهد مخطَّطة لرسم متحرك أو فيديو. ¦ في الإنجليزية اليومية: خطة قصة معروضة بالصور. ¦ ارسم لوحة قصصية من ستة إطارات للرسم المتحرك.
+uk: Розкадровка (storyboard) ¦ Набір маленьких малюнків у порядку, що показують заплановані сцени анімації чи відео. ¦ У звичайній англійській: план історії, показаний у картинках. ¦ Намалюйте розкадровку з шести кадрів для анімації.
+## Graphic Communication|Studio
+zh: 工作室 ¦ 用于设计的工作间，配有绘图板、计算机、打印机和其他工具。 ¦ 日常英语中：制作电影、音乐或艺术作品的地方。 ¦ 设计工作室里有十台计算机。
+pl: Pracownia (studio) ¦ Pomieszczenie do pracy projektowej z deskami kreślarskimi, komputerami, drukarkami i innymi narzędziami. ¦ W zwykłym angielskim: miejsce, gdzie tworzy się filmy, muzykę lub sztukę (studio). ¦ Pracownia projektowa ma dziesięć komputerów.
+ur: اسٹوڈیو (Studio) ¦ ڈیزائن کا کام کرنے کا کمرہ، جس میں ڈرائنگ بورڈ، کمپیوٹر، پرنٹر اور دوسرے اوزار ہوں۔ ¦ عام انگریزی میں: وہ جگہ جہاں فلمیں، موسیقی یا فن پارے بنتے ہیں۔ ¦ ڈیزائن اسٹوڈیو میں دس کمپیوٹر ہیں۔
+ar: الاستوديو (Studio) ¦ غرفة عمل للتصميم، فيها لوحات رسم وحواسيب وطابعات وأدوات أخرى. ¦ في الإنجليزية اليومية: مكان تُنتج فيه الأفلام أو الموسيقى أو الفن. ¦ في استوديو التصميم عشرة حواسيب.
+uk: Студія (studio) ¦ Робоча кімната для дизайну з креслярськими дошками, комп'ютерами, принтерами й іншими інструментами. ¦ У звичайній англійській: місце, де створюють фільми, музику чи мистецтво. ¦ У дизайнерській студії десять комп'ютерів.
+## Graphic Communication|Sub-assembly
+zh: 子装配体（部件） ¦ 一小组零件，它本身又是更大装配体的一部分。 ¦ 日常英语中：不是常用短语。 ¦ 电动机和变速箱是机器的一个子装配体。
+pl: Podzespół (sub-assembly) ¦ Mniejsza grupa części, która sama jest częścią większego złożenia. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Silnik i skrzynia biegów są podzespołem maszyny.
+ur: ذیلی اسمبلی (Sub-assembly) ¦ پرزوں کا چھوٹا گروہ جو خود کسی بڑی اسمبلی کا حصہ ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ موٹر اور گیئر باکس مشین کی ذیلی اسمبلی ہیں۔
+ar: التجميع الفرعي (Sub-assembly) ¦ مجموعة أصغر من الأجزاء هي نفسها جزء من تجميع أكبر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ المحرك وصندوق التروس تجميع فرعي من الآلة.
+uk: Підскладання (sub-assembly) ¦ Менша група деталей, що сама є частиною більшого складання. ¦ У звичайній англійській: це не поширена фраза. ¦ Двигун і коробка передач — підскладання машини.
+## Graphic Communication|Subtract
+zh: 减去（布尔减） ¦ 一种布尔运算，从一个形状中去掉另一个形状，例如切出孔或槽。 ¦ 日常英语中：与日常含义相同：拿走。 ¦ 从方块中减去圆柱体，做出一个孔。
+pl: Odejmij (subtract) ¦ Operacja boolowska, która usuwa jeden kształt z drugiego, na przykład aby wyciąć otwór lub rowek. ¦ Tak samo jak w zwykłym angielskim: odjąć. ¦ Odejmij walec od bloku, aby zrobić otwór.
+ur: سبٹریکٹ / منفی کرنا (Subtract) ¦ بولین عمل جو ایک شکل کو دوسری سے ہٹا دیتا ہے، مثلاً سوراخ یا کھانچہ کاٹنے کے لیے۔ ¦ عام انگریزی میں: وہی مطلب: نکال لینا۔ ¦ سوراخ بنانے کے لیے بلاک سے بیلن کو سبٹریکٹ کریں۔
+ar: الطرح (Subtract) ¦ عملية بوليانية تزيل شكلًا من آخر، مثلًا لقطع ثقب أو شق. ¦ في الإنجليزية اليومية: المعنى نفسه: أخذ شيء بعيدًا. ¦ اطرح الأسطوانة من الكتلة لعمل ثقب.
+uk: Відняти (subtract) ¦ Булева операція, що видаляє одну форму з іншої, наприклад щоб прорізати отвір чи паз. ¦ У звичайній англійській: те саме: віднімати. ¦ Відніміть циліндр від бруска, щоб зробити отвір.
+## Graphic Communication|Subtract operation
+zh: 减运算 ¦ 一种布尔运算，从一个实体中去掉另一个实体的体积。 ¦ 日常英语中：与日常含义相同：拿走。 ¦ 用减运算在方块上切出一个槽。
+pl: Operacja odejmowania ¦ Operacja boolowska, która usuwa objętość jednej bryły z drugiej. ¦ Tak samo jak w zwykłym angielskim: odjąć. ¦ Użyj operacji odejmowania, aby wyciąć rowek w bloku.
+ur: سبٹریکٹ عمل (Subtract operation) ¦ بولین عمل جو ایک ٹھوس چیز کا حجم دوسری سے ہٹا دیتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: نکال لینا۔ ¦ بلاک میں کھانچہ کاٹنے کے لیے سبٹریکٹ عمل استعمال کریں۔
+ar: عملية الطرح (Subtract operation) ¦ عملية بوليانية تزيل حجم جسم صلب من آخر. ¦ في الإنجليزية اليومية: المعنى نفسه: أخذ شيء بعيدًا. ¦ استخدم عملية الطرح لقطع شق في الكتلة.
+uk: Операція віднімання ¦ Булева операція, що видаляє об'єм одного тіла з іншого. ¦ У звичайній англійській: те саме: віднімати. ¦ Використайте операцію віднімання, щоб прорізати паз у бруску.
+## Graphic Communication|Subtractive colour
+zh: 减色法（减法混色） ¦ 油墨或颜料吸收（吸掉）一部分光时产生的颜色。混合的油墨越多，颜色越暗。 ¦ 日常英语中：不是常用短语。 ¦ 印刷使用青、品红、黄和黑油墨的减色法。
+pl: Mieszanie subtraktywne (subtractive colour) ¦ Kolor powstający, gdy farby lub atramenty pochłaniają (absorbują) część światła. Im więcej farb zmieszasz, tym ciemniejszy kolor. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Druk używa mieszania subtraktywnego z farbami cyjan, magenta, żółtą i czarną.
+ur: تفریقی رنگ (Subtractive colour) ¦ وہ رنگ جو اس وقت بنتا ہے جب سیاہیاں یا رنگ کچھ روشنی جذب کر لیں۔ جتنی زیادہ سیاہیاں ملائیں، رنگ اتنا گہرا ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ چھپائی سیان، میجنٹا، پیلی اور کالی سیاہی کے ساتھ تفریقی رنگ استعمال کرتی ہے۔
+ar: اللون الطرحي (Subtractive colour) ¦ لون ينشأ عندما تمتص الأحبار أو الأصباغ بعض الضوء. كلما مزجت أحبارًا أكثر صار اللون أغمق. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تستخدم الطباعة اللون الطرحي بأحبار السماوي والأرجواني والأصفر والأسود.
+uk: Субтрактивний колір (subtractive colour) ¦ Колір, що утворюється, коли фарби поглинають (вбирають) частину світла. Чим більше фарб змішуєте, тим темніший колір. ¦ У звичайній англійській: це не поширена фраза. ¦ Друк використовує субтрактивний колір із блакитною, пурпурною, жовтою й чорною фарбами.
+## Graphic Communication|Surface
+zh: 表面（曲面） ¦ 三维物体的外层。它可以是平的，也可以是弯的。 ¦ 日常英语中：水或桌子的上面。 ¦ 方块的顶面是平的。
+pl: Powierzchnia (surface) ¦ Zewnętrzna skóra obiektu 3D. Może być płaska lub zakrzywiona. ¦ W zwykłym angielskim: wierzch wody lub stołu. ¦ Górna powierzchnia bloku jest płaska.
+ur: سطح (Surface) ¦ 3D چیز کی بیرونی کھال۔ یہ چپٹی یا خمدار ہو سکتی ہے۔ ¦ عام انگریزی میں: پانی یا میز کا اوپر کا حصہ۔ ¦ بلاک کی اوپر کی سطح چپٹی ہے۔
+ar: السطح (Surface) ¦ الجلد الخارجي لجسم ثلاثي الأبعاد. يمكن أن يكون مسطحًا أو منحنيًا. ¦ في الإنجليزية اليومية: الجزء العلوي من الماء أو الطاولة. ¦ السطح العلوي للكتلة مسطح.
+uk: Поверхня (surface) ¦ Зовнішня «шкіра» 3D-предмета. Вона може бути плоскою або кривою. ¦ У звичайній англійській: верх води чи столу. ¦ Верхня поверхня бруска плоска.
+## Graphic Communication|Surface development
+zh: 表面展开图 ¦ 把三维形状的各个表面像展开那样平铺出来的平面图样，常用于制造。 ¦ 日常英语中：不是常用短语。 ¦ 盒子的表面展开图是一张展开图（net）。
+pl: Rozwinięcie powierzchni (surface development) ¦ Płaski wzór powierzchni bryły 3D, rozłożony tak, jakby go rozwinięto, często dla potrzeb wytwarzania. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Rozwinięcie powierzchni pudełka jest siatką (net).
+ur: سطح کی کھلی شکل (Surface development) ¦ 3D شکل کی سطحوں کا چپٹا نمونہ، گویا اسے کھول کر بچھا دیا گیا ہو، اکثر تیاری کے لیے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ڈبے کی سطح کی کھلی شکل ایک نیٹ (net) ہے۔
+ar: نشر السطح (Surface development) ¦ نموذج مسطح لأسطح شكل ثلاثي الأبعاد، مبسوط كما لو فُرد، غالبًا للتصنيع. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ نشر سطح الصندوق شبكة مسطحة (net).
+uk: Розгортка поверхні ¦ Плоский візерунок поверхонь 3D-форми, розкладений так, наче його розгорнули, часто для виробництва. ¦ У звичайній англійській: це не поширена фраза. ¦ Розгортка поверхні коробки — це розгортка (net).
+## Graphic Communication|Surface finish
+zh: 表面处理（表面光洁度） ¦ 表面的外观和手感，例如光亮、哑光、拉丝金属或有纹理的塑料。 ¦ 日常英语中：finish 的意思是某事结束。 ¦ 给外壳选哑光的表面处理。
+pl: Wykończenie powierzchni (surface finish) ¦ Wygląd i dotyk powierzchni, na przykład połysk, mat, szczotkowany metal lub tekstura plastiku. ¦ W zwykłym angielskim: „finish” to koniec czegoś. ¦ Wybierz matowe wykończenie powierzchni obudowy.
+ur: سطح کی تکمیل (Surface finish) ¦ سطح کی شکل و ملاوٹ اور لمس، جیسے چمکدار، مَیٹ، برش کی ہوئی دھات یا کھردرا پلاسٹک۔ ¦ عام انگریزی میں: finish کا مطلب کسی چیز کا اختتام۔ ¦ خول کے لیے مَیٹ سطح کی تکمیل چنیں۔
+ar: تشطيب السطح (Surface finish) ¦ مظهر السطح وملمسها، مثل اللمعان أو التعتيم أو المعدن المصقول بالفرشاة أو البلاستيك المحبّب. ¦ في الإنجليزية اليومية: «finish» تعني نهاية شيء. ¦ اختر تشطيب سطح مطفأ للعلبة.
+uk: Обробка поверхні (surface finish) ¦ Вигляд і відчуття поверхні, наприклад глянець, матовість, шліфований метал чи текстурований пластик. ¦ У звичайній англійській: finish — закінчення чогось. ¦ Виберіть матову обробку поверхні для корпусу.
+## Graphic Communication|Surface model
+zh: 曲面模型 ¦ 只表示物体外表面的数字模型，里面可能不是实心的。 ¦ 日常英语中：某物的最上一层。 ¦ 车身的曲面模型清楚地显示了曲线。
+pl: Model powierzchniowy (surface model) ¦ Cyfrowy model będący tylko zewnętrzną powierzchnią obiektu. Może nie mieć litego wnętrza. ¦ W zwykłym angielskim: wierzchnia warstwa czegoś. ¦ Model powierzchniowy karoserii samochodu wyraźnie pokazuje krzywizny.
+ur: سطحی ماڈل (Surface model) ¦ ڈیجیٹل ماڈل جو صرف چیز کی بیرونی سطح ہو۔ اس کا اندر ٹھوس نہ ہو سکتا ہے۔ ¦ عام انگریزی میں: کسی چیز کی اوپر والی تہہ۔ ¦ کار کی باڈی کا سطحی ماڈل منحنی خطوط صاف دکھاتا ہے۔
+ar: نموذج السطح (Surface model) ¦ نموذج رقمي هو السطح الخارجي فقط لجسم. قد لا يكون له داخل صلب. ¦ في الإنجليزية اليومية: الطبقة العليا من شيء. ¦ يُظهر نموذج السطح لهيكل السيارة المنحنيات بوضوح.
+uk: Поверхнева модель (surface model) ¦ Цифрова модель, що є лише зовнішньою поверхнею предмета. Усередині вона може бути не суцільною. ¦ У звичайній англійській: верхній шар чогось. ¦ Поверхнева модель кузова автомобіля чітко показує вигини.
+## Graphic Communication|Sweep along a path
+zh: 沿路径扫掠 ¦ 一种三维 CAD 特征，让二维形状沿曲线或直线路径移动，做成三维形体。 ¦ 日常英语中：用扫帚打扫地板。 ¦ 让圆沿弯曲路径扫掠，做出一根管子的模型。
+pl: Przeciągnięcie po ścieżce (sweep) ¦ Operacja 3D CAD, która przesuwa kształt 2D wzdłuż zakrzywionej lub prostej ścieżki, tworząc bryłę 3D. ¦ W zwykłym angielskim: zamiatać podłogę szczotką. ¦ Przeciągnij okrąg po zakrzywionej ścieżce, aby zamodelować rurę.
+ur: راستے کے ساتھ سویپ کرنا (Sweep along a path) ¦ 3D CAD فیچر جو 2D شکل کو خمدار یا سیدھے راستے کے ساتھ حرکت دے کر 3D شکل بناتا ہے۔ ¦ عام انگریزی میں: جھاڑو سے فرش صاف کرنا۔ ¦ پائپ کا ماڈل بنانے کے لیے دائرے کو خمدار راستے پر سویپ کریں۔
+ar: الكنس على مسار (Sweep along a path) ¦ ميزة CAD ثلاثية الأبعاد تحرّك شكلًا ثنائي الأبعاد على مسار منحنٍ أو مستقيم لتكوين شكل ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: كنس الأرض بمكنسة. ¦ اكنس دائرة على مسار منحنٍ لنمذجة أنبوب.
+uk: Протягування по траєкторії (sweep) ¦ Елемент 3D CAD, що переміщує 2D-форму вздовж кривої чи прямої траєкторії, створюючи 3D-форму. ¦ У звичайній англійській: підмітати підлогу мітлою. ¦ Протягніть коло по вигнутій траєкторії, щоб змоделювати трубу.
+## Graphic Communication|Symbol
+zh: 符号 ¦ 一个有约定含义的简单图形或标志，例如图纸上的投影符号。 ¦ 日常英语中：代表某样东西的标志。 ¦ 投影符号表示第三角投影。
+pl: Symbol ¦ Prosty obrazek lub znak o uzgodnionym znaczeniu, na przykład symbol rzutowania na rysunku. ¦ W zwykłym angielskim: znak, który coś reprezentuje. ¦ Symbol rzutowania pokazuje rzutowanie w trzecim kącie.
+ur: علامت (Symbol) ¦ سادہ تصویر یا نشان جس کا طے شدہ مطلب ہو، جیسے ڈرائنگ پر پروجیکشن کی علامت۔ ¦ عام انگریزی میں: وہ نشان جو کسی چیز کی نمائندگی کرے۔ ¦ پروجیکشن کی علامت تھرڈ اینگل پروجیکشن دکھاتی ہے۔
+ar: الرمز (Symbol) ¦ صورة أو إشارة بسيطة بمعنى متفق عليه، مثل رمز الإسقاط على الرسم. ¦ في الإنجليزية اليومية: علامة تمثّل شيئًا. ¦ يُظهر رمز الإسقاط الإسقاط بالزاوية الثالثة.
+uk: Символ ¦ Простий малюнок чи знак із узгодженим значенням, наприклад символ проєкції на кресленні. ¦ У звичайній англійській: знак, що щось позначає. ¦ Символ проєкції показує проєкцію третього кута.
+## Graphic Communication|TIFF
+zh: TIFF（高质量图片格式） ¦ 一种高质量的文件类型（.tiff），保留所有细节，用于印刷。 ¦ 日常英语中：不是常用词。 ¦ 把图片存成 TIFF，给印刷厂。
+pl: TIFF ¦ Wysokiej jakości typ pliku (.tiff), który zachowuje wszystkie szczegóły. Używany do druku. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zapisz obraz jako TIFF dla drukarni.
+ur: TIFF (اعلیٰ معیار کی تصویری فائل) ¦ اعلیٰ معیار کی فائل کی قسم (.tiff) جو ساری تفصیل برقرار رکھتی ہے۔ چھپائی کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پرنٹر کے لیے تصویر کو TIFF کے طور پر محفوظ کریں۔
+ar: TIFF (صيغة صور عالية الجودة) ¦ نوع ملف عالي الجودة (.tiff) يحتفظ بكل التفاصيل. يُستخدم للطباعة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ احفظ الصورة بصيغة TIFF للمطبعة.
+uk: TIFF (формат зображень високої якості) ¦ Тип файлу високої якості (.tiff), що зберігає всі деталі. Використовується для друку. ¦ У звичайній англійській: це не повсякденне слово. ¦ Збережіть зображення як TIFF для друкарні.
+## Graphic Communication|Tangent
+zh: 切线 ¦ 一条直线，在一点与曲线相切，并且在该点与曲线方向相同。 ¦ 日常英语中：说话时偏离主题（离题）。 ¦ 在 A 点画圆的切线。
+pl: Styczna (tangent) ¦ Prosta, która dotyka krzywej w jednym punkcie i ma w tym punkcie ten sam kierunek co krzywa. ¦ W zwykłym angielskim: odbieganie od głównego tematu w rozmowie (dygresja). ¦ Narysuj styczną do okręgu w punkcie A.
+ur: مماس (Tangent) ¦ سیدھی لکیر جو منحنی کو ایک نقطے پر چھوتی ہے اور وہاں اس کی سمت منحنی جیسی ہو۔ ¦ عام انگریزی میں: بات کرتے ہوئے اصل موضوع سے ہٹ جانا۔ ¦ نقطہ A پر دائرے کا مماس کھینچیں۔
+ar: المماس (Tangent) ¦ خط مستقيم يلامس منحنى عند نقطة واحدة وله الاتجاه نفسه هناك. ¦ في الإنجليزية اليومية: الخروج عن الموضوع الرئيسي أثناء الكلام. ¦ ارسم مماسًا للدائرة عند النقطة A.
+uk: Дотична (tangent) ¦ Пряма лінія, що торкається кривої в одній точці й має там той самий напрямок, що й крива. ¦ У звичайній англійській: відхилення від головної теми під час розмови. ¦ Проведіть дотичну до кола в точці A.

@@ -1,0 +1,802 @@
+[
+{
+"k": "Graphic Communication|Radial dimension",
+"term": "Radial dimension",
+"s": "A dimension that shows the radius of an arc or a circle.",
+"e": "Not an everyday phrase.",
+"x": "The radial dimension is R10.",
+"es_ref": "Cota de radio"
+},
+{
+"k": "Graphic Communication|Radius",
+"term": "Radius",
+"s": "The distance from the centre of a circle to its edge. It is half the diameter.",
+"e": "Same as everyday English.",
+"x": "The radius of the circle is 15 mm.",
+"es_ref": "Radio"
+},
+{
+"k": "Graphic Communication|Radius constraint",
+"term": "Radius constraint",
+"s": "A sketch size that fixes the radius of an arc or circle.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "Apply a radius constraint of 10 mm to the arc.",
+"es_ref": "Restricción de radio"
+},
+{
+"k": "Graphic Communication|Rapid prototyping",
+"term": "Rapid prototyping",
+"s": "Making a physical prototype quickly straight from a 3D CAD model, usually by 3D printing.",
+"e": "Not an everyday phrase. A prototype is a first test model.",
+"x": "Use rapid prototyping to print a model of the handle.",
+"es_ref": "Prototipado rápido"
+},
+{
+"k": "Graphic Communication|Raster graphic",
+"term": "Raster graphic",
+"s": "An image made from a grid of pixels. It can look blocky if it is enlarged too much.",
+"e": "Not an everyday word.",
+"x": "A photograph is a raster graphic.",
+"es_ref": "Gráfico ráster"
+},
+{
+"k": "Graphic Communication|Raster image",
+"term": "Raster image",
+"s": "An image made from a grid of tiny squares called pixels. It looks blurry if you enlarge it too much.",
+"e": "Not an everyday word.",
+"x": "A photograph is a raster image.",
+"es_ref": "Imagen ráster"
+},
+{
+"k": "Graphic Communication|Receding colour",
+"term": "Receding colour",
+"s": "A cool colour, such as blue, that seems to move away from the viewer.",
+"e": "In everyday English: to move back or away.",
+"x": "The blue hills look far away because blue is a receding colour.",
+"es_ref": "Color que retrocede"
+},
+{
+"k": "Graphic Communication|Rectangle",
+"term": "Rectangle",
+"s": "A four-sided shape with four right angles. The opposite sides are the same length.",
+"e": "Same as everyday English.",
+"x": "Draw a rectangle that is 40 mm wide and 20 mm tall.",
+"es_ref": "Rectángulo"
+},
+{
+"k": "Graphic Communication|Recycled material",
+"term": "Recycled material",
+"s": "Paper, card or plastic made from waste that has been processed again.",
+"e": "Same as everyday English.",
+"x": "The packaging is made from recycled card.",
+"es_ref": "Material reciclado"
+},
+{
+"k": "Graphic Communication|Reduction",
+"term": "Reduction",
+"s": "Drawing a large object smaller than its real size, for example at a scale of 1:50.",
+"e": "In everyday English: making something less.",
+"x": "The house is drawn as a reduction at a scale of 1:100.",
+"es_ref": "Reducción"
+},
+{
+"k": "Graphic Communication|Reduction scale",
+"term": "Reduction scale",
+"s": "A scale that shows the object smaller than its real size, such as 1:50.",
+"e": "Not an everyday phrase.",
+"x": "A scale of 1:50 is a reduction scale.",
+"es_ref": "Escala de reducción"
+},
+{
+"k": "Graphic Communication|Reflection",
+"term": "Reflection",
+"s": "Light bouncing off a shiny surface so you see the objects around it.",
+"e": "In everyday English: an image in a mirror, or serious thinking.",
+"x": "The reflection of the window is on the surface of the metal.",
+"es_ref": "Reflexión"
+},
+{
+"k": "Graphic Communication|Registration mark",
+"term": "Registration mark",
+"s": "A small cross-hair target printed outside the page area. The printer uses it to line up each colour exactly. It is removed when the paper is trimmed.",
+"e": "In everyday English: registration means signing up, for example for a school or a car.",
+"x": "The registration marks help the printer line up the four colours.",
+"es_ref": "Marca de registro"
+},
+{
+"k": "Graphic Communication|Regular chamfer",
+"term": "Regular chamfer",
+"s": "A standard 45 degree sloping edge that has the same size on both sides.",
+"e": "Not an everyday phrase.",
+"x": "A regular chamfer of 2 mm is applied to the edge.",
+"es_ref": "Chaflán regular"
+},
+{
+"k": "Graphic Communication|Regular fillet",
+"term": "Regular fillet",
+"s": "A rounded edge with the same radius all the way along it.",
+"e": "In everyday English: a piece of boneless fish or meat.",
+"x": "The regular fillet has a constant radius of 4 mm.",
+"es_ref": "Redondeo regular"
+},
+{
+"k": "Graphic Communication|Related orthographic views",
+"term": "Related orthographic views",
+"s": "Two or more views, such as elevation, plan and end elevation, lined up with each other.",
+"e": "Not an everyday phrase.",
+"x": "The elevation and plan are related orthographic views.",
+"es_ref": "Vistas ortográficas relacionadas"
+},
+{
+"k": "Graphic Communication|Remote working",
+"term": "Remote working",
+"s": "Working on a project from a different place, using cloud storage and online communication.",
+"e": "In everyday English: remote can mean far away.",
+"x": "Remote working lets two designers share a CAD file.",
+"es_ref": "Trabajo a distancia"
+},
+{
+"k": "Graphic Communication|Render",
+"term": "Render",
+"s": "A realistic picture made by the computer from a 3D model. The program adds colour, materials, light and shadows so it looks like a photo.",
+"e": "In everyday English: to make something become a certain way, or to cover a wall with cement.",
+"x": "The designer renders the chair model with a wood material and window light to show it to a client.",
+"es_ref": "Renderizado (render)"
+},
+{
+"k": "Graphic Communication|Rendering",
+"term": "Rendering",
+"s": "Adding tone, colour, highlights and shadows to a drawing to show form, material or surface.",
+"e": "In everyday English: to give, or to cover a wall with cement.",
+"x": "Rendering makes the cylinder look round.",
+"es_ref": "Renderización"
+},
+{
+"k": "Graphic Communication|Rendering marker",
+"term": "Rendering marker",
+"s": "A professional pen, often alcohol-based, used for smooth layers of colour and tone.",
+"e": "In everyday English: to render means to give, or to cover a wall.",
+"x": "Use a rendering marker to colour the side of the bottle.",
+"es_ref": "Rotulador de renderizado"
+},
+{
+"k": "Graphic Communication|Repetitive strain injury (RSI)",
+"term": "Repetitive strain injury (RSI)",
+"s": "Pain or damage in the hands, wrists or arms caused by doing the same movement many times, for example using a mouse.",
+"e": "Same as everyday English: a health problem from repeated movement.",
+"x": "Take regular breaks to avoid repetitive strain injury.",
+"es_ref": "Lesión por esfuerzo repetitivo (RSI)"
+},
+{
+"k": "Graphic Communication|Research",
+"term": "Research",
+"s": "Finding facts about users, ergonomics, materials and similar graphics to help the design.",
+"e": "Same as everyday English.",
+"x": "Research showed the users prefer large type.",
+"es_ref": "Investigación previa (research)"
+},
+{
+"k": "Graphic Communication|Resolution",
+"term": "Resolution",
+"s": "The amount of detail in an image. It is measured in pixels, or pixels per inch.",
+"e": "In everyday English: a decision, or solving a problem.",
+"x": "A high resolution image looks sharp when it is printed.",
+"es_ref": "Resolución"
+},
+{
+"k": "Graphic Communication|Resolution independence",
+"term": "Resolution independence",
+"s": "The ability of vector artwork to be made bigger or smaller without looking blocky.",
+"e": "Not an everyday phrase.",
+"x": "A logo has resolution independence because it is a vector graphic.",
+"es_ref": "Independencia de resolución"
+},
+{
+"k": "Graphic Communication|Reverse text",
+"term": "Reverse text",
+"s": "Text that is white or light on a dark background, instead of dark on a light background. The whites and blacks swap.",
+"e": "In everyday English: to go backwards.",
+"x": "Use reverse text for the heading on the dark blue panel.",
+"es_ref": "Texto invertido"
+},
+{
+"k": "Graphic Communication|Reversed type",
+"term": "Reversed type",
+"s": "Type that is white or light on a dark background, instead of dark on a light background. The whites and blacks swap.",
+"e": "In everyday English: to go backwards.",
+"x": "The title is reversed out of the black banner, so the letters are white.",
+"es_ref": "Tipo invertido"
+},
+{
+"k": "Graphic Communication|Review",
+"term": "Review",
+"s": "Checking a drawing or layout while you work to find mistakes and check that the brief is met.",
+"e": "Same as everyday English: to look at again.",
+"x": "Review the layout and check that every item in the brief is included.",
+"es_ref": "Revisión"
+},
+{
+"k": "Graphic Communication|Revolution feature",
+"term": "Revolution feature",
+"s": "A CAD feature made by turning a profile around an axis to make a solid or surface.",
+"e": "Not an everyday phrase. In everyday English: revolution can mean a big change or a full turn.",
+"x": "Use a revolution feature to make a round bottle from a profile.",
+"es_ref": "Operación de revolución"
+},
+{
+"k": "Graphic Communication|Revolve",
+"term": "Revolve",
+"s": "A CAD operation that turns a profile around an axis to make a 3D form.",
+"e": "In everyday English: to go round in a circle.",
+"x": "Revolve the half profile 360 degrees to make a bowl.",
+"es_ref": "Revolución (revolve)"
+},
+{
+"k": "Graphic Communication|Revolved section",
+"term": "Revolved section",
+"s": "A section where the cut shape is turned through 90 degrees into the plane of the drawing, and drawn on the view.",
+"e": "In everyday English: to revolve is to go round.",
+"x": "A revolved section shows the shape of the spoke.",
+"es_ref": "Sección abatida"
+},
+{
+"k": "Graphic Communication|Revolved surface",
+"term": "Revolved surface",
+"s": "A surface made by turning a curve around an axis.",
+"e": "Not an everyday phrase.",
+"x": "A vase has a revolved surface.",
+"es_ref": "Superficie de revolución"
+},
+{
+"k": "Graphic Communication|RGB",
+"term": "RGB",
+"s": "The red, green and blue light used on screens. Mixing all three lights makes white.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Use RGB for a website, and CMYK for printing.",
+"es_ref": "RGB"
+},
+{
+"k": "Graphic Communication|Rhythm",
+"term": "Rhythm",
+"s": "Repeating elements, such as lines, shapes or colours, in a regular or changing pattern. It guides the viewer's eye across the page.",
+"e": "In everyday English: the beat in music.",
+"x": "Repeating the same circle in a line creates rhythm.",
+"es_ref": "Ritmo"
+},
+{
+"k": "Graphic Communication|Right prism",
+"term": "Right prism",
+"s": "A prism whose sides are at 90 degrees to its top and bottom faces.",
+"e": "In everyday English: right can also mean correct.",
+"x": "A box is a right prism.",
+"es_ref": "Prisma recto"
+},
+{
+"k": "Graphic Communication|Risk",
+"term": "Risk",
+"s": "How likely it is that a hazard will cause harm, and how serious the harm would be.",
+"e": "Same as everyday English: a chance of something bad.",
+"x": "The risk of tripping on the cable is high.",
+"es_ref": "Riesgo"
+},
+{
+"k": "Graphic Communication|Risk assessment",
+"term": "Risk assessment",
+"s": "Looking for hazards, deciding how big the risk is and deciding how to reduce it before starting work.",
+"e": "Not an everyday phrase.",
+"x": "The risk assessment says to wear goggles when cutting.",
+"es_ref": "Evaluación de riesgos"
+},
+{
+"k": "Graphic Communication|Rotate",
+"term": "Rotate",
+"s": "To turn an object, a model or a view around a centre point or axis by an angle.",
+"e": "Same as everyday English: to turn around.",
+"x": "Rotate the shape by 90 degrees.",
+"es_ref": "Girar"
+},
+{
+"k": "Graphic Communication|Rule",
+"term": "Rule",
+"s": "A line added to a page. Its thickness is measured in points.",
+"e": "In everyday English: an instruction about what you must or must not do.",
+"x": "Add a 1 pt rule under the heading.",
+"es_ref": "Filete (rule)"
+},
+{
+"k": "Graphic Communication|Rule of thirds",
+"term": "Rule of thirds",
+"s": "Dividing a layout into nine equal parts with two horizontal and two vertical lines. You place important items where the lines cross.",
+"e": "Not an everyday phrase.",
+"x": "Put the main subject of the photograph where two thirds lines cross.",
+"es_ref": "Regla de los tercios"
+},
+{
+"k": "Graphic Communication|Ruled surface",
+"term": "Ruled surface",
+"s": "A surface made by straight lines joining matching points on two curves or edges.",
+"e": "Not an everyday phrase. \"Ruled\" here does not mean ruled with a ruler.",
+"x": "A ruled surface joins the top curve to the bottom curve with straight lines.",
+"es_ref": "Superficie reglada"
+},
+{
+"k": "Graphic Communication|Ruler",
+"term": "Ruler",
+"s": "A straight measuring tool, marked in millimetres, used to measure lengths and draw straight lines.",
+"e": "In everyday English: a king or queen.",
+"x": "Use a ruler to measure the line.",
+"es_ref": "Regla"
+},
+{
+"k": "Graphic Communication|Running dimensioning",
+"term": "Running dimensioning",
+"s": "A short way of dimensioning where all measurements run from one starting point and are written along a single line.",
+"e": "In everyday English: running means moving fast on foot.",
+"x": "Running dimensioning saves space on the drawing.",
+"es_ref": "Acotación en serie (running)"
+},
+{
+"k": "Graphic Communication|Running headline",
+"term": "Running headline",
+"s": "A line of type that is repeated at the top margin of every page, or of every second page.",
+"e": "Not an everyday phrase.",
+"x": "The running headline shows the name of the book at the top of each page.",
+"es_ref": "Titular corriente"
+},
+{
+"k": "Graphic Communication|Safe working",
+"term": "Safe working",
+"s": "Following safety rules in a studio or workshop to avoid accidents or injury.",
+"e": "Same as everyday English.",
+"x": "Safe working includes adjusting your seat and taking screen breaks.",
+"es_ref": "Trabajo seguro"
+},
+{
+"k": "Graphic Communication|Safe working practice",
+"term": "Safe working practice",
+"s": "Safety routines, such as setting the monitor height, taking breaks and using a safety rule when cutting.",
+"e": "Same as everyday English.",
+"x": "Cut paper on a mat to follow safe working practice.",
+"es_ref": "Buenas prácticas de trabajo seguro"
+},
+{
+"k": "Graphic Communication|Sans serif",
+"term": "Sans serif",
+"s": "Type with no serifs, so the ends of the letters are plain. Arial and Helvetica are sans serif typefaces.",
+"e": "In French, \"sans\" means \"without\".",
+"x": "Use a sans serif typeface for the title because it is clear and plain.",
+"es_ref": "Sin serifa (sans serif)"
+},
+{
+"k": "Graphic Communication|Sans serif font",
+"term": "Sans serif font",
+"s": "A font with no serifs, so the ends of the letters are plain. Arial is a sans serif font.",
+"e": "In French, \"sans\" means \"without\".",
+"x": "Use a sans serif font for the heading.",
+"es_ref": "Fuente sin serifa"
+},
+{
+"k": "Graphic Communication|Sans serif type",
+"term": "Sans serif type",
+"s": "Type with no serifs, so the ends of the letters are plain. Arial and Helvetica are sans serif typefaces.",
+"e": "In French, \"sans\" means \"without\".",
+"x": "Sans serif type is easy to read on a screen.",
+"es_ref": "Tipo sin serifa"
+},
+{
+"k": "Graphic Communication|Saturation",
+"term": "Saturation",
+"s": "How strong and bright a colour is. A colour with high saturation is vivid and pure. A colour with low saturation looks dull and grey.",
+"e": "In everyday English: completely wet.",
+"x": "A red traffic sign has high saturation. A faded red brick has low saturation.",
+"es_ref": "Saturación"
+},
+{
+"k": "Graphic Communication|Scale",
+"term": "Scale",
+"s": "A ratio that tells you how big the drawing is compared with the real object. A scale of 1:2 means the drawing is half the real size.",
+"e": "In everyday English: a machine for weighing, or the skin of a fish.",
+"x": "A part is 100 mm long in real life. It is drawn 50 mm long, so the scale is 1:2.",
+"es_ref": "Escala"
+},
+{
+"k": "Graphic Communication|Scale rule",
+"term": "Scale rule",
+"s": "A special ruler with several scales, such as 1:20 or 1:50, so you can measure drawings at those scales.",
+"e": "In everyday English: scale can mean the skin of a fish.",
+"x": "Use a scale rule to measure the plan at 1:50.",
+"es_ref": "Escalímetro"
+},
+{
+"k": "Graphic Communication|Scanner",
+"term": "Scanner",
+"s": "A device that turns a paper drawing, sketch or photograph into a digital file.",
+"e": "Same as everyday English.",
+"x": "Use a scanner to put the hand drawing on the computer.",
+"es_ref": "Escáner"
+},
+{
+"k": "Graphic Communication|Scene",
+"term": "Scene",
+"s": "The complete 3D set-up for a render, with the model, the ground, the background, materials, lights and camera.",
+"e": "In everyday English: part of a film or play, or a place where something happened.",
+"x": "Place the model in a scene with a plain white background.",
+"es_ref": "Escena"
+},
+{
+"k": "Graphic Communication|Script font",
+"term": "Script font",
+"s": "A font that looks like joined-up handwriting.",
+"e": "In everyday English: the written words of a play or film.",
+"x": "A script font on an invitation looks elegant, but it is hard to read in long paragraphs.",
+"es_ref": "Fuente caligráfica (script)"
+},
+{
+"k": "Graphic Communication|Section",
+"term": "Section",
+"s": "A drawing that shows the inside of an object, as if a cutting plane had cut through it. A line on the main view shows where the cutting plane is.",
+"e": "In everyday English: one part of something bigger, such as a section of a book.",
+"x": "A section through a cup shows how thick the walls are and the empty space inside.",
+"es_ref": "Sección"
+},
+{
+"k": "Graphic Communication|Section hatching",
+"term": "Section hatching",
+"s": "Thin lines drawn at 45 degrees on a section. They show the material that the cutting plane has cut through.",
+"e": "Not an everyday phrase.",
+"x": "Section hatching fills the cut surface.",
+"es_ref": "Rayado de sección"
+},
+{
+"k": "Graphic Communication|Section symbol",
+"term": "Section symbol",
+"s": "The arrows and letters, such as A-A, at the ends of a cutting plane line. They show where the cut is and the direction you look.",
+"e": "Not an everyday phrase.",
+"x": "The section symbol A-A shows where the cutting plane is.",
+"es_ref": "Símbolo de sección"
+},
+{
+"k": "Graphic Communication|Sectional view",
+"term": "Sectional view",
+"s": "A view that shows the inside of an object as if it has been cut by a cutting plane.",
+"e": "In everyday English: a section is one part of something.",
+"x": "The sectional view shows the thickness of the walls.",
+"es_ref": "Vista en sección"
+},
+{
+"k": "Graphic Communication|Sectioned exploded view",
+"term": "Sectioned exploded view",
+"s": "An exploded view with part of the outside cut away to show both the order of the parts and the inside.",
+"e": "Not an everyday phrase.",
+"x": "The sectioned exploded view shows the parts inside the casing.",
+"es_ref": "Vista explosionada en sección"
+},
+{
+"k": "Graphic Communication|Serif",
+"term": "Serif",
+"s": "The small stroke at the end of the main stroke of a letter. Times New Roman is a typeface with serifs.",
+"e": "Not an everyday word.",
+"x": "The letters in a newspaper often have serifs on the ends of their strokes.",
+"es_ref": "Serifa"
+},
+{
+"k": "Graphic Communication|Serif font",
+"term": "Serif font",
+"s": "A font that has serifs, which are small strokes at the ends of the letters. Times New Roman is a serif font.",
+"e": "Not an everyday word.",
+"x": "Use a serif font for the body text of the report.",
+"es_ref": "Fuente con serifa"
+},
+{
+"k": "Graphic Communication|Serif type",
+"term": "Serif type",
+"s": "Type that has serifs, which are small strokes at the ends of the letters. Times New Roman is a serif typeface.",
+"e": "Not an everyday word.",
+"x": "Serif type is often used for long passages of text in books.",
+"es_ref": "Tipo con serifa"
+},
+{
+"k": "Graphic Communication|Set square",
+"term": "Set square",
+"s": "A triangle-shaped drawing tool with a right angle, used to draw lines at 90, 45, 30 or 60 degrees.",
+"e": "In everyday English: a square can be a shape, or an open space in a town.",
+"x": "Use a 30-60 set square to draw the isometric axes.",
+"es_ref": "Escuadra"
+},
+{
+"k": "Graphic Communication|Shade",
+"term": "Shade",
+"s": "A colour with black added to it. The colour becomes darker. (A colour with white added is called a tint.)",
+"e": "In everyday English: a place out of the sun.",
+"x": "Add black to bright blue to make a dark navy blue. This is a shade of blue.",
+"es_ref": "Sombra de color (shade)"
+},
+{
+"k": "Graphic Communication|Shadow",
+"term": "Shadow",
+"s": "A dark area where an object blocks the light. It adds depth and realism.",
+"e": "Same as everyday English.",
+"x": "Add a shadow under the product so it does not look like it is floating.",
+"es_ref": "Sombra"
+},
+{
+"k": "Graphic Communication|Shape",
+"term": "Shape",
+"s": "A flat, closed area made by lines or curves, such as a circle or a square.",
+"e": "Same as everyday English.",
+"x": "A circle is a shape.",
+"es_ref": "Forma"
+},
+{
+"k": "Graphic Communication|Shell",
+"term": "Shell",
+"s": "A CAD feature that hollows a solid to a set wall thickness, often by removing a face.",
+"e": "In everyday English: a hard outside covering, such as an egg shell or sea shell.",
+"x": "Use the shell tool to make the box hollow with 2 mm walls.",
+"es_ref": "Vaciado (shell)"
+},
+{
+"k": "Graphic Communication|Shell feature",
+"term": "Shell feature",
+"s": "A CAD operation that hollows out a solid, leaving walls of a set thickness. You can remove a face to make it open.",
+"e": "In everyday English: a hard outside covering, such as an egg shell.",
+"x": "Use a shell feature to make the box hollow with 2 mm walls.",
+"es_ref": "Operación de vaciado"
+},
+{
+"k": "Graphic Communication|Side view",
+"term": "Side view",
+"s": "Another name for the End Elevation: the view of the side of an object. Use the words End Elevation in your course.",
+"e": "Same as everyday English.",
+"x": "The side view is also called the end elevation.",
+"es_ref": "Vista lateral"
+},
+{
+"k": "Graphic Communication|Single-page format",
+"term": "Single-page format",
+"s": "A layout designed on one page, such as a poster, a flyer or an advert.",
+"e": "Same as everyday English: one page.",
+"x": "A flyer is a single-page format.",
+"es_ref": "Formato de una página"
+},
+{
+"k": "Graphic Communication|Single-point perspective",
+"term": "Single-point perspective",
+"s": "A perspective drawing where one face is parallel to the picture. All the lines going away meet at one vanishing point.",
+"e": "Not an everyday phrase.",
+"x": "A single-point perspective of a corridor has one vanishing point.",
+"es_ref": "Perspectiva de un punto de fuga"
+},
+{
+"k": "Graphic Communication|Site plan (Block plan)",
+"term": "Site plan (Block plan)",
+"s": "A drawing that shows the position of a building on its land.",
+"e": "Not an everyday phrase.",
+"x": "The site plan shows the house, the garden and the road.",
+"es_ref": "Plano de emplazamiento (plano de bloque)"
+},
+{
+"k": "Graphic Communication|Sketch",
+"term": "Sketch",
+"s": "A 2D shape or set of lines that is the starting point for a CAD feature.",
+"e": "In everyday English: a quick drawing, or a short comedy scene.",
+"x": "Draw a sketch of the profile and then extrude it.",
+"es_ref": "Croquis"
+},
+{
+"k": "Graphic Communication|Sketch plane",
+"term": "Sketch plane",
+"s": "The flat surface chosen in 3D CAD for drawing a new 2D sketch.",
+"e": "In everyday English: a plane is an aeroplane.",
+"x": "Select the front face as the sketch plane.",
+"es_ref": "Plano de croquis"
+},
+{
+"k": "Graphic Communication|Snap",
+"term": "Snap",
+"s": "In CAD, a drawing aid that makes the cursor jump to an exact point, such as an end or a midpoint.",
+"e": "In everyday English: to break suddenly, or a quick photograph.",
+"x": "Turn on snap so the line starts exactly at the corner.",
+"es_ref": "Ajuste (snap)"
+},
+{
+"k": "Graphic Communication|Society",
+"term": "Society",
+"s": "The wider community of people who are affected by graphics, advertising and how easy things are to use.",
+"e": "In everyday English: a group of people who share an interest, or people in general.",
+"x": "Advertising can affect society by shaping what people buy.",
+"es_ref": "Sociedad"
+},
+{
+"k": "Graphic Communication|Software",
+"term": "Software",
+"s": "Computer programs, such as CAD, DTP and image editing programs.",
+"e": "Same as everyday English: programs, not physical parts.",
+"x": "CAD software is used to model the product.",
+"es_ref": "Software (programas)"
+},
+{
+"k": "Graphic Communication|Solid model",
+"term": "Solid model",
+"s": "A 3D model that has an inside volume as well as an outside. It is a complete solid object.",
+"e": "Same as everyday English: not hollow, not a liquid.",
+"x": "A solid model can be used to calculate the mass of the part.",
+"es_ref": "Modelo sólido"
+},
+{
+"k": "Graphic Communication|Spatial awareness",
+"term": "Spatial awareness",
+"s": "The ability to picture 3D objects, turn them in your mind and understand how parts fit together.",
+"e": "In everyday English: spatial means to do with space.",
+"x": "Spatial awareness helps you imagine the plan from the elevation.",
+"es_ref": "Percepción espacial"
+},
+{
+"k": "Graphic Communication|Sphere",
+"term": "Sphere",
+"s": "A perfectly round 3D shape. Every point on the surface is the same distance from the centre.",
+"e": "Same as everyday English: a ball shape.",
+"x": "A football is a sphere.",
+"es_ref": "Esfera"
+},
+{
+"k": "Graphic Communication|Spiral",
+"term": "Spiral",
+"s": "A flat curve that winds round a point and gets further away from it. A 3D spring shape is called a helix, not a spiral.",
+"e": "Same as everyday English: a shape that winds round and round.",
+"x": "A watch spring is a flat spiral. A coil spring is a helix.",
+"es_ref": "Espiral"
+},
+{
+"k": "Graphic Communication|Square crop",
+"term": "Square crop",
+"s": "Cropping a picture into a square with equal sides (1:1).",
+"e": "In everyday English: a crop is a plant that a farmer grows.",
+"x": "Use a square crop for the social media image.",
+"es_ref": "Recorte cuadrado"
+},
+{
+"k": "Graphic Communication|STEP",
+"term": "STEP",
+"s": "A neutral file type for moving 3D product models between different CAD systems.",
+"e": "In everyday English: a movement of your foot, or one stage in a process.",
+"x": "Save the model as a STEP file to send to the manufacturer.",
+"es_ref": "STEP"
+},
+{
+"k": "Graphic Communication|Stepped section",
+"term": "Stepped section",
+"s": "A section where the cutting plane changes direction in steps to pass through several features.",
+"e": "In everyday English: a step is a movement of the foot.",
+"x": "The stepped section passes through two holes of different depths.",
+"es_ref": "Sección escalonada"
+},
+{
+"k": "Graphic Communication|STL file",
+"term": "STL file",
+"s": "A 3D file type (.stl) used for 3D printing. It stores the shape of the model as many small triangles.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Export the model as an STL file to send to the 3D printer.",
+"es_ref": "Archivo STL"
+},
+{
+"k": "Graphic Communication|Stock component",
+"term": "Stock component",
+"s": "A standard part that is bought in, such as a screw, a bearing or a hinge. You insert it from a library instead of modelling it.",
+"e": "In everyday English: stock means goods kept for sale.",
+"x": "Use a stock component for the hinge.",
+"es_ref": "Componente normalizado (de catálogo)"
+},
+{
+"k": "Graphic Communication|Stock model",
+"term": "Stock model",
+"s": "A ready-made 3D model that is used as a base or as a reference in an assembly.",
+"e": "In everyday English: stock means goods kept for sale.",
+"x": "Insert a stock model of a screw into the assembly.",
+"es_ref": "Modelo de catálogo"
+},
+{
+"k": "Graphic Communication|Storyboard",
+"term": "Storyboard",
+"s": "A set of small drawings in order that show the planned scenes of an animation or video.",
+"e": "In everyday English: the plan of a story shown in pictures.",
+"x": "Draw a storyboard of six frames for the animation.",
+"es_ref": "Guion gráfico (storyboard)"
+},
+{
+"k": "Graphic Communication|Studio",
+"term": "Studio",
+"s": "A work room for design, with drawing boards, computers, printers and other tools.",
+"e": "In everyday English: a place where films, music or art are made.",
+"x": "The design studio has ten computers.",
+"es_ref": "Estudio"
+},
+{
+"k": "Graphic Communication|Sub-assembly",
+"term": "Sub-assembly",
+"s": "A smaller group of parts that is itself part of a larger assembly.",
+"e": "Not an everyday phrase.",
+"x": "The motor and gearbox are a sub-assembly of the machine.",
+"es_ref": "Subensamblaje"
+},
+{
+"k": "Graphic Communication|Subtract",
+"term": "Subtract",
+"s": "A Boolean operation that removes one shape from another, for example to cut a hole or slot.",
+"e": "Same as everyday English: to take away.",
+"x": "Subtract the cylinder from the block to make a hole.",
+"es_ref": "Restar"
+},
+{
+"k": "Graphic Communication|Subtract operation",
+"term": "Subtract operation",
+"s": "A Boolean operation that removes the volume of one solid from another.",
+"e": "Same as everyday English: to take away.",
+"x": "Use the subtract operation to cut a slot in the block.",
+"es_ref": "Operación de resta"
+},
+{
+"k": "Graphic Communication|Subtractive colour",
+"term": "Subtractive colour",
+"s": "Colour made when inks or paints absorb (take in) some of the light. The more inks you mix, the darker the colour.",
+"e": "Not an everyday phrase.",
+"x": "Printing uses subtractive colour with cyan, magenta, yellow and black inks.",
+"es_ref": "Color sustractivo"
+},
+{
+"k": "Graphic Communication|Suppress",
+"term": "Suppress",
+"s": "To switch off a feature in the model history for now. It is kept so you can switch it on again.",
+"e": "In everyday English: to stop something by force.",
+"x": "Suppress the fillet to see the model without it.",
+"es_ref": "Suprimir"
+},
+{
+"k": "Graphic Communication|Surface",
+"term": "Surface",
+"s": "The outside skin of a 3D object. It can be flat or curved.",
+"e": "In everyday English: the top part of water or a table.",
+"x": "The top surface of the block is flat.",
+"es_ref": "Superficie"
+},
+{
+"k": "Graphic Communication|Surface development",
+"term": "Surface development",
+"s": "A flat pattern of the surfaces of a 3D shape, laid out as if it was unfolded, often for manufacture.",
+"e": "Not an everyday phrase.",
+"x": "The surface development of the box is a net.",
+"es_ref": "Desarrollo de superficies"
+},
+{
+"k": "Graphic Communication|Surface finish",
+"term": "Surface finish",
+"s": "The look and feel of a surface, such as gloss, matt, brushed metal or textured plastic.",
+"e": "In everyday English: finish means the end of something.",
+"x": "Choose a matt surface finish for the case.",
+"es_ref": "Acabado superficial"
+},
+{
+"k": "Graphic Communication|Surface generator",
+"term": "Surface generator",
+"s": "A line on a curved surface that you use to find points when making a development or an intersection.",
+"e": "Not an everyday phrase.",
+"x": "Draw generators on the cone to plot the intersection.",
+"es_ref": "Generatriz"
+},
+{
+"k": "Graphic Communication|Surface model",
+"term": "Surface model",
+"s": "A digital model that is only the outside surface of an object. It may not have a solid inside.",
+"e": "In everyday English: the top layer of something.",
+"x": "A surface model of the car body shows the curves clearly.",
+"es_ref": "Modelo de superficies"
+},
+{
+"k": "Graphic Communication|SVG",
+"term": "SVG",
+"s": "A vector file type (.svg). It stays sharp at any size and is used on websites and laser cutters.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Save the logo as an SVG so it can be enlarged without losing quality.",
+"es_ref": "SVG"
+}
+]

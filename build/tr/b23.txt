@@ -1,0 +1,240 @@
+## Graphic Communication|Multi-page format
+zh: 多页格式 ¦ 由多个相连页面组成的版面，例如杂志或小册子。它使用母版页和网格。 ¦ 日常英语中：与日常含义相同：不止一页。 ¦ 杂志是一种多页格式。
+pl: Format wielostronicowy ¦ Układ z kilkoma powiązanymi stronami, na przykład magazyn lub broszura. Używa stron wzorcowych i siatki. ¦ Tak samo jak w zwykłym angielskim: więcej niż jedna strona. ¦ Magazyn jest formatem wielostronicowym.
+ur: کئی صفحات کی شکل (Multi-page format) ¦ کئی جڑے ہوئے صفحات والا لے آؤٹ، جیسے رسالہ یا کتابچہ۔ اس میں ماسٹر صفحات اور گرڈ استعمال ہوتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: ایک سے زیادہ صفحات۔ ¦ رسالہ کئی صفحات کی شکل ہے۔
+ar: التنسيق متعدد الصفحات (Multi-page format) ¦ تخطيط من عدة صفحات مترابطة، مثل مجلة أو كتيب. يستخدم صفحات رئيسية وشبكة. ¦ في الإنجليزية اليومية: المعنى نفسه: أكثر من صفحة. ¦ المجلة تنسيق متعدد الصفحات.
+uk: Багатосторінковий формат ¦ Макет із кількох пов'язаних сторінок, наприклад журнал чи брошура. Використовує шаблони сторінок і сітку. ¦ У звичайній англійській: те саме: більше однієї сторінки. ¦ Журнал — багатосторінковий формат.
+## Graphic Communication|Network
+zh: 网络 ¦ 连接在一起的计算机，人们可以共享文件、库和存储。 ¦ 日常英语中：相互连接的一群人或事物。 ¦ 把文件保存在学校网络上。
+pl: Sieć (network) ¦ Komputery połączone ze sobą, aby ludzie mogli współdzielić pliki, biblioteki i miejsce na dane. ¦ W zwykłym angielskim: grupa połączonych ze sobą osób lub rzeczy. ¦ Zapisz plik w sieci szkolnej.
+ur: نیٹ ورک (Network) ¦ آپس میں جڑے ہوئے کمپیوٹر تاکہ لوگ فائلیں، لائبریریاں اور اسٹوریج بانٹ سکیں۔ ¦ عام انگریزی میں: آپس میں جڑے ہوئے لوگوں یا چیزوں کا گروہ۔ ¦ فائل کو اسکول کے نیٹ ورک پر محفوظ کریں۔
+ar: الشبكة (Network) ¦ حواسيب مرتبطة معًا ليتشارك الناس الملفات والمكتبات والتخزين. ¦ في الإنجليزية اليومية: مجموعة من الأشخاص أو الأشياء المترابطة. ¦ احفظ الملف على شبكة المدرسة.
+uk: Мережа ¦ Комп'ютери, з'єднані між собою, щоб люди могли ділитися файлами, бібліотеками й сховищем. ¦ У звичайній англійській: група пов'язаних людей чи речей. ¦ Збережіть файл у шкільній мережі.
+## Graphic Communication|Normal
+zh: 法线 ¦ 在一条曲线上某点处，与切线成 90 度的直线。 ¦ 日常英语中：通常的，普通的。 ¦ 曲线的法线穿过圆心。
+pl: Normalna (normal) ¦ Linia prostopadła (90 stopni) do stycznej w punkcie, w którym ta styka się z krzywą. ¦ W zwykłym angielskim: zwykły, typowy. ¦ Normalna do krzywej przechodzi przez środek okręgu.
+ur: عمود / نارمل (Normal) ¦ وہ لکیر جو منحنی کو چھونے کے نقطے پر مماس (tangent) سے 90 ڈگری پر ہو۔ ¦ عام انگریزی میں: معمول کے مطابق یا عام۔ ¦ منحنی کا نارمل دائرے کے مرکز سے گزرتا ہے۔
+ar: الناظم (Normal) ¦ خط عمودي (90 درجة) على المماس عند النقطة التي يلامس فيها منحنى. ¦ في الإنجليزية اليومية: معتاد أو عادي. ¦ الناظم على المنحنى يمر عبر مركز الدائرة.
+uk: Нормаль (normal) ¦ Лінія під 90 градусів до дотичної в точці, де вона торкається кривої. ¦ У звичайній англійській: звичайний, нормальний. ¦ Нормаль до кривої проходить через центр кола.
+## Graphic Communication|Oblique drawing
+zh: 斜投影图（斜轴测图） ¦ 一种三维绘图方法，正面画成真实形状，深度线斜着向后延伸。 ¦ 日常英语中：oblique 的意思是不直的，倾斜的。 ¦ 斜投影图中，正面的圆仍然画成圆。
+pl: Rysunek skośny (oblique drawing) ¦ Metoda rysowania 3D, w której przednia ściana jest pokazana w prawdziwym kształcie, a linie głębokości biegną w tył pod kątem. ¦ W zwykłym angielskim: „oblique” znaczy ukośny, niesymetryczny. ¦ Na rysunku skośnym okręgi na przedniej ścianie pozostają okręgami.
+ur: ترچھی ڈرائنگ (Oblique drawing) ¦ تین ابعادی ڈرائنگ کا طریقہ جو سامنے کا رخ اصل شکل میں دکھاتا ہے اور گہرائی کی لکیریں زاویے سے پیچھے جاتی ہیں۔ ¦ عام انگریزی میں: oblique کا مطلب سیدھا نہیں، ترچھا۔ ¦ ترچھی ڈرائنگ میں سامنے کے رخ کے دائرے دائرے ہی رہتے ہیں۔
+ar: الرسم المائل (Oblique drawing) ¦ طريقة رسم ثلاثي الأبعاد تُظهر الوجه الأمامي بشكله الحقيقي وخطوط العمق تذهب إلى الخلف بزاوية. ¦ في الإنجليزية اليومية: «oblique» تعني غير مستقيم، مائل. ¦ يُبقي الرسم المائل الدوائر على الوجه الأمامي دوائر.
+uk: Косокутне креслення (oblique drawing) ¦ Метод 3D-креслення, у якому передня грань показана в справжній формі, а лінії глибини йдуть назад під кутом. ¦ У звичайній англійській: oblique означає непрямий, косий. ¦ На косокутному кресленні кола на передній грані залишаються колами.
+## Graphic Communication|Oblique projection
+zh: 斜投影 ¦ 一种绘图方法，正面画成真实形状，深度斜着向后延伸。 ¦ 日常英语中：oblique 的意思是不直的，倾斜的。 ¦ 斜投影把柜子的正面画成真实形状。
+pl: Rzut skośny (oblique projection) ¦ Metoda rysowania, w której przednia ściana jest pokazana w prawdziwym kształcie, a głębokość biegnie w tył pod kątem. ¦ W zwykłym angielskim: „oblique” znaczy ukośny. ¦ Rzut skośny pokazuje przód szafki w prawdziwym kształcie.
+ur: ترچھی پروجیکشن (Oblique projection) ¦ ڈرائنگ کا طریقہ جس میں سامنے کا رخ اصل شکل میں دکھایا جاتا ہے اور گہرائی زاویے سے پیچھے جاتی ہے۔ ¦ عام انگریزی میں: oblique کا مطلب سیدھا نہیں، ترچھا۔ ¦ ترچھی پروجیکشن الماری کا سامنے کا حصہ اصل شکل میں دکھاتی ہے۔
+ar: الإسقاط المائل (Oblique projection) ¦ طريقة رسم يُظهر الوجه الأمامي بشكله الحقيقي ويذهب العمق إلى الخلف بزاوية. ¦ في الإنجليزية اليومية: «oblique» تعني مائل. ¦ يُظهر الإسقاط المائل مقدمة الخزانة بشكلها الحقيقي.
+uk: Косокутна проєкція (oblique projection) ¦ Метод креслення, у якому передня грань показана в справжній формі, а глибина йде назад під кутом. ¦ У звичайній англійській: oblique означає косий. ¦ Косокутна проєкція показує фасад шафи в справжній формі.
+## Graphic Communication|Oblique view
+zh: 斜视图 ¦ 一种三维图，正面画成真实形状，深度线成 45 度。 ¦ 日常英语中：间接的，不直的。 ¦ 斜视图显示柜子的正面，没有变形。
+pl: Widok skośny (oblique view) ¦ Rysunek 3D, w którym przednia ściana jest w prawdziwym kształcie, a linie głębokości biegną pod kątem 45 stopni. ¦ W zwykłym angielskim: pośredni, nieprosty. ¦ Widok skośny pokazuje przód szafki bez zniekształceń.
+ur: ترچھا منظر (Oblique view) ¦ تین ابعادی ڈرائنگ جس میں سامنے کا رخ اصل شکل میں اور گہرائی کی لکیریں 45 ڈگری پر ہوتی ہیں۔ ¦ عام انگریزی میں: بالواسطہ، سیدھا نہیں۔ ¦ ترچھا منظر الماری کا سامنے کا حصہ بغیر بگاڑ کے دکھاتا ہے۔
+ar: المنظر المائل (Oblique view) ¦ رسم ثلاثي الأبعاد يُظهر الوجه الأمامي بشكله الحقيقي وخطوط العمق بزاوية 45 درجة. ¦ في الإنجليزية اليومية: غير مباشر، غير مستقيم. ¦ يُظهر المنظر المائل مقدمة الخزانة دون تشوّه.
+uk: Косокутний вигляд (oblique view) ¦ 3D-креслення, де передня грань у справжній формі, а лінії глибини — під 45 градусів. ¦ У звичайній англійській: непрямий, косий. ¦ Косокутний вигляд показує фасад шафи без спотворень.
+## Graphic Communication|One-point perspective
+zh: 一点透视 ¦ 一种透视图，所有向远处延伸的线都交于同一个灭点。 ¦ 日常英语中：perspective 是看问题的角度（观点）。 ¦ 走廊的一点透视显示一个灭点。
+pl: Perspektywa jednopunktowa ¦ Rysunek perspektywiczny, w którym wszystkie linie oddalające się zbiegają się w jednym punkcie zbiegu. ¦ W zwykłym angielskim: „perspective” to punkt widzenia. ¦ Perspektywa jednopunktowa korytarza pokazuje jeden punkt zbiegu.
+ur: ایک نقطے کی پرسپیکٹو (One-point perspective) ¦ پرسپیکٹو ڈرائنگ جس میں دور جاتی تمام لکیریں ایک ہی غائب ہونے والے نقطے (vanishing point) پر ملتی ہیں۔ ¦ عام انگریزی میں: perspective کا مطلب نقطۂ نظر ہے۔ ¦ راہداری کی ایک نقطے کی پرسپیکٹو ایک غائب ہونے والا نقطہ دکھاتی ہے۔
+ar: المنظور بنقطة واحدة (One-point perspective) ¦ رسم منظوري تلتقي فيه كل الخطوط الذاهبة بعيدًا عند نقطة تلاشٍ واحدة. ¦ في الإنجليزية اليومية: «perspective» وجهة نظر. ¦ يُظهر المنظور بنقطة واحدة للممر نقطة تلاشٍ واحدة.
+uk: Одноточкова перспектива ¦ Перспективне креслення, де всі лінії, що йдуть удалину, сходяться в одній точці сходу. ¦ У звичайній англійській: perspective — точка зору. ¦ Одноточкова перспектива коридору показує одну точку сходу.
+## Graphic Communication|Opacity
+zh: 不透明度 ¦ 物体挡住光线的程度。不透明度低意味着你能透过它看见后面。 ¦ 日常英语中：不是常用词。opaque 表示看不透。 ¦ 把形状的不透明度设为 50%。
+pl: Krycie (opacity) ¦ W jakim stopniu obiekt zasłania światło. Niskie krycie oznacza, że można przez niego patrzeć. ¦ W zwykłym angielskim: nie jest to słowo codzienne. „Opaque” oznacza nieprzezroczysty. ¦ Ustaw krycie kształtu na 50 procent.
+ur: دھندلاہٹ / اوپیسٹی (Opacity) ¦ کوئی چیز روشنی کو کتنا روکتی ہے۔ کم اوپیسٹی کا مطلب ہے کہ آپ اس کے آر پار دیکھ سکتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ opaque کا مطلب ہے جس کے آر پار نظر نہ آئے۔ ¦ شکل کی اوپیسٹی 50 فیصد کر دیں۔
+ar: العتامة (Opacity) ¦ مدى حجب الجسم للضوء. العتامة المنخفضة تعني أنه يمكنك الرؤية عبره. ¦ في الإنجليزية اليومية: ليست كلمة يومية. «opaque» تعني لا يمكن الرؤية عبره. ¦ اضبط عتامة الشكل على 50 في المئة.
+uk: Непрозорість (opacity) ¦ Наскільки об'єкт затуляє світло. Низька непрозорість означає, що крізь нього видно. ¦ У звичайній англійській: це не повсякденне слово. Opaque означає «крізь нього нічого не видно». ¦ Встановіть непрозорість форми на 50 відсотків.
+## Graphic Communication|Orientate
+zh: 调整方向（使朝向） ¦ 转动模型或视图，使选定的面朝向观看者。 ¦ 日常英语中：与日常含义相同：确定自己所处的方位。 ¦ 调整模型的方向，使正面成为正视图（立面图）。
+pl: Zorientować (orientate) ¦ Obrócić model lub widok tak, aby wybrana ściana była zwrócona do patrzącego. ¦ Tak samo jak w zwykłym angielskim: określić swoje położenie. ¦ Zorientuj model tak, aby przednia ściana była widokiem z przodu (elevation).
+ur: رخ متعین کرنا (Orientate) ¦ ماڈل یا منظر کو اس طرح گھمانا کہ منتخب رخ دیکھنے والے کی طرف ہو۔ ¦ عام انگریزی میں: وہی مطلب: اپنی سمت یا جگہ سمجھنا۔ ¦ ماڈل کا رخ ایسے متعین کریں کہ سامنے کا رخ ایلیویشن (elevation) بن جائے۔
+ar: توجيه (Orientate) ¦ تدوير نموذج أو منظر بحيث يواجه وجه مختار المشاهد. ¦ في الإنجليزية اليومية: المعنى نفسه: تحديد موقعك واتجاهك. ¦ وجّه النموذج بحيث يصبح الوجه الأمامي هو المسقط الأمامي (elevation).
+uk: Орієнтувати (orientate) ¦ Повернути модель чи вигляд так, щоб вибрана грань дивилася на глядача. ¦ У звичайній англійській: те саме: визначити своє положення. ¦ Орієнтуйте модель так, щоб передня грань була виглядом спереду (elevation).
+## Graphic Communication|Orthographic projection
+zh: 正投影 ¦ 用相互成直角绘制的平面视图来表示三维物体的方法，例如立面图和平面图。 ¦ 日常英语中：不是常用词。 ¦ 正投影显示零件的准确形状和尺寸。
+pl: Rzutowanie prostokątne (orthographic projection) ¦ Sposób pokazywania przedmiotu 3D za pomocą płaskich widoków rysowanych pod kątem prostym, na przykład elevation i plan. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rzutowanie prostokątne pokazuje dokładny kształt i wymiary części.
+ur: آرتھوگرافک پروجیکشن (Orthographic projection) ¦ تین ابعادی چیز کو چپٹے مناظر سے دکھانے کا طریقہ جو ایک دوسرے سے زاویۂ قائمہ پر بنائے جاتے ہیں، جیسے ایلیویشن اور پلان۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ آرتھوگرافک پروجیکشن پرزے کی ٹھیک شکل اور پیمائشیں دکھاتی ہے۔
+ar: الإسقاط المتعامد (Orthographic projection) ¦ طريقة لإظهار جسم ثلاثي الأبعاد بمناظر مسطحة تُرسم بزوايا قائمة بعضها على بعض، مثل المسقط الأمامي (elevation) والمسقط الأفقي (plan). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر الإسقاط المتعامد الشكل والأبعاد الدقيقة للقطعة.
+uk: Ортогональна проєкція ¦ Спосіб показу 3D-предмета плоскими видами, накресленими під прямим кутом один до одного, наприклад вигляд спереду (elevation) і план. ¦ У звичайній англійській: це не повсякденне слово. ¦ Ортогональна проєкція показує точну форму й розміри деталі.
+## Graphic Communication|Orthographic sketch
+zh: 正投影草图 ¦ 用徒手或仪器绘制的图，用对齐的视图来表示物体。 ¦ 日常英语中：不是常用词。 ¦ 画一张平面图和立面图的正投影草图。
+pl: Szkic ortogonalny (orthographic sketch) ¦ Rysunek odręczny lub przyrządowy pokazujący przedmiot za pomocą wyrównanych widoków. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wykonaj szkic ortogonalny planu i widoku z przodu.
+ur: آرتھوگرافک خاکہ (Orthographic sketch) ¦ ہاتھ سے یا اوزاروں سے بنائی گئی ڈرائنگ جو چیز کو ایک سیدھ والے مناظر میں دکھاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلان اور ایلیویشن کا آرتھوگرافک خاکہ بنائیں۔
+ar: الرسم التخطيطي المتعامد (Orthographic sketch) ¦ رسم باليد أو بالأدوات يُظهر جسمًا بمناظر متحاذية. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ ارسم تخطيطًا متعامدًا للمسقط الأفقي والمسقط الأمامي.
+uk: Ортогональний ескіз ¦ Малюнок від руки чи за допомогою інструментів, що показує предмет вирівняними видами. ¦ У звичайній англійській: це не повсякденне слово. ¦ Зробіть ортогональний ескіз плану й вигляду спереду.
+## Graphic Communication|Orthographic view
+zh: 正投影视图 ¦ 正投影中物体的一个平面视图。在你的课程中，这些视图叫做立面图（Elevation）、平面图（Plan）和端面立面图（End Elevation）。 ¦ 日常英语中：不是常用词。 ¦ 平面图是从上方看的正投影视图。
+pl: Widok ortogonalny (orthographic view) ¦ Płaski widok przedmiotu w rzucie prostokątnym. W twoim kursie widoki nazywają się elevation, plan i end elevation. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Plan jest widokiem ortogonalnym z góry.
+ur: آرتھوگرافک منظر (Orthographic view) ¦ آرتھوگرافک پروجیکشن میں چیز کا چپٹا منظر۔ آپ کے کورس میں مناظر کو ایلیویشن، پلان اور اینڈ ایلیویشن کہتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلان اوپر سے دیکھا جانے والا آرتھوگرافک منظر ہے۔
+ar: المنظر المتعامد (Orthographic view) ¦ منظر مسطح لجسم في الإسقاط المتعامد. في مقررك تُسمى المناظر المسقط الأمامي (Elevation) والمسقط الأفقي (Plan) والمسقط الجانبي (End Elevation). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ المسقط الأفقي منظر متعامد من الأعلى.
+uk: Ортогональний вигляд ¦ Плоский вигляд предмета в ортогональній проєкції. У вашому курсі види називаються elevation (вигляд спереду), plan (план) і end elevation (вигляд збоку). ¦ У звичайній англійській: це не повсякденне слово. ¦ План — це ортогональний вигляд зверху.
+## Graphic Communication|Output
+zh: 输出 ¦ 计算机系统生成的成品，例如图纸、渲染图、PDF 或 3D 打印件。 ¦ 日常英语中：与日常含义相同：产出的东西。 ¦ 输出是一张打印出来的 A3 图纸。
+pl: Wynik (output) ¦ Gotowy rysunek, render, plik PDF lub wydruk 3D wytworzony przez system komputerowy. ¦ Tak samo jak w zwykłym angielskim: to, co zostaje wytworzone. ¦ Wynikiem jest wydrukowany rysunek A3.
+ur: آؤٹ پٹ (Output) ¦ تیار شدہ ڈرائنگ، رینڈر، PDF یا 3D پرنٹ جو کمپیوٹر سسٹم بناتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: جو تیار ہو کر نکلے۔ ¦ آؤٹ پٹ ایک پرنٹ شدہ A3 ڈرائنگ ہے۔
+ar: الإخراج (Output) ¦ الرسم النهائي أو التجسيم أو ملف PDF أو الطباعة ثلاثية الأبعاد الذي ينتجه نظام الحاسوب. ¦ في الإنجليزية اليومية: المعنى نفسه: ما يُنتَج. ¦ الإخراج رسم A3 مطبوع.
+uk: Вивід (output) ¦ Готове креслення, рендер, PDF чи 3D-друк, створені комп'ютерною системою. ¦ У звичайній англійській: те саме: те, що виробляється. ¦ Вивід — надрукований кресленик формату A3.
+## Graphic Communication|Output device
+zh: 输出设备 ¦ 显示或输出计算机信息的硬件，例如显示器、打印机或绘图仪。 ¦  ¦ 打印机是一种输出设备。
+pl: Urządzenie wyjściowe ¦ Sprzęt pokazujący lub tworzący informacje z komputera, na przykład monitor, drukarka lub ploter. ¦  ¦ Drukarka jest urządzeniem wyjściowym.
+ur: آؤٹ پٹ آلہ (Output device) ¦ وہ ہارڈ ویئر جو کمپیوٹر کی معلومات دکھاتا یا بناتا ہے، جیسے مانیٹر، پرنٹر یا پلاٹر۔ ¦  ¦ پرنٹر ایک آؤٹ پٹ آلہ ہے۔
+ar: جهاز الإخراج (Output device) ¦ عتاد يعرض أو ينتج معلومات من الحاسوب، مثل الشاشة والطابعة والراسمة. ¦  ¦ الطابعة جهاز إخراج.
+uk: Пристрій виведення ¦ Апаратура, що показує або створює інформацію з комп'ютера, наприклад монітор, принтер чи плотер. ¦  ¦ Принтер — пристрій виведення.
+## Graphic Communication|Oversized (OS) paper
+zh: 超大尺寸纸（OS 纸） ¦ 比最终页面尺寸更大的纸。印刷厂在上面印出出血、裁切线和套准标记，然后裁成成品尺寸。A3 使用 SRA3。 ¦ 日常英语中：oversized 的意思是太大了。 ¦ A3 海报印在 SRA3 纸上，这样有位置留给出血和裁切线。
+pl: Papier powiększony (OS) ¦ Papier większy niż końcowy format strony. Drukarnia drukuje na nim spad, znaczniki cięcia i znaczniki pasowania, a potem przycina go do rozmiaru. SRA3 używa się dla A3. ¦ W zwykłym angielskim: „oversized” znaczy zbyt duży. ¦ Plakat A3 drukuje się na papierze SRA3, aby było miejsce na spad i znaczniki cięcia.
+ur: بڑے سائز کا کاغذ (OS) (Oversized paper) ¦ وہ کاغذ جو آخری صفحے کے سائز سے بڑا ہو۔ پرنٹر اس پر بلیڈ، کراپ مارکس اور رجسٹریشن مارکس چھاپتا ہے، پھر اسے کاٹ کر چھوٹا کرتا ہے۔ A3 کے لیے SRA3 استعمال ہوتا ہے۔ ¦ عام انگریزی میں: oversized کا مطلب بہت بڑا۔ ¦ A3 پوسٹر SRA3 کاغذ پر چھپتا ہے تاکہ بلیڈ اور کراپ مارکس کے لیے جگہ ہو۔
+ar: الورق كبير الحجم (OS) (Oversized paper) ¦ ورق أكبر من حجم الصفحة النهائي. تطبع عليه المطبعة الخروج عن الحافة (bleed) وعلامات القص وعلامات التسجيل ثم تقصّه. يُستخدم SRA3 مع A3. ¦ في الإنجليزية اليومية: «oversized» أي كبير جدًا. ¦ يُطبع ملصق A3 على ورق SRA3 ليكون هناك مجال للـ bleed وعلامات القص.
+uk: Збільшений папір (OS) ¦ Папір більший за кінцевий розмір сторінки. Друкарня друкує на ньому виступ під обрізання (bleed), мітки обрізу й мітки суміщення, а потім обрізає. SRA3 використовують для A3. ¦ У звичайній англійській: oversized означає «завеликий». ¦ Плакат A3 друкують на папері SRA3, щоб було місце для bleed і міток обрізу.
+## Graphic Communication|PCD
+zh: PCD（节圆直径） ¦ 节圆直径：穿过一圈孔的中心的假想圆的直径。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 四个螺栓孔位于 50 毫米的节圆直径上。
+pl: PCD ¦ Średnica okręgu podziałowego: średnica wyimaginowanego okręgu przechodzącego przez środki pierścienia otworów. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Cztery otwory na śruby leżą na średnicy podziałowej 50 mm (PCD).
+ur: PCD (پچ سرکل کا قطر) ¦ پچ سرکل ڈایامیٹر: سوراخوں کے حلقے کے مراکز سے گزرنے والے خیالی دائرے کا قطر۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ بولٹ کے چار سوراخ 50 ملی میٹر PCD پر ہیں۔
+ar: PCD (قطر دائرة الخطوة) ¦ قطر دائرة الخطوة: قطر دائرة متخيَّلة تمر بمراكز حلقة من الثقوب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ ثقوب المسامير الأربعة على PCD قدره 50 ملم.
+uk: PCD (діаметр ділильного кола) ¦ Діаметр ділильного кола: діаметр уявного кола, що проходить через центри кільця отворів. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Чотири отвори під болти розташовані на PCD 50 мм.
+## Graphic Communication|PDF
+zh: PDF（便携文档格式） ¦ 便携文档格式：一种文件类型，在任何设备上都保持页面版面不变。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 把图纸存成 PDF，发给客户。
+pl: PDF ¦ Portable Document Format. Typ pliku, który zachowuje układ strony taki sam na każdym urządzeniu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Zapisz rysunek jako PDF, aby wysłać go klientowi.
+ur: PDF (پورٹیبل ڈاکیومنٹ فارمیٹ) ¦ فائل کی قسم جو صفحے کا لے آؤٹ ہر آلے پر ایک جیسا رکھتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ کلائنٹ کو بھیجنے کے لیے ڈرائنگ کو PDF کے طور پر محفوظ کریں۔
+ar: PDF (صيغة المستند المحمول) ¦ نوع ملف يُبقي تخطيط الصفحة نفسه على أي جهاز. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ احفظ الرسم بصيغة PDF لإرساله إلى العميل.
+uk: PDF (портативний формат документів) ¦ Тип файлу, що зберігає однаковий макет сторінки на будь-якому пристрої. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Збережіть креслення як PDF, щоб надіслати клієнту.
+## Graphic Communication|PNG
+zh: PNG（图片格式） ¦ 一种文件类型（.png），保留所有细节，可以有透明背景。适合做标志。 ¦ 日常英语中：不是常用词，要逐个字母读出来，或读作 “ping”。 ¦ 把标志存成 PNG，背景就是透明的。
+pl: PNG ¦ Typ pliku (.png), który zachowuje wszystkie szczegóły i może mieć przezroczyste tło. Dobry do logo. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno albo „ping”. ¦ Zapisz logo jako PNG, aby tło było przezroczyste.
+ur: PNG (تصویری فائل فارمیٹ) ¦ فائل کی قسم (.png) جو ساری تفصیل برقرار رکھتی ہے اور شفاف پس منظر رکھ سکتی ہے۔ لوگو کے لیے اچھی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ، یا "پنگ" پڑھا جاتا ہے۔ ¦ لوگو کو PNG کے طور پر محفوظ کریں تاکہ پس منظر شفاف ہو۔
+ar: PNG (صيغة صور) ¦ نوع ملف (.png) يحتفظ بكل التفاصيل ويمكن أن تكون خلفيته شفافة. جيد للشعارات. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة، أو «بينغ». ¦ احفظ الشعار بصيغة PNG لتكون الخلفية شفافة.
+uk: PNG (формат зображень) ¦ Тип файлу (.png), що зберігає всі деталі й може мати прозоре тло. Добрий для логотипів. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо або «пінг». ¦ Збережіть логотип як PNG, щоб тло було прозорим.
+## Graphic Communication|Page orientation
+zh: 页面方向 ¦ 页面是竖向（纵向）还是横向（横版）。 ¦ 日常英语中：orientation 也可以指你所面对的方向。 ¦ 把页面方向改成横向。
+pl: Orientacja strony ¦ Czy strona jest pionowa (portrait) czy pozioma (landscape). ¦ W zwykłym angielskim: „orientation” może oznaczać kierunek, w którym jesteś zwrócony. ¦ Zmień orientację strony na poziomą.
+ur: صفحے کا رخ (Page orientation) ¦ صفحہ عمودی (portrait) ہے یا افقی (landscape)۔ ¦ عام انگریزی میں: orientation کا مطلب وہ سمت بھی ہو سکتا ہے جس کی طرف آپ کا رخ ہو۔ ¦ صفحے کا رخ افقی (landscape) کر دیں۔
+ar: اتجاه الصفحة (Page orientation) ¦ هل الصفحة رأسية (portrait) أم أفقية (landscape). ¦ في الإنجليزية اليومية: قد تعني «orientation» الاتجاه الذي تواجهه. ¦ غيّر اتجاه الصفحة إلى أفقي.
+uk: Орієнтація сторінки ¦ Чи сторінка вертикальна (portrait), чи горизонтальна (landscape). ¦ У звичайній англійській: orientation може означати напрямок, у який ви дивитеся. ¦ Змініть орієнтацію сторінки на альбомну.
+## Graphic Communication|Page size
+zh: 页面尺寸 ¦ 页面的大小，例如 A4、A3 或 A5。 ¦  ¦ 把页面尺寸设为 A4。
+pl: Rozmiar strony ¦ Rozmiar strony, na przykład A4, A3 lub A5. ¦  ¦ Ustaw rozmiar strony na A4.
+ur: صفحے کا سائز (Page size) ¦ صفحے کا سائز، جیسے A4، A3 یا A5۔ ¦  ¦ صفحے کا سائز A4 مقرر کریں۔
+ar: حجم الصفحة (Page size) ¦ حجم الصفحة، مثل A4 أو A3 أو A5. ¦  ¦ اضبط حجم الصفحة على A4.
+uk: Розмір сторінки ¦ Розмір сторінки, наприклад A4, A3 чи A5. ¦  ¦ Встановіть розмір сторінки A4.
+## Graphic Communication|Paper
+zh: 纸张 ¦ 用于绘图或印刷的纸，有 ISO A 系列尺寸和不同的克重（gsm）。 ¦ 日常英语中：与日常含义相同。 ¦ 把图纸打印在 A3 纸上。
+pl: Papier ¦ Arkusze do rysowania lub drukowania, w rozmiarach ISO serii A i różnych gramaturach (gsm). ¦ Tak samo jak w zwykłym angielskim. ¦ Wydrukuj rysunek na papierze A3.
+ur: کاغذ (Paper) ¦ ڈرائنگ یا چھپائی کے لیے شیٹیں، ISO کے A سائزوں اور مختلف وزن (gsm) میں۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ ڈرائنگ کو A3 کاغذ پر پرنٹ کریں۔
+ar: الورق (Paper) ¦ أوراق للرسم أو الطباعة بأحجام ISO من سلسلة A وبأوزان مختلفة (gsm). ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ اطبع الرسم على ورق A3.
+uk: Папір ¦ Аркуші для креслення чи друку, у розмірах серії ISO A і різної щільності (gsm). ¦ У звичайній англійській: те саме. ¦ Надрукуйте креслення на папері A3.
+## Graphic Communication|Paperless office
+zh: 无纸化办公 ¦ 一种工作方式：图纸和文件在计算机上共享，而不是用纸。 ¦  ¦ 无纸化办公节省纸张和打印。
+pl: Biuro bez papieru ¦ Sposób pracy, w którym rysunki i dokumenty są udostępniane na komputerach zamiast na papierze. ¦  ¦ Biuro bez papieru oszczędza papier i druk.
+ur: کاغذ کے بغیر دفتر (Paperless office) ¦ کام کا طریقہ جس میں ڈرائنگز اور دستاویزات کاغذ کی بجائے کمپیوٹر پر بانٹی جاتی ہیں۔ ¦  ¦ کاغذ کے بغیر دفتر کاغذ اور چھپائی بچاتا ہے۔
+ar: المكتب الخالي من الورق (Paperless office) ¦ أسلوب عمل تُشارَك فيه الرسوم والمستندات على الحواسيب بدلًا من الورق. ¦  ¦ المكتب الخالي من الورق يوفّر الورق والطباعة.
+uk: Офіс без паперу ¦ Спосіб роботи, коли креслення й документи передаються на комп'ютерах замість паперу. ¦  ¦ Офіс без паперу економить папір і друк.
+## Graphic Communication|Parabola
+zh: 抛物线 ¦ 平面平行于圆锥的斜边切过圆锥时形成的曲线。 ¦ 日常英语中：不是常用词。 ¦ 卫星天线的横截面是抛物线。
+pl: Parabola ¦ Krzywa powstająca, gdy płaszczyzna przecina stożek równolegle do jego skośnego boku. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Przekrój czaszy antenowej jest parabolą.
+ur: پیرابولا (Parabola) ¦ وہ منحنی جو اس وقت بنتی ہے جب کوئی سطح مخروط کو اس کے ڈھلوان پہلو کے متوازی کاٹے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سیٹلائٹ ڈش کی عرضی تراش پیرابولا ہوتی ہے۔
+ar: القطع المكافئ (Parabola) ¦ منحنى ينشأ عندما يقطع مستوٍ مخروطًا موازيًا لجانبه المائل. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ المقطع العرضي لطبق القمر الصناعي قطع مكافئ.
+uk: Парабола ¦ Крива, що утворюється, коли площина перетинає конус паралельно його похилій стороні. ¦ У звичайній англійській: це не повсякденне слово. ¦ Поперечний переріз супутникової тарілки — парабола.
+## Graphic Communication|Parallel
+zh: 平行 ¦ 始终保持相同距离、永不相交的线或面。 ¦ 日常英语中：与日常含义相同。 ¦ 矩形的上下两条边是平行的。
+pl: Równoległe (parallel) ¦ Linie lub ściany, które są zawsze w tej samej odległości i nigdy się nie spotykają. ¦ Tak samo jak w zwykłym angielskim. ¦ Górna i dolna krawędź prostokąta są równoległe.
+ur: متوازی (Parallel) ¦ لکیریں یا رخ جو ہمیشہ ایک ہی فاصلے پر رہتے ہیں اور کبھی نہیں ملتے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ مستطیل کے اوپر اور نیچے کے کنارے متوازی ہیں۔
+ar: متوازي (Parallel) ¦ خطوط أو أوجه تبقى دائمًا على المسافة نفسها ولا تلتقي أبدًا. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ الحافتان العلوية والسفلية للمستطيل متوازيتان.
+uk: Паралельні ¦ Лінії чи грані, що завжди на однаковій відстані й ніколи не зустрічаються. ¦ У звичайній англійській: те саме. ¦ Верхній і нижній краї прямокутника паралельні.
+## Graphic Communication|Parallel dimensioning
+zh: 平行尺寸标注 ¦ 把几个尺寸并排放置，它们都从同一条线开始。 ¦  ¦ 平行尺寸标注把所有孔都从左边缘开始量。
+pl: Wymiarowanie równoległe ¦ Umieszczanie kilku wymiarów obok siebie. Wszystkie zaczynają się od tej samej linii. ¦  ¦ Wymiarowanie równoległe mierzy wszystkie otwory od lewej krawędzi.
+ur: متوازی پیمائش (Parallel dimensioning) ¦ کئی پیمائشیں ساتھ ساتھ رکھنا۔ سب ایک ہی لکیر سے شروع ہوتی ہیں۔ ¦  ¦ متوازی پیمائش تمام سوراخوں کو بائیں کنارے سے ناپتی ہے۔
+ar: وضع الأبعاد المتوازي (Parallel dimensioning) ¦ وضع عدة أبعاد جنبًا إلى جنب. تبدأ كلها من الخط نفسه. ¦  ¦ يقيس وضع الأبعاد المتوازي كل الثقوب من الحافة اليسرى.
+uk: Паралельне нанесення розмірів ¦ Розташування кількох розмірів поруч. Усі вони починаються від тієї самої лінії. ¦  ¦ Паралельне нанесення розмірів вимірює всі отвори від лівого краю.
+## Graphic Communication|Parametric modelling
+zh: 参数化建模 ¦ 制作一个其尺寸和关系由你可以编辑的数值控制的模型。你改变一个数值，模型就会更新。 ¦ 日常英语中：不是常用短语。parameter 是可以改变的数值。 ¦ 把孔的直径从 8 毫米改成 10 毫米，整个模型随之更新。
+pl: Modelowanie parametryczne ¦ Tworzenie modelu, którego rozmiary i powiązania są sterowane wartościami, które możesz edytować. Gdy zmienisz wartość, model się aktualizuje. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. Parametr to wartość, którą można zmienić. ¦ Zmień średnicę otworu z 8 mm na 10 mm, a cały model się zaktualizuje.
+ur: پیرامیٹرک ماڈلنگ (Parametric modelling) ¦ ایسا ماڈل بنانا جس کے سائز اور تعلقات ایسی قدروں سے چلتے ہیں جنہیں آپ ایڈٹ کر سکتے ہیں۔ آپ قدر بدلیں تو ماڈل اپ ڈیٹ ہو جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ parameter ایسی قدر ہے جو بدل سکتی ہے۔ ¦ سوراخ کا قطر 8 ملی میٹر سے 10 ملی میٹر کریں تو پورا ماڈل اپ ڈیٹ ہو جاتا ہے۔
+ar: النمذجة البارامترية (Parametric modelling) ¦ إنشاء نموذج تتحكم في أحجامه وروابطه قيم يمكنك تحريرها. عندما تغيّر قيمة يتحدث النموذج. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «parameter» قيمة يمكن أن تتغير. ¦ غيّر قطر الثقب من 8 ملم إلى 10 ملم فيتحدث النموذج كله.
+uk: Параметричне моделювання ¦ Створення моделі, розміри й зв'язки якої керуються значеннями, які можна редагувати. Коли ви змінюєте значення, модель оновлюється. ¦ У звичайній англійській: це не поширена фраза. Parameter — значення, що може змінюватися. ¦ Змініть діаметр отвору з 8 мм на 10 мм, і вся модель оновиться.
+## Graphic Communication|Part section
+zh: 局部剖视 ¦ 只剖掉一小块区域来显示内部细节的剖视。 ¦ 日常英语中：part 是某物的一件（零件，部分）。 ¦ 局部剖视显示孔里面的螺栓。
+pl: Przekrój częściowy (part section) ¦ Przekrój, w którym tylko mały obszar jest odcięty, aby pokazać szczegół wewnątrz. ¦ W zwykłym angielskim: „part” to jedna część czegoś. ¦ Przekrój częściowy pokazuje śrubę w otworze.
+ur: جزوی تراش (Part section) ¦ تراش جس میں صرف چھوٹا سا حصہ کاٹا جاتا ہے تاکہ اندر کی تفصیل دکھائی دے۔ ¦ عام انگریزی میں: part کا مطلب کسی چیز کا ایک ٹکڑا ہے۔ ¦ جزوی تراش سوراخ کے اندر بولٹ دکھاتی ہے۔
+ar: المقطع الجزئي (Part section) ¦ مقطع لا يُقطع فيه إلا منطقة صغيرة لإظهار تفصيل في الداخل. ¦ في الإنجليزية اليومية: «part» قطعة من شيء. ¦ يُظهر المقطع الجزئي المسمار داخل الثقب.
+uk: Частковий розріз (part section) ¦ Розріз, де відрізано лише невелику ділянку, щоб показати деталь усередині. ¦ У звичайній англійській: part — частина чогось. ¦ Частковий розріз показує болт в отворі.
+## Graphic Communication|Partial cut
+zh: 局部剖切 ¦ 只去掉模型或视图的一部分，以显示内部细节，同时保留外部。 ¦  ¦ 局部剖切显示外壳里面的螺钉。
+pl: Częściowe wycięcie (partial cut) ¦ Usunięcie tylko części modelu lub widoku, aby pokazać szczegół w środku, przy zachowaniu zewnętrza. ¦  ¦ Częściowe wycięcie pokazuje śrubę wewnątrz obudowy.
+ur: جزوی کٹاؤ (Partial cut) ¦ ماڈل یا منظر کا صرف کچھ حصہ ہٹانا تاکہ باہر کا حصہ رکھتے ہوئے اندر کی تفصیل دکھائی دے۔ ¦  ¦ جزوی کٹاؤ خول کے اندر پیچ دکھاتا ہے۔
+ar: القطع الجزئي (Partial cut) ¦ إزالة جزء فقط من نموذج أو منظر لإظهار التفاصيل في الداخل مع بقاء الخارج. ¦  ¦ يُظهر القطع الجزئي المسمار داخل الغلاف.
+uk: Частковий виріз ¦ Видалення лише частини моделі чи виду, щоб показати деталь усередині, залишивши зовнішню частину. ¦  ¦ Частковий виріз показує гвинт усередині корпусу.
+## Graphic Communication|Partial section
+zh: 局部剖视图 ¦ 只把选定的一部分剖开，以显示内部细节的剖视。 ¦ 日常英语中：partial 的意思是不完整。 ¦ 局部剖视图只显示螺纹。
+pl: Przekrój cząstkowy (partial section) ¦ Przekrój, który pokazuje jako odcięty tylko wybraną część, aby ukazać szczegół wewnątrz. ¦ W zwykłym angielskim: „partial” znaczy niepełny. ¦ Przekrój cząstkowy pokazuje tylko gwint śruby.
+ur: جزوی سیکشن (Partial section) ¦ سیکشن جو صرف منتخب حصہ کٹا ہوا دکھاتا ہے تاکہ اندر کی تفصیل نظر آئے۔ ¦ عام انگریزی میں: partial کا مطلب نامکمل۔ ¦ جزوی سیکشن صرف پیچ کا دھاگا دکھاتا ہے۔
+ar: المقطع الجزئي (Partial section) ¦ مقطع يُظهر جزءًا مختارًا فقط مقطوعًا لإظهار التفاصيل في الداخل. ¦ في الإنجليزية اليومية: «partial» تعني غير كامل. ¦ يُظهر المقطع الجزئي سنّ المسمار فقط.
+uk: Місцевий розріз (partial section) ¦ Розріз, що показує лише вибрану частину відрізаною, щоб показати деталь усередині. ¦ У звичайній англійській: partial означає «неповний». ¦ Місцевий розріз показує лише різьбу гвинта.
+## Graphic Communication|Paste
+zh: 粘贴 ¦ 把复制或剪切的文字、图片或形状放进版面中。 ¦ 日常英语中：一种柔软粘稠的混合物，像胶水一样（糨糊）。 ¦ 复制标志，然后粘贴到下一页。
+pl: Wklej (paste) ¦ Umieszczenie skopiowanego lub wyciętego tekstu, obrazów lub kształtów w układzie. ¦ W zwykłym angielskim: miękka, lepka masa, jak klej (pasta). ¦ Skopiuj logo i wklej je na następną stronę.
+ur: پیسٹ / چسپاں کرنا (Paste) ¦ نقل کیا یا کاٹا ہوا متن، تصاویر یا شکلیں لے آؤٹ میں رکھنا۔ ¦ عام انگریزی میں: نرم چپچپا آمیزہ، جیسے گوند۔ ¦ لوگو کاپی کریں اور اگلے صفحے پر پیسٹ کریں۔
+ar: لصق (Paste) ¦ وضع نص أو صور أو أشكال منسوخة أو مقصوصة في تخطيط. ¦ في الإنجليزية اليومية: خليط طري لزج، مثل الغراء (معجون). ¦ انسخ الشعار والصقه في الصفحة التالية.
+uk: Вставити (paste) ¦ Помістити скопійований чи вирізаний текст, зображення або форми в макет. ¦ У звичайній англійській: м'яка липка суміш, як клей (паста). ¦ Скопіюйте логотип і вставте його на наступну сторінку.
+## Graphic Communication|Pencil
+zh: 铅笔 ¦ 一种绘图工具，铅芯有不同的硬度，从硬（H）到软（B）。 ¦ 日常英语中：与日常含义相同。 ¦ 用硬的 H 铅笔画作图线。
+pl: Ołówek ¦ Narzędzie do rysowania z grafitem o różnej twardości, od twardego (H) do miękkiego (B). ¦ Tak samo jak w zwykłym angielskim. ¦ Użyj twardego ołówka H do linii pomocniczych.
+ur: پنسل (Pencil) ¦ ڈرائنگ کا اوزار جس کی لیڈ مختلف سختی کی ہوتی ہے، سخت (H) سے نرم (B) تک۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ تعمیراتی لکیروں کے لیے سخت H پنسل استعمال کریں۔
+ar: قلم الرصاص (Pencil) ¦ أداة رسم برصاص بدرجات صلابة مختلفة، من الصلب (H) إلى الطري (B). ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ استخدم قلم رصاص صلبًا H لخطوط الإنشاء.
+uk: Олівець ¦ Креслярський інструмент із грифелем різної твердості, від твердого (H) до м'якого (B). ¦ У звичайній англійській: те саме. ¦ Використайте твердий олівець H для допоміжних ліній.
+## Graphic Communication|Perpendicular
+zh: 垂直 ¦ 以恰好 90 度相遇或相交。 ¦ 日常英语中：不是常用词。 ¦ 墙与底面垂直。
+pl: Prostopadłe (perpendicular) ¦ Spotykające się lub przecinające się dokładnie pod kątem 90 stopni. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Ściana jest prostopadła do podstawy.
+ur: عمودی / قائمہ (Perpendicular) ¦ بالکل 90 ڈگری پر ملنا یا کاٹنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ دیوار بنیاد پر عمودی ہے۔
+ar: عمودي (Perpendicular) ¦ يلتقي أو يتقاطع بزاوية 90 درجة تمامًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ الجدار عمودي على القاعدة.
+uk: Перпендикулярні ¦ Що зустрічаються чи перетинаються точно під 90 градусів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Стіна перпендикулярна до основи.
+## Graphic Communication|Perpendicular constraint
+zh: 垂直约束 ¦ 一种草图规则，让两条线保持相互成 90 度。 ¦ 日常英语中：constraint 的意思是限制。 ¦ 在两条线之间应用垂直约束。
+pl: Wiązanie prostopadłości ¦ Reguła szkicu, która utrzymuje dwie linie pod kątem 90 stopni względem siebie. ¦ W zwykłym angielskim: „constraint” to ograniczenie. ¦ Zastosuj wiązanie prostopadłości między dwiema liniami.
+ur: عمودی کنسٹرینٹ (Perpendicular constraint) ¦ اسکیچ کا قاعدہ جو دو لکیروں کو ایک دوسرے سے 90 ڈگری پر رکھتا ہے۔ ¦ عام انگریزی میں: constraint کا مطلب پابندی یا حد ہے۔ ¦ دونوں لکیروں کے درمیان عمودی کنسٹرینٹ لگائیں۔
+ar: قيد التعامد (Perpendicular constraint) ¦ قاعدة في المخطط تُبقي خطين بزاوية 90 درجة بينهما. ¦ في الإنجليزية اليومية: «constraint» حدّ أو قيد. ¦ طبّق قيد التعامد بين الخطين.
+uk: Обмеження перпендикулярності ¦ Правило ескіза, що тримає дві лінії під кутом 90 градусів одна до одної. ¦ У звичайній англійській: constraint — обмеження. ¦ Застосуйте обмеження перпендикулярності між двома лініями.
+## Graphic Communication|Perspective convergence
+zh: 透视汇聚 ¦ 在透视图中，平行线看上去在灭点相交。 ¦  ¦ 铁轨显示出透视汇聚。
+pl: Zbieżność perspektywiczna ¦ Linie równoległe, które na rysunku perspektywicznym wydają się zbiegać w punkcie zbiegu. ¦  ¦ Tory kolejowe pokazują zbieżność perspektywiczną.
+ur: پرسپیکٹو کا ملاپ (Perspective convergence) ¦ پرسپیکٹو ڈرائنگ میں متوازی لکیریں جو غائب ہونے والے نقطے پر ملتی دکھائی دیتی ہیں۔ ¦  ¦ ریل کی پٹڑیاں پرسپیکٹو کا ملاپ دکھاتی ہیں۔
+ar: تقارب المنظور (Perspective convergence) ¦ خطوط متوازية تبدو كأنها تلتقي عند نقطة تلاشٍ في رسم منظوري. ¦  ¦ تُظهر سكة القطار تقارب المنظور.
+uk: Перспективне сходження ¦ Паралельні лінії, що на перспективному кресленні здаються такими, що сходяться в точці сходу. ¦  ¦ Залізничні колії показують перспективне сходження.
+## Graphic Communication|Perspective drawing
+zh: 透视图 ¦ 一种写实的三维图，向远处延伸的平行线看上去相交于灭点。 ¦ 日常英语中：看问题的角度或观点。 ¦ 房间的透视图显示观看者看到的样子。
+pl: Rysunek perspektywiczny ¦ Realistyczny rysunek 3D, w którym oddalające się linie równoległe zdają się zbiegać w punkcie zbiegu. ¦ W zwykłym angielskim: punkt widzenia lub opinia. ¦ Rysunek perspektywiczny pokoju pokazuje, jak widzi go obserwator.
+ur: پرسپیکٹو ڈرائنگ (Perspective drawing) ¦ حقیقت کے قریب تین ابعادی ڈرائنگ جس میں دور جاتی متوازی لکیریں غائب ہونے والے نقطے پر ملتی نظر آتی ہیں۔ ¦ عام انگریزی میں: نقطۂ نظر یا رائے۔ ¦ کمرے کی پرسپیکٹو ڈرائنگ دکھاتی ہے کہ دیکھنے والے کو وہ کیسا لگتا ہے۔
+ar: الرسم المنظوري (Perspective drawing) ¦ رسم ثلاثي الأبعاد واقعي تبدو فيه الخطوط المتوازية الذاهبة بعيدًا كأنها تلتقي عند نقطة تلاشٍ. ¦ في الإنجليزية اليومية: وجهة نظر أو رأي. ¦ يُظهر الرسم المنظوري للغرفة كيف تبدو للمشاهد.
+uk: Перспективне креслення ¦ Реалістичне 3D-креслення, де паралельні лінії, що йдуть удалину, здаються такими, що сходяться в точці сходу. ¦ У звичайній англійській: точка зору чи думка. ¦ Перспективне креслення кімнати показує, як вона виглядає для глядача.
+## Graphic Communication|Pictorial view
+zh: 立体图（直观图） ¦ 显示物体三个面的三维风格图，例如等轴测图、斜投影图、平面轴测图或透视图。 ¦ 日常英语中：与图片有关的。 ¦ 等轴测图是一种立体图。
+pl: Widok przestrzenny (pictorial view) ¦ Rysunek w stylu 3D pokazujący trzy ściany przedmiotu, na przykład izometryczny, skośny, planometryczny lub perspektywiczny. ¦ W zwykłym angielskim: dotyczący obrazów. ¦ Rysunek izometryczny jest widokiem przestrzennym.
+ur: تصویری منظر (Pictorial view) ¦ تین ابعادی انداز کی ڈرائنگ جو چیز کے تین رخ دکھاتی ہے، جیسے آئسومیٹرک، ترچھی، پلانومیٹرک یا پرسپیکٹو ڈرائنگ۔ ¦ عام انگریزی میں: تصویروں سے متعلق۔ ¦ آئسومیٹرک ڈرائنگ ایک تصویری منظر ہے۔
+ar: المنظر التصويري (Pictorial view) ¦ رسم بأسلوب ثلاثي الأبعاد يُظهر ثلاثة أوجه من الجسم، مثل الأيزومتري والمائل والبلانومتري والمنظوري. ¦ في الإنجليزية اليومية: متعلق بالصور. ¦ الرسم الأيزومتري منظر تصويري.
+uk: Наочний вигляд (pictorial view) ¦ Креслення в стилі 3D, що показує три грані предмета, наприклад ізометричне, косокутне, планометричне чи перспективне. ¦ У звичайній англійській: пов'язаний із зображеннями. ¦ Ізометричне креслення — наочний вигляд.
+## Graphic Communication|Pixel
+zh: 像素 ¦ 位图图像中最小的一个彩色方块。 ¦ 日常英语中：不是常用词。 ¦ 这张图像宽 800 像素。
+pl: Piksel ¦ Najmniejszy kwadracik koloru w obrazie rastrowym. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Obraz ma 800 pikseli szerokości.
+ur: پکسل (Pixel) ¦ راسٹر تصویر میں رنگ کا سب سے چھوٹا چوکور۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تصویر 800 پکسل چوڑی ہے۔
+ar: البكسل (Pixel) ¦ أصغر مربع لوني في صورة نقطية. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ عرض الصورة 800 بكسل.
+uk: Піксель ¦ Найменший квадратик кольору в растровому зображенні. ¦ У звичайній англійській: це не повсякденне слово. ¦ Зображення має ширину 800 пікселів.
+## Graphic Communication|Placeholder text
+zh: 占位文字 ¦ 放在文本框里的临时文字，在真正的文字准备好之前，用来显示字体、对齐方式和分栏版面。 ¦ 日常英语中：placeholder 是替另一样东西占着位置的东西。 ¦ 用占位文字测试版面。
+pl: Tekst zastępczy ¦ Tymczasowy tekst w ramce tekstowej pokazujący czcionkę, wyrównanie i układ szpalt, zanim będzie gotowy prawdziwy tekst. ¦ W zwykłym angielskim: „placeholder” to coś, co zajmuje miejsce innej rzeczy. ¦ Użyj tekstu zastępczego, aby sprawdzić układ.
+ur: عارضی متن (Placeholder text) ¦ ٹیکسٹ فریم میں رکھا گیا وقتی متن جو اصل متن تیار ہونے سے پہلے فونٹ، ترتیب اور کالموں کا لے آؤٹ دکھاتا ہے۔ ¦ عام انگریزی میں: placeholder وہ چیز ہے جو کسی دوسری چیز کی جگہ روکے رکھے۔ ¦ لے آؤٹ جانچنے کے لیے عارضی متن استعمال کریں۔
+ar: النص البديل (Placeholder text) ¦ نص مؤقت يوضع في إطار نص ليُظهر الخط والمحاذاة وتخطيط الأعمدة قبل جاهزية النص الحقيقي. ¦ في الإنجليزية اليومية: «placeholder» شيء يحجز مكان شيء آخر. ¦ استخدم النص البديل لاختبار التخطيط.
+uk: Текст-заповнювач ¦ Тимчасовий текст у текстовій рамці, що показує шрифт, вирівнювання й колонки до того, як буде готовий справжній текст. ¦ У звичайній англійській: placeholder — те, що займає місце чогось іншого. ¦ Використайте текст-заповнювач, щоб перевірити макет.
+## Graphic Communication|Plane
+zh: 基准面（平面） ¦ CAD 程序中的一个平坦的面。你先选一个平面，例如前视基准面，再在上面画二维草图。 ¦ 日常英语中：飞机，或者刨木头的刨子。 ¦ 选择前视基准面，在上面画一个圆，再把圆拉伸成圆柱体。
+pl: Płaszczyzna (plane) ¦ Płaska powierzchnia w programie CAD. Najpierw wybierasz płaszczyznę, na przykład przednią, a potem rysujesz na niej szkic 2D. ¦ W zwykłym angielskim: samolot albo strug do wygładzania drewna. ¦ Wybierz płaszczyznę przednią, narysuj na niej okrąg, a potem wyciągnij okrąg, aby powstał walec.
+ur: سطح / پلین (Plane) ¦ CAD پروگرام میں ایک چپٹی سطح۔ آپ پہلے ایک پلین چنتے ہیں، جیسے فرنٹ پلین، پھر اس پر 2D اسکیچ بناتے ہیں۔ ¦ عام انگریزی میں: ہوائی جہاز، یا لکڑی ہموار کرنے کا رندا۔ ¦ فرنٹ پلین چنیں، اس پر دائرہ بنائیں، پھر دائرے کو ایکسٹروڈ کر کے بیلن بنائیں۔
+ar: المستوى (Plane) ¦ سطح مستوية في برنامج CAD. تختار مستويًا أولًا، مثل المستوى الأمامي، ثم ترسم عليه مخططًا ثنائي الأبعاد. ¦ في الإنجليزية اليومية: طائرة، أو أداة لتسوية الخشب (مسحج). ¦ اختر المستوى الأمامي وارسم عليه دائرة ثم ابثق الدائرة لعمل أسطوانة.
+uk: Площина (plane) ¦ Плоска поверхня в програмі CAD. Спершу вибирають площину, наприклад фронтальну, а потім малюють на ній 2D-ескіз. ¦ У звичайній англійській: літак або інструмент для стругання дерева (рубанок). ¦ Виберіть фронтальну площину, накресліть на ній коло, а потім видавіть коло, щоб утворити циліндр.
+## Graphic Communication|Plane surface
+zh: 平面（平整表面） ¦ 实体上完全平整的表面。 ¦ 日常英语中：plane 是飞机。 ¦ 立方体的顶面是平面。
+pl: Powierzchnia płaska ¦ Całkowicie płaska powierzchnia bryły. ¦ W zwykłym angielskim: „plane” to samolot. ¦ Górna ściana sześcianu jest powierzchnią płaską.
+ur: ہموار سطح (Plane surface) ¦ ٹھوس چیز کی بالکل چپٹی سطح۔ ¦  عام انگریزی میں: plane کا مطلب ہوائی جہاز ہے۔ ¦ مکعب کا اوپر کا حصہ ہموار سطح ہے۔
+ar: السطح المستوي (Plane surface) ¦ سطح مسطحة تمامًا على جسم صلب. ¦ في الإنجليزية اليومية: «plane» تعني طائرة. ¦ الجزء العلوي من المكعب سطح مستوٍ.
+uk: Плоска поверхня ¦ Цілком плоска поверхня тіла. ¦ У звичайній англійській: plane — літак. ¦ Верх куба — плоска поверхня.

@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Woodworking|Faceplate turning",
+"es": {
+"t": "Torneado en plato (faceplate)",
+"s": "Tornear madera en un torno con la madera atornillada a un plato plano. Se usa para cuencos.",
+"e": "En inglés cotidiano: una «face» es la cara.",
+"x": "Un cuenco se hace por torneado en plato."
+}
+},
+{
+"k": "Practical Woodworking|Finishing",
+"es": {
+"t": "Acabado (de la madera)",
+"s": "Poner un recubrimiento en la superficie de la madera para protegerla y que se vea bien.",
+"e": "En inglés cotidiano: terminar algo.",
+"x": "El acabado incluye el lijado y el barnizado."
+}
+},
+{
+"k": "Practical Woodworking|Firmer chisel",
+"es": {
+"t": "Formón de uso general (firmer chisel)",
+"s": "Un formón resistente con sección cuadrada para uso general.",
+"e": "En inglés cotidiano: «firm» es firme y «firmer» es más firme.",
+"x": "Usa un formón de uso general para quitar el sobrante."
+}
+},
+{
+"k": "Practical Woodworking|Flat-frame construction",
+"es": {
+"t": "Construcción de marco plano",
+"s": "Hacer un marco con piezas estrechas unidas por los extremos, como una puerta.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un marco de cuadro es construcción de marco plano."
+}
+},
+{
+"k": "Practical Woodworking|Fluidiser",
+"es": {
+"t": "Fluidizador",
+"s": "Una máquina que sopla aire hacia arriba a través de polvo para que se comporte como un líquido. Se usa para el recubrimiento en polvo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El fluidizador contiene el polvo de plástico."
+}
+},
+{
+"k": "Practical Woodworking|Forstner bit",
+"es": {
+"t": "Broca Forstner",
+"s": "Una broca que hace un agujero de fondo plano con un borde redondo limpio.",
+"e": "No es una palabra de uso cotidiano. Se dice «forst-ner».",
+"x": "Usa una broca Forstner para el agujero de una bisagra."
+}
+},
+{
+"k": "Practical Woodworking|G-cramp",
+"es": {
+"t": "Sargento en G",
+"s": "Una abrazadera con forma de la letra G. Un tornillo la aprieta para sujetar la pieza.",
+"e": "En inglés cotidiano: «cramp» es un calambre, o falta de espacio.",
+"x": "Usa un sargento en G para sujetar la madera al banco."
+}
+},
+{
+"k": "Practical Woodworking|Glasspaper (Abrasive paper)",
+"es": {
+"t": "Papel de lija (papel abrasivo)",
+"s": "Papel con grano áspero pegado, que se usa para alisar madera.",
+"e": "En inglés cotidiano: «glass» es el vidrio de una ventana.",
+"x": "Lija con el papel en el sentido de la veta."
+}
+},
+{
+"k": "Practical Woodworking|Grain",
+"es": {
+"t": "Veta (fibra)",
+"s": "Las líneas de la madera que marca la dirección de las fibras.",
+"e": "En inglés cotidiano: «grain» es un grano, como el trigo o el arroz.",
+"x": "Cepilla en el sentido de la veta."
+}
+},
+{
+"k": "Practical Woodworking|Grain raising",
+"es": {
+"t": "Levantamiento de fibra",
+"s": "Cuando las fibras de la madera se levantan al mojarse y la superficie queda áspera.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El tinte al agua puede levantar la fibra."
+}
+},
+{
+"k": "Practical Woodworking|Hardboard",
+"es": {
+"t": "Tablero de fibra dura",
+"s": "Un tablero fino y duro hecho con fibras de madera prensadas.",
+"e": "En inglés cotidiano: «hard» es duro.",
+"x": "El fondo de un armario es de tablero de fibra dura."
+}
+},
+{
+"k": "Practical Woodworking|Hardwood",
+"es": {
+"t": "Madera dura",
+"s": "Madera de árboles de hoja ancha, como el roble o el haya. Suele ser dura y pesada.",
+"e": "En inglés cotidiano: madera dura, pero no siempre es difícil de cortar.",
+"x": "Una silla suele hacerse de madera dura."
+}
+},
+{
+"k": "Practical Woodworking|Haunched mortise and tenon",
+"es": {
+"t": "Caja y espiga con escuadra (haunched)",
+"s": "Una unión de caja y espiga con un pequeño escalón (escuadra) en la espiga para evitar que gire.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El marco de una puerta usa caja y espiga con escuadra."
+}
+},
+{
+"k": "Practical Woodworking|Hidden detail",
+"es": {
+"t": "Detalle oculto",
+"s": "Líneas discontinuas de un dibujo que muestran una arista que no se ve.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La línea discontinua es un detalle oculto."
+}
+},
+{
+"k": "Practical Woodworking|Housing joint",
+"es": {
+"t": "Unión a caja (housing)",
+"s": "Una unión en la que una pieza encaja en una ranura que cruza otra, como una balda en un lateral.",
+"e": "En inglés cotidiano: «housing» es la vivienda.",
+"x": "Una balda se apoya en una unión a caja."
+}
+},
+{
+"k": "Practical Woodworking|Jack plane",
+"es": {
+"t": "Garlopa (jack plane)",
+"s": "Un cepillo de tamaño medio para dejar la madera plana y recta.",
+"e": "En inglés cotidiano: Jack es un nombre de hombre.",
+"x": "Usa una garlopa para aplanar la tabla."
+}
+},
+{
+"k": "Practical Woodworking|Kerf",
+"es": {
+"t": "Entalla (kerf)",
+"s": "El ancho de madera que quita la hoja de la sierra.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Ten en cuenta la entalla al marcar la línea."
+}
+},
+{
+"k": "Practical Woodworking|Knot",
+"es": {
+"t": "Nudo (de la madera)",
+"s": "Una parte dura, oscura y redonda de la madera donde creció una rama.",
+"e": "En inglés cotidiano: un «knot» es un nudo de cuerda.",
+"x": "El nudo debilita la madera."
+}
+},
+{
+"k": "Practical Woodworking|Lacquer",
+"es": {
+"t": "Laca",
+"s": "Un recubrimiento que se seca y forma una película dura y brillante.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Aplica laca en spray a la guitarra."
+}
+},
+{
+"k": "Practical Woodworking|Lap joint",
+"es": {
+"t": "Unión a media madera (lap joint)",
+"s": "Una unión en la que una pieza se solapa con otra.",
+"e": "En inglés cotidiano: «lap» es el regazo, la parte de arriba de las piernas al sentarse.",
+"x": "Una unión a media madera se usa en un marco."
+}
+},
+{
+"k": "Practical Woodworking|Larch",
+"es": {
+"t": "Alerce",
+"s": "Una madera blanda resistente que dura mucho al aire libre.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El alerce se usa para vallas."
+}
+},
+{
+"k": "Practical Woodworking|Mallet",
+"es": {
+"t": "Mazo",
+"s": "Un martillo con la cabeza de madera. Se usa para golpear formones.",
+"e": "En inglés cotidiano: un martillo.",
+"x": "Golpea el formón con un mazo."
+}
+},
+{
+"k": "Practical Woodworking|Manufactured board",
+"es": {
+"t": "Tablero aglomerado (manufacturado)",
+"s": "Un tablero plano hecho de fibras, virutas o capas de madera pegadas.",
+"e": "En inglés cotidiano: «manufactured» es fabricado en una fábrica.",
+"x": "El MDF y el contrachapado son tableros manufacturados."
+}
+},
+{
+"k": "Practical Woodworking|Marking gauge",
+"es": {
+"t": "Gramil de marcar",
+"s": "Una herramienta que raya una línea paralela a un borde a una distancia fija.",
+"e": "En inglés cotidiano: un «gauge» mide algo.",
+"x": "Usa un gramil de marcar para marcar el grosor."
+}
+},
+{
+"k": "Practical Woodworking|Marking knife",
+"es": {
+"t": "Cuchillo de marcar",
+"s": "Un cuchillo afilado que corta una línea fina en la madera para guiar una sierra o un formón.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un cuchillo de marcar para marcar la línea del hombro."
+}
+},
+{
+"k": "Practical Woodworking|MDF",
+"es": {
+"t": "MDF",
+"s": "Un tablero liso hecho con fibras finas de madera prensadas. Se llama tablero de fibras de densidad media.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El MDF se usa para muebles pintados."
+}
+},
+{
+"k": "Practical Woodworking|Meranti",
+"es": {
+"t": "Meranti",
+"s": "Una madera dura de color marrón rojizo que se usa en ventanas y muebles.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El meranti se usa en marcos de ventana."
+}
+},
+{
+"k": "Practical Woodworking|Mitre cramp",
+"es": {
+"t": "Sargento de ingletes",
+"s": "Una abrazadera que sujeta dos piezas cortadas a 45 grados para que formen un ángulo recto.",
+"e": "En inglés cotidiano: una «mitre» es la mitra, un sombrero de obispo.",
+"x": "Usa un sargento de ingletes para un marco de cuadro."
+}
+},
+{
+"k": "Practical Woodworking|Mitre joint",
+"es": {
+"t": "Unión a inglete",
+"s": "Una unión de esquina en la que las dos piezas se cortan a 45 grados.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un marco de cuadro tiene uniones a inglete."
+}
+},
+{
+"k": "Practical Woodworking|Mortise and tenon joint",
+"es": {
+"t": "Unión de caja y espiga",
+"s": "Una unión resistente en la que una lengüeta (espiga) encaja en una ranura (caja).",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una silla usa uniones de caja y espiga."
+}
+},
+{
+"k": "Practical Woodworking|Mortise chisel",
+"es": {
+"t": "Escoplo",
+"s": "Un formón grueso y resistente para cortar cajas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa un escoplo y un mazo para cortar la ranura."
+}
+},
+{
+"k": "Practical Woodworking|Mortise gauge",
+"es": {
+"t": "Gramil de dos púas",
+"s": "Un gramil de marcar con dos púas para marcar los dos lados de una caja a la vez.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un gramil de dos púas para marcar una caja de 10 mm."
+}
+},
+{
+"k": "Practical Woodworking|Mortise machine",
+"es": {
+"t": "Escopleadora",
+"s": "Una máquina que corta una ranura cuadrada en la madera.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La escopleadora corta la ranura rápidamente."
+}
+},
+{
+"k": "Practical Woodworking|Nail punch",
+"es": {
+"t": "Embutidor de puntas",
+"s": "Una herramienta pequeña que hunde la cabeza de un clavo por debajo de la superficie.",
+"e": "En inglés cotidiano: «punch» es dar un puñetazo.",
+"x": "Usa un embutidor para hundir los clavos."
+}
+},
+{
+"k": "Practical Woodworking|Outside calipers",
+"es": {
+"t": "Compás de exteriores",
+"s": "Una herramienta para medir el ancho exterior de piezas redondas o planas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un compás de exteriores para medir el diámetro del eje."
+}
+},
+{
+"k": "Practical Woodworking|Panel saw",
+"es": {
+"t": "Serrucho de costilla ancha (panel saw)",
+"s": "Una sierra de mano para cortar tableros y láminas grandes.",
+"e": "En inglés cotidiano: un «panel» es una pieza plana.",
+"x": "Usa un serrucho para cortar el contrachapado."
+}
+},
+{
+"k": "Practical Woodworking|Personal protective equipment",
+"es": {
+"t": "Equipo de protección individual",
+"s": "Ropa y equipo de seguridad, como gafas y protectores de oídos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa equipo de protección individual cuando uses una sierra."
+}
+},
+{
+"k": "Practical Woodworking|Pictorial drawing",
+"es": {
+"t": "Dibujo pictórico",
+"s": "Un dibujo que muestra un objeto en 3D para que veas cómo es.",
+"e": "En inglés cotidiano: «pictorial» es con imágenes.",
+"x": "Un dibujo isométrico es un dibujo pictórico."
+}
+},
+{
+"k": "Practical Woodworking|Pillar drill",
+"es": {
+"t": "Taladro de columna",
+"s": "Una taladradora montada en una columna vertical. Hace agujeros rectos y precisos.",
+"e": "En inglés cotidiano: un «pillar» es una columna alta.",
+"x": "Usa el taladro de columna para hacer un agujero recto."
+}
+},
+{
+"k": "Practical Woodworking|Pincers",
+"es": {
+"t": "Tenazas",
+"s": "Una herramienta con mordazas para agarrar y arrancar clavos.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa tenazas para arrancar el clavo."
+}
+},
+{
+"k": "Practical Woodworking|Plough plane",
+"es": {
+"t": "Cepillo de ranurar (plough plane)",
+"s": "Un cepillo que corta una ranura a lo largo del canto de una tabla.",
+"e": "En inglés cotidiano: un «plough» es un arado.",
+"x": "Usa un cepillo de ranurar para cortar una ranura para el panel trasero."
+}
+},
+{
+"k": "Practical Woodworking|Plywood",
+"es": {
+"t": "Contrachapado",
+"s": "Un tablero hecho con capas finas de madera pegadas con la veta a 90 grados.",
+"e": "En inglés cotidiano: «ply» significa capa.",
+"x": "El contrachapado es resistente y apenas se deforma."
+}
+},
+{
+"k": "Practical Woodworking|PVA adhesive",
+"es": {
+"t": "Adhesivo PVA",
+"s": "Una cola blanca para madera que es al agua.",
+"e": "En inglés cotidiano: «adhesive» significa pegamento.",
+"x": "Usa adhesivo PVA para encolar la unión."
+}
+},
+{
+"k": "Practical Woodworking|Radial dimension",
+"es": {
+"t": "Cota de radio",
+"s": "Una medida de un dibujo que indica el radio de una curva.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La cota de radio es R20."
+}
+},
+{
+"k": "Practical Woodworking|Ratio dimension",
+"es": {
+"t": "Cota de proporción",
+"s": "Una medida que se muestra como una fracción de otra, como la mitad del grosor.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La espiga es un tercio del grosor, así que la proporción es 1:3."
+}
+},
+{
+"k": "Practical Woodworking|Rebate joint",
+"es": {
+"t": "Unión con rebaje",
+"s": "Una unión en la que se corta un escalón a lo largo de un canto para recibir otra pieza.",
+"e": "En inglés cotidiano: un «rebate» es un reembolso de dinero.",
+"x": "La parte trasera del armario encaja en una unión con rebaje."
+}
+},
+{
+"k": "Practical Woodworking|Rebate plane",
+"es": {
+"t": "Cepillo de rebajar",
+"s": "Un cepillo que corta un escalón a lo largo del canto de una pieza de madera.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un cepillo de rebajar para cortar el escalón."
+}
+},
+{
+"k": "Practical Woodworking|Rip saw",
+"es": {
+"t": "Serrucho de corte al hilo",
+"s": "Una sierra con dientes para cortar a lo largo de la fibra.",
+"e": "En inglés cotidiano: «rip» es rasgar.",
+"x": "Usa un serrucho de corte al hilo para cortar a lo largo de la tabla."
+}
+},
+{
+"k": "Practical Woodworking|Rubbed joint",
+"es": {
+"t": "Unión frotada",
+"s": "Una unión encolada que se hace frotando dos piezas entre sí para extender la cola.",
+"e": "En inglés cotidiano: «rub» es mover algo contra otra cosa.",
+"x": "Frota las dos tablas encoladas entre sí para hacer una unión frotada."
+}
+},
+{
+"k": "Practical Woodworking|Sash cramp",
+"es": {
+"t": "Sargento de carpintero (sash cramp)",
+"s": "Una abrazadera larga que mantiene unidos marcos o tableros grandes.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa sargentos de carpintero para apretar el tablero de la mesa."
+}
+},
+{
+"k": "Practical Woodworking|Scroll saw",
+"es": {
+"t": "Sierra de calar (scroll saw)",
+"s": "Una sierra de máquina con una hoja fina. Corta curvas y detalles pequeños.",
+"e": "En inglés cotidiano: un «scroll» es un papel enrollado.",
+"x": "Corta el dibujo con la sierra de calar."
+}
+},
+{
+"k": "Practical Woodworking|Seasoning",
+"es": {
+"t": "Secado de la madera",
+"s": "Secar despacio madera recién cortada para que no se doble ni se agriete.",
+"e": "En inglés cotidiano: «seasoning» es sazonar la comida con sal o especias.",
+"x": "El secado lleva unos años al aire o unos días en un horno."
+}
+},
+{
+"k": "Practical Woodworking|Shooting board",
+"es": {
+"t": "Escuadra de cepillar testas (shooting board)",
+"s": "Un útil de madera que sujeta la madera mientras cepillas el extremo a escuadra.",
+"e": "En inglés cotidiano: «shooting» es disparar un arma.",
+"x": "Usa una escuadra de cepillar testas para cepillar la testa a 90 grados."
+}
+},
+{
+"k": "Practical Woodworking|Sliding bevel",
+"es": {
+"t": "Falsa escuadra",
+"s": "Una herramienta con una hoja ajustable. Copia y marca ángulos.",
+"e": "En inglés cotidiano: «slide» es deslizarse con suavidad.",
+"x": "Ajusta la falsa escuadra a 75 grados."
+}
+},
+{
+"k": "Practical Woodworking|Smoothing plane",
+"es": {
+"t": "Cepillo de alisar",
+"s": "Un cepillo pequeño para el último corte liso antes de lijar.",
+"e": "En inglés cotidiano: «smooth» es dejar plano y liso.",
+"x": "Usa un cepillo de alisar para los últimos cortes."
+}
+},
+{
+"k": "Practical Woodworking|Softwood",
+"es": {
+"t": "Madera blanda",
+"s": "Madera de árboles de hojas en forma de aguja, como el pino. Crece rápido y suele ser más blanda.",
+"e": "En inglés cotidiano: madera blanda, pero no siempre es blanda de cortar.",
+"x": "La madera blanda se usa en construcción."
+}
+},
+{
+"k": "Practical Woodworking|Spokeshave",
+"es": {
+"t": "Raedera (spokeshave)",
+"s": "Una herramienta de mano con una hoja corta para dar forma a madera curva.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa una raedera para alisar la pata curva de la silla."
+}
+},
+{
+"k": "Practical Woodworking|Stopped housing",
+"es": {
+"t": "Unión a caja ciega",
+"s": "Una ranura que no llega hasta el canto.",
+"e": "En inglés cotidiano: «stopped» es parado, sin moverse.",
+"x": "Una caja ciega oculta el extremo de la balda."
+}
+},
+{
+"k": "Practical Woodworking|Stopping",
+"es": {
+"t": "Masilla (para madera)",
+"s": "Rellenar agujeros pequeños o abolladuras en la madera antes del acabado.",
+"e": "En inglés cotidiano: dejar de moverse.",
+"x": "Usa masilla para rellenar los agujeros de los clavos."
+}
+},
+{
+"k": "Practical Woodworking|Strip heater",
+"es": {
+"t": "Calentador de tira",
+"s": "Un hilo caliente en un marco que calienta una línea de una lámina de plástico para poder doblarla.",
+"e": "En inglés cotidiano: un «heater» calienta una habitación.",
+"x": "Usa un calentador de tira para doblar acrílico."
+}
+},
+{
+"k": "Practical Woodworking|Tailstock",
+"es": {
+"t": "Contrapunto",
+"s": "La parte del torno que sostiene el extremo de la madera.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El contrapunto sujeta el extremo del eje."
+}
+},
+{
+"k": "Practical Woodworking|Tenon saw",
+"es": {
+"t": "Serrucho de costilla",
+"s": "Una sierra con el lomo rígido para cortar recto y con precisión.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un serrucho de costilla para cortar el hombro."
+}
+},
+{
+"k": "Practical Woodworking|Through housing",
+"es": {
+"t": "Unión a caja pasante",
+"s": "Una ranura que cruza todo el ancho de la tabla.",
+"e": "En inglés cotidiano: «through» es de un lado a otro.",
+"x": "Una balda se apoya en una caja pasante."
+}
+},
+{
+"k": "Practical Woodworking|Tool rest",
+"es": {
+"t": "Apoyo de herramienta",
+"s": "El soporte del torno que sujeta la herramienta de tornear.",
+"e": "En inglés cotidiano: «rest» es descansar.",
+"x": "Mantén el apoyo de herramienta cerca de la madera."
+}
+},
+{
+"k": "Practical Woodworking|Try square",
+"es": {
+"t": "Escuadra de carpintero",
+"s": "Una herramienta con un mango y una hoja a 90 grados. Comprueba y marca ángulos rectos.",
+"e": "En inglés cotidiano: «try» es intentar y «square» es una forma.",
+"x": "Usa una escuadra de carpintero para marcar una línea a través de la tabla."
+}
+},
+{
+"k": "Practical Woodworking|Varnish",
+"es": {
+"t": "Barniz",
+"s": "Un recubrimiento transparente que se endurece sobre la madera.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Da dos manos de barniz a la mesa con pincel."
+}
+},
+{
+"k": "Practical Woodworking|Veneered board",
+"es": {
+"t": "Tablero chapado",
+"s": "Un tablero cubierto con una capa fina de madera auténtica.",
+"e": "En inglés cotidiano: una «veneer» es una superficie fina.",
+"x": "El tablero chapado parece de roble."
+}
+},
+{
+"k": "Practical Woodworking|White pine",
+"es": {
+"t": "Pino blanco",
+"s": "Una madera blanda que se usa en carpintería.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El pino blanco es fácil de cortar."
+}
+},
+{
+"k": "Practical Woodworking|Wood stain",
+"es": {
+"t": "Tinte para madera",
+"s": "Un líquido que cambia el color de la madera y deja ver la veta.",
+"e": "En inglés cotidiano: una «stain» es una mancha.",
+"x": "Pasa tinte para madera con pincel por la estantería."
+}
+},
+{
+"k": "Practical Woodworking|Working drawing",
+"es": {
+"t": "Plano de taller",
+"s": "Un dibujo técnico con medidas que dice cómo hacer la pieza.",
+"e": "En inglés cotidiano: «working» es trabajar.",
+"x": "El plano de taller muestra todas las medidas."
+}
+},
+{
+"k": "Graphic Communication|Boundary representation (B-rep)",
+"es": {
+"t": "Representación de contorno (B-rep)",
+"s": "Una forma de guardar un sólido 3D describiendo sus caras, aristas y vértices.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un modelo B-rep guarda cada cara y arista de la pieza."
+}
+},
+{
+"k": "Graphic Communication|Parametric surface patching",
+"es": {
+"t": "Parches de superficie paramétricos",
+"s": "Hacer una superficie curva y suave a partir de cuatro o más curvas de borde. Puedes cambiar las curvas para cambiar la forma.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La diseñadora usa parches de superficie para hacer un capó de coche suave."
+}
+},
+{
+"k": "Graphic Communication|Multi-section lofting",
+"es": {
+"t": "Solevado de varias secciones",
+"s": "Hacer una forma 3D que se une con suavidad a través de tres o más perfiles.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa el solevado de varias secciones para modelar una botella con tres perfiles."
+}
+},
+{
+"k": "Graphic Communication|Spatial path sweeping",
+"es": {
+"t": "Barrido por trayectoria espacial",
+"s": "Mover un perfil cerrado a lo largo de una curva 3D, como una hélice, para hacer una forma como un muelle o un tubo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa el barrido por trayectoria espacial para modelar un muelle."
+}
+},
+{
+"k": "Graphic Communication|Stitch / knit surfaces",
+"es": {
+"t": "Coser / unir superficies",
+"s": "Una operación de CAD que une superficies vecinas por sus aristas comunes para formar una superficie o un sólido completo.",
+"e": "En inglés cotidiano: coser o tejer con hilo.",
+"x": "Une las superficies para formar un sólido."
+}
+},
+{
+"k": "Graphic Communication|NURBS curve",
+"es": {
+"t": "Curva NURBS",
+"s": "Una curva matemática suave controlada por puntos. Se usa para diseñar formas curvas suaves.",
+"e": "No es una palabra de uso cotidiano. Se dice «nerbs».",
+"x": "El diseñador dibuja una curva NURBS para la forma del mango."
+}
+},
+{
+"k": "Graphic Communication|Curvature continuity (G2)",
+"es": {
+"t": "Continuidad de curvatura (G2)",
+"s": "Una unión muy suave entre dos superficies. Tienen la misma dirección y la misma cantidad de curva en la unión.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La continuidad G2 hace que la unión entre las dos superficies se vea suave en un reflejo."
+}
+},
+{
+"k": "Graphic Communication|Tangency continuity (G1)",
+"es": {
+"t": "Continuidad de tangencia (G1)",
+"s": "Una unión entre dos superficies o curvas que se encuentran y tienen la misma dirección, sin esquina marcada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La continuidad G1 hace que la línea pase con suavidad al arco."
+}
+},
+{
+"k": "Graphic Communication|Draft angle analysis",
+"es": {
+"t": "Análisis del ángulo de desmoldeo",
+"s": "Una comprobación de CAD que colorea las caras de un modelo. Muestra si las paredes tienen suficiente inclinación para salir del molde.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El análisis del ángulo de desmoldeo muestra rojo en una pared sin inclinación."
+}
+},
+{
+"k": "Graphic Communication|Assembly constraint hierarchy",
+"es": {
+"t": "Jerarquía de restricciones del ensamblaje",
+"s": "El orden de padre e hijo de las relaciones de coincidencia, alineación, inserción y subensamblajes en un ensamblaje.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La jerarquía de restricciones del ensamblaje muestra qué pieza se fija primero."
+}
+},
+{
+"k": "Graphic Communication|Insert constraint",
+"es": {
+"t": "Restricción de inserción",
+"s": "Una relación de ensamblaje que alinea los ejes de dos piezas redondas y además junta sus caras.",
+"e": "En inglés cotidiano: meter una cosa dentro de otra.",
+"x": "Una restricción de inserción mete el perno en el agujero y apoya la cabeza en la superficie."
+}
+},
+{
+"k": "Graphic Communication|Rotational constraint",
+"es": {
+"t": "Restricción de rotación",
+"s": "Una relación de ensamblaje que une el giro de dos piezas redondas, como los engranajes.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Una restricción de rotación hace que el segundo engranaje gire cuando gira el primero."
+}
+},
+{
+"k": "Graphic Communication|Degrees of freedom (DOF)",
+"es": {
+"t": "Grados de libertad (DOF)",
+"s": "Las seis formas en que una pieza puede moverse en el espacio: tres movimientos en línea recta y tres giros. Las restricciones los quitan.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una restricción de coincidencia quita algunos grados de libertad."
+}
+},
+{
+"k": "Graphic Communication|Kinematic simulation",
+"es": {
+"t": "Simulación cinemática",
+"s": "Una prueba por ordenador de cómo se mueven las piezas de un mecanismo. Comprueba si alguna pieza choca con otra.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La simulación cinemática muestra que el brazo choca con la base."
+}
+},
+{
+"k": "Graphic Communication|FEA stress mesh",
+"es": {
+"t": "Malla de tensiones FEA",
+"s": "Una red de formas pequeñas que se añade a un modelo 3D para que el programa de FEA calcule la tensión en cada una.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una malla de tensiones más fina da resultados más precisos."
+}
+},
+{
+"k": "Graphic Communication|Constraint fixing point",
+"es": {
+"t": "Punto de fijación de la restricción",
+"s": "Un lugar de una prueba FEA donde la pieza se mantiene quieta, como una cara o un agujero de perno.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Los agujeros de los pernos son los puntos de fijación."
+}
+},
+{
+"k": "Graphic Communication|Load / force application",
+"es": {
+"t": "Aplicación de carga / fuerza",
+"s": "Ajustar las fuerzas, presiones o pesos sobre un modelo en FEA para copiar las condiciones reales.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Aplica una carga de 200 N en la cara superior del soporte."
+}
+},
+{
+"k": "Graphic Communication|Factor of safety (FoS)",
+"es": {
+"t": "Factor de seguridad (FoS)",
+"s": "Un número que compara la resistencia del material con la mayor tensión de la pieza. Un valor superior a 1 significa que la pieza no debería fallar.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un factor de seguridad de 2 significa que la pieza es el doble de resistente de lo necesario."
+}
+},
+{
+"k": "Graphic Communication|Geometrical Product Specification (GPS)",
+"es": {
+"t": "Especificación geométrica de productos (GPS)",
+"s": "Un conjunto internacional de reglas para cotas, límites, ajustes y tolerancias en los dibujos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El GPS explica cómo mostrar tolerancias en un dibujo."
+}
+},
+{
+"k": "Graphic Communication|Geometric tolerancing control frame",
+"es": {
+"t": "Cuadro de control de tolerancias geométricas",
+"s": "Un recuadro dividido de un dibujo. Muestra el tipo de tolerancia, el valor y la referencia.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El cuadro de control muestra una tolerancia de planitud de 0,1 mm."
+}
+},
+{
+"k": "Graphic Communication|Transition fit",
+"es": {
+"t": "Ajuste de transición",
+"s": "Un ajuste en el que los tamaños del eje y del agujero se solapan, así que las piezas pueden quedar algo sueltas o algo apretadas.",
+"e": "En inglés cotidiano: una «transition» es un cambio.",
+"x": "Un ajuste de transición se usa para un engranaje en un eje."
+}
+},
+{
+"k": "Graphic Communication|Surface texture symbol",
+"es": {
+"t": "Símbolo de textura superficial",
+"s": "Un símbolo en forma de marca de verificación en un dibujo que indica lo lisa que debe ser una superficie mecanizada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El símbolo de textura superficial indica un acabado fino."
+}
+},
+{
+"k": "Graphic Communication|Perpendicularity tolerance",
+"es": {
+"t": "Tolerancia de perpendicularidad",
+"s": "Una tolerancia que indica cuánto puede alejarse de 90 grados una característica respecto a una referencia.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La tolerancia de perpendicularidad es de 0,05 mm."
+}
+},
+{
+"k": "Graphic Communication|Concentricity tolerance",
+"es": {
+"t": "Tolerancia de concentricidad",
+"s": "Una tolerancia que indica lo cerca que deben compartir centro dos características redondas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La tolerancia de concentricidad mantiene el eje y el agujero con el mismo centro."
+}
+},
+{
+"k": "Graphic Communication|Flatness tolerance",
+"es": {
+"t": "Tolerancia de planitud",
+"s": "Una tolerancia que indica lo plana que debe ser una superficie. La superficie debe estar entre dos planos paralelos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La tolerancia de planitud es de 0,02 mm."
+}
+},
+{
+"k": "Graphic Communication|Bill of Materials (BOM)",
+"es": {
+"t": "Lista de materiales (BOM)",
+"s": "Una tabla de un dibujo de ensamblaje que enumera las piezas numeradas, sus nombres y cuántas se necesitan.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La lista de materiales incluye cuatro pernos y una placa."
+}
+},
+{
+"k": "Practical Woodworking|Face side and face edge",
+"es": {
+"t": "Cara y canto de referencia",
+"s": "Las dos superficies planas y rectas contiguas a 90 grados. Todas las medidas empiezan en ellas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Marca la cara y el canto de referencia con un lápiz."
+}
+},
+{
+"k": "Practical Woodworking|Shoulder line",
+"es": {
+"t": "Línea de hombro",
+"s": "Una línea cortada con un cuchillo a través de la madera. Muestra dónde termina la espiga.",
+"e": "En inglés cotidiano: el «shoulder» es el hombro, parte del cuerpo.",
+"x": "Corta la línea de hombro con un cuchillo de marcar."
+}
+},
+{
+"k": "Practical Woodworking|Cheek (tenon cheek)",
+"es": {
+"t": "Mejilla (de la espiga)",
+"s": "El lado plano y ancho de una espiga.",
+"e": "En inglés cotidiano: el lado de la cara.",
+"x": "Corta la mejilla de la espiga siguiendo la veta."
+}
+},
+{
+"k": "Practical Woodworking|Haunch",
+"es": {
+"t": "Escuadra (de la espiga, haunch)",
+"s": "Un pequeño escalón en una espiga. Evita que el travesaño gire.",
+"e": "En inglés cotidiano: la parte superior de la pierna.",
+"x": "Corta la escuadra en la espiga."
+}
+}
+]

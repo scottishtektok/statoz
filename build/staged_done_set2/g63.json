@@ -1,0 +1,92 @@
+[
+ {
+  "k": "Design & Manufacture|Mind map",
+  "gd": {
+   "t": "Mapa-inntinn (mind map)",
+   "s": "Diagram le aon bheachd sa mheadhan agus meuran de bheachdan co-cheangailte a’ tighinn bhuaithe.",
+   "e": "",
+   "x": "Tharraing i mapa-inntinn le “solas baidhsagail” sa mheadhan agus meuran airson cosgais, sàbhailteachd is stuthan."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Lateral thinking",
+  "gd": {
+   "t": "Smaoineachadh taobhach (lateral thinking)",
+   "s": "A’ fuasgladh duilgheadas le bhith a’ coimhead air ann an dòigh neo-àbhaisteach agus a’ feuchainn dòighean ùra, cruthachail.",
+   "e": "",
+   "x": "Le smaoineachadh taobhach dh’fhaighnich e ciamar a chuireadh e stad air sgudal gun bhinn, agus dhealbhaich e geama."
+  }
+ },
+ {
+  "k": "Design & Manufacture|SCAMPER",
+  "gd": {
+   "t": "SCAMPER",
+   "s": "Liosta-sgrùdaidh airson toradh a leasachadh no beachdan a lorg. Tha gach litir na stuth-smaoineachaidh: ath-nuadhachadh, measgachadh, atharrachadh, cleachdadh eile, toirt air falbh, tionndadh.",
+   "e": "",
+   "x": "Le SCAMPER dh’fhaighnich an sgioba “An urrainn dhuinn an làmh a thoirt air falbh?” agus dhealbhaich iad cupa gun làmh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Celebrity endorsement",
+  "gd": {
+   "t": "Taic le neach-ainmeil (celebrity endorsement)",
+   "s": "Dòigh margaidheachd far a bheil neach ainmeil air a phàigheadh gus toradh a chleachdadh no a mholadh gus an ceannaich daoine e.",
+   "e": "",
+   "x": "Tha cluicheadair ball-coise a’ caitheamh brògan ann an sanas na thaic le neach-ainmeil."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Focus group",
+  "gd": {
+   "t": "Buidheann fòcais (focus group)",
+   "s": "Buidheann bheag den mhargaidh targaid air an iarrar am beachdan mu thoradh no beachd, mar as trice ann an còmhradh.",
+   "e": "",
+   "x": "Sheall an dealbhaiche trì prototypes màileid do bhuidheann fòcais agus sgrìobh e sìos na beachdan aca."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Lean manufacturing",
+  "gd": {
+   "t": "Saothrachadh caol (lean manufacturing)",
+   "s": "Dòigh air toraidhean a dhèanamh a bheir air falbh sgudal, can ùine, stuthan, gluasad is stoc, agus càileachd àrd a chumail.",
+   "e": "",
+   "x": "Chan eil factaraidh chaol ag òrdachadh ach na pàirtean a tha a dhìth, mar sin chan eil stoc na laighe gun a chleachdadh."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Metal spinning",
+  "gd": {
+   "t": "Spìonadh meatailt (metal spinning)",
+   "s": "Pròiseas far a bheil diosc meatailt rèidh air a bhrùthadh an aghaidh cumadair a tha ag tionndadh air beart-tuairnidh gus pàirt chruinn lom a dhèanamh, can bobhla.",
+   "e": "",
+   "x": "Thèid bobhla a dhèanamh le spìonadh meatailt air diosc alùmanaim."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Stamping",
+  "gd": {
+   "t": "Stampadh (stamping)",
+   "s": "Pròiseas far a bheil preasa a’ putadh inneal cumaichte (stampa) air meatailt dhuilleag gus a ghearradh no a chumadh, airson mòran phàirtean co-ionann.",
+   "e": "",
+   "x": "Thèid pannalan bodhaig càr a dhèanamh le stampadh duilleag stàilinn."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Fair trade",
+  "gd": {
+   "t": "Malairt chothromach (Fair trade)",
+   "s": "Siostam far a bheil luchd-dèanamh ann an dùthchannan nas bochda a’ faighinn prìs chothromach agus ag obair ann an suidheachaidhean sàbhailte.",
+   "e": "",
+   "x": "Tha bileag Fair trade air an t-seoclaid, mar sin fhuair na tuathanaich prìs chothromach."
+  }
+ },
+ {
+  "k": "Design & Manufacture|6Rs",
+  "gd": {
+   "t": "Na 6 R (6Rs)",
+   "s": "Dòigh smaoineachaidh mu mhaireannachd le sia faclan a thòisicheas le R, can ath-smaoinich, diùlt, lùghdaich, ath-chleachd, càirich agus ath-chuairtich.",
+   "e": "",
+   "x": "Le na 6 R rinn an dealbhaiche lampa a ghabhas càradh, seach a thilgeil air falbh."
+  }
+ }
+]

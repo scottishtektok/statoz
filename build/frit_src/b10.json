@@ -1,0 +1,802 @@
+[
+{
+"k": "Practical Woodworking|Faceplate turning",
+"term": "Faceplate turning",
+"s": "Turning wood on a lathe where the wood is screwed to a flat plate. It is used for bowls.",
+"e": "In everyday English: a face is the front of your head.",
+"x": "A bowl is made by faceplate turning.",
+"es_ref": "Torneado en plato (faceplate)"
+},
+{
+"k": "Practical Woodworking|Finishing",
+"term": "Finishing",
+"s": "Putting a coating on the surface of the wood to protect it and make it look good.",
+"e": "In everyday English: ending something.",
+"x": "Finishing includes sanding and varnishing.",
+"es_ref": "Acabado (de la madera)"
+},
+{
+"k": "Practical Woodworking|Firmer chisel",
+"term": "Firmer chisel",
+"s": "A strong chisel with a square cross-section for general use.",
+"e": "In everyday English: firm means hard, and firmer means more firm.",
+"x": "Use a firmer chisel to remove waste.",
+"es_ref": "Formón de uso general (firmer chisel)"
+},
+{
+"k": "Practical Woodworking|Flat-frame construction",
+"term": "Flat-frame construction",
+"s": "Making a frame from narrow pieces joined at the ends, such as a door.",
+"e": "Not an everyday phrase.",
+"x": "A picture frame is flat-frame construction.",
+"es_ref": "Construcción de marco plano"
+},
+{
+"k": "Practical Woodworking|Fluidiser",
+"term": "Fluidiser",
+"s": "A machine that blows air up through powder so that it acts like a liquid. It is used for powder coating.",
+"e": "Not an everyday word.",
+"x": "The fluidiser holds the plastic powder.",
+"es_ref": "Fluidizador"
+},
+{
+"k": "Practical Woodworking|Forstner bit",
+"term": "Forstner bit",
+"s": "A drill bit that makes a flat-bottomed hole with a clean round edge.",
+"e": "Not an everyday word. It is said \"forst-ner\".",
+"x": "Use a Forstner bit for a hinge hole.",
+"es_ref": "Broca Forstner"
+},
+{
+"k": "Practical Woodworking|G-cramp",
+"term": "G-cramp",
+"s": "A clamp shaped like the letter G. A screw tightens it to hold the work.",
+"e": "In everyday English: to cramp is to hurt from lack of space.",
+"x": "Use a G-cramp to hold the wood to the bench.",
+"es_ref": "Sargento en G"
+},
+{
+"k": "Practical Woodworking|Glasspaper (Abrasive paper)",
+"term": "Glasspaper (Abrasive paper)",
+"s": "Paper with rough grit stuck on it, used to smooth wood.",
+"e": "In everyday English: glass is what a window is made of.",
+"x": "Rub with glasspaper along the grain.",
+"es_ref": "Papel de lija (papel abrasivo)"
+},
+{
+"k": "Practical Woodworking|Grain",
+"term": "Grain",
+"s": "The lines in the wood from the direction of the fibres.",
+"e": "In everyday English: a seed, such as wheat or rice.",
+"x": "Plane in the direction of the grain.",
+"es_ref": "Veta (fibra)"
+},
+{
+"k": "Practical Woodworking|Grain raising",
+"term": "Grain raising",
+"s": "When the wood fibres stand up after getting wet, so the surface feels rough.",
+"e": "Not an everyday phrase.",
+"x": "Water-based stain can cause grain raising.",
+"es_ref": "Levantamiento de fibra"
+},
+{
+"k": "Practical Woodworking|Hardboard",
+"term": "Hardboard",
+"s": "A thin, hard board made from pressed wood fibres.",
+"e": "In everyday English: hard means not soft.",
+"x": "The back of a cabinet is made from hardboard.",
+"es_ref": "Tablero de fibra dura"
+},
+{
+"k": "Practical Woodworking|Hardwood",
+"term": "Hardwood",
+"s": "Wood from broad-leaved trees, such as oak or beech. It is usually hard and heavy.",
+"e": "In everyday English: hard wood, but not always hard to cut.",
+"x": "A chair is often made from hardwood.",
+"es_ref": "Madera dura"
+},
+{
+"k": "Practical Woodworking|Haunched mortise and tenon",
+"term": "Haunched mortise and tenon",
+"s": "A mortise and tenon joint with a small step (haunch) on the tenon to stop it twisting.",
+"e": "Not an everyday phrase.",
+"x": "A door frame uses a haunched mortise and tenon.",
+"es_ref": "Caja y espiga con escuadra (haunched)"
+},
+{
+"k": "Practical Woodworking|Hidden detail",
+"term": "Hidden detail",
+"s": "Dashed lines on a drawing that show an edge you cannot see.",
+"e": "Not an everyday phrase.",
+"x": "The dashed line is hidden detail.",
+"es_ref": "Detalle oculto"
+},
+{
+"k": "Practical Woodworking|Housing joint",
+"term": "Housing joint",
+"s": "A joint where one piece fits into a groove across another, such as a shelf in a side.",
+"e": "In everyday English: housing means a house.",
+"x": "A shelf sits in a housing joint.",
+"es_ref": "Unión a caja (housing)"
+},
+{
+"k": "Practical Woodworking|Jack plane",
+"term": "Jack plane",
+"s": "A medium-sized plane for making wood flat and straight.",
+"e": "In everyday English: Jack is a man's name.",
+"x": "Use a jack plane to flatten the board.",
+"es_ref": "Garlopa (jack plane)"
+},
+{
+"k": "Practical Woodworking|Kerf",
+"term": "Kerf",
+"s": "The width of wood removed by the saw blade.",
+"e": "Not an everyday word.",
+"x": "Allow for the kerf when you mark the line.",
+"es_ref": "Entalla (kerf)"
+},
+{
+"k": "Practical Woodworking|Knot",
+"term": "Knot",
+"s": "A hard dark round part in wood where a branch grew.",
+"e": "In everyday English: a knot is in a rope.",
+"x": "The knot makes the wood weak.",
+"es_ref": "Nudo (de la madera)"
+},
+{
+"k": "Practical Woodworking|Lacquer",
+"term": "Lacquer",
+"s": "A coating that dries to a hard shiny film.",
+"e": "Not an everyday word.",
+"x": "Spray lacquer on the guitar.",
+"es_ref": "Laca"
+},
+{
+"k": "Practical Woodworking|Lap joint",
+"term": "Lap joint",
+"s": "A joint where one piece overlaps another.",
+"e": "In everyday English: your lap is the top of your legs when you sit.",
+"x": "A lap joint is used for a frame.",
+"es_ref": "Unión a media madera (lap joint)"
+},
+{
+"k": "Practical Woodworking|Larch",
+"term": "Larch",
+"s": "A softwood that is strong and lasts well outdoors.",
+"e": "Not an everyday word.",
+"x": "Larch is used for fences.",
+"es_ref": "Alerce"
+},
+{
+"k": "Practical Woodworking|Mallet",
+"term": "Mallet",
+"s": "A hammer with a wooden head. It is used to hit chisels.",
+"e": "In everyday English: a hammer.",
+"x": "Hit the chisel with a mallet.",
+"es_ref": "Mazo"
+},
+{
+"k": "Practical Woodworking|Manufactured board",
+"term": "Manufactured board",
+"s": "A flat board made from wood fibres, chips or layers stuck together.",
+"e": "In everyday English: manufactured means made in a factory.",
+"x": "MDF and plywood are manufactured boards.",
+"es_ref": "Tablero aglomerado (manufacturado)"
+},
+{
+"k": "Practical Woodworking|Marking gauge",
+"term": "Marking gauge",
+"s": "A tool that scratches a line parallel to an edge at a set distance.",
+"e": "In everyday English: a gauge measures something.",
+"x": "Use a marking gauge to mark the thickness.",
+"es_ref": "Gramil de marcar"
+},
+{
+"k": "Practical Woodworking|Marking knife",
+"term": "Marking knife",
+"s": "A sharp knife that cuts a fine line on wood to guide a saw or chisel.",
+"e": "Not an everyday phrase.",
+"x": "Use a marking knife to mark the shoulder line.",
+"es_ref": "Cuchillo de marcar"
+},
+{
+"k": "Practical Woodworking|MDF",
+"term": "MDF",
+"s": "A smooth board made from fine wood fibres pressed together. It is called medium-density fibreboard.",
+"e": "Not an everyday word.",
+"x": "MDF is used for painted furniture.",
+"es_ref": "MDF"
+},
+{
+"k": "Practical Woodworking|Meranti",
+"term": "Meranti",
+"s": "A red-brown hardwood used for windows and furniture.",
+"e": "Not an everyday word.",
+"x": "Meranti is used for window frames.",
+"es_ref": "Meranti"
+},
+{
+"k": "Practical Woodworking|Mitre cramp",
+"term": "Mitre cramp",
+"s": "A cramp that holds two pieces cut at 45 degrees so they make a right angle.",
+"e": "In everyday English: a mitre is a bishop's hat.",
+"x": "Use a mitre cramp for a picture frame.",
+"es_ref": "Sargento de ingletes"
+},
+{
+"k": "Practical Woodworking|Mitre joint",
+"term": "Mitre joint",
+"s": "A corner joint where both pieces are cut at 45 degrees.",
+"e": "Not an everyday word.",
+"x": "A picture frame has mitre joints.",
+"es_ref": "Unión a inglete"
+},
+{
+"k": "Practical Woodworking|Mortise and tenon joint",
+"term": "Mortise and tenon joint",
+"s": "A strong joint where a tongue (tenon) fits into a slot (mortise).",
+"e": "Not an everyday word.",
+"x": "A chair uses mortise and tenon joints.",
+"es_ref": "Unión de caja y espiga"
+},
+{
+"k": "Practical Woodworking|Mortise chisel",
+"term": "Mortise chisel",
+"s": "A thick, strong chisel for cutting mortises.",
+"e": "Not an everyday word.",
+"x": "Use a mortise chisel and mallet to cut the slot.",
+"es_ref": "Escoplo"
+},
+{
+"k": "Practical Woodworking|Mortise gauge",
+"term": "Mortise gauge",
+"s": "A marking gauge with two pins to mark both sides of a mortise at once.",
+"e": "Not an everyday word.",
+"x": "Use a mortise gauge to mark a 10 mm mortise.",
+"es_ref": "Gramil de dos púas"
+},
+{
+"k": "Practical Woodworking|Mortise machine",
+"term": "Mortise machine",
+"s": "A machine that cuts a square slot in wood.",
+"e": "Not an everyday word.",
+"x": "The mortise machine cuts the slot quickly.",
+"es_ref": "Escopleadora"
+},
+{
+"k": "Practical Woodworking|Nail punch",
+"term": "Nail punch",
+"s": "A small tool that pushes a nail head below the surface.",
+"e": "In everyday English: to punch is to hit with a fist.",
+"x": "Use a nail punch to sink the nails.",
+"es_ref": "Embutidor de puntas"
+},
+{
+"k": "Practical Woodworking|Outside calipers",
+"term": "Outside calipers",
+"s": "A tool for measuring the outside width of round or flat pieces.",
+"e": "Not an everyday word.",
+"x": "Use outside calipers to measure the diameter of the spindle.",
+"es_ref": "Compás de exteriores"
+},
+{
+"k": "Practical Woodworking|Panel saw",
+"term": "Panel saw",
+"s": "A hand saw for cutting boards and large sheets.",
+"e": "In everyday English: a panel is a flat piece.",
+"x": "Use a panel saw to cut plywood.",
+"es_ref": "Serrucho de costilla ancha (panel saw)"
+},
+{
+"k": "Practical Woodworking|Personal protective equipment",
+"term": "Personal protective equipment",
+"s": "Safety clothing and gear, such as goggles and ear defenders.",
+"e": "Not an everyday phrase.",
+"x": "Wear personal protective equipment when you use a saw.",
+"es_ref": "Equipo de protección individual"
+},
+{
+"k": "Practical Woodworking|Pictorial drawing",
+"term": "Pictorial drawing",
+"s": "A drawing that shows an object in 3D so you can see how it looks.",
+"e": "In everyday English: pictorial means using pictures.",
+"x": "An isometric drawing is a pictorial drawing.",
+"es_ref": "Dibujo pictórico"
+},
+{
+"k": "Practical Woodworking|Pillar drill",
+"term": "Pillar drill",
+"s": "A drilling machine on a vertical column. It makes accurate straight holes.",
+"e": "In everyday English: a pillar is a tall column.",
+"x": "Use the pillar drill to drill a straight hole.",
+"es_ref": "Taladro de columna"
+},
+{
+"k": "Practical Woodworking|Pincers",
+"term": "Pincers",
+"s": "A tool with jaws for gripping and pulling out nails.",
+"e": "Not an everyday word.",
+"x": "Use pincers to pull out the nail.",
+"es_ref": "Tenazas"
+},
+{
+"k": "Practical Woodworking|Plough plane",
+"term": "Plough plane",
+"s": "A plane that cuts a groove along the edge of a board.",
+"e": "In everyday English: a plough is a farm tool.",
+"x": "Use a plough plane to cut a groove for the back panel.",
+"es_ref": "Cepillo de ranurar (plough plane)"
+},
+{
+"k": "Practical Woodworking|Plywood",
+"term": "Plywood",
+"s": "A board made from thin layers of wood glued with the grain at 90 degrees.",
+"e": "In everyday English: ply means a layer.",
+"x": "Plywood is strong and does not warp much.",
+"es_ref": "Contrachapado"
+},
+{
+"k": "Practical Woodworking|PVA adhesive",
+"term": "PVA adhesive",
+"s": "A white wood glue that is water-based.",
+"e": "In everyday English: adhesive means glue.",
+"x": "Use PVA adhesive to glue the joint.",
+"es_ref": "Adhesivo PVA"
+},
+{
+"k": "Practical Woodworking|Radial dimension",
+"term": "Radial dimension",
+"s": "A measurement on a drawing that shows the radius of a curve.",
+"e": "Not an everyday phrase.",
+"x": "The radial dimension is R20.",
+"es_ref": "Cota de radio"
+},
+{
+"k": "Practical Woodworking|Ratio dimension",
+"term": "Ratio dimension",
+"s": "A measurement shown as a fraction of another, such as half the thickness.",
+"e": "Not an everyday phrase.",
+"x": "The tenon is one third of the thickness, so the ratio is 1:3.",
+"es_ref": "Cota de proporción"
+},
+{
+"k": "Practical Woodworking|Rebate joint",
+"term": "Rebate joint",
+"s": "A joint where a step is cut along an edge to take another piece.",
+"e": "In everyday English: a rebate is a refund of money.",
+"x": "The back of the cabinet fits in a rebate joint.",
+"es_ref": "Unión con rebaje"
+},
+{
+"k": "Practical Woodworking|Rebate plane",
+"term": "Rebate plane",
+"s": "A plane that cuts a step along the edge of a piece of wood.",
+"e": "Not an everyday word.",
+"x": "Use a rebate plane to cut the step.",
+"es_ref": "Cepillo de rebajar"
+},
+{
+"k": "Practical Woodworking|Rip saw",
+"term": "Rip saw",
+"s": "A saw with teeth for cutting along the grain.",
+"e": "In everyday English: to rip is to tear.",
+"x": "Use a rip saw to cut along the length of the board.",
+"es_ref": "Serrucho de corte al hilo"
+},
+{
+"k": "Practical Woodworking|Rubbed joint",
+"term": "Rubbed joint",
+"s": "A glued joint made by rubbing two pieces together to spread the glue.",
+"e": "In everyday English: to rub is to move something against another.",
+"x": "Rub the two glued boards together to make a rubbed joint.",
+"es_ref": "Unión frotada"
+},
+{
+"k": "Practical Woodworking|Sash cramp",
+"term": "Sash cramp",
+"s": "A long cramp that holds large frames or boards together.",
+"e": "Not an everyday word.",
+"x": "Use sash cramps to clamp the table top.",
+"es_ref": "Sargento de carpintero (sash cramp)"
+},
+{
+"k": "Practical Woodworking|Scroll saw",
+"term": "Scroll saw",
+"s": "A machine saw with a thin blade. It cuts curves and small details.",
+"e": "In everyday English: a scroll is a rolled paper.",
+"x": "Cut the pattern with the scroll saw.",
+"es_ref": "Sierra de calar (scroll saw)"
+},
+{
+"k": "Practical Woodworking|Seasoning",
+"term": "Seasoning",
+"s": "Drying freshly cut wood slowly so it does not bend or crack.",
+"e": "In everyday English: adding salt or spices to food.",
+"x": "Seasoning takes a few years in air or a few days in a kiln.",
+"es_ref": "Secado de la madera"
+},
+{
+"k": "Practical Woodworking|Shooting board",
+"term": "Shooting board",
+"s": "A wooden jig that holds the wood while you plane the end square.",
+"e": "In everyday English: shooting means firing a weapon.",
+"x": "Use a shooting board to plane the end grain at 90 degrees.",
+"es_ref": "Escuadra de cepillar testas (shooting board)"
+},
+{
+"k": "Practical Woodworking|Sliding bevel",
+"term": "Sliding bevel",
+"s": "A tool with an adjustable blade. It copies and marks angles.",
+"e": "In everyday English: to slide is to move smoothly.",
+"x": "Set the sliding bevel to 75 degrees.",
+"es_ref": "Falsa escuadra"
+},
+{
+"k": "Practical Woodworking|Smoothing plane",
+"term": "Smoothing plane",
+"s": "A small plane for the final smooth cut before sanding.",
+"e": "In everyday English: to smooth is to make flat.",
+"x": "Use a smoothing plane for the last cuts.",
+"es_ref": "Cepillo de alisar"
+},
+{
+"k": "Practical Woodworking|Softwood",
+"term": "Softwood",
+"s": "Wood from needle-bearing trees, such as pine. It grows fast and is often softer.",
+"e": "In everyday English: soft wood, but not always soft to cut.",
+"x": "Softwood is used for building.",
+"es_ref": "Madera blanda"
+},
+{
+"k": "Practical Woodworking|Spokeshave",
+"term": "Spokeshave",
+"s": "A hand tool with a short blade for shaping curved wood.",
+"e": "Not an everyday word.",
+"x": "Use a spokeshave to smooth the curved chair leg.",
+"es_ref": "Raedera (spokeshave)"
+},
+{
+"k": "Practical Woodworking|Stopped housing",
+"term": "Stopped housing",
+"s": "A groove that does not go all the way to the edge.",
+"e": "In everyday English: stopped means not moving.",
+"x": "A stopped housing hides the end of the shelf.",
+"es_ref": "Unión a caja ciega"
+},
+{
+"k": "Practical Woodworking|Stopping",
+"term": "Stopping",
+"s": "Filling small holes or dents in wood before finishing.",
+"e": "In everyday English: not moving any more.",
+"x": "Use stopping to fill the nail holes.",
+"es_ref": "Masilla (para madera)"
+},
+{
+"k": "Practical Woodworking|Strip heater",
+"term": "Strip heater",
+"s": "A hot wire in a frame that heats a line on a plastic sheet so it can be bent.",
+"e": "In everyday English: a heater warms a room.",
+"x": "Use a strip heater to bend acrylic.",
+"es_ref": "Calentador de tira"
+},
+{
+"k": "Practical Woodworking|Tailstock",
+"term": "Tailstock",
+"s": "The part of a lathe that supports the end of the wood.",
+"e": "Not an everyday word.",
+"x": "The tailstock holds the end of the spindle.",
+"es_ref": "Contrapunto"
+},
+{
+"k": "Practical Woodworking|Tenon saw",
+"term": "Tenon saw",
+"s": "A saw with a stiff back for cutting straight and accurately.",
+"e": "Not an everyday word.",
+"x": "Use a tenon saw to cut the shoulder.",
+"es_ref": "Serrucho de costilla"
+},
+{
+"k": "Practical Woodworking|Through housing",
+"term": "Through housing",
+"s": "A groove that goes across the full width of the board.",
+"e": "In everyday English: through means from one side to the other.",
+"x": "A shelf sits in a through housing.",
+"es_ref": "Unión a caja pasante"
+},
+{
+"k": "Practical Woodworking|Tool rest",
+"term": "Tool rest",
+"s": "The support on a lathe that holds the turning tool.",
+"e": "In everyday English: to rest is to relax.",
+"x": "Keep the tool rest close to the wood.",
+"es_ref": "Apoyo de herramienta"
+},
+{
+"k": "Practical Woodworking|Try square",
+"term": "Try square",
+"s": "A tool with a handle and a blade at 90 degrees. It checks and marks right angles.",
+"e": "In everyday English: try means to attempt, square means a shape.",
+"x": "Use a try square to mark a line across the board.",
+"es_ref": "Escuadra de carpintero"
+},
+{
+"k": "Practical Woodworking|Varnish",
+"term": "Varnish",
+"s": "A clear coating that dries hard on wood.",
+"e": "Not an everyday word.",
+"x": "Brush two coats of varnish on the table.",
+"es_ref": "Barniz"
+},
+{
+"k": "Practical Woodworking|Veneered board",
+"term": "Veneered board",
+"s": "A board covered with a thin layer of real wood.",
+"e": "In everyday English: a veneer is a thin surface.",
+"x": "The veneered board looks like oak.",
+"es_ref": "Tablero chapado"
+},
+{
+"k": "Practical Woodworking|White pine",
+"term": "White pine",
+"s": "A softwood used in joinery.",
+"e": "Not an everyday phrase.",
+"x": "White pine is easy to cut.",
+"es_ref": "Pino blanco"
+},
+{
+"k": "Practical Woodworking|Wood stain",
+"term": "Wood stain",
+"s": "A liquid that changes the colour of wood and keeps the grain visible.",
+"e": "In everyday English: a stain is a dirty mark.",
+"x": "Brush wood stain on the shelf.",
+"es_ref": "Tinte para madera"
+},
+{
+"k": "Practical Woodworking|Working drawing",
+"term": "Working drawing",
+"s": "A technical drawing with sizes that tells you how to make the part.",
+"e": "In everyday English: working means doing a job.",
+"x": "The working drawing shows all the sizes.",
+"es_ref": "Plano de taller"
+},
+{
+"k": "Graphic Communication|Boundary representation (B-rep)",
+"term": "Boundary representation (B-rep)",
+"s": "A way of storing a 3D solid by describing its faces, edges and corners.",
+"e": "Not an everyday phrase.",
+"x": "A B-rep model stores each face and edge of the part.",
+"es_ref": "Representación de contorno (B-rep)"
+},
+{
+"k": "Graphic Communication|Parametric surface patching",
+"term": "Parametric surface patching",
+"s": "Making a smooth curved surface from four or more edge curves. You can change the curves to change the shape.",
+"e": "Not an everyday phrase.",
+"x": "The designer uses surface patching to make a smooth car bonnet.",
+"es_ref": "Parches de superficie paramétricos"
+},
+{
+"k": "Graphic Communication|Multi-section lofting",
+"term": "Multi-section lofting",
+"s": "Making a 3D shape that blends smoothly through three or more profiles.",
+"e": "Not an everyday phrase.",
+"x": "Use multi-section lofting to model a bottle from three profiles.",
+"es_ref": "Solevado de varias secciones"
+},
+{
+"k": "Graphic Communication|Spatial path sweeping",
+"term": "Spatial path sweeping",
+"s": "Moving a closed profile along a 3D curve, such as a helix, to make a form such as a spring or a pipe.",
+"e": "Not an everyday phrase.",
+"x": "Use spatial path sweeping to model a spring.",
+"es_ref": "Barrido por trayectoria espacial"
+},
+{
+"k": "Graphic Communication|Stitch / knit surfaces",
+"term": "Stitch / knit surfaces",
+"s": "A CAD operation that joins neighbouring surfaces along their shared edges to make one complete surface or solid.",
+"e": "In everyday English: to sew or to knit with thread.",
+"x": "Stitch the surfaces together to make a solid.",
+"es_ref": "Coser / unir superficies"
+},
+{
+"k": "Graphic Communication|NURBS curve",
+"term": "NURBS curve",
+"s": "A smooth mathematical curve controlled by points. It is used to design smooth curved shapes.",
+"e": "Not an everyday word. It is said \"nerbs\".",
+"x": "The designer draws a NURBS curve for the shape of the handle.",
+"es_ref": "Curva NURBS"
+},
+{
+"k": "Graphic Communication|Curvature continuity (G2)",
+"term": "Curvature continuity (G2)",
+"s": "A very smooth join between two surfaces. They have the same direction and the same amount of curve at the join.",
+"e": "Not an everyday phrase.",
+"x": "G2 continuity makes the join between the two surfaces look smooth in a reflection.",
+"es_ref": "Continuidad de curvatura (G2)"
+},
+{
+"k": "Graphic Communication|Tangency continuity (G1)",
+"term": "Tangency continuity (G1)",
+"s": "A join between two surfaces or curves where they meet and have the same direction, with no sharp corner.",
+"e": "Not an everyday phrase.",
+"x": "G1 continuity makes the line flow smoothly into the arc.",
+"es_ref": "Continuidad de tangencia (G1)"
+},
+{
+"k": "Graphic Communication|Draft angle analysis",
+"term": "Draft angle analysis",
+"s": "A CAD check that colours the faces of a model. It shows whether the walls have enough slope to leave the mould.",
+"e": "Not an everyday phrase.",
+"x": "The draft angle analysis shows red on a wall that has no slope.",
+"es_ref": "Análisis del ángulo de desmoldeo"
+},
+{
+"k": "Graphic Communication|Assembly constraint hierarchy",
+"term": "Assembly constraint hierarchy",
+"s": "The parent and child order of mates, aligns, inserts and sub-assemblies in an assembly.",
+"e": "Not an everyday phrase.",
+"x": "The assembly constraint hierarchy shows which part is fixed first.",
+"es_ref": "Jerarquía de restricciones del ensamblaje"
+},
+{
+"k": "Graphic Communication|Insert constraint",
+"term": "Insert constraint",
+"s": "An assembly relationship that lines up the centre lines of two round parts and also brings their faces together.",
+"e": "In everyday English: to put one thing inside another.",
+"x": "An insert constraint puts the bolt into the hole and the head onto the surface.",
+"es_ref": "Restricción de inserción"
+},
+{
+"k": "Graphic Communication|Rotational constraint",
+"term": "Rotational constraint",
+"s": "An assembly relationship that links the turning of two round parts, such as gears.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "A rotational constraint makes the second gear turn when the first gear turns.",
+"es_ref": "Restricción de rotación"
+},
+{
+"k": "Graphic Communication|Degrees of freedom (DOF)",
+"term": "Degrees of freedom (DOF)",
+"s": "The six ways a part can move in space: three movements in a straight line and three turns. Constraints take these away.",
+"e": "Not an everyday phrase.",
+"x": "A mate constraint removes some degrees of freedom.",
+"es_ref": "Grados de libertad (DOF)"
+},
+{
+"k": "Graphic Communication|Kinematic simulation",
+"term": "Kinematic simulation",
+"s": "A computer test of how the parts of a mechanism move. It checks whether any parts hit each other.",
+"e": "Not an everyday phrase.",
+"x": "The kinematic simulation shows that the arm hits the base.",
+"es_ref": "Simulación cinemática"
+},
+{
+"k": "Graphic Communication|FEA stress mesh",
+"term": "FEA stress mesh",
+"s": "A network of small shapes added to a 3D model so FEA software can calculate stress in each one.",
+"e": "Not an everyday phrase.",
+"x": "A finer stress mesh gives more accurate results.",
+"es_ref": "Malla de tensiones FEA"
+},
+{
+"k": "Graphic Communication|Constraint fixing point",
+"term": "Constraint fixing point",
+"s": "A place in an FEA test where the part is held still, such as a face or a bolt hole.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "The bolt holes are the constraint fixing points.",
+"es_ref": "Punto de fijación de la restricción"
+},
+{
+"k": "Graphic Communication|Load / force application",
+"term": "Load / force application",
+"s": "Setting the forces, pressures or weights on a model in FEA to copy real conditions.",
+"e": "Not an everyday phrase.",
+"x": "Apply a load of 200 N to the top face of the bracket.",
+"es_ref": "Aplicación de carga / fuerza"
+},
+{
+"k": "Graphic Communication|Factor of safety (FoS)",
+"term": "Factor of safety (FoS)",
+"s": "A number that compares the strength of the material with the greatest stress in the part. A value above 1 means the part should not fail.",
+"e": "Not an everyday phrase.",
+"x": "A factor of safety of 2 means the part is twice as strong as it needs to be.",
+"es_ref": "Factor de seguridad (FoS)"
+},
+{
+"k": "Graphic Communication|Geometrical Product Specification (GPS)",
+"term": "Geometrical Product Specification (GPS)",
+"s": "An international set of rules for dimensions, limits, fits and tolerances on drawings.",
+"e": "Not an everyday phrase.",
+"x": "GPS explains how to show tolerances on a drawing.",
+"es_ref": "Especificación geométrica de productos (GPS)"
+},
+{
+"k": "Graphic Communication|Geometric tolerancing control frame",
+"term": "Geometric tolerancing control frame",
+"s": "A divided box on a drawing. It shows the type of tolerance, the amount and the datum.",
+"e": "Not an everyday phrase.",
+"x": "The control frame shows a flatness tolerance of 0.1 mm.",
+"es_ref": "Cuadro de control de tolerancias geométricas"
+},
+{
+"k": "Graphic Communication|Transition fit",
+"term": "Transition fit",
+"s": "A fit where the shaft and hole sizes overlap, so the parts may be slightly loose or slightly tight.",
+"e": "In everyday English: a transition is a change.",
+"x": "A transition fit is used for a gear on a shaft.",
+"es_ref": "Ajuste de transición"
+},
+{
+"k": "Graphic Communication|Surface texture symbol",
+"term": "Surface texture symbol",
+"s": "A tick-shaped symbol on a drawing that shows how smooth a machined surface must be.",
+"e": "Not an everyday phrase.",
+"x": "The surface texture symbol shows a fine finish.",
+"es_ref": "Símbolo de textura superficial"
+},
+{
+"k": "Graphic Communication|Perpendicularity tolerance",
+"term": "Perpendicularity tolerance",
+"s": "A tolerance that says how close to 90 degrees a feature must be to a datum.",
+"e": "Not an everyday phrase.",
+"x": "The perpendicularity tolerance is 0.05 mm.",
+"es_ref": "Tolerancia de perpendicularidad"
+},
+{
+"k": "Graphic Communication|Concentricity tolerance",
+"term": "Concentricity tolerance",
+"s": "A tolerance that says how closely two round features must share the same centre.",
+"e": "Not an everyday phrase.",
+"x": "The concentricity tolerance keeps the shaft and the hole on the same centre.",
+"es_ref": "Tolerancia de concentricidad"
+},
+{
+"k": "Graphic Communication|Flatness tolerance",
+"term": "Flatness tolerance",
+"s": "A tolerance that says how flat a surface must be. The surface must be between two parallel planes.",
+"e": "Not an everyday phrase.",
+"x": "The flatness tolerance is 0.02 mm.",
+"es_ref": "Tolerancia de planitud"
+},
+{
+"k": "Graphic Communication|Bill of Materials (BOM)",
+"term": "Bill of Materials (BOM)",
+"s": "A table on an assembly drawing that lists the numbered parts, their names, and how many are needed.",
+"e": "Not an everyday phrase.",
+"x": "The bill of materials lists four bolts and one plate.",
+"es_ref": "Lista de materiales (BOM)"
+},
+{
+"k": "Practical Woodworking|Face side and face edge",
+"term": "Face side and face edge",
+"s": "The two flat, straight surfaces next to each other at 90 degrees. All measuring starts from them.",
+"e": "Not an everyday phrase.",
+"x": "Mark the face side and face edge with a pencil.",
+"es_ref": "Cara y canto de referencia"
+},
+{
+"k": "Practical Woodworking|Shoulder line",
+"term": "Shoulder line",
+"s": "A line cut with a knife across the wood. It shows where the tenon ends.",
+"e": "In everyday English: your shoulder is part of your body.",
+"x": "Cut the shoulder line with a marking knife.",
+"es_ref": "Línea de hombro"
+},
+{
+"k": "Practical Woodworking|Cheek (tenon cheek)",
+"term": "Cheek (tenon cheek)",
+"s": "The wide flat side of a tenon.",
+"e": "In everyday English: the side of your face.",
+"x": "Cut the cheek of the tenon along the grain.",
+"es_ref": "Mejilla (de la espiga)"
+},
+{
+"k": "Practical Woodworking|Haunch",
+"term": "Haunch",
+"s": "A small step on a tenon. It stops the rail from twisting.",
+"e": "In everyday English: the top of a leg.",
+"x": "Cut the haunch on the tenon.",
+"es_ref": "Escuadra (de la espiga, haunch)"
+}
+]

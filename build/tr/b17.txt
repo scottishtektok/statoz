@@ -1,0 +1,240 @@
+## Graphic Communication|Break line
+zh: 断裂线（折断线） ¦ 一条细的波浪线或锯齿线，表示长物体的一部分在图中被省略了。 ¦ 日常英语中：工作中的休息，或者一个间隙。 ¦ 用断裂线把图中的长轴缩短。
+pl: Linia przerwania (break line) ¦ Cienka falista lub zygzakowata linia pokazująca, że część długiego przedmiotu została pominięta na rysunku. ¦ W zwykłym angielskim: przerwa w pracy albo luka. ¦ Użyj linii przerwania, aby skrócić długi wał na rysunku.
+ur: بریک لائن (Break line) ¦ پتلی لہراتی یا زگ زیگ لکیر جو دکھاتی ہے کہ لمبی چیز کا کچھ حصہ ڈرائنگ میں چھوڑ دیا گیا ہے۔ ¦ عام انگریزی میں: کام سے وقفہ، یا خلا۔ ¦ ڈرائنگ میں لمبی شافٹ کو چھوٹا کرنے کے لیے بریک لائن استعمال کریں۔
+ar: خط الكسر (Break line) ¦ خط رفيع متموّج أو متعرّج يُظهر أن جزءًا من جسم طويل حُذف من الرسم. ¦ في الإنجليزية اليومية: استراحة من العمل، أو فجوة. ¦ استخدم خط الكسر لتقصير العمود الطويل في الرسم.
+uk: Лінія обриву (break line) ¦ Тонка хвиляста або зигзагоподібна лінія, що показує, що частину довгого предмета пропущено на кресленні. ¦ У звичайній англійській: перерва в роботі або розрив. ¦ Використайте лінію обриву, щоб скоротити довгий вал на кресленні.
+## Graphic Communication|Building construction
+zh: 建筑构造 ¦ 建造建筑所用的方法和材料，例如地基、空心墙、过梁和屋顶。 ¦  ¦ 剖面图显示了墙的建筑构造。
+pl: Konstrukcja budynku ¦ Metody i materiały używane do budowy budynku, na przykład fundamenty, ściany szczelinowe, nadproża i dachy. ¦  ¦ Przekrój pokazuje konstrukcję ściany budynku.
+ur: عمارتی تعمیر (Building construction) ¦ عمارت بنانے کے طریقے اور مواد، جیسے بنیادیں، کھوکھلی دیواریں، لنٹل اور چھتیں۔ ¦  ¦ سیکشن دیوار کی عمارتی تعمیر دکھاتا ہے۔
+ar: إنشاء المباني (Building construction) ¦ الطرق والمواد المستخدمة لبناء مبنى، مثل الأساسات والجدران المجوّفة والعتبات والأسقف. ¦  ¦ يُظهر المقطع إنشاء جدار المبنى.
+uk: Будівельна конструкція ¦ Методи й матеріали, що використовуються для зведення будівлі, як-от фундаменти, порожнисті стіни, перемички та дахи. ¦  ¦ Розріз показує будівельну конструкцію стіни.
+## Graphic Communication|Building standards
+zh: 建筑标准 ¦ 政府制定的规定，说明建筑必须有多安全、多坚固。 ¦ 日常英语中：standards 也可以指某样东西有多好（水准）。 ¦ 图纸必须遵守建筑标准。
+pl: Przepisy budowlane ¦ Przepisy rządowe określające, jak bezpieczny i mocny musi być budynek. ¦ W zwykłym angielskim: „standards” może oznaczać poziom jakości. ¦ Rysunek musi być zgodny z przepisami budowlanymi.
+ur: بلڈنگ اسٹینڈرڈز (Building standards) ¦ حکومت کے قواعد جو بتاتے ہیں کہ عمارت کتنی محفوظ اور مضبوط ہونی چاہیے۔ ¦ عام انگریزی میں: standards کا مطلب کسی چیز کا معیار بھی ہو سکتا ہے۔ ¦ ڈرائنگ کو بلڈنگ اسٹینڈرڈز پر پورا اترنا چاہیے۔
+ar: معايير البناء (Building standards) ¦ قواعد من الحكومة تحدد مدى أمان المبنى وقوته. ¦ في الإنجليزية اليومية: قد تعني «standards» مدى جودة شيء. ¦ يجب أن يتبع الرسم معايير البناء.
+uk: Будівельні норми ¦ Правила уряду, що визначають, наскільки безпечною й міцною має бути будівля. ¦ У звичайній англійській: standards може означати рівень якості. ¦ Креслення має відповідати будівельним нормам.
+## Graphic Communication|CAD
+zh: CAD（计算机辅助设计） ¦ 用计算机软件制作和修改技术图纸或三维模型。CAD 是 computer-aided design 的缩写。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 先用 CAD 画出支架，再去制作。
+pl: CAD ¦ Używanie oprogramowania komputerowego do tworzenia i zmieniania rysunków technicznych lub modeli 3D. CAD to skrót od computer-aided design (projektowanie wspomagane komputerowo). ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Użyj CAD, aby narysować wspornik, zanim zostanie wykonany.
+ur: CAD (کمپیوٹر کی مدد سے ڈیزائن) ¦ کمپیوٹر سافٹ ویئر سے تکنیکی ڈرائنگز یا تین ابعادی ماڈل بنانا اور بدلنا۔ CAD کا مطلب computer-aided design ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ بریکٹ بننے سے پہلے اسے ڈرا کرنے کے لیے CAD استعمال کریں۔
+ar: التصميم بمساعدة الحاسوب (CAD) ¦ استخدام برنامج حاسوب لإنشاء الرسوم التقنية أو النماذج ثلاثية الأبعاد وتعديلها. CAD اختصار computer-aided design. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ استخدم CAD لرسم الحامل قبل تصنيعه.
+uk: CAD (автоматизоване проєктування) ¦ Використання комп'ютерної програми для створення й зміни технічних креслень або 3D-моделей. CAD — скорочення від computer-aided design. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Використайте CAD, щоб накреслити кронштейн перед виготовленням.
+## Graphic Communication|CAD library
+zh: CAD 零件库 ¦ 一组现成的零件、符号或模型部件，你可以把它们插入到自己的设计中。 ¦ 日常英语中：可以借书的建筑（图书馆）。 ¦ 从 CAD 零件库中插入螺栓。
+pl: Biblioteka CAD ¦ Zbiór gotowych części, symboli lub elementów modeli, które można wstawić do własnego projektu. ¦ W zwykłym angielskim: budynek, w którym wypożycza się książki. ¦ Wstaw śrubę z biblioteki CAD.
+ur: CAD لائبریری (CAD library) ¦ تیار شدہ پرزوں، علامتوں یا ماڈل کے ٹکڑوں کا مجموعہ جنہیں آپ اپنے ڈیزائن میں ڈال سکتے ہیں۔ ¦ عام انگریزی میں: وہ عمارت جہاں سے کتابیں ادھار ملتی ہیں۔ ¦ CAD لائبریری سے بولٹ ڈالیں۔
+ar: مكتبة CAD ¦ مجموعة من القطع أو الرموز أو أجزاء النماذج الجاهزة التي يمكنك إدراجها في تصميمك. ¦ في الإنجليزية اليومية: مبنى تستعير منه الكتب (مكتبة). ¦ أدرج المسمار من مكتبة CAD.
+uk: Бібліотека CAD ¦ Збірка готових деталей, символів чи частин моделей, які можна вставити у свій проєкт. ¦ У звичайній англійській: будівля, де позичають книжки. ¦ Вставте болт із бібліотеки CAD.
+## Graphic Communication|CAG
+zh: CAG（计算机辅助图形） ¦ 计算机辅助图形：使用数字工具来创作和分享图形。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 用 CAG 来制作这张海报。
+pl: CAG ¦ Grafika wspomagana komputerowo: używanie narzędzi cyfrowych do tworzenia i udostępniania grafiki. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ CAG służy do stworzenia plakatu.
+ur: CAG (کمپیوٹر کی مدد سے گرافکس) ¦ کمپیوٹر کی مدد سے گرافکس: ڈیجیٹل اوزاروں سے گرافکس بنانا اور شیئر کرنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ پوسٹر بنانے کے لیے CAG استعمال ہوتا ہے۔
+ar: الرسوم بمساعدة الحاسوب (CAG) ¦ الرسوم بمساعدة الحاسوب: استخدام أدوات رقمية لإنشاء الرسوم ومشاركتها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ يُستخدم CAG لإنشاء الملصق.
+uk: CAG (комп'ютерна графіка) ¦ Комп'ютерна графіка: використання цифрових інструментів для створення й поширення графіки. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ CAG використовують для створення плаката.
+## Graphic Communication|CAM
+zh: CAM（计算机辅助制造） ¦ 用计算机系统来规划或控制制造。CAM 是 computer-aided manufacture 的缩写。 ¦ 日常英语中：cam 也是发动机里把旋转变成推动的凸轮。 ¦ CAM 把 CAD 模型变成给机器的指令。
+pl: CAM ¦ Używanie systemów komputerowych do planowania lub sterowania wytwarzaniem. CAM to skrót od computer-aided manufacture (wytwarzanie wspomagane komputerowo). ¦ W zwykłym angielskim: „cam” to też krzywka w silniku, która zamienia obrót w ruch popychający. ¦ CAM zamienia model CAD w instrukcje dla maszyny.
+ur: CAM (کمپیوٹر کی مدد سے تیاری) ¦ چیزیں بنانے کی منصوبہ بندی یا کنٹرول کے لیے کمپیوٹر سسٹم استعمال کرنا۔ CAM کا مطلب computer-aided manufacture ہے۔ ¦ عام انگریزی میں: cam انجن کا ایک پرزہ بھی ہے جو گھماؤ کو دھکے میں بدلتا ہے۔ ¦ CAM، CAD ماڈل کو مشین کے لیے ہدایات میں بدل دیتا ہے۔
+ar: التصنيع بمساعدة الحاسوب (CAM) ¦ استخدام أنظمة الحاسوب لتخطيط التصنيع أو التحكم فيه. CAM اختصار computer-aided manufacture. ¦ في الإنجليزية اليومية: «cam» أيضًا جزء في المحرك يحوّل الدوران إلى دفع. ¦ يحوّل CAM نموذج CAD إلى تعليمات للآلة.
+uk: CAM (автоматизоване виробництво) ¦ Використання комп'ютерних систем для планування або керування виготовленням. CAM — скорочення від computer-aided manufacture. ¦ У звичайній англійській: cam — також деталь двигуна, що перетворює обертання на поштовх (кулачок). ¦ CAM перетворює модель CAD на інструкції для верстата.
+## Graphic Communication|CFD
+zh: CFD（计算流体力学） ¦ 计算流体力学：显示空气或液体如何流动的计算机软件。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ CFD 显示空气如何绕着汽车流动。
+pl: CFD ¦ Obliczeniowa mechanika płynów: oprogramowanie, które pokazuje, jak płynie powietrze lub ciecz. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ CFD pokazuje, jak powietrze opływa samochód.
+ur: CFD (کمپیوٹیشنل فلوئڈ ڈائنامکس) ¦ کمپیوٹر سافٹ ویئر جو دکھاتا ہے کہ ہوا یا مائع کیسے بہتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ CFD دکھاتا ہے کہ کار کے گرد ہوا کیسے بہتی ہے۔
+ar: CFD (ديناميكا الموائع الحسابية) ¦ ديناميكا الموائع الحسابية: برنامج حاسوب يُظهر كيف يتدفق الهواء أو السائل. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ يُظهر CFD كيف يتدفق الهواء حول السيارة.
+uk: CFD (обчислювальна гідродинаміка) ¦ Обчислювальна гідродинаміка: програма, що показує, як тече повітря чи рідина. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ CFD показує, як повітря обтікає автомобіль.
+## Graphic Communication|CMYK
+zh: CMYK（四色印刷） ¦ 印刷使用的四种油墨颜色：青（cyan）、品红（magenta）、黄（yellow）和黑（K）。混合这些油墨可以得到其他颜色。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 海报在印刷之前要转换成 CMYK。
+pl: CMYK ¦ Cztery kolory farb drukarskich: cyjan (cyan), magenta, żółty (yellow) i czarny (K). Mieszanie farb daje inne kolory. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Przed drukiem zamień plakat na CMYK.
+ur: CMYK (چار رنگی چھپائی) ¦ چھپائی میں استعمال ہونے والے چار سیاہی رنگ: سیان، میجنٹا، پیلا اور کالا (K)۔ سیاہیاں ملا کر دوسرے رنگ بنتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ چھپائی سے پہلے پوسٹر کو CMYK میں بدلیں۔
+ar: CMYK (الطباعة رباعية الألوان) ¦ ألوان الحبر الأربعة المستخدمة في الطباعة: السماوي (cyan) والأرجواني (magenta) والأصفر (yellow) والأسود (K). مزج الأحبار يعطي ألوانًا أخرى. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ حوّل الملصق إلى CMYK قبل الطباعة.
+uk: CMYK (чотирикольоровий друк) ¦ Чотири кольори фарб, що використовуються в друці: блакитний (cyan), пурпурний (magenta), жовтий (yellow) і чорний (K). Змішування фарб дає інші кольори. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Перетворіть плакат на CMYK перед друком.
+## Graphic Communication|Cabinet projection
+zh: 斜二测投影（斜二测图） ¦ 一种斜投影图，深度方向的线按一半的尺寸来画，所以看起来更自然。 ¦ 日常英语中：cabinet 是橱柜。 ¦ 在斜二测投影中，40 毫米的深度画成 20 毫米。
+pl: Rzut kabinetowy (cabinet projection) ¦ Rysunek skośny (oblique), w którym linie głębokości rysuje się w połowie wielkości, więc wygląda bardziej naturalnie. ¦ W zwykłym angielskim: „cabinet” to szafka. ¦ W rzucie kabinetowym głębokość 40 mm rysuje się jako 20 mm.
+ur: کیبنٹ پروجیکشن (Cabinet projection) ¦ ترچھی (oblique) ڈرائنگ جس میں گہرائی کی لکیریں آدھے سائز میں بنتی ہیں، اس لیے یہ زیادہ قدرتی لگتی ہے۔ ¦ عام انگریزی میں: cabinet الماری ہے۔ ¦ کیبنٹ پروجیکشن میں 40 ملی میٹر کی گہرائی 20 ملی میٹر بنائی جاتی ہے۔
+ar: الإسقاط الكابينتي (Cabinet projection) ¦ رسم مائل (oblique) تُرسم فيه خطوط العمق بنصف الحجم، فيبدو أكثر طبيعية. ¦ في الإنجليزية اليومية: «cabinet» خزانة. ¦ في الإسقاط الكابينتي يُرسم عمق 40 ملم بطول 20 ملم.
+uk: Кабінетна проєкція (cabinet projection) ¦ Косокутне креслення (oblique), де лінії глибини малюють вдвічі меншими, тож воно виглядає природніше. ¦ У звичайній англійській: cabinet — шафа. ¦ У кабінетній проєкції глибину 40 мм креслять як 20 мм.
+## Graphic Communication|Caption
+zh: 图注（图片说明） ¦ 描述图片或插图的文字，放在图片旁边。 ¦ 日常英语中：不是常用词。 ¦ 照片下面的图注说明了它是在哪里拍的。
+pl: Podpis (caption) ¦ Tekst opisujący zdjęcie lub ilustrację, umieszczony obok obrazu. ¦ W zwykłym angielskim: niezbyt częste słowo. ¦ Podpis pod zdjęciem mówi, gdzie zostało zrobione.
+ur: کیپشن (Caption) ¦ وہ متن جو تصویر یا خاکے کی وضاحت کرتا ہے۔ یہ تصویر کے ساتھ رکھا جاتا ہے۔ ¦ عام انگریزی میں: یہ زیادہ عام لفظ نہیں ہے۔ ¦ تصویر کے نیچے کیپشن بتاتا ہے کہ یہ کہاں کھینچی گئی۔
+ar: التعليق على الصورة (Caption) ¦ النص الذي يصف صورة أو رسمًا توضيحيًا. يوضع بجانب الصورة. ¦ في الإنجليزية اليومية: ليست كلمة شائعة. ¦ يذكر التعليق تحت الصورة أين التُقطت.
+uk: Підпис (caption) ¦ Текст, що описує зображення чи ілюстрацію. Розміщується поруч із зображенням. ¦ У звичайній англійській: не дуже поширене слово. ¦ Підпис під фотографією каже, де її зроблено.
+## Graphic Communication|Cast shadow
+zh: 投影（落影） ¦ 物体挡住光线时，在地面或附近表面上形成的深色形状。 ¦ 日常英语中：cast 的意思是投、扔。 ¦ 瓶子的投影显示光从哪里来。
+pl: Cień rzucony (cast shadow) ¦ Ciemny kształt na podłożu lub pobliskiej powierzchni, w miejscu gdzie przedmiot zasłania światło. ¦ W zwykłym angielskim: „cast” oznacza rzucać. ¦ Cień rzucony butelki pokazuje, skąd pada światło.
+ur: کاسٹ شیڈو (Cast shadow) ¦ زمین یا قریبی سطح پر گہری شکل جہاں کوئی چیز روشنی روکتی ہے۔ ¦ عام انگریزی میں: cast کا مطلب پھینکنا ہے۔ ¦ بوتل کا کاسٹ شیڈو بتاتا ہے کہ روشنی کہاں سے آ رہی ہے۔
+ar: الظل الساقط (Cast shadow) ¦ شكل داكنة على الأرض أو سطح قريب حيث يحجب جسم الضوء. ¦ في الإنجليزية اليومية: «cast» تعني يرمي. ¦ يُظهر الظل الساقط للزجاجة من أين يأتي الضوء.
+uk: Падаюча тінь (cast shadow) ¦ Темна форма на землі чи сусідній поверхні там, де предмет затуляє світло. ¦ У звичайній англійській: cast означає кидати. ¦ Падаюча тінь від пляшки показує, звідки йде світло.
+## Graphic Communication|Cavalier projection
+zh: 斜等测投影（骑士投影） ¦ 一种斜投影图，深度方向的线按全尺寸来画。 ¦ 日常英语中：cavalier 是骑马的士兵（骑士），或者漫不经心的。 ¦ 在斜等测投影中，40 毫米的深度画成 40 毫米。
+pl: Rzut kawalerski (cavalier projection) ¦ Rysunek skośny (oblique), w którym linie głębokości rysuje się w pełnej wielkości. ¦ W zwykłym angielskim: „cavalier” to żołnierz na koniu albo ktoś lekceważący. ¦ W rzucie kawalerskim głębokość 40 mm rysuje się jako 40 mm.
+ur: کیولیئر پروجیکشن (Cavalier projection) ¦ ترچھی (oblique) ڈرائنگ جس میں گہرائی کی لکیریں پورے سائز میں بنتی ہیں۔ ¦ عام انگریزی میں: cavalier گھوڑے پر سوار سپاہی، یا لاپروا شخص ہے۔ ¦ کیولیئر پروجیکشن میں 40 ملی میٹر کی گہرائی 40 ملی میٹر ہی بنائی جاتی ہے۔
+ar: الإسقاط الفارسي (Cavalier projection) ¦ رسم مائل (oblique) تُرسم فيه خطوط العمق بالحجم الكامل. ¦ في الإنجليزية اليومية: «cavalier» جندي على حصان (فارس)، أو متهاون. ¦ في الإسقاط الفارسي يُرسم عمق 40 ملم بطول 40 ملم.
+uk: Кавалерна проєкція (cavalier projection) ¦ Косокутне креслення (oblique), де лінії глибини малюють у повному розмірі. ¦ У звичайній англійській: cavalier — вершник-солдат або безтурботна людина. ¦ У кавалерній проєкції глибину 40 мм креслять як 40 мм.
+## Graphic Communication|Centre axis
+zh: 中心轴 ¦ 穿过圆柱或对称零件中心的假想线。 ¦ 日常英语中：不是常用短语。 ¦ 用中心轴让轴与孔对齐。
+pl: Oś środkowa ¦ Wyimaginowana linia przechodząca przez środek walca lub części symetrycznej. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Użyj osi środkowej, aby wyrównać wał z otworem.
+ur: سینٹر ایکسس (Centre axis) ¦ وہ خیالی لکیر جو سلنڈر یا ہم شکل پرزے کے مرکز سے گزرتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ شافٹ کو سوراخ کے ساتھ سیدھ میں کرنے کے لیے سینٹر ایکسس استعمال کریں۔
+ar: محور المركز (Centre axis) ¦ الخط المتخيَّل الذي يمر عبر مركز أسطوانة أو قطعة متناظرة. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ استخدم محور المركز لمحاذاة العمود مع الثقب.
+uk: Центральна вісь ¦ Уявна лінія через центр циліндра чи симетричної деталі. ¦ У звичайній англійській: це не поширена фраза. ¦ Використайте центральну вісь, щоб вирівняти вал з отвором.
+## Graphic Communication|Centre line
+zh: 中心线 ¦ 一条点画线，标出圆的中心或对称零件的中线。 ¦  ¦ 穿过孔的中间画一条中心线。
+pl: Linia środkowa ¦ Linia punktowa (kreskowo-kropkowa), która oznacza środek okręgu lub środek części symetrycznej. ¦  ¦ Narysuj linię środkową przez środek otworu.
+ur: سینٹر لائن (Centre line) ¦ چین لائن جو دائرے کا مرکز یا ہم شکل پرزے کا درمیان دکھاتی ہے۔ ¦  ¦ سوراخ کے درمیان سے سینٹر لائن کھینچیں۔
+ar: خط المركز (Centre line) ¦ خط متقطع (شرطة ونقطة) يُعلّم مركز دائرة أو منتصف قطعة متناظرة. ¦  ¦ ارسم خط المركز عبر منتصف الثقب.
+uk: Осьова лінія ¦ Штрихпунктирна лінія, що позначає центр кола чи середину симетричної деталі. ¦  ¦ Проведіть осьову лінію через середину отвору.
+## Graphic Communication|Centre-axis constraint
+zh: 中心轴约束 ¦ 一种装配关系，让圆形零件（例如螺栓和孔）的中心线对齐。 ¦ 日常英语中：constraint 的意思是限制。 ¦ 用中心轴约束把螺栓放进孔里。
+pl: Wiązanie osi środkowych ¦ Relacja w złożeniu, która wyrównuje osie środkowe okrągłych części, na przykład śruby i otworu. ¦ W zwykłym angielskim: „constraint” to ograniczenie. ¦ Użyj wiązania osi środkowych, aby umieścić śrubę w otworze.
+ur: سینٹر ایکسس کنسٹرینٹ (Centre-axis constraint) ¦ اسمبلی کا تعلق جو گول پرزوں، جیسے بولٹ اور سوراخ، کی مرکزی لکیروں کو ایک سیدھ میں لاتا ہے۔ ¦ عام انگریزی میں: constraint کا مطلب پابندی یا حد ہے۔ ¦ بولٹ کو سوراخ میں ڈالنے کے لیے سینٹر ایکسس کنسٹرینٹ استعمال کریں۔
+ar: قيد محور المركز (Centre-axis constraint) ¦ علاقة تجميع تحاذي خطوط المركز للقطع الدائرية، مثل المسمار والثقب. ¦ في الإنجليزية اليومية: «constraint» حدّ أو قيد. ¦ استخدم قيد محور المركز لوضع المسمار في الثقب.
+uk: Обмеження центральних осей ¦ Зв'язок у складанні, що вирівнює осьові лінії круглих деталей, наприклад болта й отвору. ¦ У звичайній англійській: constraint — обмеження. ¦ Використайте це обмеження, щоб вставити болт в отвір.
+## Graphic Communication|Circle
+zh: 圆 ¦ 一种圆形。线上每一点到圆心的距离都相同。 ¦  ¦ 画一个直径为 20 毫米的圆。
+pl: Okrąg (koło) ¦ Okrągły kształt. Każdy punkt na linii jest w tej samej odległości od środka. ¦  ¦ Narysuj okrąg o średnicy 20 mm.
+ur: دائرہ (Circle) ¦ گول شکل۔ لکیر کا ہر نقطہ مرکز سے ایک ہی فاصلے پر ہوتا ہے۔ ¦  ¦ 20 ملی میٹر قطر کا دائرہ بنائیں۔
+ar: الدائرة (Circle) ¦ شكل مستدير. كل نقطة على الخط على المسافة نفسها من المركز. ¦  ¦ ارسم دائرة قطرها 20 ملم.
+uk: Коло ¦ Кругла форма. Кожна точка на лінії однаково віддалена від центра. ¦  ¦ Накресліть коло діаметром 20 мм.
+## Graphic Communication|Client group
+zh: 客户群体 ¦ 图形作品是为之而做的人或公司。 ¦ 日常英语中：client 是顾客（客户）。 ¦ 客户群体想要一份给游客的宣传单。
+pl: Grupa klientów (client group) ¦ Osoby lub firma, dla których powstaje grafika. ¦ W zwykłym angielskim: „client” to klient. ¦ Grupa klientów chce ulotki dla odwiedzających.
+ur: کلائنٹ گروپ (Client group) ¦ وہ لوگ یا کمپنی جس کے لیے گرافک بنایا جاتا ہے۔ ¦ عام انگریزی میں: client کا مطلب گاہک ہے۔ ¦ کلائنٹ گروپ کو مہمانوں کے لیے ایک پمفلٹ چاہیے۔
+ar: مجموعة العملاء (Client group) ¦ الأشخاص أو الشركة التي يُصمَّم لها الرسم. ¦ في الإنجليزية اليومية: «client» زبون. ¦ تريد مجموعة العملاء نشرة للزوار.
+uk: Група клієнтів ¦ Люди чи компанія, для яких створюють графіку. ¦ У звичайній англійській: client — клієнт. ¦ Група клієнтів хоче листівку для відвідувачів.
+## Graphic Communication|Cloud computing
+zh: 云计算 ¦ 使用互联网上的计算机和服务，而不是只用自己的设备。 ¦ 日常英语中：cloud 是天空中白色或灰色的云。 ¦ 云计算让两个设计师可以在同一个模型上工作。
+pl: Chmura obliczeniowa (cloud computing) ¦ Używanie komputerów i usług w internecie zamiast tylko własnego urządzenia. ¦ W zwykłym angielskim: „cloud” to biała lub szara chmura na niebie. ¦ Chmura obliczeniowa pozwala dwóm projektantom pracować nad jednym modelem.
+ur: کلاؤڈ کمپیوٹنگ (Cloud computing) ¦ صرف اپنے آلے کی بجائے انٹرنیٹ پر موجود کمپیوٹرز اور سروسز استعمال کرنا۔ ¦ عام انگریزی میں: cloud آسمان میں سفید یا سرمئی بادل ہے۔ ¦ کلاؤڈ کمپیوٹنگ دو ڈیزائنرز کو ایک ماڈل پر کام کرنے دیتی ہے۔
+ar: الحوسبة السحابية (Cloud computing) ¦ استخدام حواسيب وخدمات على الإنترنت بدلًا من جهازك فقط. ¦ في الإنجليزية اليومية: «cloud» سحابة بيضاء أو رمادية في السماء. ¦ تتيح الحوسبة السحابية لمصمّمَين العمل على نموذج واحد.
+uk: Хмарні обчислення ¦ Використання комп'ютерів і сервісів в інтернеті замість лише власного пристрою. ¦ У звичайній англійській: cloud — біла чи сіра хмара на небі. ¦ Хмарні обчислення дозволяють двом дизайнерам працювати над однією моделлю.
+## Graphic Communication|Cloud storage
+zh: 云存储 ¦ 把文件保存在互联网上，这样你可以在不同设备上打开它们。 ¦ 日常英语中：cloud 是天空中白色或灰色的云。 ¦ 把文件保存到云存储，这样你在家里也能打开。
+pl: Przechowywanie w chmurze (cloud storage) ¦ Zapisywanie plików w internecie, aby można je było otworzyć na różnych urządzeniach. ¦ W zwykłym angielskim: „cloud” to biała lub szara chmura na niebie. ¦ Zapisz plik w chmurze, aby otworzyć go w domu.
+ur: کلاؤڈ اسٹوریج (Cloud storage) ¦ فائلوں کو انٹرنیٹ پر محفوظ کرنا تاکہ آپ انہیں مختلف آلات سے کھول سکیں۔ ¦ عام انگریزی میں: cloud آسمان میں سفید یا سرمئی بادل ہے۔ ¦ فائل کو کلاؤڈ اسٹوریج میں محفوظ کریں تاکہ آپ اسے گھر پر کھول سکیں۔
+ar: التخزين السحابي (Cloud storage) ¦ حفظ الملفات على الإنترنت لتفتحها من أجهزة مختلفة. ¦ في الإنجليزية اليومية: «cloud» سحابة بيضاء أو رمادية في السماء. ¦ احفظ الملف في التخزين السحابي لتفتحه في البيت.
+uk: Хмарне сховище ¦ Збереження файлів в інтернеті, щоб їх можна було відкрити з різних пристроїв. ¦ У звичайній англійській: cloud — біла чи сіра хмара на небі. ¦ Збережіть файл у хмарне сховище, щоб відкрити його вдома.
+## Graphic Communication|Colour
+zh: 颜色 ¦ 光从表面反射或来自屏幕时我们看到的东西。色相、饱和度和明度可以描述一种颜色。 ¦  ¦ 用色相、饱和度和明度来描述这种颜色。
+pl: Kolor ¦ To, co widzimy, gdy światło odbija się od powierzchni lub pochodzi z ekranu. Barwa, nasycenie i jasność opisują kolor. ¦  ¦ Opisz kolor za pomocą barwy, nasycenia i jasności.
+ur: رنگ (Colour) ¦ جو ہم دیکھتے ہیں جب روشنی کسی سطح سے منعکس ہوتی ہے یا اسکرین سے آتی ہے۔ ہیو، سیچوریشن اور ویلیو رنگ کو بیان کرتے ہیں۔ ¦  ¦ رنگ کو اس کی ہیو، سیچوریشن اور ویلیو سے بیان کریں۔
+ar: اللون (Colour) ¦ ما نراه عندما ينعكس الضوء عن سطح أو يصدر من شاشة. يصف الصبغة والتشبّع والقيمة اللون. ¦  ¦ صِف اللون باستخدام صبغته وتشبّعه وقيمته.
+uk: Колір ¦ Те, що ми бачимо, коли світло відбивається від поверхні або йде від екрана. Відтінок (hue), насиченість і світлота описують колір. ¦  ¦ Опишіть колір за його відтінком, насиченістю та світлотою.
+## Graphic Communication|Colour contrast
+zh: 色彩对比 ¦ 使用差别很大的颜色，例如互补色或深色背景上的浅色文字，让内容突出。 ¦  ¦ 黑色背景上的黄色文字有很强的色彩对比。
+pl: Kontrast kolorów ¦ Użycie kolorów bardzo różnych od siebie, na przykład kolorów dopełniających albo jasnego tekstu na ciemnym tle, aby elementy się wyróżniały. ¦  ¦ Żółty tekst na czarnym tle ma silny kontrast kolorów.
+ur: کلر کنٹراسٹ (Colour contrast) ¦ بہت مختلف رنگ استعمال کرنا، جیسے ایک دوسرے کے مخالف رنگ یا گہرے پس منظر پر ہلکا متن، تاکہ چیزیں نمایاں ہوں۔ ¦  ¦ کالے پس منظر پر پیلا متن مضبوط کلر کنٹراسٹ رکھتا ہے۔
+ar: التباين اللوني (Colour contrast) ¦ استخدام ألوان مختلفة جدًا، مثل الألوان المتكاملة أو نص فاتح على خلفية داكنة، لتبرز العناصر. ¦  ¦ النص الأصفر على خلفية سوداء له تباين لوني قوي.
+uk: Колірний контраст ¦ Використання дуже різних кольорів, наприклад додаткових кольорів або світлого тексту на темному тлі, щоб елементи виділялися. ¦  ¦ Жовтий текст на чорному тлі має сильний колірний контраст.
+## Graphic Communication|Colour fill
+zh: 颜色填充 ¦ 封闭图形、框架或背景里面的单一纯色。 ¦ 日常英语中：把某样东西装满。 ¦ 给圆形应用红色填充。
+pl: Wypełnienie kolorem ¦ Jeden jednolity kolor wewnątrz zamkniętego kształtu, ramki lub tła. ¦ W zwykłym angielskim: napełnić coś. ¦ Zastosuj czerwone wypełnienie koła.
+ur: کلر فل (Colour fill) ¦ بند شکل، فریم یا پس منظر کے اندر ایک ٹھوس رنگ۔ ¦ عام انگریزی میں: کسی چیز کو بھر دینا۔ ¦ دائرے پر سرخ کلر فل لگائیں۔
+ar: تعبئة اللون (Colour fill) ¦ لون واحد مصمت داخل شكل مغلق أو إطار أو خلفية. ¦ في الإنجليزية اليومية: ملء شيء ما. ¦ طبّق تعبئة بلون أحمر على الدائرة.
+uk: Заливка кольором ¦ Один суцільний колір усередині замкненої форми, рамки чи тла. ¦ У звичайній англійській: наповнювати щось. ¦ Застосуйте червону заливку до кола.
+## Graphic Communication|Colour harmony
+zh: 色彩和谐 ¦ 使用搭配起来好看的颜色，例如邻近色。版面看起来舒服而统一。 ¦ 日常英语中：harmony 也指音乐合在一起好听（和声）。 ¦ 这张海报使用了蓝色和绿色的和谐搭配。
+pl: Harmonia kolorów ¦ Używanie kolorów, które dobrze razem wyglądają, na przykład kolorów analogicznych. Układ wygląda przyjemnie i spójnie. ¦ W zwykłym angielskim: „harmony” to też harmonia w muzyce. ¦ Plakat używa harmonii błękitów i zieleni.
+ur: کلر ہارمنی (Colour harmony) ¦ ایسے رنگ استعمال کرنا جو ساتھ اچھے لگیں، جیسے ملتے جلتے رنگ۔ لے آؤٹ خوشنما اور متحد لگتا ہے۔ ¦ عام انگریزی میں: harmony موسیقی کی ہم آہنگی کو بھی کہتے ہیں۔ ¦ پوسٹر میں نیلے اور سبز رنگوں کی ہارمنی استعمال ہوئی ہے۔
+ar: الانسجام اللوني (Colour harmony) ¦ استخدام ألوان تبدو جيدة معًا، مثل الألوان المتجاورة. يبدو التخطيط ممتعًا وموحَّدًا. ¦ في الإنجليزية اليومية: «harmony» أيضًا انسجام الموسيقى حين تُسمع جيدة معًا. ¦ يستخدم الملصق انسجامًا من الأزرق والأخضر.
+uk: Гармонія кольорів ¦ Використання кольорів, що гарно виглядають разом, наприклад сусідніх кольорів. Макет виглядає приємно й цілісно. ¦ У звичайній англійській: harmony — також гармонія в музиці. ¦ Плакат використовує гармонію синіх і зелених відтінків.
+## Graphic Communication|Colour picker
+zh: 取色器（吸管工具） ¦ 一种软件工具，从图片中复制一种精确的颜色。也叫吸管工具。 ¦ 日常英语中：不是常用短语。 ¦ 用取色器复制标志里的蓝色。
+pl: Próbnik kolorów (colour picker) ¦ Narzędzie programu, które kopiuje dokładny kolor z obrazu. Nazywane też zakraplaczem. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Użyj próbnika kolorów, aby skopiować niebieski z logo.
+ur: کلر پکر (Colour picker) ¦ سافٹ ویئر کا اوزار جو تصویر سے کوئی ٹھیک رنگ نقل کر لیتا ہے۔ اسے آئی ڈراپر بھی کہتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ لوگو سے نیلا رنگ نقل کرنے کے لیے کلر پکر استعمال کریں۔
+ar: أداة انتقاء اللون (Colour picker) ¦ أداة في البرنامج تنسخ لونًا دقيقًا من صورة. تُسمى أيضًا القطّارة. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ استخدم أداة انتقاء اللون لنسخ الأزرق من الشعار.
+uk: Піпетка (colour picker) ¦ Інструмент програми, що копіює точний колір із зображення. Також називається піпеткою. ¦ У звичайній англійській: це не поширена фраза. ¦ Використайте піпетку, щоб скопіювати синій колір із логотипа.
+## Graphic Communication|Colour theory
+zh: 色彩理论 ¦ 关于颜色如何混合、如何搭配以及让人产生什么感觉的规则。 ¦ 日常英语中：不是常用短语。 ¦ 色彩理论说明蓝色和橙色是互补色。
+pl: Teoria kolorów ¦ Zasady dotyczące mieszania kolorów, łączenia ich ze sobą i wywoływanych przez nie uczuć. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Teoria kolorów mówi, że niebieski i pomarańczowy to kolory dopełniające.
+ur: کلر تھیوری (Colour theory) ¦ ان اصولوں کا مجموعہ کہ رنگ کیسے ملتے ہیں، ساتھ کیسے جچتے ہیں اور لوگوں کو کیسا محسوس کراتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کلر تھیوری کہتی ہے کہ نیلا اور نارنجی ایک دوسرے کے مخالف (complementary) رنگ ہیں۔
+ar: نظرية الألوان (Colour theory) ¦ القواعد حول كيفية اختلاط الألوان وتوافقها وما تُشعر به الناس. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تقول نظرية الألوان إن الأزرق والبرتقالي لونان متكاملان.
+uk: Теорія кольору ¦ Правила про те, як змішуються кольори, поєднуються й які почуття викликають. ¦ У звичайній англійській: це не поширена фраза. ¦ Теорія кольору каже, що синій і помаранчевий — додаткові кольори.
+## Graphic Communication|Coloured pencil
+zh: 彩色铅笔 ¦ 铅芯是彩色蜡或油性的铅笔。用来给图画添加颜色和明暗。 ¦  ¦ 用彩色铅笔给圆柱体添加明暗。
+pl: Kredka (ołówek kolorowy) ¦ Ołówek z kolorowym woskowym lub olejowym grafitem (rysikiem). Służy do dodawania koloru i tonu do rysunku. ¦  ¦ Użyj kredki, aby dodać cieniowanie do walca.
+ur: رنگین پنسل (Coloured pencil) ¦ رنگین موم یا تیل کی لیڈ والی پنسل۔ یہ ڈرائنگ میں رنگ اور ٹون شامل کرنے کے لیے استعمال ہوتی ہے۔ ¦  ¦ بیلن پر ٹون شامل کرنے کے لیے رنگین پنسل استعمال کریں۔
+ar: قلم الرصاص الملوّن (Coloured pencil) ¦ قلم برصاص من شمع أو زيت ملوّن. يُستخدم لإضافة اللون والتدرج إلى الرسم. ¦  ¦ استخدم قلم الرصاص الملوّن لإضافة التدرج إلى الأسطوانة.
+uk: Кольоровий олівець ¦ Олівець із кольоровим воском або масляним грифелем. Використовується, щоб додати колір і тон до малюнка. ¦  ¦ Використайте кольоровий олівець, щоб додати тон циліндру.
+## Graphic Communication|Column
+zh: 栏（版面中的栏） ¦ 页面上放置文字的竖条。 ¦ 日常英语中：高高的石柱，或者某位作者写的报纸专栏文章。 ¦ 页面有三栏文字。
+pl: Szpalta (kolumna) ¦ Pionowy pas na stronie, w którym umieszcza się tekst. ¦ W zwykłym angielskim: wysoki kamienny słup albo felieton jednego autora w gazecie. ¦ Strona ma trzy szpalty tekstu.
+ur: کالم (Column) ¦ صفحے پر عمودی پٹی جس میں متن رکھا جاتا ہے۔ ¦ عام انگریزی میں: اونچا پتھر کا ستون، یا اخبار میں کسی ایک لکھاری کا مضمون۔ ¦ صفحے پر متن کے تین کالم ہیں۔
+ar: العمود (Column) ¦ شريط رأسي على الصفحة يوضع فيه النص. ¦ في الإنجليزية اليومية: عمود حجري عالٍ، أو مقال في جريدة لكاتب واحد. ¦ في الصفحة ثلاثة أعمدة من النص.
+uk: Колонка ¦ Вертикальна смуга на сторінці, де розміщується текст. ¦ У звичайній англійській: високий кам'яний стовп або газетна стаття одного автора. ¦ Сторінка має три колонки тексту.
+## Graphic Communication|Column rule
+zh: 栏线（栏间分隔线） ¦ 放在两栏文字之间的一条细线。 ¦  ¦ 栏线把文章的两栏分隔开。
+pl: Linia międzyszpaltowa (column rule) ¦ Cienka linia umieszczona między dwiema szpaltami tekstu. ¦  ¦ Linia międzyszpaltowa oddziela dwie szpalty artykułu.
+ur: کالم رول (Column rule) ¦ متن کے دو کالموں کے بیچ رکھی گئی پتلی لکیر۔ ¦  ¦ کالم رول مضمون کے دو کالموں کو الگ کرتا ہے۔
+ar: خط فاصل بين الأعمدة (Column rule) ¦ خط رفيع يوضع بين عمودين من النص. ¦  ¦ يفصل الخط الفاصل بين عمودي المقال.
+uk: Лінія між колонками (column rule) ¦ Тонка лінія між двома колонками тексту. ¦  ¦ Лінія між колонками відокремлює дві колонки статті.
+## Graphic Communication|Communication
+zh: 交流（信息传达） ¦ 用图画、文字或图像把信息清楚地传达给受众。 ¦  ¦ 这张图纸清楚地传达了各个尺寸。
+pl: Komunikacja ¦ Jasne przekazywanie informacji odbiorcom za pomocą rysunków, słów lub obrazów. ¦  ¦ Rysunek jasno komunikuje wymiary.
+ur: ابلاغ / کمیونیکیشن (Communication) ¦ ڈرائنگز، الفاظ یا تصاویر سے ناظرین کو معلومات واضح طور پر پہنچانا۔ ¦  ¦ ڈرائنگ پیمائشوں کا واضح ابلاغ ہے۔
+ar: التواصل (Communication) ¦ إيصال المعلومات بوضوح إلى الجمهور باستخدام الرسوم أو الكلمات أو الصور. ¦  ¦ الرسم يوصل الأبعاد بوضوح.
+uk: Комунікація ¦ Чітке передавання інформації аудиторії за допомогою малюнків, слів чи зображень. ¦  ¦ Креслення чітко передає розміри.
+## Graphic Communication|Compass
+zh: 圆规 ¦ 有两条腿的绘图工具，用来画圆和圆弧。 ¦ 日常英语中：指示北方的仪器（指南针）。 ¦ 用圆规画一个半径 30 毫米的圆。
+pl: Cyrkiel ¦ Przyrząd rysunkowy z dwiema nóżkami do rysowania okręgów i łuków. ¦ W zwykłym angielskim: kompas, przyrząd wskazujący północ. ¦ Użyj cyrkla, aby narysować okrąg o promieniu 30 mm.
+ur: کمپاس / پرکار (Compass) ¦ دو ٹانگوں والا ڈرائنگ کا اوزار جو دائرے اور قوسیں بناتا ہے۔ ¦ عام انگریزی میں: وہ آلہ جو شمال دکھاتا ہے (قطب نما)۔ ¦ 30 ملی میٹر رداس کا دائرہ بنانے کے لیے کمپاس (پرکار) استعمال کریں۔
+ar: البيكار (Compass) ¦ أداة رسم بساقين لرسم الدوائر والأقواس. ¦ في الإنجليزية اليومية: جهاز يُظهر الشمال (بوصلة). ¦ استخدم البيكار لرسم دائرة نصف قطرها 30 ملم.
+uk: Циркуль (compass) ¦ Креслярський інструмент із двома ніжками для малювання кіл і дуг. ¦ У звичайній англійській: компас — прилад, що показує північ. ¦ Використайте циркуль, щоб накреслити коло радіусом 30 мм.
+## Graphic Communication|Complementary colours
+zh: 互补色 ¦ 在色轮上彼此相对的颜色，例如红色和绿色。放在一起会产生强烈的对比。 ¦ 日常英语中：complementary 表示搭配得好。不要与 complimentary（免费的，或称赞的）混淆。 ¦ 蓝色背景上的橙色文字使用了互补色。
+pl: Kolory dopełniające ¦ Kolory leżące naprzeciw siebie na kole barw, na przykład czerwony i zielony. Razem tworzą silny kontrast. ¦ W zwykłym angielskim: „complementary” oznacza dobrze do siebie pasujący. Nie myl z „complimentary”, czyli bezpłatny lub pochwalny. ¦ Pomarańczowy tekst na niebieskim tle używa kolorów dopełniających.
+ur: تکمیلی / مخالف رنگ (Complementary colours) ¦ وہ رنگ جو کلر وہیل پر ایک دوسرے کے بالکل سامنے ہوتے ہیں، جیسے سرخ اور سبز۔ مل کر مضبوط کنٹراسٹ بناتے ہیں۔ ¦ عام انگریزی میں: complementary کا مطلب ایک دوسرے کے ساتھ اچھی طرح جچنا ہے۔ اسے "complimentary" (مفت یا تعریفی) سے نہ ملائیں۔ ¦ نیلے پس منظر پر نارنجی متن تکمیلی رنگ استعمال کرتا ہے۔
+ar: الألوان المتكاملة (Complementary colours) ¦ ألوان متقابلة على عجلة الألوان، مثل الأحمر والأخضر. تصنع معًا تباينًا قويًا. ¦ في الإنجليزية اليومية: «complementary» تعني متناسبين جيدًا. لا تخلطها بـ «complimentary» أي مجاني أو مادح. ¦ النص البرتقالي على خلفية زرقاء يستخدم ألوانًا متكاملة.
+uk: Додаткові кольори (complementary) ¦ Кольори, що розташовані навпроти одне одного на колірному колі, наприклад червоний і зелений. Разом вони дають сильний контраст. ¦ У звичайній англійській: complementary означає такі, що добре доповнюють одне одного. Не плутайте з «complimentary» — безкоштовний або схвальний. ¦ Помаранчевий текст на синьому тлі використовує додаткові кольори.
+## Graphic Communication|Component
+zh: 组件（零件） ¦ CAD 装配中的一个单独的零件。 ¦  ¦ 合页是装配体中的一个组件。
+pl: Komponent (podzespół) ¦ Jedna osobna część w złożeniu CAD. ¦  ¦ Zawias jest komponentem złożenia.
+ur: کمپوننٹ (Component) ¦ CAD اسمبلی کے اندر ایک الگ پرزہ۔ ¦  ¦ قبضہ اسمبلی کا ایک کمپوننٹ ہے۔
+ar: المكوّن (Component) ¦ قطعة منفصلة واحدة داخل تجميع CAD. ¦  ¦ المفصلة مكوّن من مكوّنات التجميع.
+uk: Компонент ¦ Одна окрема деталь у складанні CAD. ¦  ¦ Завіса — компонент складання.
+## Graphic Communication|Composition
+zh: 构图（版面构成） ¦ 文字、图片、形状和空白在版面或插图中的排列方式。 ¦ 日常英语中：一首乐曲，或者一篇文章。 ¦ 构图把标志放在左上角，把文字放在右边。
+pl: Kompozycja ¦ Sposób rozmieszczenia tekstu, obrazów, kształtów i białej przestrzeni w układzie lub ilustracji. ¦ W zwykłym angielskim: utwór muzyczny albo wypracowanie. ¦ Kompozycja umieszcza logo w lewym górnym rogu, a tekst po prawej.
+ur: کمپوزیشن (Composition) ¦ لے آؤٹ یا خاکے میں متن، تصاویر، شکلوں اور خالی جگہ کی ترتیب۔ ¦ عام انگریزی میں: موسیقی کی کوئی تخلیق، یا تحریری مضمون۔ ¦ کمپوزیشن میں لوگو اوپر بائیں اور متن دائیں طرف ہے۔
+ar: التكوين (Composition) ¦ كيفية ترتيب النص والصور والأشكال والفراغ الأبيض في تخطيط أو رسم توضيحي. ¦ في الإنجليزية اليومية: مقطوعة موسيقية أو نص مكتوب. ¦ يضع التكوين الشعار في أعلى اليسار والنص على اليمين.
+uk: Композиція ¦ Як розташовані текст, зображення, форми й вільний простір у макеті чи ілюстрації. ¦ У звичайній англійській: музичний твір або письмова робота. ¦ Композиція розміщує логотип угорі ліворуч, а текст праворуч.
+## Graphic Communication|Computer system
+zh: 计算机系统 ¦ 用来制作和编辑图形的硬件（显示器、处理器、输入和输出设备）和软件。 ¦  ¦ CAD 使用配有大显示器的计算机系统。
+pl: System komputerowy ¦ Sprzęt (monitor, procesor, urządzenia wejścia i wyjścia) oraz oprogramowanie używane do tworzenia i edycji grafiki. ¦  ¦ Do CAD używa się systemu komputerowego z dużym monitorem.
+ur: کمپیوٹر سسٹم (Computer system) ¦ ہارڈ ویئر (مانیٹر، پروسیسر، ان پٹ اور آؤٹ پٹ آلات) اور سافٹ ویئر جو گرافکس بنانے اور ایڈٹ کرنے میں استعمال ہوتے ہیں۔ ¦  ¦ CAD کے لیے بڑے مانیٹر والا کمپیوٹر سسٹم استعمال ہوتا ہے۔
+ar: نظام الحاسوب (Computer system) ¦ العتاد (الشاشة والمعالج وأجهزة الإدخال والإخراج) والبرمجيات المستخدمة لإنشاء الرسوم وتحريرها. ¦  ¦ يُستخدم نظام حاسوب بشاشة كبيرة في CAD.
+uk: Комп'ютерна система ¦ Апаратне забезпечення (монітор, процесор, пристрої введення й виведення) та програми, що використовуються для створення й редагування графіки. ¦  ¦ Для CAD використовують комп'ютерну систему з великим монітором.
+## Graphic Communication|Computer-aided design (CAD)
+zh: 计算机辅助设计（CAD） ¦ 用计算机软件制作、修改和检查准确的二维图纸和三维模型。 ¦ 日常英语中：不是常用词。 ¦ 设计师用计算机辅助设计来给椅子建模。
+pl: Projektowanie wspomagane komputerowo (CAD) ¦ Używanie oprogramowania do tworzenia, zmieniania i sprawdzania dokładnych rysunków 2D i modeli 3D. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Projektant używa CAD do zamodelowania krzesła.
+ur: کمپیوٹر کی مدد سے ڈیزائن (CAD) ¦ کمپیوٹر سافٹ ویئر سے درست 2D ڈرائنگز اور 3D ماڈل بنانا، بدلنا اور جانچنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ڈیزائنر کرسی کا ماڈل بنانے کے لیے کمپیوٹر کی مدد سے ڈیزائن (CAD) استعمال کرتا ہے۔
+ar: التصميم بمساعدة الحاسوب (CAD) ¦ استخدام برنامج حاسوب لإنشاء رسوم ثنائية الأبعاد ونماذج ثلاثية الأبعاد دقيقة وتعديلها وفحصها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يستخدم المصمم التصميم بمساعدة الحاسوب لنمذجة الكرسي.
+uk: Автоматизоване проєктування (CAD) ¦ Використання комп'ютерної програми для створення, зміни й перевірки точних 2D-креслень і 3D-моделей. ¦ У звичайній англійській: це не повсякденне слово. ¦ Дизайнер використовує автоматизоване проєктування, щоб змоделювати стілець.
+## Graphic Communication|Computer-aided drawing
+zh: 计算机辅助绘图 ¦ 在计算机上制作准确的技术图纸，而不是在绘图板上。 ¦ 日常英语中：不是常用词。 ¦ 正视图（立面图）的计算机辅助绘图被打印在 A3 纸上。
+pl: Rysowanie wspomagane komputerowo ¦ Tworzenie dokładnych rysunków technicznych na komputerze zamiast na desce kreślarskiej. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rysunek komputerowy widoku z przodu (elevation) jest drukowany na papierze A3.
+ur: کمپیوٹر کی مدد سے ڈرائنگ (Computer-aided drawing) ¦ ڈرائنگ بورڈ کی بجائے کمپیوٹر پر درست تکنیکی ڈرائنگز بنانا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سامنے کے منظر (ایلیویشن) کی کمپیوٹر ڈرائنگ A3 کاغذ پر پرنٹ ہوتی ہے۔
+ar: الرسم بمساعدة الحاسوب (Computer-aided drawing) ¦ إنتاج رسوم تقنية دقيقة على الحاسوب بدلًا من لوح الرسم. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُطبع الرسم بمساعدة الحاسوب للمسقط الأمامي (elevation) على ورق A3.
+uk: Комп'ютерне креслення (Computer-aided drawing) ¦ Створення точних технічних креслень на комп'ютері замість креслярської дошки. ¦ У звичайній англійській: це не повсякденне слово. ¦ Комп'ютерне креслення вигляду спереду (elevation) друкують на папері A3.
+## Graphic Communication|Concentric
+zh: 同心的 ¦ 两个或多个圆或圆弧有同一个圆心。 ¦ 日常英语中：不是常用词。 ¦ 孔和沉孔是同心的。
+pl: Współśrodkowy (concentric) ¦ Dwa lub więcej okręgów albo łuków o tym samym środku. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Otwór i pogłębienie są współśrodkowe.
+ur: ہم مرکز (Concentric) ¦ دو یا زیادہ دائرے یا قوسیں جن کا مرکز ایک ہی ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سوراخ اور کاؤنٹر بور ہم مرکز ہیں۔
+ar: متحدة المركز (Concentric) ¦ دائرتان أو قوسان أو أكثر لها نقطة المركز نفسها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ الثقب والتجويف الأسطواني متحدا المركز.
+uk: Концентричні ¦ Два чи більше кіл або дуг з одним і тим самим центром. ¦ У звичайній англійській: це не повсякденне слово. ¦ Отвір і цекування концентричні.
+## Graphic Communication|Concentric constraint
+zh: 同心约束 ¦ 一种草图规则，让两个或多个圆或圆弧共用同一个圆心。 ¦ 日常英语中：constraint 的意思是限制。 ¦ 给这两个圆应用同心约束。
+pl: Wiązanie współśrodkowości ¦ Reguła szkicu, która sprawia, że dwa lub więcej okręgów albo łuków ma wspólny środek. ¦ W zwykłym angielskim: „constraint” to ograniczenie. ¦ Zastosuj wiązanie współśrodkowości do dwóch okręgów.
+ur: کنسنٹرک کنسٹرینٹ (Concentric constraint) ¦ اسکیچ کا قاعدہ جو دو یا زیادہ دائروں یا قوسوں کا مرکز مشترک بنا دیتا ہے۔ ¦ عام انگریزی میں: constraint کا مطلب پابندی یا حد ہے۔ ¦ دونوں دائروں پر کنسنٹرک کنسٹرینٹ لگائیں۔
+ar: قيد التمركز المشترك (Concentric constraint) ¦ قاعدة مخطط تجعل دائرتين أو قوسين أو أكثر تتشارك المركز نفسه. ¦ في الإنجليزية اليومية: «constraint» حدّ أو قيد. ¦ طبّق قيد التمركز المشترك على الدائرتين.
+uk: Концентричне обмеження ¦ Правило ескіза, що змушує два чи більше кіл або дуг мати спільний центр. ¦ У звичайній англійській: constraint — обмеження. ¦ Застосуйте концентричне обмеження до двох кіл.
+## Graphic Communication|Cone
+zh: 圆锥 ¦ 一种实体，底面是圆形，侧面弯曲，向顶部收窄成一个点。 ¦ 日常英语中：冰淇淋蛋筒，或者交通锥。 ¦ 交通锥的形状是圆锥。
+pl: Stożek ¦ Bryła z okrągłą podstawą i zakrzywioną ścianą boczną, która zwęża się do punktu na górze. ¦ W zwykłym angielskim: rożek lodów albo pachołek drogowy. ¦ Pachołek drogowy ma kształt stożka.
+ur: مخروط (Cone) ¦ ٹھوس شکل جس کی بنیاد گول اور پہلو خمدار ہوتا ہے جو اوپر نوک پر ختم ہوتا ہے۔ ¦ عام انگریزی میں: آئس کریم کون یا ٹریفک کون۔ ¦ ٹریفک کون کی شکل مخروط جیسی ہوتی ہے۔
+ar: المخروط (Cone) ¦ جسم صلب بقاعدة دائرية وجانب منحنٍ يضيق حتى يصبح نقطة في الأعلى. ¦ في الإنجليزية اليومية: مخروط الآيس كريم أو مخروط المرور. ¦ مخروط المرور على شكل مخروط.
+uk: Конус ¦ Тіло з круглою основою та вигнутою бічною поверхнею, що звужується до точки вгорі. ¦ У звичайній англійській: ріжок морозива або дорожній конус. ¦ Дорожній конус має форму конуса.

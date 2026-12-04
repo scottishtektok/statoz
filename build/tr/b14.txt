@@ -1,0 +1,144 @@
+## Practical Metalworking|File card
+zh: 锉刀刷（锉刀清理刷） ¦ 用来清理锉刀齿的钢丝刷。 ¦ 日常英语中：card 是一张硬纸片（卡片）。 ¦ 用锉刀刷清理锉刀。
+pl: Szczotka do pilników (file card) ¦ Druciana szczotka do czyszczenia zębów pilnika. ¦ W zwykłym angielskim: „card” to kartka ze sztywnego papieru. ¦ Wyczyść pilnik szczotką do pilników.
+ur: فائل کارڈ (File card) ¦ تاروں کا برش جو ریتی کے دندانوں کو صاف کرتا ہے۔ ¦ عام انگریزی میں: card سخت کاغذ کا ٹکڑا (کارڈ) ہے۔ ¦ ریتی کو فائل کارڈ سے صاف کریں۔
+ar: فرشاة المبرد (File card) ¦ فرشاة سلكية تنظّف أسنان المبرد. ¦ في الإنجليزية اليومية: «card» قطعة ورق سميك (بطاقة). ¦ نظّف المبرد بفرشاة المبرد.
+uk: Щітка для напилків (file card) ¦ Дротяна щітка, що чистить зубці напилка. ¦ У звичайній англійській: card — шматок цупкого паперу (картка). ¦ Почистіть напилок щіткою для напилків.
+## Practical Metalworking|Filing
+zh: 锉削 ¦ 用锉刀给金属塑形或磨光。 ¦ 日常英语中：把文件放进文件夹（归档）。 ¦ 锉削可以去掉锋利的边缘。
+pl: Piłowanie pilnikiem (filing) ¦ Używanie pilnika do kształtowania lub wygładzania metalu. ¦ W zwykłym angielskim: układanie papierów w teczce. ¦ Piłowanie usuwa ostrą krawędź.
+ur: فائلنگ (Filing) ¦ ریتی سے دھات کو شکل دینا یا ہموار کرنا۔ ¦ عام انگریزی میں: کاغذات کو فولڈر میں رکھنا۔ ¦ فائلنگ تیز کنارے کو ہٹا دیتی ہے۔
+ar: البرد (Filing) ¦ استخدام المبرد لتشكيل المعدن أو تنعيمه. ¦ في الإنجليزية اليومية: وضع الأوراق في ملف (أرشفة). ¦ يزيل البرد الحافة الحادة.
+uk: Опилювання ¦ Використання напилка, щоб надати металу форму або згладити його. ¦ У звичайній англійській: підшивання паперів у папку. ¦ Опилювання прибирає гострий край.
+## Practical Metalworking|Flux
+zh: 助焊剂 ¦ 一种膏状或粉状物，用来清洁金属，并帮助焊料或铜焊料流动。 ¦ 日常英语中：不是常用词。 ¦ 加热之前，把助焊剂涂在接缝上。
+pl: Topnik (flux) ¦ Pasta lub proszek, który czyści metal i pomaga lutowi lub spoiwu płynąć. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Nałóż topnik na złącze przed ogrzewaniem.
+ur: فلکس (Flux) ¦ پیسٹ یا پاؤڈر جو دھات کو صاف کرتا ہے اور سولڈر یا بریزنگ دھات کو بہنے میں مدد دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ گرم کرنے سے پہلے جوڑ پر فلکس لگائیں۔
+ar: الصهور (Flux) ¦ معجون أو مسحوق ينظّف المعدن ويساعد اللحام أو معدن اللحام بالنحاس على الانسياب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ ضع الصهور على الوصلة قبل التسخين.
+uk: Флюс ¦ Паста або порошок, що очищує метал і допомагає припою розтікатися. ¦ У звичайній англійській: це не повсякденне слово. ¦ Нанесіть флюс на з'єднання перед нагріванням.
+## Practical Metalworking|Four-jaw chuck
+zh: 四爪卡盘 ¦ 有四个卡爪的车床卡盘，卡爪要一个一个单独调整。它可以夹持方形或不规则形状的工件。 ¦ 日常英语中：jaw 是脸的一部分（下巴）。 ¦ 用四爪卡盘夹持方钢棒。
+pl: Uchwyt czteroszczękowy ¦ Uchwyt tokarski z czterema szczękami, które przestawia się pojedynczo. Trzyma kwadratowe lub nieregularne kształty. ¦ W zwykłym angielskim: „jaw” to szczęka, część twarzy. ¦ Użyj uchwytu czteroszczękowego do zamocowania pręta kwadratowego.
+ur: فور جاؤ چک (Four-jaw chuck) ¦ لیتھ کا چک جس میں چار جبڑے ہوتے ہیں جنہیں ایک ایک کر کے ہلایا جاتا ہے۔ یہ چوکور یا بے ڈھنگی شکلیں پکڑتا ہے۔ ¦ عام انگریزی میں: jaw چہرے کا حصہ (جبڑا) ہے۔ ¦ چوکور سلاخ پکڑنے کے لیے فور جاؤ چک استعمال کریں۔
+ar: ظرف رباعي الفكوك (Four-jaw chuck) ¦ ظرف مخرطة بأربعة فكوك تحرّكها واحدًا واحدًا. يمسك الأشكال المربعة أو غير المنتظمة. ¦ في الإنجليزية اليومية: «jaw» جزء من الوجه (الفك). ¦ استخدم الظرف رباعي الفكوك لإمساك قضيب مربع.
+uk: Чотирикулачковий патрон ¦ Токарний патрон із чотирма кулачками, які пересувають по одному. Тримає квадратні або нерегулярні форми. ¦ У звичайній англійській: jaw — щелепа, частина обличчя. ¦ Використайте чотирикулачковий патрон, щоб утримувати квадратний пруток.
+## Practical Metalworking|Guillotine
+zh: 剪板机（铡刀式剪切机） ¦ 带长刀片的机器，在金属板上切出直线。 ¦ 日常英语中：过去用来执行死刑的机器（断头台）。 ¦ 用剪板机剪切金属板。
+pl: Gilotyna (nożyce gilotynowe) ¦ Maszyna z długim ostrzem, która tnie proste linie w blasze. ¦ W zwykłym angielskim: maszyna używana dawniej do egzekucji. ¦ Przetnij blachę na gilotynie.
+ur: گلوٹین (Guillotine) ¦ لمبے بلیڈ والی مشین جو دھات کی چادر میں سیدھی لکیریں کاٹتی ہے۔ ¦ عام انگریزی میں: ماضی میں سزائے موت دینے کی مشین۔ ¦ چادر کو گلوٹین پر کاٹیں۔
+ar: المقصّ الصفائحي (Guillotine) ¦ آلة بشفرة طويلة تقطع خطوطًا مستقيمة في الصفائح المعدنية. ¦ في الإنجليزية اليومية: آلة كانت تُستخدم قديمًا لتنفيذ الإعدام (المقصلة). ¦ اقطع الصفيحة على المقصّ الصفائحي.
+uk: Гільйотинні ножиці ¦ Верстат із довгим лезом, що ріже прямі лінії в листовому металі. ¦ У звичайній англійській: машина, яку раніше використовували для страт (гільйотина). ¦ Розріжте лист на гільйотині.
+## Practical Metalworking|Hardening
+zh: 淬火 ¦ 把钢加热后快速冷却，使它变硬。 ¦ 日常英语中：变硬。 ¦ 淬火使凿子变硬。
+pl: Hartowanie ¦ Nagrzewanie stali i szybkie jej studzenie, aby stała się twarda. ¦ W zwykłym angielskim: stawanie się twardym. ¦ Hartowanie sprawia, że dłuto jest twarde.
+ur: ہارڈننگ (Hardening) ¦ فولاد کو گرم کر کے تیزی سے ٹھنڈا کرنا تاکہ وہ سخت ہو جائے۔ ¦ عام انگریزی میں: سخت ہو جانا۔ ¦ ہارڈننگ چھینی کو سخت بناتی ہے۔
+ar: التصلّيد (Hardening) ¦ تسخين الفولاذ وتبريده بسرعة ليصبح صلبًا. ¦ في الإنجليزية اليومية: أن يصبح شيء صلبًا. ¦ يجعل التصلّيد الإزميل صلبًا.
+uk: Гартування ¦ Нагрівання сталі й швидке охолодження, щоб вона стала твердою. ¦ У звичайній англійській: ставати твердим. ¦ Гартування робить стамеску твердою.
+## Practical Metalworking|Hazard
+zh: 危险源（危害） ¦ 可能造成伤害的东西，例如锋利的边缘或发烫的表面。 ¦ 日常英语中：与日常英语相同：危险。 ¦ 切屑是一种危险源，因为它很锋利。
+pl: Zagrożenie (hazard) ¦ Coś, co może wyrządzić szkodę, na przykład ostra krawędź albo gorąca powierzchnia. ¦ W zwykłym angielskim: tak samo jak w codziennym angielskim: niebezpieczeństwo. ¦ Wióry metalowe są zagrożeniem, bo są ostre.
+ur: خطرہ (Hazard) ¦ کوئی چیز جو نقصان پہنچا سکتی ہو، جیسے تیز کنارہ یا گرم سطح۔ ¦ عام انگریزی میں: وہی جو روزمرہ انگریزی میں ہے: خطرہ۔ ¦ کٹائی کا برادہ (swarf) خطرہ ہے کیونکہ وہ تیز ہوتا ہے۔
+ar: الخطر (Hazard) ¦ شيء قد يسبب ضررًا، مثل حافة حادة أو سطح ساخن. ¦ في الإنجليزية اليومية: مثل الإنجليزية اليومية: خطر. ¦ نشارة المعدن (swarf) خطر لأنها حادة.
+uk: Небезпека (hazard) ¦ Те, що може завдати шкоди, наприклад гострий край чи гаряча поверхня. ¦ У звичайній англійській: так само, як у повсякденній англійській: небезпека. ¦ Металева стружка (swarf) — небезпека, бо вона гостра.
+## Practical Metalworking|Knurling
+zh: 滚花 ¦ 在圆形表面压出细小凸纹图案，以便抓握。 ¦ 日常英语中：不是常用词，读作“nur-ling（纳尔灵）”。 ¦ 手柄有滚花，所以不会打滑。
+pl: Radełkowanie ¦ Wciskanie wzoru drobnych rowków w okrągłą powierzchnię, aby zapewnić chwyt. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „nerling”. ¦ Rączka jest radełkowana, żeby się nie ślizgała.
+ur: نرلنگ (Knurling) ¦ گول سطح پر چھوٹے ابھاروں کا نقش دبانا تاکہ پکڑ مضبوط ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "نرلنگ" پڑھا جاتا ہے۔ ¦ دستے پر نرلنگ کی گئی ہے تاکہ وہ پھسلے نہیں۔
+ar: التخريش (Knurling) ¦ ضغط نقش من نتوءات صغيرة على سطح دائري لتحسين الإمساك. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «نيرلنغ». ¦ المقبض مخرّش حتى لا ينزلق.
+uk: Накатка ¦ Вдавлювання візерунка з дрібних рифлень на круглу поверхню для кращого захоплення. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «нерлінг». ¦ Ручка має накатку, щоб не ковзала.
+## Practical Metalworking|Pickling (Acid bath)
+zh: 酸洗 ¦ 把热的金属放进弱酸中，去除氧化皮和助焊剂。 ¦ 日常英语中：用醋腌制食物保存（腌渍）。 ¦ 酸洗清洁铜焊后的铜件。
+pl: Trawienie (pickling) ¦ Zanurzanie gorącego metalu w słabym kwasie, aby usunąć zgorzelinę i topnik. ¦ W zwykłym angielskim: konserwowanie jedzenia w occie (kiszenie, marynowanie). ¦ Trawienie czyści miedź po lutowaniu twardym.
+ur: پکلنگ (Pickling) — تیزابی غسل ¦ گرم دھات کو ہلکے تیزاب میں ڈالنا تاکہ زنگ کی تہہ (scale) اور فلکس ہٹ جائے۔ ¦ عام انگریزی میں: کھانے کو سرکے میں محفوظ کرنا (اچار ڈالنا)۔ ¦ پکلنگ بریز کیے ہوئے تانبے کو صاف کرتی ہے۔
+ar: التخليل (Pickling) ¦ وضع المعدن الساخن في حمض ضعيف لإزالة القشرة والصهور. ¦ في الإنجليزية اليومية: حفظ الطعام في الخل (تخليل). ¦ ينظّف التخليل النحاس الملحوم.
+uk: Травлення (pickling) ¦ Занурення гарячого металу в слабку кислоту, щоб видалити окалину й флюс. ¦ У звичайній англійській: консервування їжі в оцті (маринування). ¦ Травлення очищує мідь після твердого паяння.
+## Practical Metalworking|Pilot hole
+zh: 导向孔（先导孔） ¦ 先钻的小孔，用来引导更大的钻头。 ¦ 日常英语中：pilot 是驾驶飞机的飞行员。 ¦ 钻大孔之前先钻一个导向孔。
+pl: Otwór pilotażowy ¦ Mały otwór wiercony najpierw, który prowadzi większe wiertło. ¦ W zwykłym angielskim: „pilot” to osoba, która pilotuje samolot. ¦ Wywierć otwór pilotażowy przed dużym otworem.
+ur: پائلٹ ہول (Pilot hole) ¦ چھوٹا ابتدائی سوراخ جو بڑے ڈرل کی رہنمائی کرتا ہے۔ ¦ عام انگریزی میں: pilot ہوائی جہاز اڑانے والا ہے۔ ¦ بڑا سوراخ کرنے سے پہلے پائلٹ ہول ڈرل کریں۔
+ar: ثقب دليلي (Pilot hole) ¦ ثقب صغير أولي يوجّه مثقبًا أكبر. ¦ في الإنجليزية اليومية: «pilot» من يقود طائرة. ¦ اثقب ثقبًا دليليًا قبل الثقب الكبير.
+uk: Напрямний отвір (pilot hole) ¦ Маленький початковий отвір, що спрямовує більше свердло. ¦ У звичайній англійській: pilot — льотчик. ¦ Просвердліть напрямний отвір перед великим.
+## Practical Metalworking|Pinning (file pinning)
+zh: 锉刀堵塞（锉齿嵌屑） ¦ 小块金属卡在锉刀齿里，划伤工件表面。 ¦ 日常英语中：pin 是细而尖的金属片（针）。 ¦ 锉刀堵塞会在工件上留下划痕。
+pl: Zapchanie pilnika (pinning) ¦ Gdy małe kawałki metalu utkną w zębach pilnika i rysują powierzchnię. ¦ W zwykłym angielskim: „pin” to cienka, spiczasta metalowa szpilka. ¦ Zapchanie pilnika zostawia rysy na przedmiocie.
+ur: پننگ (File pinning) ¦ جب دھات کے چھوٹے ذرات ریتی کے دندانوں میں پھنس جائیں اور سطح پر خراشیں ڈالیں۔ ¦ عام انگریزی میں: pin پتلی نوکیلی دھاتی چیز (پن) ہے۔ ¦ پننگ سے کام پر خراشیں پڑتی ہیں۔
+ar: انحشار المبرد (Pinning) ¦ عندما تعلق قطع صغيرة من المعدن في أسنان المبرد وتخدش السطح. ¦ في الإنجليزية اليومية: «pin» دبوس معدني رفيع مدبب. ¦ يترك انحشار المبرد خدوشًا على القطعة.
+uk: Забивання напилка (pinning) ¦ Коли маленькі шматочки металу застрягають у зубцях напилка й дряпають поверхню. ¦ У звичайній англійській: pin — тонка гостра металева шпилька. ¦ Забивання напилка залишає подряпини на заготовці.
+## Practical Metalworking|Reaming
+zh: 铰孔 ¦ 用铰刀把钻出的孔稍微扩大并使孔更光滑。 ¦ 日常英语中：不是常用词。 ¦ 铰孔使孔更精确。
+pl: Rozwiercanie (reaming) ¦ Powiększanie i wygładzanie wywierconego otworu za pomocą rozwiertaka. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rozwiercanie sprawia, że otwór jest dokładny.
+ur: ریمنگ (Reaming) ¦ ریمر سے ڈرل کیے ہوئے سوراخ کو ذرا بڑا اور ہموار کرنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ریمنگ سوراخ کو درست بناتی ہے۔
+ar: التوسيع بالمِوسع (Reaming) ¦ جعل الثقب المثقوب أكبر قليلًا وأنعم باستخدام موسِّع. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يجعل التوسيع الثقب دقيقًا.
+uk: Розгортання (reaming) ¦ Збільшення й згладжування просвердленого отвору за допомогою розгортки. ¦ У звичайній англійській: це не повсякденне слово. ¦ Розгортання робить отвір точним.
+## Practical Metalworking|Scriber
+zh: 划针 ¦ 一种尖头工具，用来在金属上划线。 ¦ 日常英语中：不是常用词。 ¦ 用划针划出线条。
+pl: Rysik traserski (scriber) ¦ Ostre narzędzie do rysowania linii na metalu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj rysika, aby zaznaczyć linię.
+ur: اسکرائبر (Scriber) ¦ نوکیلا اوزار جو دھات پر لکیریں کھرچتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ لکیر لگانے کے لیے اسکرائبر استعمال کریں۔
+ar: الخطّاط (Scriber) ¦ أداة مدببة لخدش خطوط على المعدن. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم الخطّاط لتعليم الخط.
+uk: Рисувальник (розмічувальна голка, scriber) ¦ Гострий інструмент для проведення ліній на металі. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте розмічувальну голку, щоб позначити лінію.
+## Practical Metalworking|Silver soldering
+zh: 银钎焊 ¦ 用以银为基础的强力填充金属，在高温下连接金属。 ¦ 日常英语中：silver 是一种金属（银）。 ¦ 银钎焊把黄铜零件连接起来。
+pl: Lutowanie srebrem (silver soldering) ¦ Łączenie metali mocnym spoiwem na bazie srebra w wysokiej temperaturze. ¦ W zwykłym angielskim: „silver” to srebro, metal. ¦ Lutowanie srebrem łączy mosiężne części.
+ur: سلور سولڈرنگ (Silver soldering) ¦ چاندی پر مبنی مضبوط فلر دھات سے زیادہ درجہ حرارت پر دھاتیں جوڑنا۔ ¦ عام انگریزی میں: silver ایک دھات (چاندی) ہے۔ ¦ سلور سولڈرنگ پیتل کے پرزوں کو جوڑتی ہے۔
+ar: اللحام بالفضة (Silver soldering) ¦ وصل المعادن بمعدن حشو قوي أساسه الفضة عند درجة حرارة عالية. ¦ في الإنجليزية اليومية: «silver» معدن (فضة). ¦ يصل اللحام بالفضة قطع النحاس الأصفر.
+uk: Паяння сріблом (silver soldering) ¦ З'єднання металів міцним срібним припоєм за високої температури. ¦ У звичайній англійській: silver — метал (срібло). ¦ Паяння сріблом з'єднує латунні деталі.
+## Practical Metalworking|Slag
+zh: 焊渣 ¦ 焊缝上面由焊条药皮形成的玻璃状硬壳。要把它敲掉。 ¦ 日常英语中：不是常用词。 ¦ 手工电弧焊（MMA）之后，把焊渣敲掉。
+pl: Żużel (slag) ¦ Szklista skorupa na wierzchu spoiny, powstała z otuliny elektrody. Odbija się ją. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Odbij żużel po spawaniu MMA.
+ur: سلیگ (Slag) ¦ ویلڈ کے اوپر الیکٹروڈ کی کوٹنگ سے بننے والی شیشے جیسی پرت۔ اسے توڑ کر اتارا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ MMA ویلڈنگ کے بعد سلیگ کو ٹھونک کر اتاریں۔
+ar: الخبث (Slag) ¦ قشرة زجاجية على سطح اللحام ناتجة عن طلاء القطب. تُكسَّر وتُزال. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ أزل الخبث بعد لحام MMA.
+uk: Шлак ¦ Скляста кірка на поверхні зварного шва, що утворюється з покриття електрода. Її відбивають. ¦ У звичайній англійській: це не повсякденне слово. ¦ Відіб'єте шлак після зварювання MMA.
+## Practical Metalworking|Snap-head rivet
+zh: 圆头铆钉（半圆头实心铆钉） ¦ 一种圆头的实心铆钉。它的尾部被敲成圆顶形。 ¦ 日常英语中：snap 的意思是啪地折断。 ¦ 用圆头铆钉连接两块板。
+pl: Nit z łbem kulistym (snap-head rivet) ¦ Nit pełny z okrągłym łbem. Jego koniec rozklepuje się młotkiem w kopułkę. ¦ W zwykłym angielskim: „snap” to pęknąć, złamać się. ¦ Użyj nitu z łbem kulistym, aby połączyć dwie płyty.
+ur: اسنیپ ہیڈ ریویٹ (Snap-head rivet) ¦ گول سر والی ٹھوس ریویٹ۔ اس کی دم کو ہتھوڑے سے گنبد کی شکل میں ٹھونکا جاتا ہے۔ ¦ عام انگریزی میں: snap کا مطلب اچانک ٹوٹنا ہے۔ ¦ دو پلیٹوں کو جوڑنے کے لیے اسنیپ ہیڈ ریویٹ استعمال کریں۔
+ar: برشام برأس مستدير (Snap-head rivet) ¦ برشام مصمت برأس مستدير. يُطرق ذيله ليصبح على شكل قبة. ¦ في الإنجليزية اليومية: «snap» تعني الانكسار فجأة. ¦ استخدم برشامًا برأس مستدير لوصل لوحين.
+uk: Заклепка з напівкруглою головкою (snap-head rivet) ¦ Суцільна заклепка з круглою головкою. Її хвіст розклепують молотком у купол. ¦ У звичайній англійській: snap означає раптово зламатися. ¦ Використайте таку заклепку, щоб з'єднати дві пластини.
+## Practical Metalworking|Soft soldering
+zh: 软钎焊（锡焊） ¦ 用低熔点合金和电烙铁来连接金属。 ¦ 日常英语中：soft 的意思是不硬。 ¦ 软钎焊用来连接电线。
+pl: Lutowanie miękkie (soft soldering) ¦ Łączenie metali stopem o niskiej temperaturze topnienia za pomocą lutownicy. ¦ W zwykłym angielskim: „soft” oznacza nie twardy. ¦ Lutowanie miękkie łączy przewody.
+ur: سافٹ سولڈرنگ (Soft soldering) ¦ کم درجہ حرارت پر پگھلنے والے مرکب اور سولڈرنگ آئرن سے دھاتیں جوڑنا۔ ¦ عام انگریزی میں: soft کا مطلب سخت نہیں۔ ¦ سافٹ سولڈرنگ تاروں کو جوڑتی ہے۔
+ar: اللحام اللين (Soft soldering) ¦ وصل المعادن بسبيكة منخفضة الانصهار ومكواة لحام. ¦ في الإنجليزية اليومية: «soft» تعني غير صلب. ¦ يصل اللحام اللين الأسلاك.
+uk: М'яке паяння (soft soldering) ¦ З'єднання металів легкоплавким сплавом і паяльником. ¦ У звичайній англійській: soft означає не твердий. ¦ М'яке паяння з'єднує дроти.
+## Practical Metalworking|Soldering
+zh: 钎焊（焊接金属，指锡焊） ¦ 用熔化的填充金属流入接缝来连接金属。 ¦ 日常英语中：不是常用词。 ¦ 钎焊把铜管连接起来。
+pl: Lutowanie ¦ Łączenie metali stopionym spoiwem, które wpływa w złącze. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Lutowanie łączy miedziane rury.
+ur: سولڈرنگ (Soldering) ¦ پگھلی ہوئی فلر دھات سے دھاتیں جوڑنا جو جوڑ میں بہہ جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سولڈرنگ تانبے کے پائپ جوڑتی ہے۔
+ar: اللحام بالقصدير (Soldering) ¦ وصل المعادن بمعدن حشو منصهر يسيل في الوصلة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يصل اللحام أنابيب النحاس.
+uk: Паяння ¦ З'єднання металів розплавленим припоєм, що розтікається у з'єднанні. ¦ У звичайній англійській: це не повсякденне слово. ¦ Паяння з'єднує мідні труби.
+## Practical Metalworking|Spelter
+zh: 黄铜钎料（锌铜钎料） ¦ 用于硬钎焊的黄铜填充棒。 ¦ 日常英语中：不是常用词。 ¦ 用黄铜钎料加助焊剂来钎焊钢件。
+pl: Lut mosiężny (spelter) ¦ Mosiężny pręt spoiwa używany do lutowania twardego. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj lutu mosiężnego z topnikiem, aby zlutować stal.
+ur: اسپیلٹر (Spelter) ¦ پیتل کی فلر سلاخ جو بریزنگ کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اسٹیل کو بریز کرنے کے لیے فلکس کے ساتھ اسپیلٹر استعمال کریں۔
+ar: السبيلتر (Spelter) ¦ قضيب حشو من النحاس الأصفر يُستخدم في اللحام بالنحاس. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم السبيلتر مع الصهور للحام الفولاذ.
+uk: Латунний припій (spelter) ¦ Латунний пруток-припій, який використовують для твердого паяння. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте латунний припій із флюсом, щоб запаяти сталь.
+## Practical Metalworking|Surface plate
+zh: 平板（划线平台） ¦ 一块非常平整的铸铁或花岗岩块，在划线时用作基准。 ¦ 日常英语中：plate 是装食物的盘子。 ¦ 把金属放在平板上划线。
+pl: Płyta pomiarowa (surface plate) ¦ Bardzo płaski blok z żeliwa lub granitu, używany jako odniesienie przy trasowaniu. ¦ W zwykłym angielskim: „plate” to talerz na jedzenie. ¦ Połóż metal na płycie pomiarowej, aby go wytrasować.
+ur: سرفیس پلیٹ (Surface plate) ¦ کاسٹ آئرن یا گرینائٹ کا انتہائی ہموار بلاک جو نشان لگاتے وقت حوالے کے طور پر استعمال ہوتا ہے۔ ¦ عام انگریزی میں: plate کھانے کی پلیٹ ہے۔ ¦ نشان لگانے کے لیے دھات کو سرفیس پلیٹ پر رکھیں۔
+ar: لوح السطح المرجعي (Surface plate) ¦ كتلة مستوية جدًا من حديد الزهر أو الغرانيت تُستخدم كمرجع عند التعليم. ¦ في الإنجليزية اليومية: «plate» طبق للطعام. ¦ ضع المعدن على اللوح المرجعي لتعليمه.
+uk: Розмічувальна плита (surface plate) ¦ Дуже рівний блок із чавуну чи граніту, що використовується як база під час розмітки. ¦ У звичайній англійській: plate — тарілка для їжі. ¦ Покладіть метал на розмічувальну плиту, щоб розмітити його.
+## Practical Metalworking|Tack weld
+zh: 点焊（定位焊） ¦ 一个小的临时焊点，在正式焊接之前把零件固定在位置上。 ¦ 日常英语中：tack 是小钉子（图钉）。 ¦ 在焊接接缝之前，先对角点进行定位焊。
+pl: Zgrzew sczepny (tack weld) ¦ Małe, tymczasowe spawanie, które utrzymuje części na miejscu przed pełnym spawaniem. ¦ W zwykłym angielskim: „tack” to mały gwóźdź. ¦ Zrób spoiny sczepne w narożnikach przed spawaniem złącza.
+ur: ٹیک ویلڈ (Tack weld) ¦ چھوٹی عارضی ویلڈ جو مکمل ویلڈنگ سے پہلے پرزوں کو جگہ پر پکڑتی ہے۔ ¦ عام انگریزی میں: tack چھوٹی کیل ہے۔ ¦ جوڑ کی ویلڈنگ سے پہلے کونوں پر ٹیک ویلڈ کریں۔
+ar: لحام التثبيت (Tack weld) ¦ لحام صغير مؤقت يمسك القطع في مكانها قبل اللحام الكامل. ¦ في الإنجليزية اليومية: «tack» مسمار صغير. ¦ ثبّت الزوايا بلحام تثبيت قبل لحام الوصلة.
+uk: Прихватка (tack weld) ¦ Невелике тимчасове зварювання, що тримає деталі на місці перед повним зварюванням. ¦ У звичайній англійській: tack — маленький цвях. ¦ Зробіть прихватки в кутах, перш ніж зварювати з'єднання.
+## Practical Metalworking|Tap
+zh: 丝锥 ¦ 在孔内切出内螺纹的工具。 ¦ 日常英语中：tap 是水龙头，给你水。 ¦ 用丝锥在孔里攻出螺纹。
+pl: Gwintownik ¦ Narzędzie do nacinania gwintu wewnątrz otworu. ¦ W zwykłym angielskim: „tap” to kran, z którego leci woda. ¦ Użyj gwintownika, aby nagwintować otwór.
+ur: ٹیپ (Tap) ¦ سوراخ کے اندر دھاگا (thread) کاٹنے کا اوزار۔ ¦ عام انگریزی میں: tap نل ہے جس سے پانی آتا ہے۔ ¦ سوراخ میں دھاگا کاٹنے کے لیے ٹیپ استعمال کریں۔
+ar: قلاووظ التسنين الداخلي (Tap) ¦ أداة لقطع سنّ لولبي داخل ثقب. ¦ في الإنجليزية اليومية: «tap» صنبور يعطي الماء. ¦ استخدم القلاووظ لقطع سنّ في الثقب.
+uk: Мітчик (tap) ¦ Інструмент для нарізання внутрішньої різьби в отворі. ¦ У звичайній англійській: tap — кран, з якого тече вода. ¦ Використайте мітчик, щоб нарізати різьбу в отворі.
+## Practical Metalworking|Tap wrench
+zh: 丝锥扳手（铰杠） ¦ 夹住丝锥并转动它的手柄。 ¦ 日常英语中：wrench 是扳手。 ¦ 把丝锥夹在丝锥扳手里。
+pl: Pokrętło do gwintowników (tap wrench) ¦ Rączka, która trzyma gwintownik i go obraca. ¦ W zwykłym angielskim: „wrench” to klucz (spanner). ¦ Zamocuj gwintownik w pokrętle.
+ur: ٹیپ رینچ (Tap wrench) ¦ ہینڈل جو ٹیپ کو پکڑتا اور گھماتا ہے۔ ¦ عام انگریزی میں: wrench کا مطلب پانا (spanner) ہے۔ ¦ ٹیپ کو ٹیپ رینچ میں پکڑیں۔
+ar: مقبض القلاووظ (Tap wrench) ¦ مقبض يمسك القلاووظ ويديره. ¦ في الإنجليزية اليومية: «wrench» مفتاح ربط. ¦ ثبّت القلاووظ في مقبضه.
+uk: Вороток для мітчиків (tap wrench) ¦ Ручка, що тримає мітчик і обертає його. ¦ У звичайній англійській: wrench — гайковий ключ. ¦ Закріпіть мітчик у вороток.
+## Practical Metalworking|Taper tap, second tap, and plug tap
+zh: 头锥、二锥和底锥 ¦ 按顺序使用来切螺纹的三支丝锥：头锥（taper）、二锥（second），然后是底锥（plug）。 ¦  ¦ 先用头锥，再用二锥，最后用底锥完成。
+pl: Gwintownik wstępny, zdzierak i wykańczak (taper, second, plug) ¦ Trzy gwintowniki używane po kolei do nacinania gwintu: wstępny (taper), pośredni (second), potem wykańczający (plug). ¦  ¦ Zacznij od gwintownika wstępnego, potem użyj pośredniego i skończ wykańczającym.
+ur: ٹیپر ٹیپ، سیکنڈ ٹیپ اور پلگ ٹیپ ¦ دھاگا کاٹنے کے لیے ترتیب سے استعمال ہونے والے تین ٹیپ: ٹیپر، سیکنڈ، پھر پلگ۔ ¦  ¦ ٹیپر ٹیپ سے شروع کریں، پھر سیکنڈ ٹیپ اور آخر میں پلگ ٹیپ استعمال کریں۔
+ar: قلاووظ مخروطي وثانٍ ومستوٍ (Taper, second, plug) ¦ ثلاثة قلاووظات تُستخدم بالترتيب لقطع السنّ: المخروطي (taper)، ثم الثاني (second)، ثم المستوي (plug). ¦  ¦ ابدأ بالقلاووظ المخروطي، ثم استخدم الثاني وأنهِ بالمستوي.
+uk: Мітчики: чорновий, середній і чистовий (taper, second, plug) ¦ Три мітчики, які використовують по черзі для нарізання різьби: чорновий (taper), середній (second), потім чистовий (plug). ¦  ¦ Почніть із чорнового мітчика, потім використайте середній і закінчіть чистовим.

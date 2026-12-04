@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Pull quote",
+"term": "Pull quote",
+"simple": "A short, important sentence taken from the article and printed in large type to catch the reader's attention.",
+"everyday": "Not an everyday phrase.",
+"example": "A pull quote in large italic type sits between the two columns."
+},
+{
+"k": "Graphic Communication|Rapid prototyping",
+"term": "Rapid prototyping",
+"simple": "Making a physical prototype quickly straight from a 3D CAD model, usually by 3D printing.",
+"everyday": "Not an everyday phrase. A prototype is a first test model.",
+"example": "Use rapid prototyping to print a model of the handle."
+},
+{
+"k": "Graphic Communication|Raster image",
+"term": "Raster image",
+"simple": "An image made from a grid of tiny squares called pixels. It looks blurry if you enlarge it too much.",
+"everyday": "Not an everyday word.",
+"example": "A photograph is a raster image."
+},
+{
+"k": "Graphic Communication|Receding colour",
+"term": "Receding colour",
+"simple": "A cool colour, such as blue, that seems to move away from the viewer.",
+"everyday": "In everyday English: to move back or away.",
+"example": "The blue hills look far away because blue is a receding colour."
+},
+{
+"k": "Graphic Communication|Registration mark",
+"term": "Registration mark",
+"simple": "A small cross-hair target printed outside the page area. The printer uses it to line up each colour exactly. It is removed when the paper is trimmed.",
+"everyday": "In everyday English: registration means signing up, for example for a school or a car.",
+"example": "The registration marks help the printer line up the four colours."
+},
+{
+"k": "Graphic Communication|Rendering",
+"term": "Rendering",
+"simple": "Adding tone, colour, highlights and shadows to a drawing to show form, material or surface.",
+"everyday": "In everyday English: to give, or to cover a wall with cement.",
+"example": "Rendering makes the cylinder look round."
+},
+{
+"k": "Graphic Communication|Reverse text",
+"term": "Reverse text",
+"simple": "Text that is white or light on a dark background, instead of dark on a light background. The whites and blacks swap.",
+"everyday": "In everyday English: to go backwards.",
+"example": "Use reverse text for the heading on the dark blue panel."
+},
+{
+"k": "Graphic Communication|Rhythm",
+"term": "Rhythm",
+"simple": "Repeating elements, such as lines, shapes or colours, in a regular or changing pattern. It guides the viewer's eye across the page.",
+"everyday": "In everyday English: the beat in music.",
+"example": "Repeating the same circle in a line creates rhythm."
+},
+{
+"k": "Graphic Communication|Rotational constraint",
+"term": "Rotational constraint",
+"simple": "An assembly relationship that links the turning of two round parts, such as gears.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "A rotational constraint makes the second gear turn when the first gear turns."
+},
+{
+"k": "Graphic Communication|Rule",
+"term": "Rule",
+"simple": "A line added to a page. Its thickness is measured in points.",
+"everyday": "In everyday English: an instruction about what you must or must not do.",
+"example": "Add a 1 pt rule under the heading."
+},
+{
+"k": "Graphic Communication|Rule of thirds",
+"term": "Rule of thirds",
+"simple": "Dividing a layout into nine equal parts with two horizontal and two vertical lines. You place important items where the lines cross.",
+"everyday": "Not an everyday phrase.",
+"example": "Put the main subject of the photograph where two thirds lines cross."
+},
+{
+"k": "Graphic Communication|Running dimensioning",
+"term": "Running dimensioning",
+"simple": "A short way of dimensioning where all measurements run from one starting point and are written along a single line.",
+"everyday": "In everyday English: running means moving fast on foot.",
+"example": "Running dimensioning saves space on the drawing."
+},
+{
+"k": "Graphic Communication|STL file",
+"term": "STL file",
+"simple": "A 3D file type (.stl) used for 3D printing. It stores the shape of the model as many small triangles.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Export the model as an STL file to send to the 3D printer."
+},
+{
+"k": "Graphic Communication|Scale",
+"term": "Scale",
+"simple": "A ratio that tells you how big the drawing is compared with the real object. A scale of 1:2 means the drawing is half the real size.",
+"everyday": "In everyday English: a machine for weighing, or the skin of a fish.",
+"example": "A part is 100 mm long in real life. It is drawn 50 mm long, so the scale is 1:2."
+},
+{
+"k": "Graphic Communication|Shade",
+"term": "Shade",
+"simple": "A colour with black added to it. The colour becomes darker. (A colour with white added is called a tint.)",
+"everyday": "In everyday English: a place out of the sun.",
+"example": "Add black to bright blue to make a dark navy blue. This is a shade of blue."
+},
+{
+"k": "Graphic Communication|Shell",
+"term": "Shell",
+"simple": "A CAD feature that hollows a solid to a set wall thickness, often by removing a face.",
+"everyday": "In everyday English: a hard outside covering, such as an egg shell or sea shell.",
+"example": "Use shell to make the box hollow with 2 mm walls."
+},
+{
+"k": "Graphic Communication|Side view",
+"term": "Side view",
+"simple": "Another name for the End Elevation: the view of the side of an object. Use the words End Elevation in your course.",
+"everyday": "Same as everyday English.",
+"example": "The side view is called the End Elevation."
+},
+{
+"k": "Graphic Communication|Snap",
+"term": "Snap",
+"simple": "In CAD, a drawing aid that makes the cursor jump to an exact point, such as an end or a midpoint.",
+"everyday": "In everyday English: to break suddenly, or a quick photograph.",
+"example": "Turn on snap so the line starts exactly at the corner."
+},
+{
+"k": "Graphic Communication|Spatial path sweeping",
+"term": "Spatial path sweeping",
+"simple": "Moving a closed profile along a 3D curve, such as a helix, to make a form like a spring or a pipe.",
+"everyday": "Not an everyday phrase.",
+"example": "Use spatial path sweeping to model a spring."
+},
+{
+"k": "Graphic Communication|Stitch / knit surfaces",
+"term": "Stitch / knit surfaces",
+"simple": "A CAD operation that joins neighbouring surfaces along their shared edges to make one complete surface or solid.",
+"everyday": "In everyday English: to sew or to knit with thread.",
+"example": "Stitch the surfaces together to make a solid."
+},
+{
+"k": "Graphic Communication|Suppress",
+"term": "Suppress",
+"simple": "To switch off a feature in the model history for now. It is kept so you can switch it on again.",
+"everyday": "In everyday English: to stop something by force.",
+"example": "Suppress the fillet to see the model without it."
+},
+{
+"k": "Graphic Communication|Surface generator",
+"term": "Surface generator",
+"simple": "A line on a curved surface that you use to find points when making a development or an intersection.",
+"everyday": "Not an everyday phrase.",
+"example": "Draw generators on the cone to plot the intersection."
+},
+{
+"k": "Graphic Communication|Surface texture symbol",
+"term": "Surface texture symbol",
+"simple": "A tick-shaped symbol on a drawing that shows how smooth a machined surface must be.",
+"everyday": "Not an everyday phrase.",
+"example": "The surface texture symbol shows a fine finish."
+},
+{
+"k": "Graphic Communication|Sweep",
+"term": "Sweep",
+"simple": "A CAD feature that moves a profile along a path.",
+"everyday": "In everyday English: to clean the floor with a brush.",
+"example": "Sweep a circle along the path to make a pipe."
+},
+{
+"k": "Graphic Communication|Tangency",
+"term": "Tangency",
+"simple": "A smooth meeting of two curves, or a curve and a line, at a point, with no corner.",
+"everyday": "Not an everyday word.",
+"example": "Tangency makes the line flow smoothly into the arc."
+},
+{
+"k": "Graphic Communication|Tangency continuity (G1)",
+"term": "Tangency continuity (G1)",
+"simple": "A join between two surfaces or curves where they meet and have the same direction, with no sharp corner.",
+"everyday": "Not an everyday phrase.",
+"example": "G1 continuity makes the line flow smoothly into the arc."
+},
+{
+"k": "Graphic Communication|Tint",
+"term": "Tint",
+"simple": "A colour with white added to it. The colour looks lighter and paler than the pure colour.",
+"everyday": "In everyday English: a light touch of colour, such as tinted glass or tinted hair.",
+"example": "Add white to pure red to make a tint of red, which is pink."
+},
+{
+"k": "Graphic Communication|Tolerance",
+"term": "Tolerance",
+"simple": "The amount a measurement is allowed to be bigger or smaller than the size on the drawing. Parts outside this range are not accepted.",
+"everyday": "In everyday English: being patient with things or people you do not like.",
+"example": "A hole is 20 mm with a tolerance of plus or minus 0.5 mm. Any hole from 19.5 mm to 20.5 mm is correct."
+},
+{
+"k": "Graphic Communication|Tone",
+"term": "Tone",
+"simple": "A colour with grey added to it. The colour looks softer, duller and less bright than the pure colour.",
+"everyday": "In everyday English: the sound of a voice, or the mood of a message.",
+"example": "Mix pure red with grey paint to make a soft, dull red. This is a tone of red."
+},
+{
+"k": "Graphic Communication|Tongue and groove (T&G)",
+"term": "Tongue and groove (T&G)",
+"simple": "A joint where a raised strip (tongue) fits into a slot (groove). It is used for floorboards and wall panels.",
+"everyday": "Not an everyday phrase.",
+"example": "The floorboards use a tongue and groove joint."
+}
+]

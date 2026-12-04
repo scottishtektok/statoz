@@ -1,0 +1,607 @@
+{
+ "Design & Manufacture|Blow moulding": {
+  "simple": "A way to make hollow plastic items. Hot plastic tube is blown up with air inside a mould.",
+  "everyday": "In everyday English: to blow is to push air out of your mouth.",
+  "example": "Plastic bottles are made by blow moulding."
+ },
+ "Design & Manufacture|Injection moulding": {
+  "simple": "A way to make plastic parts. Melted plastic is pushed under high pressure into a steel mould.",
+  "everyday": "In everyday English: an injection is a medical needle.",
+  "example": "LEGO bricks are made by injection moulding."
+ },
+ "Design & Manufacture|Vacuum forming": {
+  "simple": "A way to shape a sheet of hot plastic. Air is sucked out so the plastic is pulled tightly onto a mould.",
+  "everyday": "In everyday English: a vacuum cleaner sucks up dirt.",
+  "example": "A yoghurt pot can be made by vacuum forming."
+ },
+ "Design & Manufacture|Toughness": {
+  "simple": "How well a material takes a hard hit without breaking.",
+  "everyday": "In everyday English: strong, or hard to deal with.",
+  "example": "A hammer head needs toughness."
+ },
+ "Design & Manufacture|Hardness": {
+  "simple": "How well a material resists scratches and dents.",
+  "everyday": "In everyday English: hard means difficult.",
+  "example": "Steel has more hardness than aluminium."
+ },
+ "Design & Manufacture|Malleability": {
+  "simple": "How easily a material can be hammered or rolled into shape without cracking.",
+  "everyday": "Not an everyday word.",
+  "example": "Gold has high malleability."
+ },
+ "Design & Manufacture|Ductility": {
+  "simple": "How easily a material can be stretched into a thin wire.",
+  "everyday": "Not an everyday word.",
+  "example": "Copper has good ductility, so it can be made into wire."
+ },
+ "Design & Manufacture|Planned obsolescence": {
+  "simple": "Designing a product so that it stops working or goes out of date after a short time, so customers buy a new one.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A phone battery that cannot be changed is an example of planned obsolescence."
+ },
+ "Design & Manufacture|Design for disassembly": {
+  "simple": "Designing a product so it is easy to take apart for repair or recycling.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Screws instead of glue make a product easy to take apart."
+ },
+ "Design & Manufacture|5th to 95th percentile": {
+  "simple": "The range of body sizes that fits 90% of people. The smallest 5% and the largest 5% are left out.",
+  "everyday": "In everyday English: percent means out of 100.",
+  "example": "The table height is designed for the 5th to 95th percentile."
+ },
+ "Design & Manufacture|ABS": {
+  "simple": "A tough thermoplastic used for moulded products such as toys and phone cases.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "LEGO bricks are made from ABS."
+ },
+ "Design & Manufacture|Acrylic": {
+  "simple": "A clear plastic often used instead of glass.",
+  "everyday": "In everyday English: acrylic can also be a type of paint.",
+  "example": "A shop sign is made from acrylic."
+ },
+ "Design & Manufacture|Aesthetics": {
+  "simple": "How a product looks, feels and sounds. It is about style and appearance.",
+  "everyday": "Not an everyday word. It is said \"ess-thet-ics\".",
+  "example": "The curved shape improves the aesthetics of the lamp."
+ },
+ "Design & Manufacture|Aluminium": {
+  "simple": "A light silver metal that does not rust.",
+  "everyday": "Same as everyday English: the metal in drink cans.",
+  "example": "Aluminium is used for bicycle frames."
+ },
+ "Design & Manufacture|Anthropometric data": {
+  "simple": "Measurements of human bodies, such as height and arm length, used to decide the size of a product.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Anthropometric data helps decide the height of a chair."
+ },
+ "Design & Manufacture|Anthropometrics": {
+  "simple": "The study of measurements of the human body.",
+  "everyday": "Not an everyday word.",
+  "example": "Anthropometrics is used to design school desks."
+ },
+ "Design & Manufacture|Ash": {
+  "simple": "A strong hardwood that can take shocks. It is used for tool handles.",
+  "everyday": "In everyday English: the grey dust after a fire.",
+  "example": "A hammer handle can be made from ash."
+ },
+ "Design & Manufacture|Assembly feature": {
+  "simple": "A shape built into a part to help it fit or hold together with other parts.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A small pin is an assembly feature that helps align two parts."
+ },
+ "Design & Manufacture|Batch production": {
+  "simple": "Making a group of the same product at one time, such as 100 chairs.",
+  "everyday": "In everyday English: a batch is a group, such as a batch of cookies.",
+  "example": "A bakery uses batch production to make 200 loaves."
+ },
+ "Design & Manufacture|Beech": {
+  "simple": "A hard wood with a fine, even grain, used for furniture and toys.",
+  "everyday": "Not an everyday word.",
+  "example": "A chopping board can be made from beech."
+ },
+ "Design & Manufacture|Block model": {
+  "simple": "A simple model made from basic shapes such as foam to check size and form.",
+  "everyday": "In everyday English: a block is a piece of wood or a group of buildings.",
+  "example": "A foam block model shows the shape of the phone."
+ },
+ "Design & Manufacture|Brainstorming": {
+  "simple": "A way to make many ideas quickly, without judging them yet.",
+  "everyday": "In everyday English: a storm is bad weather, but brainstorming is about ideas.",
+  "example": "The group used brainstorming to find ideas for a new bin."
+ },
+ "Design & Manufacture|Brand identity": {
+  "simple": "The look and style of a company: its name, logo and colours.",
+  "everyday": "In everyday English: identity means who you are.",
+  "example": "The logo and colours are part of the brand identity."
+ },
+ "Design & Manufacture|Brass": {
+  "simple": "A yellow metal made from copper and zinc.",
+  "everyday": "In everyday English: brass instruments in a band.",
+  "example": "A door handle is made from brass."
+ },
+ "Design & Manufacture|Carbon footprint": {
+  "simple": "The total amount of greenhouse gas that a product causes during its whole life.",
+  "everyday": "In everyday English: a footprint is a mark left by a foot.",
+  "example": "A plane flight has a big carbon footprint."
+ },
+ "Design & Manufacture|Cast iron": {
+  "simple": "A hard iron with a lot of carbon. It is shaped by pouring melted metal into a mould.",
+  "everyday": "In everyday English: a cast is also a plaster for a broken arm.",
+  "example": "A frying pan can be made from cast iron."
+ },
+ "Design & Manufacture|Commercial manufacture": {
+  "simple": "Making products to sell to customers.",
+  "everyday": "In everyday English: commercial can mean an advert.",
+  "example": "The commercial manufacture of phones happens in factories."
+ },
+ "Design & Manufacture|Comparison against specification": {
+  "simple": "Checking a design against each point in the specification.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The comparison against specification shows the product is lighter than 500 g."
+ },
+ "Design & Manufacture|Composite material": {
+  "simple": "A material made by combining two or more different materials to get better properties.",
+  "everyday": "In everyday English: made of different parts.",
+  "example": "Carbon fibre is a composite material."
+ },
+ "Design & Manufacture|Compression moulding": {
+  "simple": "A way to make parts from thermosetting plastic by pressing it in a heated mould.",
+  "everyday": "In everyday English: compression means squeezing.",
+  "example": "Electrical sockets can be made by compression moulding."
+ },
+ "Design & Manufacture|Compressive strength": {
+  "simple": "The most pushing force a material can take before it fails.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Concrete has high compressive strength."
+ },
+ "Design & Manufacture|Computer-aided manufacture": {
+  "simple": "Using computer-controlled machines to make products. It is often called CAM.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A CNC router is used in computer-aided manufacture."
+ },
+ "Design & Manufacture|Computer-generated model": {
+  "simple": "A 3D model made in computer software to test and show a design.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The computer-generated model shows the bottle from every side."
+ },
+ "Design & Manufacture|Concept generation": {
+  "simple": "Making lots of different ideas before choosing one.",
+  "everyday": "In everyday English: a concept is an idea.",
+  "example": "Concept generation produced ten designs."
+ },
+ "Design & Manufacture|Concept screening": {
+  "simple": "Comparing early ideas against criteria to find the best ones.",
+  "everyday": "In everyday English: a screen shows pictures.",
+  "example": "Concept screening removed three weak ideas."
+ },
+ "Design & Manufacture|Constraint": {
+  "simple": "A limit on the design, such as cost, size, time or materials.",
+  "everyday": "In everyday English: something that stops you.",
+  "example": "A budget of £5 is a constraint."
+ },
+ "Design & Manufacture|Consumer": {
+  "simple": "A person who buys or uses a product.",
+  "everyday": "Same as everyday English.",
+  "example": "The consumer wants a cheap and strong bag."
+ },
+ "Design & Manufacture|Continuous production": {
+  "simple": "Making a product without stopping, 24 hours a day, in large amounts.",
+  "everyday": "In everyday English: continuous means non-stop.",
+  "example": "Petrol is made by continuous production in a refinery."
+ },
+ "Design & Manufacture|Copper": {
+  "simple": "A red-brown metal that carries electricity and heat very well.",
+  "everyday": "Same as everyday English.",
+  "example": "Electrical wires are made of copper."
+ },
+ "Design & Manufacture|Criterion": {
+  "simple": "A standard used to judge a design. The plural is criteria.",
+  "everyday": "Not an everyday word.",
+  "example": "One criterion is that the chair must hold 100 kg."
+ },
+ "Design & Manufacture|Design brief": {
+  "simple": "A short statement that describes the problem or need that a design must solve.",
+  "everyday": "In everyday English: brief means short.",
+  "example": "The design brief asks for a lamp for a student desk."
+ },
+ "Design & Manufacture|Design development": {
+  "simple": "Improving a chosen idea by working out the details, sizes, materials and how to make it.",
+  "everyday": "In everyday English: development means growth.",
+  "example": "Design development includes choosing the screws."
+ },
+ "Design & Manufacture|Design factor": {
+  "simple": "Something that affects the design, such as function, looks, materials or ergonomics.",
+  "everyday": "In everyday English: a factor is something that has an effect.",
+  "example": "Cost is a design factor."
+ },
+ "Design & Manufacture|Design loop": {
+  "simple": "Repeating the steps of designing, making, testing and improving.",
+  "everyday": "In everyday English: a loop is a circle shape.",
+  "example": "The design loop continues until the product works well."
+ },
+ "Design & Manufacture|Design specification": {
+  "simple": "A list of measurable requirements the product must meet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The design specification says the weight must be under 1 kg."
+ },
+ "Design & Manufacture|Design validation": {
+  "simple": "Checking that the finished product does what the user needs.",
+  "everyday": "In everyday English: to validate means to confirm.",
+  "example": "Design validation shows users can open the box easily."
+ },
+ "Design & Manufacture|Design/make/test": {
+  "simple": "A cycle: design a solution, make a model, test it and improve it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The students used design/make/test to improve the bridge."
+ },
+ "Design & Manufacture|Die casting": {
+  "simple": "A way to make metal parts by forcing melted metal into a steel mould (a die) under pressure.",
+  "everyday": "In everyday English: to die means to stop living.",
+  "example": "Toy cars are made by die casting."
+ },
+ "Design & Manufacture|Disassembly": {
+  "simple": "Taking a product apart to see how it is made.",
+  "everyday": "In everyday English: the opposite of assembly.",
+  "example": "Disassembly of a torch shows the parts inside."
+ },
+ "Design & Manufacture|Elasticity": {
+  "simple": "The ability of a material to return to its first shape after being stretched or pushed.",
+  "everyday": "In everyday English: how stretchy something is.",
+  "example": "A spring has high elasticity."
+ },
+ "Design & Manufacture|Ergonomics": {
+  "simple": "Designing products to fit the human body so they are comfortable and safe.",
+  "everyday": "Not an everyday word. It is said \"er-go-nom-ics\".",
+  "example": "A handle that fits the hand well shows good ergonomics."
+ },
+ "Design & Manufacture|Evaluation": {
+  "simple": "Judging a finished product against the design brief and specification.",
+  "everyday": "Same as everyday English: judging how good something is.",
+  "example": "The evaluation says the product is too heavy."
+ },
+ "Design & Manufacture|Extrusion moulding": {
+  "simple": "A way to make long shapes by pushing soft plastic or metal through a shaped hole (a die).",
+  "everyday": "Not an everyday word.",
+  "example": "Plastic pipes are made by extrusion moulding."
+ },
+ "Design & Manufacture|Fitness for purpose": {
+  "simple": "How well a product does the job it is made for.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A sharp knife has good fitness for purpose."
+ },
+ "Design & Manufacture|Fixture": {
+  "simple": "A tool that holds the workpiece in position while it is being made.",
+  "everyday": "In everyday English: something fixed in a building, such as a light.",
+  "example": "A fixture holds the plate while it is drilled."
+ },
+ "Design & Manufacture|Flexi-ply": {
+  "simple": "A thin plywood that can bend round curves.",
+  "everyday": "Not an everyday word.",
+  "example": "Flexi-ply is used to make a curved seat."
+ },
+ "Design & Manufacture|Form": {
+  "simple": "The overall shape and structure of a product.",
+  "everyday": "In everyday English: a paper you fill in, or a school year group.",
+  "example": "The form of the chair is round."
+ },
+ "Design & Manufacture|Function": {
+  "simple": "What a product is for and what it does.",
+  "everyday": "In everyday English: a purpose, or a party.",
+  "example": "The function of a kettle is to boil water."
+ },
+ "Design & Manufacture|Gantt chart": {
+  "simple": "A bar chart that shows tasks and when they happen on a timeline.",
+  "everyday": "Not an everyday word. It is said \"gant\".",
+  "example": "The Gantt chart shows when to cut, drill and paint."
+ },
+ "Design & Manufacture|High-carbon steel": {
+  "simple": "Steel with more carbon than mild steel. It can be made very hard.",
+  "everyday": "In everyday English: carbon is in pencil lead.",
+  "example": "Chisels are made from high-carbon steel."
+ },
+ "Design & Manufacture|Inclusive design": {
+  "simple": "Designing a product so many people can use it, including people with different abilities.",
+  "everyday": "In everyday English: inclusive means including everyone.",
+  "example": "A door with a wide opening is inclusive design."
+ },
+ "Design & Manufacture|Intellectual property (IP)": {
+  "simple": "Legal protection for an idea or design, such as a patent, a registered design, a trademark or copyright.",
+  "everyday": "In everyday English: property means something you own.",
+  "example": "IP stops other companies copying the design."
+ },
+ "Design & Manufacture|Investment casting": {
+  "simple": "A way to make detailed metal parts. A wax shape is covered in ceramic, the wax is melted out, then metal is poured in.",
+  "everyday": "In everyday English: investment means putting money into something.",
+  "example": "Jewellery can be made by investment casting."
+ },
+ "Design & Manufacture|Iterative design": {
+  "simple": "Designing by repeating: develop, test and improve again and again.",
+  "everyday": "Not an everyday word.",
+  "example": "Iterative design improved the prototype five times."
+ },
+ "Design & Manufacture|Jig": {
+  "simple": "A tool that guides a cutting tool or holds parts so every part is made the same.",
+  "everyday": "Not an everyday word.",
+  "example": "A drilling jig makes the holes in the same place each time."
+ },
+ "Design & Manufacture|Knock-down fitting": {
+  "simple": "A fitting that lets you build and take apart furniture many times, used in flat-pack.",
+  "everyday": "In everyday English: to knock down means to destroy.",
+  "example": "A cam bolt is a knock-down fitting."
+ },
+ "Design & Manufacture|Laser cutter": {
+  "simple": "A machine that uses a laser beam to cut or engrave a material using a digital file.",
+  "everyday": "In everyday English: a laser is a strong beam of light.",
+  "example": "A laser cutter cuts acrylic into the shape of a key ring."
+ },
+ "Design & Manufacture|Life-cycle analysis": {
+  "simple": "Looking at the effect of a product during all its stages: materials, making, use and disposal.",
+  "everyday": "In everyday English: a cycle is a bicycle or a repeating pattern.",
+  "example": "Life-cycle analysis shows most energy is used when the product is made."
+ },
+ "Design & Manufacture|Life-cycle assessment": {
+  "simple": "A study of how a product affects the environment from raw material to disposal.",
+  "everyday": "In everyday English: an assessment is a test.",
+  "example": "The life-cycle assessment compares paper and plastic bags."
+ },
+ "Design & Manufacture|Mahogany": {
+  "simple": "A red-brown hardwood used for furniture.",
+  "everyday": "Not an everyday word.",
+  "example": "Mahogany is used for a high-quality table."
+ },
+ "Design & Manufacture|Maintenance": {
+  "simple": "Work done to keep a product working safely.",
+  "everyday": "Same as everyday English: keeping something in good condition.",
+  "example": "Oil the chain as part of maintenance."
+ },
+ "Design & Manufacture|Market pull": {
+  "simple": "When customer demand leads to a new product.",
+  "everyday": "In everyday English: pull means to drag towards you.",
+  "example": "Customers wanted a lighter laptop, so market pull created a new design."
+ },
+ "Design & Manufacture|Market research": {
+  "simple": "Finding out what customers want and what other products are available.",
+  "everyday": "In everyday English: a market is a place to buy things.",
+  "example": "Market research shows people want a smaller speaker."
+ },
+ "Design & Manufacture|Mass production": {
+  "simple": "Making a very large number of the same products, often on a production line.",
+  "everyday": "In everyday English: mass means a lot.",
+  "example": "Cars are made by mass production."
+ },
+ "Design & Manufacture|Melamine formaldehyde": {
+  "simple": "A hard thermosetting plastic used for kitchen worktops and plates.",
+  "everyday": "Not an everyday word.",
+  "example": "Some picnic plates are made from melamine formaldehyde."
+ },
+ "Design & Manufacture|Mild steel": {
+  "simple": "A common steel with low carbon. It is easy to bend, cut and weld.",
+  "everyday": "In everyday English: mild means not strong.",
+  "example": "A car body is made from mild steel."
+ },
+ "Design & Manufacture|Mock-up": {
+  "simple": "A full-size model, often from card or foam, used to test size and shape.",
+  "everyday": "Not an everyday word.",
+  "example": "A card mock-up of the chair shows if it is comfortable."
+ },
+ "Design & Manufacture|Model": {
+  "simple": "A 3D copy of a design, digital or physical, used to test and show ideas.",
+  "everyday": "In everyday English: a fashion model, or a small toy copy.",
+  "example": "A foam model of the phone shows its size."
+ },
+ "Design & Manufacture|Modular design": {
+  "simple": "Designing a product from standard parts (modules) that can be changed or replaced separately.",
+  "everyday": "In everyday English: modular means made in parts.",
+  "example": "A modular phone lets you replace the camera."
+ },
+ "Design & Manufacture|Morphological analysis": {
+  "simple": "A method for ideas: list the main features, then combine different options for each one.",
+  "everyday": "Not an everyday word.",
+  "example": "Morphological analysis combined three handle types with three materials."
+ },
+ "Design & Manufacture|One-off production": {
+  "simple": "Making only one product, often to a customer's own needs.",
+  "everyday": "In everyday English: one-off means only once.",
+  "example": "A wedding dress is a one-off production."
+ },
+ "Design & Manufacture|Over-moulding": {
+  "simple": "Moulding a soft plastic over a hard plastic part, such as a rubber grip on a handle.",
+  "everyday": "In everyday English: over means above.",
+  "example": "A toothbrush has an over-moulded grip."
+ },
+ "Design & Manufacture|Patent": {
+  "simple": "A legal right that stops other people making or selling your new invention for a number of years.",
+  "everyday": "In everyday English: patent can mean clear, or shiny leather.",
+  "example": "The inventor has a patent on the new lock."
+ },
+ "Design & Manufacture|Physiology": {
+  "simple": "How the human body works, such as muscle strength and tiredness, when it uses a product.",
+  "everyday": "Not an everyday word.",
+  "example": "Physiology shows that people get tired when they push a heavy lever."
+ },
+ "Design & Manufacture|Plasticity": {
+  "simple": "The ability of a material to change shape permanently without breaking.",
+  "everyday": "In everyday English: plastic is a material.",
+  "example": "Clay has high plasticity."
+ },
+ "Design & Manufacture|Polypropylene": {
+  "simple": "A light and bendy thermoplastic used for containers and packaging.",
+  "everyday": "Not an everyday word.",
+  "example": "Food boxes are often made from polypropylene."
+ },
+ "Design & Manufacture|Polystyrene": {
+  "simple": "A plastic that is sold as a solid or as foam. It is used in packaging.",
+  "everyday": "Not an everyday word.",
+  "example": "Expanded polystyrene protects a TV in its box."
+ },
+ "Design & Manufacture|Press forming": {
+  "simple": "Shaping sheet metal between two matching parts (punch and die) under high force.",
+  "everyday": "In everyday English: to press means to push.",
+  "example": "Car doors are made by press forming."
+ },
+ "Design & Manufacture|Primary function": {
+  "simple": "The main job of a product.",
+  "everyday": "In everyday English: primary means first.",
+  "example": "The primary function of a torch is to give light."
+ },
+ "Design & Manufacture|Product analysis": {
+  "simple": "Looking at an existing product to understand its parts, materials and how well it works.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Product analysis of a stapler shows it uses a spring."
+ },
+ "Design & Manufacture|Product life expectancy": {
+  "simple": "How long a product is expected to last.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A mobile phone has a product life expectancy of three years."
+ },
+ "Design & Manufacture|Prototype": {
+  "simple": "An early version of a product made to test the design.",
+  "everyday": "Not an everyday word.",
+  "example": "The prototype of the chair broke, so we made it stronger."
+ },
+ "Design & Manufacture|Psychology (Design)": {
+  "simple": "How users think and feel when they use a product, such as how colours and sounds make them feel.",
+  "everyday": "In everyday English: the study of the mind.",
+  "example": "Red buttons mean stop. This uses psychology."
+ },
+ "Design & Manufacture|Quality assurance": {
+  "simple": "Planned steps during making that stop faults before they happen.",
+  "everyday": "In everyday English: assurance means a promise.",
+  "example": "Quality assurance includes training workers."
+ },
+ "Design & Manufacture|Quality control": {
+  "simple": "Checking products to find faults or products that are out of tolerance.",
+  "everyday": "In everyday English: control means being in charge.",
+  "example": "Quality control measures each part with a gauge."
+ },
+ "Design & Manufacture|Questionnaire": {
+  "simple": "A set of questions used to find out what people think.",
+  "everyday": "Same as everyday English.",
+  "example": "Give a questionnaire to 20 users."
+ },
+ "Design & Manufacture|Red pine": {
+  "simple": "A softwood used for building and joinery.",
+  "everyday": "In everyday English: a pine is a tree.",
+  "example": "Red pine is used for door frames."
+ },
+ "Design & Manufacture|Registered design": {
+  "simple": "Legal protection for the look of a product, such as its shape or pattern.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A registered design stops others copying the shape of the bottle."
+ },
+ "Design & Manufacture|Retailer": {
+  "simple": "A business that sells products to customers in shops or online.",
+  "everyday": "Not an everyday word.",
+  "example": "A shop is a retailer."
+ },
+ "Design & Manufacture|Rotational moulding": {
+  "simple": "Making hollow plastic products by heating plastic inside a mould that turns in all directions.",
+  "everyday": "In everyday English: rotational means turning.",
+  "example": "A plastic water tank is made by rotational moulding."
+ },
+ "Design & Manufacture|Sand casting": {
+  "simple": "A way to make metal parts by pouring melted metal into a mould made of sand.",
+  "everyday": "In everyday English: sand is on a beach.",
+  "example": "Large engine parts can be made by sand casting."
+ },
+ "Design & Manufacture|Secondary function": {
+  "simple": "An extra job that a product does, as well as the main job.",
+  "everyday": "In everyday English: secondary means second.",
+  "example": "A phone has a torch as a secondary function."
+ },
+ "Design & Manufacture|Sketch model": {
+  "simple": "A quick, simple model to test shape and ideas early in the design.",
+  "everyday": "In everyday English: a sketch is a quick drawing.",
+  "example": "A card sketch model shows the shape of the stand."
+ },
+ "Design & Manufacture|Smart material": {
+  "simple": "A material that changes a property when something around it changes, such as heat or light.",
+  "everyday": "In everyday English: smart means clever.",
+  "example": "Thermochromic ink is a smart material that changes colour with heat."
+ },
+ "Design & Manufacture|Specification": {
+  "simple": "A list of measurable requirements that the product must meet.",
+  "everyday": "In everyday English: a detailed description.",
+  "example": "The specification says the size must be 200 mm."
+ },
+ "Design & Manufacture|Spruce": {
+  "simple": "A softwood used for building and joinery. It is strong for its weight.",
+  "everyday": "In everyday English: smart and tidy, or a tree.",
+  "example": "Spruce is used for roof frames."
+ },
+ "Design & Manufacture|Stainless steel": {
+  "simple": "A steel with chromium that does not rust easily.",
+  "everyday": "In everyday English: stain is a mark that is hard to remove.",
+  "example": "Kitchen sinks are made from stainless steel."
+ },
+ "Design & Manufacture|Standard component": {
+  "simple": "A ready-made part that is made to a common size, such as a screw or a bolt.",
+  "everyday": "In everyday English: standard means normal.",
+  "example": "M6 bolts are standard components."
+ },
+ "Design & Manufacture|Target market": {
+  "simple": "The group of people a product is made for.",
+  "everyday": "In everyday English: a target is something you aim at.",
+  "example": "The target market for the game is teenagers."
+ },
+ "Design & Manufacture|Technology push": {
+  "simple": "When a new technology creates a new product, even though customers have not asked for it yet.",
+  "everyday": "In everyday English: to push is to move something away from you.",
+  "example": "The invention of the touchscreen led to technology push."
+ },
+ "Design & Manufacture|Tensile strength": {
+  "simple": "The most pulling force a material can take before it breaks.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Steel has high tensile strength."
+ },
+ "Design & Manufacture|Thermoplastic": {
+  "simple": "A plastic that softens when heated and can be reshaped again.",
+  "everyday": "Not an everyday word.",
+  "example": "Acrylic is a thermoplastic. It can be heated and bent."
+ },
+ "Design & Manufacture|Thermosetting plastic": {
+  "simple": "A plastic that sets hard when heated. It cannot be softened again.",
+  "everyday": "Not an everyday word.",
+  "example": "A plug is made from thermosetting plastic."
+ },
+ "Design & Manufacture|Tolerance": {
+  "simple": "The allowed difference from the exact size.",
+  "everyday": "In everyday English: patience, or the ability to accept something.",
+  "example": "The hole is 10 mm with a tolerance of plus or minus 0.1 mm."
+ },
+ "Design & Manufacture|Ultrasonic welding": {
+  "simple": "Joining plastic parts using fast vibrations that make heat at the joint.",
+  "everyday": "In everyday English: ultrasonic means a sound too high to hear.",
+  "example": "Ultrasonic welding joins two halves of a plastic case."
+ },
+ "Design & Manufacture|Urea formaldehyde": {
+  "simple": "A thermosetting plastic used as glue and in boards such as chipboard.",
+  "everyday": "Not an everyday word.",
+  "example": "Chipboard uses urea formaldehyde as glue."
+ },
+ "Design & Manufacture|User profile": {
+  "simple": "A description of the person who will use the product: age, needs and situation.",
+  "everyday": "In everyday English: a social media profile.",
+  "example": "The user profile says the user is an eight year old child."
+ },
+ "Design & Manufacture|User trial": {
+  "simple": "A test where real users try a product and give feedback.",
+  "everyday": "In everyday English: a trial can be a court case.",
+  "example": "In the user trial, children opened the bottle."
+ },
+ "Design & Manufacture|User trip": {
+  "simple": "A record of the steps a user takes when they use a product.",
+  "everyday": "In everyday English: a trip is a journey.",
+  "example": "The user trip shows where the user struggles."
+ },
+ "Design & Manufacture|User-centred design": {
+  "simple": "Designing a product by thinking about the needs of the user first.",
+  "everyday": "Not an everyday phrase.",
+  "example": "User-centred design asks users what they want."
+ },
+ "Design & Manufacture|Value for money": {
+  "simple": "How good the product is for its price.",
+  "everyday": "Same as everyday English.",
+  "example": "The cheap pen is good value for money."
+ }
+}

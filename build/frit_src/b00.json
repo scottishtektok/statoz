@@ -1,0 +1,802 @@
+[
+{
+"k": "Design & Manufacture|Blow moulding",
+"term": "Blow moulding",
+"s": "A way to make hollow plastic items. Hot plastic tube is blown up with air inside a mould.",
+"e": "In everyday English: to blow is to push air out of your mouth.",
+"x": "Plastic bottles are made by blow moulding.",
+"es_ref": "Moldeo por soplado"
+},
+{
+"k": "Design & Manufacture|Injection moulding",
+"term": "Injection moulding",
+"s": "A way to make plastic parts. Melted plastic is pushed under high pressure into a steel mould.",
+"e": "In everyday English: an injection is a medical needle.",
+"x": "LEGO bricks are made by injection moulding.",
+"es_ref": "Moldeo por inyección"
+},
+{
+"k": "Design & Manufacture|Vacuum forming",
+"term": "Vacuum forming",
+"s": "A way to shape a sheet of hot plastic. Air is sucked out so the plastic is pulled tightly onto a mould.",
+"e": "In everyday English: a vacuum cleaner sucks up dirt.",
+"x": "A yoghurt pot can be made by vacuum forming.",
+"es_ref": "Conformado al vacío"
+},
+{
+"k": "Design & Manufacture|Toughness",
+"term": "Toughness",
+"s": "How well a material takes a hard hit without breaking.",
+"e": "In everyday English: strong, or hard to deal with.",
+"x": "A hammer head needs toughness.",
+"es_ref": "Tenacidad"
+},
+{
+"k": "Design & Manufacture|Hardness",
+"term": "Hardness",
+"s": "How well a material resists scratches and dents.",
+"e": "In everyday English: hard means difficult.",
+"x": "Steel has more hardness than aluminium.",
+"es_ref": "Dureza"
+},
+{
+"k": "Design & Manufacture|Malleability",
+"term": "Malleability",
+"s": "How easily a material can be hammered or rolled into shape without cracking.",
+"e": "Not an everyday word.",
+"x": "Gold has high malleability.",
+"es_ref": "Maleabilidad"
+},
+{
+"k": "Design & Manufacture|Ductility",
+"term": "Ductility",
+"s": "How easily a material can be stretched into a thin wire.",
+"e": "Not an everyday word.",
+"x": "Copper has good ductility, so it can be made into wire.",
+"es_ref": "Ductilidad"
+},
+{
+"k": "Design & Manufacture|Planned obsolescence",
+"term": "Planned obsolescence",
+"s": "Designing a product so that it stops working or goes out of date after a short time, so customers buy a new one.",
+"e": "Not an everyday phrase.",
+"x": "A phone battery that cannot be changed is an example of planned obsolescence.",
+"es_ref": "Obsolescencia programada"
+},
+{
+"k": "Design & Manufacture|Design for disassembly",
+"term": "Design for disassembly",
+"s": "Designing a product so it is easy to take apart for repair or recycling.",
+"e": "Not an everyday phrase.",
+"x": "Screws instead of glue make a product easy to take apart.",
+"es_ref": "Diseño para el desmontaje"
+},
+{
+"k": "Design & Manufacture|5th to 95th percentile",
+"term": "5th to 95th percentile",
+"s": "The range of body sizes that fits 90% of people. The smallest 5% and the largest 5% are left out.",
+"e": "In everyday English: percent means out of 100.",
+"x": "The table height is designed for the 5th to 95th percentile.",
+"es_ref": "Del percentil 5 al percentil 95"
+},
+{
+"k": "Graphic Communication|Pre-press colour management",
+"term": "Pre-press colour management",
+"s": "Setting up and checking colours so that the colours on the screen (RGB) match the printed colours (CMYK) as closely as possible.",
+"e": "Not an everyday phrase.",
+"x": "Colour management stops the red on the screen looking dull when it is printed.",
+"es_ref": "Gestión del color de preimpresión"
+},
+{
+"k": "Graphic Communication|ICC profile",
+"term": "ICC profile",
+"s": "A data file that describes the colours a device can show, such as a screen or a printer. It helps colours stay the same on different devices.",
+"e": "Not an everyday phrase.",
+"x": "Apply the printer's ICC profile to match the printed colours.",
+"es_ref": "Perfil ICC"
+},
+{
+"k": "Graphic Communication|Trapping",
+"term": "Trapping",
+"s": "Printing two neighbouring colours so that they overlap by a tiny amount. This stops white gaps if the plates are slightly out of line.",
+"e": "In everyday English: catching an animal or a person in a trap.",
+"x": "The yellow is trapped under the red to stop a white gap.",
+"es_ref": "Trapping (solapado de colores)"
+},
+{
+"k": "Graphic Communication|Imposition",
+"term": "Imposition",
+"s": "Arranging pages on a large printing sheet so that, when the sheet is folded, the pages are in the correct order.",
+"e": "In everyday English: forcing a rule or a burden on someone.",
+"x": "Imposition places pages 1 and 8 on the same side of the sheet.",
+"es_ref": "Imposición"
+},
+{
+"k": "Graphic Communication|Halftone",
+"term": "Halftone",
+"s": "A way of printing a photograph using tiny dots of different sizes. Small dots look light and large dots look dark.",
+"e": "Not an everyday word.",
+"x": "The newspaper photograph is a halftone made of tiny dots.",
+"es_ref": "Semitono"
+},
+{
+"k": "Graphic Communication|Typography metrics",
+"term": "Typography metrics",
+"s": "The measurements of type: baseline, cap height, x-height, ascender, descender and point size.",
+"e": "Not an everyday phrase.",
+"x": "Typography metrics show that the letter b has an ascender and the letter p has a descender.",
+"es_ref": "Métricas tipográficas"
+},
+{
+"k": "Graphic Communication|Print production workflow",
+"term": "Print production workflow",
+"s": "The steps from the design to the finished print: layout, pre-press, proof, plate-making, printing and finishing.",
+"e": "Not an everyday phrase. A workflow is the order of the steps in a job.",
+"x": "The print production workflow ends with finishing, such as folding.",
+"es_ref": "Flujo de trabajo de producción de impresión"
+},
+{
+"k": "Graphic Communication|Offset lithography",
+"term": "Offset lithography",
+"s": "A printing method for large numbers of copies. The ink goes from a printing plate onto a rubber blanket and then onto the paper.",
+"e": "In everyday English: \"offset\" means to balance one thing against another.",
+"x": "Magazines are printed by offset lithography.",
+"es_ref": "Litografía offset"
+},
+{
+"k": "Graphic Communication|Pre-flighting",
+"term": "Pre-flighting",
+"s": "Checking a digital file before it goes to the printer. You check that the fonts, images, bleed, crop marks and colours are correct.",
+"e": "In everyday English: before a flight in an aeroplane.",
+"x": "Pre-flighting found that one image had a low resolution.",
+"es_ref": "Revisión previa (pre-flight)"
+},
+{
+"k": "Graphic Communication|Collation",
+"term": "Collation",
+"s": "Putting printed sheets or sections in the correct order before binding.",
+"e": "Not an everyday word.",
+"x": "Collation puts the printed sections of the book in order.",
+"es_ref": "Alzado de pliegos (collation)"
+},
+{
+"k": "Design & Manufacture|ABS",
+"term": "ABS",
+"s": "A tough thermoplastic used for moulded products such as toys and phone cases.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "LEGO bricks are made from ABS.",
+"es_ref": "ABS"
+},
+{
+"k": "Design & Manufacture|Acrylic",
+"term": "Acrylic",
+"s": "A clear plastic often used instead of glass.",
+"e": "In everyday English: acrylic can also be a type of paint.",
+"x": "A shop sign is made from acrylic.",
+"es_ref": "Acrílico"
+},
+{
+"k": "Design & Manufacture|Aesthetics",
+"term": "Aesthetics",
+"s": "How a product looks, feels and sounds. It is about style and appearance.",
+"e": "Not an everyday word. It is said \"ess-thet-ics\".",
+"x": "The curved shape improves the aesthetics of the lamp.",
+"es_ref": "Estética"
+},
+{
+"k": "Design & Manufacture|Aluminium",
+"term": "Aluminium",
+"s": "A light silver metal that does not rust.",
+"e": "Same as everyday English: the metal in drink cans.",
+"x": "Aluminium is used for bicycle frames.",
+"es_ref": "Aluminio"
+},
+{
+"k": "Design & Manufacture|Anthropometric data",
+"term": "Anthropometric data",
+"s": "Measurements of human bodies, such as height and arm length, used to decide the size of a product.",
+"e": "Not an everyday phrase.",
+"x": "Anthropometric data helps decide the height of a chair.",
+"es_ref": "Datos antropométricos"
+},
+{
+"k": "Design & Manufacture|Anthropometrics",
+"term": "Anthropometrics",
+"s": "The study of measurements of the human body.",
+"e": "Not an everyday word.",
+"x": "Anthropometrics is used to design school desks.",
+"es_ref": "Antropometría"
+},
+{
+"k": "Design & Manufacture|Ash",
+"term": "Ash",
+"s": "A strong hardwood that can take shocks. It is used for tool handles.",
+"e": "In everyday English: the grey dust after a fire.",
+"x": "A hammer handle can be made from ash.",
+"es_ref": "Fresno"
+},
+{
+"k": "Design & Manufacture|Assembly feature",
+"term": "Assembly feature",
+"s": "A shape built into a part to help it fit or hold together with other parts.",
+"e": "Not an everyday phrase.",
+"x": "A small pin is an assembly feature that helps align two parts.",
+"es_ref": "Elemento de ensamblaje"
+},
+{
+"k": "Design & Manufacture|Batch production",
+"term": "Batch production",
+"s": "Making a group of the same product at one time, such as 100 chairs.",
+"e": "In everyday English: a batch is a group, such as a batch of cookies.",
+"x": "A bakery uses batch production to make 200 loaves.",
+"es_ref": "Producción por lotes"
+},
+{
+"k": "Design & Manufacture|Beech",
+"term": "Beech",
+"s": "A hard wood with a fine, even grain, used for furniture and toys.",
+"e": "Not an everyday word.",
+"x": "A chopping board can be made from beech.",
+"es_ref": "Haya"
+},
+{
+"k": "Design & Manufacture|Block model",
+"term": "Block model",
+"s": "A simple model made from basic shapes such as foam to check size and form.",
+"e": "In everyday English: a block is a piece of wood or a group of buildings.",
+"x": "A foam block model shows the shape of the phone.",
+"es_ref": "Maqueta de bloques"
+},
+{
+"k": "Design & Manufacture|Brainstorming",
+"term": "Brainstorming",
+"s": "A way to make many ideas quickly, without judging them yet.",
+"e": "In everyday English: a storm is bad weather, but brainstorming is about ideas.",
+"x": "The group used brainstorming to find ideas for a new bin.",
+"es_ref": "Lluvia de ideas"
+},
+{
+"k": "Design & Manufacture|Brand identity",
+"term": "Brand identity",
+"s": "The look and style of a company: its name, logo and colours.",
+"e": "In everyday English: identity means who you are.",
+"x": "The logo and colours are part of the brand identity.",
+"es_ref": "Identidad de marca"
+},
+{
+"k": "Design & Manufacture|Brass",
+"term": "Brass",
+"s": "A yellow metal made from copper and zinc.",
+"e": "In everyday English: brass instruments in a band.",
+"x": "A door handle is made from brass.",
+"es_ref": "Latón"
+},
+{
+"k": "Design & Manufacture|Carbon footprint",
+"term": "Carbon footprint",
+"s": "The total amount of greenhouse gas that a product causes during its whole life.",
+"e": "In everyday English: a footprint is a mark left by a foot.",
+"x": "A plane flight has a big carbon footprint.",
+"es_ref": "Huella de carbono"
+},
+{
+"k": "Design & Manufacture|Cast iron",
+"term": "Cast iron",
+"s": "A hard iron with a lot of carbon. It is shaped by pouring melted metal into a mould.",
+"e": "In everyday English: a cast is also a plaster for a broken arm.",
+"x": "A frying pan can be made from cast iron.",
+"es_ref": "Hierro fundido"
+},
+{
+"k": "Design & Manufacture|Commercial manufacture",
+"term": "Commercial manufacture",
+"s": "Making products to sell to customers.",
+"e": "In everyday English: commercial can mean an advert.",
+"x": "The commercial manufacture of phones happens in factories.",
+"es_ref": "Fabricación comercial"
+},
+{
+"k": "Design & Manufacture|Comparison against specification",
+"term": "Comparison against specification",
+"s": "Checking a design against each point in the specification.",
+"e": "Not an everyday phrase.",
+"x": "The comparison against specification shows the product is lighter than 500 g.",
+"es_ref": "Comparación con la especificación"
+},
+{
+"k": "Design & Manufacture|Composite material",
+"term": "Composite material",
+"s": "A material made by combining two or more different materials to get better properties.",
+"e": "In everyday English: made of different parts.",
+"x": "Carbon fibre is a composite material.",
+"es_ref": "Material compuesto"
+},
+{
+"k": "Design & Manufacture|Compression moulding",
+"term": "Compression moulding",
+"s": "A way to make parts from thermosetting plastic by pressing it in a heated mould.",
+"e": "In everyday English: compression means squeezing.",
+"x": "Electrical sockets can be made by compression moulding.",
+"es_ref": "Moldeo por compresión"
+},
+{
+"k": "Design & Manufacture|Compressive strength",
+"term": "Compressive strength",
+"s": "The most pushing force a material can take before it fails.",
+"e": "Not an everyday phrase.",
+"x": "Concrete has high compressive strength.",
+"es_ref": "Resistencia a la compresión"
+},
+{
+"k": "Design & Manufacture|Computer-aided manufacture",
+"term": "Computer-aided manufacture",
+"s": "Using computer-controlled machines to make products. It is often called CAM.",
+"e": "Not an everyday phrase.",
+"x": "A CNC router is used in computer-aided manufacture.",
+"es_ref": "Fabricación asistida por ordenador"
+},
+{
+"k": "Design & Manufacture|Computer-generated model",
+"term": "Computer-generated model",
+"s": "A 3D model made in computer software to test and show a design.",
+"e": "Not an everyday phrase.",
+"x": "The computer-generated model shows the bottle from every side.",
+"es_ref": "Modelo generado por ordenador"
+},
+{
+"k": "Design & Manufacture|Concept generation",
+"term": "Concept generation",
+"s": "Making lots of different ideas before choosing one.",
+"e": "In everyday English: a concept is an idea.",
+"x": "Concept generation produced ten designs.",
+"es_ref": "Generación de conceptos"
+},
+{
+"k": "Design & Manufacture|Concept screening",
+"term": "Concept screening",
+"s": "Comparing early ideas against criteria to find the best ones.",
+"e": "In everyday English: a screen shows pictures.",
+"x": "Concept screening removed three weak ideas.",
+"es_ref": "Selección de conceptos"
+},
+{
+"k": "Design & Manufacture|Constraint",
+"term": "Constraint",
+"s": "A limit on the design, such as cost, size, time or materials.",
+"e": "In everyday English: something that stops you.",
+"x": "A budget of £5 is a constraint.",
+"es_ref": "Restricción"
+},
+{
+"k": "Design & Manufacture|Consumer",
+"term": "Consumer",
+"s": "A person who buys or uses a product.",
+"e": "Same as everyday English.",
+"x": "The consumer wants a cheap and strong bag.",
+"es_ref": "Consumidor"
+},
+{
+"k": "Design & Manufacture|Continuous production",
+"term": "Continuous production",
+"s": "Making a product without stopping, 24 hours a day, in large amounts.",
+"e": "In everyday English: continuous means non-stop.",
+"x": "Petrol is made by continuous production in a refinery.",
+"es_ref": "Producción continua"
+},
+{
+"k": "Design & Manufacture|Copper",
+"term": "Copper",
+"s": "A red-brown metal that carries electricity and heat very well.",
+"e": "Same as everyday English.",
+"x": "Electrical wires are made of copper.",
+"es_ref": "Cobre"
+},
+{
+"k": "Design & Manufacture|Criterion",
+"term": "Criterion",
+"s": "A standard used to judge a design. The plural is criteria.",
+"e": "Not an everyday word.",
+"x": "One criterion is that the chair must hold 100 kg.",
+"es_ref": "Criterio"
+},
+{
+"k": "Design & Manufacture|Design brief",
+"term": "Design brief",
+"s": "A short statement that describes the problem or need that a design must solve.",
+"e": "In everyday English: brief means short.",
+"x": "The design brief asks for a lamp for a student desk.",
+"es_ref": "Planteamiento del diseño (design brief)"
+},
+{
+"k": "Design & Manufacture|Design development",
+"term": "Design development",
+"s": "Improving a chosen idea by working out the details, sizes, materials and how to make it.",
+"e": "In everyday English: development means growth.",
+"x": "Design development includes choosing the screws.",
+"es_ref": "Desarrollo del diseño"
+},
+{
+"k": "Design & Manufacture|Design factor",
+"term": "Design factor",
+"s": "Something that affects the design, such as function, looks, materials or ergonomics.",
+"e": "In everyday English: a factor is something that has an effect.",
+"x": "Cost is a design factor.",
+"es_ref": "Factor de diseño"
+},
+{
+"k": "Design & Manufacture|Design loop",
+"term": "Design loop",
+"s": "Repeating the steps of designing, making, testing and improving.",
+"e": "In everyday English: a loop is a circle shape.",
+"x": "The design loop continues until the product works well.",
+"es_ref": "Bucle de diseño"
+},
+{
+"k": "Design & Manufacture|Design specification",
+"term": "Design specification",
+"s": "A list of measurable requirements the product must meet.",
+"e": "Not an everyday phrase.",
+"x": "The design specification says the weight must be under 1 kg.",
+"es_ref": "Especificación de diseño"
+},
+{
+"k": "Design & Manufacture|Design validation",
+"term": "Design validation",
+"s": "Checking that the finished product does what the user needs.",
+"e": "In everyday English: to validate means to confirm.",
+"x": "Design validation shows users can open the box easily.",
+"es_ref": "Validación del diseño"
+},
+{
+"k": "Design & Manufacture|Design/make/test",
+"term": "Design/make/test",
+"s": "A cycle: design a solution, make a model, test it and improve it.",
+"e": "Not an everyday phrase.",
+"x": "The students used design/make/test to improve the bridge.",
+"es_ref": "Diseñar/fabricar/probar"
+},
+{
+"k": "Design & Manufacture|Die casting",
+"term": "Die casting",
+"s": "A way to make metal parts by forcing melted metal into a steel mould (a die) under pressure.",
+"e": "In everyday English: to die means to stop living.",
+"x": "Toy cars are made by die casting.",
+"es_ref": "Fundición a presión"
+},
+{
+"k": "Design & Manufacture|Disassembly",
+"term": "Disassembly",
+"s": "Taking a product apart to see how it is made.",
+"e": "In everyday English: the opposite of assembly.",
+"x": "Disassembly of a torch shows the parts inside.",
+"es_ref": "Desmontaje"
+},
+{
+"k": "Design & Manufacture|Elasticity",
+"term": "Elasticity",
+"s": "The ability of a material to return to its first shape after being stretched or pushed.",
+"e": "In everyday English: how stretchy something is.",
+"x": "A spring has high elasticity.",
+"es_ref": "Elasticidad"
+},
+{
+"k": "Design & Manufacture|Ergonomics",
+"term": "Ergonomics",
+"s": "Designing products to fit the human body so they are comfortable and safe.",
+"e": "Not an everyday word. It is said \"er-go-nom-ics\".",
+"x": "A handle that fits the hand well shows good ergonomics.",
+"es_ref": "Ergonomía"
+},
+{
+"k": "Design & Manufacture|Evaluation",
+"term": "Evaluation",
+"s": "Judging a finished product against the design brief and specification.",
+"e": "Same as everyday English: judging how good something is.",
+"x": "The evaluation says the product is too heavy.",
+"es_ref": "Evaluación"
+},
+{
+"k": "Design & Manufacture|Extrusion moulding",
+"term": "Extrusion moulding",
+"s": "A way to make long shapes by pushing soft plastic or metal through a shaped hole (a die).",
+"e": "Not an everyday word.",
+"x": "Plastic pipes are made by extrusion moulding.",
+"es_ref": "Moldeo por extrusión"
+},
+{
+"k": "Design & Manufacture|Fitness for purpose",
+"term": "Fitness for purpose",
+"s": "How well a product does the job it is made for.",
+"e": "Not an everyday phrase.",
+"x": "A sharp knife has good fitness for purpose.",
+"es_ref": "Adecuación a su finalidad"
+},
+{
+"k": "Design & Manufacture|Fixture",
+"term": "Fixture",
+"s": "A tool that holds the workpiece in position while it is being made.",
+"e": "In everyday English: something fixed in a building, such as a light.",
+"x": "A fixture holds the plate while it is drilled.",
+"es_ref": "Utillaje de sujeción"
+},
+{
+"k": "Design & Manufacture|Flexi-ply",
+"term": "Flexi-ply",
+"s": "A thin plywood that can bend round curves.",
+"e": "Not an everyday word.",
+"x": "Flexi-ply is used to make a curved seat.",
+"es_ref": "Contrachapado flexible"
+},
+{
+"k": "Design & Manufacture|Form",
+"term": "Form",
+"s": "The overall shape and structure of a product.",
+"e": "In everyday English: a paper you fill in, or a school year group.",
+"x": "The form of the chair is round.",
+"es_ref": "Forma"
+},
+{
+"k": "Design & Manufacture|Function",
+"term": "Function",
+"s": "What a product is for and what it does.",
+"e": "In everyday English: a purpose, or a party.",
+"x": "The function of a kettle is to boil water.",
+"es_ref": "Función"
+},
+{
+"k": "Design & Manufacture|Gantt chart",
+"term": "Gantt chart",
+"s": "A bar chart that shows tasks and when they happen on a timeline.",
+"e": "Not an everyday word. It is said \"gant\".",
+"x": "The Gantt chart shows when to cut, drill and paint.",
+"es_ref": "Diagrama de Gantt"
+},
+{
+"k": "Design & Manufacture|High-carbon steel",
+"term": "High-carbon steel",
+"s": "Steel with more carbon than mild steel. It can be made very hard.",
+"e": "In everyday English: carbon is in pencil lead.",
+"x": "Chisels are made from high-carbon steel.",
+"es_ref": "Acero de alto carbono"
+},
+{
+"k": "Design & Manufacture|Inclusive design",
+"term": "Inclusive design",
+"s": "Designing a product so many people can use it, including people with different abilities.",
+"e": "In everyday English: inclusive means including everyone.",
+"x": "A door with a wide opening is inclusive design.",
+"es_ref": "Diseño inclusivo"
+},
+{
+"k": "Design & Manufacture|Intellectual property (IP)",
+"term": "Intellectual property (IP)",
+"s": "Legal protection for an idea or design, such as a patent, a registered design, a trademark or copyright.",
+"e": "In everyday English: property means something you own.",
+"x": "IP stops other companies copying the design.",
+"es_ref": "Propiedad intelectual (IP)"
+},
+{
+"k": "Design & Manufacture|Investment casting",
+"term": "Investment casting",
+"s": "A way to make detailed metal parts. A wax shape is covered in ceramic, the wax is melted out, then metal is poured in.",
+"e": "In everyday English: investment means putting money into something.",
+"x": "Jewellery can be made by investment casting.",
+"es_ref": "Fundición a la cera perdida"
+},
+{
+"k": "Design & Manufacture|Iterative design",
+"term": "Iterative design",
+"s": "Designing by repeating: develop, test and improve again and again.",
+"e": "Not an everyday word.",
+"x": "Iterative design improved the prototype five times.",
+"es_ref": "Diseño iterativo"
+},
+{
+"k": "Design & Manufacture|Jig",
+"term": "Jig",
+"s": "A tool that guides a cutting tool or holds parts so every part is made the same.",
+"e": "Not an everyday word.",
+"x": "A drilling jig makes the holes in the same place each time.",
+"es_ref": "Plantilla de guiado (jig)"
+},
+{
+"k": "Design & Manufacture|Knock-down fitting",
+"term": "Knock-down fitting",
+"s": "A fitting that lets you build and take apart furniture many times, used in flat-pack.",
+"e": "In everyday English: to knock down means to destroy.",
+"x": "A cam bolt is a knock-down fitting.",
+"es_ref": "Herraje desmontable"
+},
+{
+"k": "Design & Manufacture|Laser cutter",
+"term": "Laser cutter",
+"s": "A machine that uses a laser beam to cut or engrave a material using a digital file.",
+"e": "In everyday English: a laser is a strong beam of light.",
+"x": "A laser cutter cuts acrylic into the shape of a key ring.",
+"es_ref": "Cortadora láser"
+},
+{
+"k": "Design & Manufacture|Life-cycle analysis",
+"term": "Life-cycle analysis",
+"s": "Looking at the effect of a product during all its stages: materials, making, use and disposal.",
+"e": "In everyday English: a cycle is a bicycle or a repeating pattern.",
+"x": "Life-cycle analysis shows most energy is used when the product is made.",
+"es_ref": "Análisis del ciclo de vida"
+},
+{
+"k": "Design & Manufacture|Life-cycle assessment",
+"term": "Life-cycle assessment",
+"s": "A study of how a product affects the environment from raw material to disposal.",
+"e": "In everyday English: an assessment is a test.",
+"x": "The life-cycle assessment compares paper and plastic bags.",
+"es_ref": "Evaluación del ciclo de vida"
+},
+{
+"k": "Design & Manufacture|Mahogany",
+"term": "Mahogany",
+"s": "A red-brown hardwood used for furniture.",
+"e": "Not an everyday word.",
+"x": "Mahogany is used for a high-quality table.",
+"es_ref": "Caoba"
+},
+{
+"k": "Design & Manufacture|Maintenance",
+"term": "Maintenance",
+"s": "Work done to keep a product working safely.",
+"e": "Same as everyday English: keeping something in good condition.",
+"x": "Oil the chain as part of maintenance.",
+"es_ref": "Mantenimiento"
+},
+{
+"k": "Design & Manufacture|Market pull",
+"term": "Market pull",
+"s": "When customer demand leads to a new product.",
+"e": "In everyday English: pull means to drag towards you.",
+"x": "Customers wanted a lighter laptop, so market pull created a new design.",
+"es_ref": "Demanda del mercado (market pull)"
+},
+{
+"k": "Design & Manufacture|Market research",
+"term": "Market research",
+"s": "Finding out what customers want and what other products are available.",
+"e": "In everyday English: a market is a place to buy things.",
+"x": "Market research shows people want a smaller speaker.",
+"es_ref": "Estudio de mercado"
+},
+{
+"k": "Design & Manufacture|Mass production",
+"term": "Mass production",
+"s": "Making a very large number of the same products, often on a production line.",
+"e": "In everyday English: mass means a lot.",
+"x": "Cars are made by mass production.",
+"es_ref": "Producción en serie"
+},
+{
+"k": "Design & Manufacture|Melamine formaldehyde",
+"term": "Melamine formaldehyde",
+"s": "A hard thermosetting plastic used for kitchen worktops and plates.",
+"e": "Not an everyday word.",
+"x": "Some picnic plates are made from melamine formaldehyde.",
+"es_ref": "Melamina-formaldehído"
+},
+{
+"k": "Design & Manufacture|Mild steel",
+"term": "Mild steel",
+"s": "A common steel with low carbon. It is easy to bend, cut and weld.",
+"e": "In everyday English: mild means not strong.",
+"x": "A car body is made from mild steel.",
+"es_ref": "Acero dulce"
+},
+{
+"k": "Design & Manufacture|Mock-up",
+"term": "Mock-up",
+"s": "A full-size model, often from card or foam, used to test size and shape.",
+"e": "Not an everyday word.",
+"x": "A card mock-up of the chair shows if it is comfortable.",
+"es_ref": "Maqueta a tamaño real (mock-up)"
+},
+{
+"k": "Design & Manufacture|Model",
+"term": "Model",
+"s": "A 3D copy of a design, digital or physical, used to test and show ideas.",
+"e": "In everyday English: a fashion model, or a small toy copy.",
+"x": "A foam model of the phone shows its size.",
+"es_ref": "Modelo"
+},
+{
+"k": "Design & Manufacture|Modular design",
+"term": "Modular design",
+"s": "Designing a product from standard parts (modules) that can be changed or replaced separately.",
+"e": "In everyday English: modular means made in parts.",
+"x": "A modular phone lets you replace the camera.",
+"es_ref": "Diseño modular"
+},
+{
+"k": "Design & Manufacture|Morphological analysis",
+"term": "Morphological analysis",
+"s": "A method for ideas: list the main features, then combine different options for each one.",
+"e": "Not an everyday word.",
+"x": "Morphological analysis combined three handle types with three materials.",
+"es_ref": "Análisis morfológico"
+},
+{
+"k": "Design & Manufacture|One-off production",
+"term": "One-off production",
+"s": "Making only one product, often to a customer's own needs.",
+"e": "In everyday English: one-off means only once.",
+"x": "A wedding dress is a one-off production.",
+"es_ref": "Producción unitaria"
+},
+{
+"k": "Design & Manufacture|Over-moulding",
+"term": "Over-moulding",
+"s": "Moulding a soft plastic over a hard plastic part, such as a rubber grip on a handle.",
+"e": "In everyday English: over means above.",
+"x": "A toothbrush has an over-moulded grip.",
+"es_ref": "Sobremoldeo"
+},
+{
+"k": "Design & Manufacture|Patent",
+"term": "Patent",
+"s": "A legal right that stops other people making or selling your new invention for a number of years.",
+"e": "In everyday English: patent can mean clear, or shiny leather.",
+"x": "The inventor has a patent on the new lock.",
+"es_ref": "Patente"
+},
+{
+"k": "Design & Manufacture|Physiology",
+"term": "Physiology",
+"s": "How the human body works, such as muscle strength and tiredness, when it uses a product.",
+"e": "Not an everyday word.",
+"x": "Physiology shows that people get tired when they push a heavy lever.",
+"es_ref": "Fisiología"
+},
+{
+"k": "Design & Manufacture|Plasticity",
+"term": "Plasticity",
+"s": "The ability of a material to change shape permanently without breaking.",
+"e": "In everyday English: plastic is a material.",
+"x": "Clay has high plasticity.",
+"es_ref": "Plasticidad"
+},
+{
+"k": "Design & Manufacture|Polypropylene",
+"term": "Polypropylene",
+"s": "A light and bendy thermoplastic used for containers and packaging.",
+"e": "Not an everyday word.",
+"x": "Food boxes are often made from polypropylene.",
+"es_ref": "Polipropileno"
+},
+{
+"k": "Design & Manufacture|Polystyrene",
+"term": "Polystyrene",
+"s": "A plastic that is sold as a solid or as foam. It is used in packaging.",
+"e": "Not an everyday word.",
+"x": "Expanded polystyrene protects a TV in its box.",
+"es_ref": "Poliestireno"
+},
+{
+"k": "Design & Manufacture|Press forming",
+"term": "Press forming",
+"s": "Shaping sheet metal between two matching parts (punch and die) under high force.",
+"e": "In everyday English: to press means to push.",
+"x": "Car doors are made by press forming.",
+"es_ref": "Conformado por prensa"
+},
+{
+"k": "Design & Manufacture|Primary function",
+"term": "Primary function",
+"s": "The main job of a product.",
+"e": "In everyday English: primary means first.",
+"x": "The primary function of a torch is to give light.",
+"es_ref": "Función principal"
+},
+{
+"k": "Design & Manufacture|Product analysis",
+"term": "Product analysis",
+"s": "Looking at an existing product to understand its parts, materials and how well it works.",
+"e": "Not an everyday phrase.",
+"x": "Product analysis of a stapler shows it uses a spring.",
+"es_ref": "Análisis de producto"
+}
+]

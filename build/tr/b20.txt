@@ -1,0 +1,240 @@
+## Graphic Communication|Flow text along a path
+zh: 沿路径排文字 ¦ 让一行文字沿着曲线排列，例如圆弧或波浪线。 ¦  ¦ 让标题沿着标志周围的圆形路径排列。
+pl: Tekst wzdłuż ścieżki ¦ Ustawienie linii tekstu tak, aby podążała za krzywą, na przykład łukiem lub falą. ¦  ¦ Poprowadź tytuł po okrągłej ścieżce wokół logo.
+ur: راستے کے ساتھ متن چلانا (Flow text along a path) ¦ متن کی لکیر کو خم کے ساتھ چلانا، جیسے قوس یا لہر۔ ¦  ¦ عنوان کو لوگو کے گرد گول راستے پر چلائیں۔
+ar: تدفيق النص على مسار (Flow text along a path) ¦ جعل سطر من النص تتبع منحنى، مثل قوس أو موجة. ¦  ¦ اجعل العنوان يتبع مسارًا دائريًا حول الشعار.
+uk: Текст уздовж контуру ¦ Розміщення рядка тексту вздовж кривої, наприклад дуги чи хвилі. ¦  ¦ Пустіть заголовок круговим контуром навколо логотипа.
+## Graphic Communication|Fold line
+zh: 折叠线 ¦ 表示平板材料将在哪里折叠的线。 ¦ 日常英语中：与日常含义相同。 ¦ 用点画线（链线）画折叠线。
+pl: Linia zgięcia ¦ Linia pokazująca, gdzie płaski materiał arkuszowy będzie zginany. ¦ Tak samo jak w zwykłym angielskim. ¦ Narysuj linię zgięcia linią punktową (kreskowo-kropkową).
+ur: تہہ کی لکیر (Fold line) ¦ وہ لکیر جو دکھاتی ہے کہ چپٹی چادر جیسا مواد کہاں سے موڑا جائے گا۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ تہہ کی لکیر کے لیے چین لائن (نقطہ-ڈیش لکیر) بنائیں۔
+ar: خط الطيّ (Fold line) ¦ خط يُظهر أين ستُطوى المادة الصفائحية المسطحة. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ ارسم خط الطيّ بخط متقطع (شرطة ونقطة).
+uk: Лінія згину ¦ Лінія, що показує, де плаский листовий матеріал буде зігнутий. ¦ У звичайній англійській: те саме. ¦ Накресліть лінію згину штрихпунктирною лінією.
+## Graphic Communication|Font style
+zh: 字体样式 ¦ 某种字体的一个版本，例如粗体或斜体。 ¦ 日常英语中：一个人的时尚风格。 ¦ 给图注使用斜体字体样式。
+pl: Styl czcionki ¦ Wersja czcionki, na przykład pogrubiona lub kursywa. ¦ W zwykłym angielskim: czyjś styl ubierania się. ¦ Użyj kursywy jako stylu czcionki dla podpisu.
+ur: فونٹ اسٹائل (Font style) ¦ فونٹ کی ایک صورت، جیسے موٹا (bold) یا ترچھا (italic)۔ ¦ عام انگریزی میں: کسی شخص کا فیشن کا انداز۔ ¦ کیپشن کے لیے ترچھا فونٹ اسٹائل استعمال کریں۔
+ar: نمط الخط (Font style) ¦ نسخة من الخط، مثل الغامق أو المائل. ¦ في الإنجليزية اليومية: أسلوب شخص في الموضة. ¦ استخدم نمط الخط المائل للتعليق.
+uk: Накреслення шрифту (font style) ¦ Варіант шрифту, наприклад напівжирний чи курсив. ¦ У звичайній англійській: стиль одягу людини. ¦ Використайте курсивне накреслення для підпису.
+## Graphic Communication|Footer
+zh: 页脚 ¦ 页面底部的一行文字或页码，每一页都重复出现。 ¦ 日常英语中：不是常用词。 ¦ 页脚显示页码和日期。
+pl: Stopka ¦ Wiersz tekstu lub numer strony na dole strony. Powtarza się na każdej stronie. ¦ W zwykłym angielskim: niezbyt częste słowo. ¦ Stopka pokazuje numer strony i datę.
+ur: فُٹر (Footer) ¦ صفحے کے نیچے متن کی لکیر یا صفحہ نمبر۔ یہ ہر صفحے پر دہرایا جاتا ہے۔ ¦ عام انگریزی میں: زیادہ عام لفظ نہیں ہے۔ ¦ فُٹر میں صفحہ نمبر اور تاریخ دکھائی جاتی ہے۔
+ar: التذييل (Footer) ¦ سطر نص أو رقم صفحة في أسفل الصفحة. يتكرر في كل صفحة. ¦ في الإنجليزية اليومية: ليست كلمة شائعة. ¦ يُظهر التذييل رقم الصفحة والتاريخ.
+uk: Колонтитул внизу (footer) ¦ Рядок тексту чи номер сторінки внизу сторінки. Повторюється на кожній сторінці. ¦ У звичайній англійській: не дуже поширене слово. ¦ Нижній колонтитул показує номер сторінки й дату.
+## Graphic Communication|Foreshortening
+zh: 透视缩短 ¦ 当长度向远处延伸或倾斜时，看起来变短的现象。 ¦ 日常英语中：不是常用词。 ¦ 等轴测图中向后延伸的线显示出透视缩短。
+pl: Skrót perspektywiczny (foreshortening) ¦ Zjawisko, w którym długość wygląda na krótszą, gdy oddala się od nas lub jest pochylona. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Linie biegnące w głąb na rysunku izometrycznym pokazują skrót perspektywiczny.
+ur: فور شارٹننگ (Foreshortening) ¦ وہ انداز جس میں لمبائی دور جاتے ہوئے یا ڈھلوان ہونے پر چھوٹی نظر آتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ آئسومیٹرک ڈرائنگ میں پیچھے جاتی لکیریں فور شارٹننگ دکھاتی ہیں۔
+ar: الاختزال المنظوري (Foreshortening) ¦ ظهور الطول أقصر عندما يبتعد عنك أو يكون مائلًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ الخطوط الذاهبة إلى الخلف في رسم أيزومتري تُظهر الاختزال المنظوري.
+uk: Ракурсне скорочення (foreshortening) ¦ Те, що довжина здається коротшою, коли віддаляється від вас або нахилена. ¦ У звичайній англійській: це не повсякденне слово. ¦ Лінії, що йдуть углиб на ізометричному кресленні, показують ракурсне скорочення.
+## Graphic Communication|Frame rate
+zh: 帧率 ¦ 动态图像中每秒显示的画面（帧）数量。 ¦  ¦ 电影使用每秒 24 帧的帧率。
+pl: Liczba klatek na sekundę (frame rate) ¦ Liczba obrazów (klatek) pokazywanych w każdej sekundzie w obrazie ruchomym. ¦  ¦ W filmach używa się 24 klatek na sekundę.
+ur: فریم ریٹ (Frame rate) ¦ متحرک تصویر میں ہر سیکنڈ دکھائی جانے والی تصاویر (فریمز) کی تعداد۔ ¦  ¦ فلموں کے لیے 24 فریم فی سیکنڈ کا فریم ریٹ استعمال ہوتا ہے۔
+ar: معدل الإطارات (Frame rate) ¦ عدد الصور (الإطارات) المعروضة في كل ثانية في صورة متحركة. ¦  ¦ يُستخدم معدل 24 إطارًا في الثانية للأفلام.
+uk: Частота кадрів ¦ Кількість зображень (кадрів), що показуються щосекунди в рухомому зображенні. ¦  ¦ Для фільмів використовують частоту 24 кадри на секунду.
+## Graphic Communication|Freehand sketch
+zh: 徒手草图 ¦ 不用仪器用手快速画出的图，用来尝试想法和比例。 ¦ 日常英语中：与日常含义相同：用手画的图。 ¦ 给椅子画一张徒手草图。
+pl: Szkic odręczny ¦ Szybki rysunek wykonany ręką bez przyrządów, do wypróbowania pomysłów i proporcji. ¦ Tak samo jak w zwykłym angielskim: rysunek wykonany ręcznie. ¦ Zrób szkic odręczny krzesła.
+ur: ہاتھ سے بنایا خاکہ (Freehand sketch) ¦ بغیر اوزاروں کے ہاتھ سے بنائی گئی تیز ڈرائنگ، خیالات اور تناسب آزمانے کے لیے۔ ¦ عام انگریزی میں: وہی مطلب: ہاتھ سے بنی ڈرائنگ۔ ¦ کرسی کا ہاتھ سے بنا خاکہ بنائیں۔
+ar: رسم تخطيطي بخط اليد (Freehand sketch) ¦ رسم سريع باليد دون أدوات، لتجربة الأفكار والنسب. ¦ في الإنجليزية اليومية: المعنى نفسه: رسم باليد. ¦ ارسم تخطيطًا بخط اليد للكرسي.
+uk: Ескіз від руки ¦ Швидкий малюнок, зроблений вручну без інструментів, щоб випробувати ідеї й пропорції. ¦ У звичайній англійській: те саме: малюнок від руки. ¦ Зробіть ескіз стільця від руки.
+## Graphic Communication|Full crop
+zh: 全裁切（紧贴主体裁切） ¦ 裁剪图片，一直剪到紧贴主体。 ¦ 日常英语中：crop 是农民种的农作物。 ¦ 对脸部全裁切会去掉背景。
+pl: Pełne kadrowanie (full crop) ¦ Przycięcie zdjęcia tak, aby cięcie przebiegało tuż przy głównym obiekcie. ¦ W zwykłym angielskim: „crop” to uprawa rolnika. ¦ Pełne kadrowanie twarzy usuwa tło.
+ur: فل کراپ (Full crop) ¦ تصویر کو اس طرح کاٹنا کہ وہ مرکزی چیز کے بالکل قریب سے کٹ جائے۔ ¦ عام انگریزی میں: crop کا مطلب کسان کی اگائی ہوئی فصل ہے۔ ¦ چہرے کا فل کراپ پس منظر ہٹا دیتا ہے۔
+ar: القص الكامل (Full crop) ¦ قصّ الصورة بحيث يكون القص ملاصقًا للموضوع الرئيسي. ¦ في الإنجليزية اليومية: «crop» محصول يزرعه المزارع. ¦ القص الكامل للوجه يزيل الخلفية.
+uk: Повне кадрування (full crop) ¦ Обрізання зображення впритул до основного об'єкта. ¦ У звичайній англійській: crop — врожай, який вирощує фермер. ¦ Повне кадрування обличчя прибирає тло.
+## Graphic Communication|Full exploded view
+zh: 完全爆炸图 ¦ 每个零件都沿着自己的装配线拉开的爆炸图。 ¦ 日常英语中：exploded 的意思是炸开了。 ¦ 完全爆炸图显示每一颗螺钉。
+pl: Pełny rysunek rozstrzelony ¦ Rysunek rozstrzelony, w którym każda część jest odsunięta wzdłuż swojej linii montażu. ¦ W zwykłym angielskim: „exploded” znaczy wybuchł. ¦ Pełny rysunek rozstrzelony pokazuje każdą śrubę.
+ur: مکمل ایکسپلوڈڈ ویو (Full exploded view) ¦ ایسا ایکسپلوڈڈ ویو جس میں ہر پرزہ اپنی جوڑنے کی لکیر کے ساتھ الگ کھینچا گیا ہو۔ ¦ عام انگریزی میں: exploded کا مطلب پھٹ گیا۔ ¦ مکمل ایکسپلوڈڈ ویو ہر پیچ دکھاتا ہے۔
+ar: المنظر المفكَّك الكامل (Full exploded view) ¦ منظر مفكَّك يُسحب فيه كل جزء بعيدًا على طول خط تجميعه. ¦ في الإنجليزية اليومية: «exploded» تعني انفجر. ¦ يُظهر المنظر المفكَّك الكامل كل مسمار.
+uk: Повний розібраний вигляд ¦ Розібраний вигляд, де кожну деталь розсунуто вздовж її лінії складання. ¦ У звичайній англійській: exploded означає «вибухнув». ¦ Повний розібраний вигляд показує кожен гвинт.
+## Graphic Communication|Full section
+zh: 全剖视图 ¦ 由完全穿过物体的剖切面形成的剖视图。 ¦ 日常英语中：某物的一部分。 ¦ 全剖视图把整个盒子剖开。
+pl: Przekrój pełny ¦ Widok w przekroju utworzony płaszczyzną cięcia, która przechodzi na wylot przez cały przedmiot. ¦ W zwykłym angielskim: jedna część czegoś. ¦ Przekrój pełny przecina całe pudełko.
+ur: مکمل تراش (Full section) ¦ تراشی منظر جو ایسی کاٹنے والی سطح سے بنتا ہے جو پوری چیز کے آر پار گزرتی ہے۔ ¦ عام انگریزی میں: section کا مطلب کسی چیز کا ایک حصہ ہے۔ ¦ مکمل تراش پورے ڈبے کو کاٹتی ہے۔
+ar: المقطع الكامل (Full section) ¦ منظر مقطعي ينتج عن مستوى قطع يمرّ عبر الجسم بالكامل. ¦ في الإنجليزية اليومية: «section» جزء من شيء. ¦ يقطع المقطع الكامل الصندوق بأكمله.
+uk: Повний розріз ¦ Вигляд у розрізі, утворений січною площиною, що проходить крізь увесь предмет. ¦ У звичайній англійській: section — частина чогось. ¦ Повний розріз перетинає всю коробку.
+## Graphic Communication|Full size
+zh: 原尺寸（1:1） ¦ 按实际大小绘制物体，比例为 1:1。 ¦ 日常英语中：与日常含义相同。 ¦ 这个零件按原尺寸绘制。
+pl: Skala naturalna (full size) ¦ Rysowanie przedmiotu w jego rzeczywistym rozmiarze, w skali 1:1. ¦ Tak samo jak w zwykłym angielskim. ¦ Część jest narysowana w skali naturalnej.
+ur: اصل سائز (Full size) ¦ چیز کو اس کے اصل سائز میں بنانا، 1:1 کے پیمانے پر۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ پرزہ اصل سائز میں بنایا گیا ہے۔
+ar: الحجم الحقيقي (Full size) ¦ رسم الجسم بحجمه الحقيقي، بمقياس 1:1. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ رُسمت القطعة بالحجم الحقيقي.
+uk: Натуральна величина (full size) ¦ Креслення предмета в реальному розмірі, у масштабі 1:1. ¦ У звичайній англійській: те саме. ¦ Деталь накреслено в натуральну величину.
+## Graphic Communication|Full-size scale
+zh: 原尺寸比例 ¦ 图纸与实物一样大的比例（1:1）。 ¦ 日常英语中：与日常含义相同。 ¦ 原尺寸比例是 1:1。
+pl: Skala naturalna (full-size scale) ¦ Skala, w której rysunek ma taki sam rozmiar jak rzeczywisty przedmiot (1:1). ¦ Tak samo jak w zwykłym angielskim. ¦ Skala naturalna to 1:1.
+ur: اصل سائز کا پیمانہ (Full-size scale) ¦ وہ پیمانہ جس میں ڈرائنگ حقیقی چیز کے برابر ہوتی ہے (1:1)۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ اصل سائز کا پیمانہ 1:1 ہے۔
+ar: مقياس الحجم الحقيقي (Full-size scale) ¦ مقياس يكون فيه الرسم بحجم الجسم الحقيقي نفسه (1:1). ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ مقياس الحجم الحقيقي هو 1:1.
+uk: Масштаб натуральної величини ¦ Масштаб, у якому креслення має той самий розмір, що й реальний предмет (1:1). ¦ У звичайній англійській: те саме. ¦ Масштаб натуральної величини — 1:1.
+## Graphic Communication|General dimensioning
+zh: 一般尺寸标注 ¦ 用尺寸线、数值、符号和规范来表示零件的大小。 ¦  ¦ 一般尺寸标注显示整张图纸的尺寸。
+pl: Wymiarowanie ogólne ¦ Użycie linii wymiarowych, wartości, symboli i konwencji do pokazania rozmiaru części. ¦  ¦ Wymiarowanie ogólne pokazuje rozmiary całego rysunku.
+ur: عمومی پیمائش (General dimensioning) ¦ ڈائمنشن لائنوں، قدروں، علامات اور کنونشنز سے پرزے کا سائز دکھانا۔ ¦  ¦ عمومی پیمائش پوری ڈرائنگ کے سائز دکھاتی ہے۔
+ar: وضع الأبعاد العام (General dimensioning) ¦ استخدام خطوط الأبعاد والقيم والرموز والأعراف لإظهار حجم قطعة. ¦  ¦ يُظهر وضع الأبعاد العام أحجام الرسم كله.
+uk: Загальне нанесення розмірів ¦ Використання розмірних ліній, значень, символів і умовностей, щоб показати розмір деталі. ¦  ¦ Загальне нанесення розмірів показує розміри всього креслення.
+## Graphic Communication|General tolerance
+zh: 一般公差 ¦ 规定的允许偏差，适用于所有没有单独标注公差的尺寸。 ¦ 日常英语中：tolerance 的意思是耐心或容忍。 ¦ 标题栏中注明一般公差为 ±0.5 毫米。
+pl: Tolerancja ogólna ¦ Podana dopuszczalna odchyłka, która dotyczy wszystkich wymiarów bez własnej tolerancji. ¦ W zwykłym angielskim: „tolerance” to cierpliwość albo tolerowanie. ¦ Tolerancja ogólna ±0,5 mm jest podana w tabliczce rysunkowej.
+ur: عمومی رواداری (General tolerance) ¦ بتائی گئی اجازت یافتہ فرق (tolerance) جو ان تمام پیمائشوں پر لاگو ہوتا ہے جن کی اپنی رواداری نہ ہو۔ ¦ عام انگریزی میں: tolerance کا مطلب صبر یا برداشت ہے۔ ¦ ±0.5 ملی میٹر کی عمومی رواداری ٹائٹل بلاک میں لکھی ہے۔
+ar: التفاوت العام (General tolerance) ¦ انحراف مسموح به محدد ينطبق على كل الأبعاد التي ليس لها تفاوت خاص بها. ¦ في الإنجليزية اليومية: «tolerance» تعني الصبر أو التسامح. ¦ التفاوت العام ‎±0.5 ملم مكتوب في مربع العنوان.
+uk: Загальний допуск ¦ Вказане допустиме відхилення, що стосується всіх розмірів без власного допуску. ¦ У звичайній англійській: tolerance — терпимість або терплячість. ¦ Загальний допуск ±0,5 мм указано в основному написі.
+## Graphic Communication|Geometric form
+zh: 几何形体 ¦ 三维的立体形状，例如立方体、圆柱、圆锥、棱锥或球体。 ¦  ¦ 圆柱是一种几何形体。
+pl: Bryła geometryczna ¦ Trójwymiarowy kształt, na przykład sześcian, walec, stożek, ostrosłup lub kula. ¦  ¦ Walec jest bryłą geometryczną.
+ur: جیومیٹری کی ٹھوس شکل (Geometric form) ¦ تین ابعادی ٹھوس شکل، جیسے مکعب، بیلن، مخروط، اہرام یا کرہ۔ ¦  ¦ بیلن جیومیٹری کی ٹھوس شکل ہے۔
+ar: الشكل الهندسي المجسَّم (Geometric form) ¦ شكل صلب ثلاثي الأبعاد، مثل المكعب والأسطوانة والمخروط والهرم والكرة. ¦  ¦ الأسطوانة شكل هندسي مجسَّم.
+uk: Геометрична форма (тіло) ¦ Тривимірне тіло, наприклад куб, циліндр, конус, піраміда чи куля. ¦  ¦ Циліндр — геометрична форма.
+## Graphic Communication|Geometric shape
+zh: 几何图形 ¦ 平面的二维图形，例如圆、三角形或正方形。 ¦  ¦ 三角形是一种几何图形。
+pl: Figura geometryczna ¦ Płaski kształt 2D, na przykład koło, trójkąt lub kwadrat. ¦  ¦ Trójkąt jest figurą geometryczną.
+ur: جیومیٹری کی شکل (Geometric shape) ¦ چپٹی دو ابعادی شکل، جیسے دائرہ، تکون یا مربع۔ ¦  ¦ تکون جیومیٹری کی شکل ہے۔
+ar: الشكل الهندسي المسطح (Geometric shape) ¦ شكل مسطح ثنائي الأبعاد، مثل الدائرة والمثلث والمربع. ¦  ¦ المثلث شكل هندسي.
+uk: Геометрична фігура ¦ Плоска 2D-форма, наприклад коло, трикутник чи квадрат. ¦  ¦ Трикутник — геометрична фігура.
+## Graphic Communication|Glyph
+zh: 字形 ¦ 字体中的一个字符形状，例如一个字母、数字或符号。 ¦ 日常英语中：不是常用词。 ¦ “&”符号是这种字体中的一个字形。
+pl: Glif (glyph) ¦ Kształt pojedynczego znaku w kroju pisma, na przykład litera, cyfra lub symbol. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Znak & jest glifem w kroju pisma.
+ur: گلف (Glyph) ¦ ٹائپ فیس میں ایک حرف کی شکل، جیسے حرف، عدد یا علامت۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ علامت & اس ٹائپ فیس میں ایک گلف ہے۔
+ar: الرمز الخطي (Glyph) ¦ شكل حرف واحد في نوع خط، مثل حرف أو رقم أو رمز. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ الرمز & هو رمز خطي في هذا الخط.
+uk: Гліф (glyph) ¦ Форма одного знака в гарнітурі, наприклад літери, цифри чи символу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Амперсанд (&) — гліф у гарнітурі.
+## Graphic Communication|Gradient fill
+zh: 渐变填充 ¦ 在一个形状或背景上从一种颜色平滑过渡到另一种颜色。 ¦ 日常英语中：不是常用短语。gradient 也指坡的陡度。 ¦ 天空使用从深蓝到浅蓝的渐变填充。
+pl: Wypełnienie gradientowe ¦ Płynne przejście z jednego koloru w drugi na kształcie lub tle. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Gradient” to też nachylenie zbocza. ¦ Niebo ma wypełnienie gradientowe od ciemnego do jasnego błękitu.
+ur: گریڈینٹ فل (Gradient fill) ¦ کسی شکل یا پس منظر میں ایک رنگ سے دوسرے رنگ میں ہموار تبدیلی۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ gradient کا مطلب ڈھلوان کی ڈھال بھی ہے۔ ¦ آسمان میں گہرے نیلے سے ہلکے نیلے تک گریڈینٹ فل ہے۔
+ar: التعبئة المتدرجة (Gradient fill) ¦ تحوّل سلس من لون إلى آخر عبر شكل أو خلفية. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «gradient» أيضًا انحدار المنحدر. ¦ للسماء تعبئة متدرجة من الأزرق الداكن إلى الفاتح.
+uk: Градієнтна заливка ¦ Плавний перехід від одного кольору до іншого по формі чи тлу. ¦ У звичайній англійській: це не поширена фраза. Gradient також означає крутизну схилу. ¦ Небо має градієнтну заливку від темно-синього до світло-синього.
+## Graphic Communication|Graphic awareness
+zh: 图形意识 ¦ 理解元素、版面和颜色如何影响图形所传达的信息。 ¦  ¦ 图形意识帮助你选择清晰的颜色。
+pl: Świadomość graficzna ¦ Rozumienie, jak elementy, układ i kolor wpływają na przekaz grafiki. ¦  ¦ Świadomość graficzna pomaga wybrać czytelny kolor.
+ur: گرافک آگاہی (Graphic awareness) ¦ یہ سمجھنا کہ عناصر، لے آؤٹ اور رنگ گرافک کے پیغام پر کیسے اثر ڈالتے ہیں۔ ¦  ¦ گرافک آگاہی واضح رنگ چننے میں مدد دیتی ہے۔
+ar: الوعي الرسومي (Graphic awareness) ¦ فهم كيف تؤثر العناصر والتخطيط واللون في رسالة الرسم. ¦  ¦ يساعدك الوعي الرسومي على اختيار لون واضح.
+uk: Графічна обізнаність ¦ Розуміння того, як елементи, макет і колір впливають на повідомлення графіки. ¦  ¦ Графічна обізнаність допомагає вибрати чіткий колір.
+## Graphic Communication|Graphic communication
+zh: 图形传达（图形交流） ¦ 使用图纸、图表、字体和数字媒体来分享技术、商业或创意信息。 ¦  ¦ 地图是一种图形传达。
+pl: Komunikacja graficzna ¦ Używanie rysunków, diagramów, kroju pisma i mediów cyfrowych do dzielenia się informacjami technicznymi, handlowymi lub twórczymi. ¦  ¦ Mapa jest formą komunikacji graficznej.
+ur: گرافک کمیونیکیشن (Graphic communication) ¦ ڈرائنگز، خاکوں، ٹائپ اور ڈیجیٹل میڈیا سے تکنیکی، کاروباری یا تخلیقی معلومات بانٹنا۔ ¦  ¦ نقشہ گرافک کمیونیکیشن کی ایک شکل ہے۔
+ar: التواصل الرسومي (Graphic communication) ¦ استخدام الرسوم والمخططات والخطوط والوسائط الرقمية لمشاركة معلومات تقنية أو تجارية أو إبداعية. ¦  ¦ الخريطة شكل من أشكال التواصل الرسومي.
+uk: Графічна комунікація ¦ Використання малюнків, діаграм, шрифтів і цифрових медіа для обміну технічною, комерційною чи творчою інформацією. ¦  ¦ Карта — форма графічної комунікації.
+## Graphic Communication|Graphic communication standards
+zh: 图形传达标准 ¦ 大家同意的规定，例如 BS 8888，使图纸清晰并在各处一致。 ¦  ¦ 这张图纸遵循图形传达标准。
+pl: Normy komunikacji graficznej ¦ Uzgodnione zasady, takie jak BS 8888, dzięki którym rysunki są jasne i wszędzie takie same. ¦  ¦ Rysunek jest zgodny z normami komunikacji graficznej.
+ur: گرافک کمیونیکیشن کے معیارات (Graphic communication standards) ¦ طے شدہ قواعد، جیسے BS 8888، تاکہ ڈرائنگز واضح اور ہر جگہ ایک جیسی ہوں۔ ¦  ¦ ڈرائنگ گرافک کمیونیکیشن کے معیارات پر چلتی ہے۔
+ar: معايير التواصل الرسومي (Graphic communication standards) ¦ قواعد متفق عليها، مثل BS 8888، تجعل الرسوم واضحة ومتطابقة في كل مكان. ¦  ¦ يتبع الرسم معايير التواصل الرسومي.
+uk: Стандарти графічної комунікації ¦ Узгоджені правила, як-от BS 8888, що роблять креслення чіткими й однаковими всюди. ¦  ¦ Креслення відповідає стандартам графічної комунікації.
+## Graphic Communication|Graphic communication technology
+zh: 图形传达技术 ¦ 图形传达中使用的软件、CAD/CAM 工具和印刷设备。 ¦  ¦ CAD 软件是图形传达技术。
+pl: Technologia komunikacji graficznej ¦ Oprogramowanie, narzędzia CAD/CAM i sprzęt drukarski używane w komunikacji graficznej. ¦  ¦ Oprogramowanie CAD jest technologią komunikacji graficznej.
+ur: گرافک کمیونیکیشن ٹیکنالوجی (Graphic communication technology) ¦ گرافک کمیونیکیشن میں استعمال ہونے والا سافٹ ویئر، CAD/CAM اوزار اور چھپائی کا سامان۔ ¦  ¦ CAD سافٹ ویئر گرافک کمیونیکیشن ٹیکنالوجی ہے۔
+ar: تقنية التواصل الرسومي (Graphic communication technology) ¦ البرمجيات وأدوات CAD/CAM ومعدات الطباعة المستخدمة في التواصل الرسومي. ¦  ¦ برنامج CAD هو تقنية تواصل رسومي.
+uk: Технології графічної комунікації ¦ Програми, інструменти CAD/CAM і друкарське обладнання, що використовуються в графічній комунікації. ¦  ¦ Програма CAD — технологія графічної комунікації.
+## Graphic Communication|Graphic display
+zh: 图形展示 ¦ 展示设计作品的展示板、海报或屏幕版面。 ¦  ¦ 图形展示显示了图纸和渲染图。
+pl: Prezentacja graficzna ¦ Plansza prezentacyjna, plakat lub układ ekranu pokazujący prace projektowe. ¦  ¦ Prezentacja graficzna pokazuje rysunki i wizualizację.
+ur: گرافک ڈسپلے (Graphic display) ¦ پریزنٹیشن بورڈ، پوسٹر یا اسکرین لے آؤٹ جو ڈیزائن کا کام دکھاتا ہے۔ ¦  ¦ گرافک ڈسپلے ڈرائنگز اور رینڈرنگ دکھاتا ہے۔
+ar: العرض الرسومي (Graphic display) ¦ لوح عرض أو ملصق أو تخطيط شاشة يعرض أعمال التصميم. ¦  ¦ يعرض العرض الرسومي الرسوم والتجسيم.
+uk: Графічний показ ¦ Презентаційна дошка, плакат чи макет екрана, що показує дизайнерську роботу. ¦  ¦ Графічний показ містить креслення й візуалізацію.
+## Graphic Communication|Graphic form
+zh: 图形形式 ¦ 为呈现信息而选择的样式或类型，例如正投影图、海报或图表。 ¦  ¦ 这个图形形式是爆炸图。
+pl: Forma graficzna ¦ Styl lub rodzaj wybrany do przedstawienia informacji, na przykład rysunek ortogonalny, plakat lub diagram. ¦  ¦ Formą graficzną jest rysunek rozstrzelony.
+ur: گرافک فارم (Graphic form) ¦ معلومات پیش کرنے کے لیے چُنا گیا انداز یا قسم، جیسے آرتھوگرافک ڈرائنگ، پوسٹر یا خاکہ۔ ¦  ¦ گرافک فارم ایکسپلوڈڈ ویو ہے۔
+ar: الشكل الرسومي (Graphic form) ¦ الأسلوب أو النوع المختار لعرض المعلومات، مثل الرسم المتعامد أو الملصق أو المخطط. ¦  ¦ الشكل الرسومي هنا منظر مفكَّك.
+uk: Графічна форма ¦ Стиль чи тип, вибраний для подання інформації, наприклад ортогональне креслення, плакат чи діаграма. ¦  ¦ Графічна форма — розібраний вигляд.
+## Graphic Communication|Graphic item
+zh: 图形项目 ¦ 页面上的一个视觉元素，例如标题、文本框或照片。 ¦  ¦ 标志是一个图形项目。
+pl: Element graficzny ¦ Jeden element wizualny na stronie, na przykład nagłówek, ramka tekstowa lub zdjęcie. ¦  ¦ Logo jest elementem graficznym.
+ur: گرافک آئٹم (Graphic item) ¦ صفحے پر ایک بصری عنصر، جیسے عنوان، ٹیکسٹ فریم یا تصویر۔ ¦  ¦ لوگو ایک گرافک آئٹم ہے۔
+ar: عنصر رسومي (Graphic item) ¦ عنصر بصري واحد في الصفحة، مثل عنوان أو إطار نص أو صورة. ¦  ¦ الشعار عنصر رسومي.
+uk: Графічний елемент ¦ Один візуальний елемент на сторінці, наприклад заголовок, текстова рамка чи фотографія. ¦  ¦ Логотип — графічний елемент.
+## Graphic Communication|Graphic media
+zh: 图形媒材 ¦ 制作图形所用的材料和工具，例如铅笔、马克笔、纸张、CAD 和桌面排版。 ¦ 日常英语中：media 指新闻、电视和网站（媒体）。 ¦ 马克笔是一种图形媒材。
+pl: Media graficzne ¦ Materiały i narzędzia używane do tworzenia grafiki, takie jak ołówki, markery, papier, CAD i DTP. ¦ W zwykłym angielskim: „media” to wiadomości, telewizja i strony internetowe. ¦ Marker jest medium graficznym.
+ur: گرافک میڈیا (Graphic media) ¦ گرافکس بنانے کا مواد اور اوزار، جیسے پنسلیں، مارکر، کاغذ، CAD اور DTP۔ ¦ عام انگریزی میں: media کا مطلب خبریں، ٹیلی ویژن اور ویب سائٹس ہے۔ ¦ مارکر ایک گرافک میڈیا ہے۔
+ar: وسائط الرسم (Graphic media) ¦ المواد والأدوات المستخدمة لإنشاء الرسوم، مثل أقلام الرصاص والماركرات والورق وCAD وDTP. ¦ في الإنجليزية اليومية: «media» تعني الأخبار والتلفزيون والمواقع. ¦ القلم الماركر من وسائط الرسم.
+uk: Графічні матеріали (graphic media) ¦ Матеріали й інструменти для створення графіки, як-от олівці, маркери, папір, CAD і DTP. ¦ У звичайній англійській: media — новини, телебачення й сайти. ¦ Маркер — графічний матеріал.
+## Graphic Communication|Graphic type
+zh: 图形类型 ¦ 图形的一种类别，例如初步图、生产图、宣传图或信息图。 ¦  ¦ 海报是一种宣传类的图形类型。
+pl: Rodzaj grafiki ¦ Kategoria grafiki, na przykład wstępna, produkcyjna, promocyjna lub informacyjna. ¦  ¦ Plakat jest promocyjnym rodzajem grafiki.
+ur: گرافک کی قسم (Graphic type) ¦ گرافک کا زمرہ، جیسے ابتدائی، پیداواری، تشہیری یا معلوماتی۔ ¦  ¦ پوسٹر تشہیری قسم کا گرافک ہے۔
+ar: نوع الرسم (Graphic type) ¦ فئة من الرسوم، مثل التمهيدي أو الإنتاجي أو الترويجي أو المعلوماتي. ¦  ¦ الملصق نوع رسم ترويجي.
+uk: Тип графіки ¦ Категорія графіки, наприклад попередня, виробнича, рекламна чи інформаційна. ¦  ¦ Плакат — рекламний тип графіки.
+## Graphic Communication|Graphics tablet
+zh: 数位板（绘图板） ¦ 一块带笔的平板。你在上面画，图就出现在屏幕上。 ¦ 日常英语中：tablet 也可以指小型电脑（平板）或药片。 ¦ 用数位板徒手画草图。
+pl: Tablet graficzny ¦ Płaska podkładka z piórem. Rysujesz na niej, a rysunek pojawia się na ekranie. ¦ W zwykłym angielskim: „tablet” to też mały komputer albo tabletka (lek). ¦ Użyj tabletu graficznego do szkicowania odręcznego.
+ur: گرافکس ٹیبلٹ (Graphics tablet) ¦ قلم والی چپٹی پیڈ۔ آپ اس پر ڈرا کرتے ہیں اور ڈرائنگ اسکرین پر نظر آتی ہے۔ ¦ عام انگریزی میں: tablet چھوٹا کمپیوٹر یا دوا کی گولی بھی ہو سکتا ہے۔ ¦ ہاتھ سے خاکہ بنانے کے لیے گرافکس ٹیبلٹ استعمال کریں۔
+ar: لوح الرسم الرقمي (Graphics tablet) ¦ لوح مسطح مع قلم. ترسم عليه فيظهر الرسم على الشاشة. ¦ في الإنجليزية اليومية: «tablet» قد تعني حاسوبًا صغيرًا (لوحي) أو قرص دواء. ¦ استخدم لوح الرسم الرقمي للرسم التخطيطي باليد.
+uk: Графічний планшет ¦ Плоский планшет із пером. Ви малюєте на ньому, і малюнок з'являється на екрані. ¦ У звичайній англійській: tablet — також малий комп'ютер або таблетка. ¦ Використайте графічний планшет для ескізів від руки.
+## Graphic Communication|Grid
+zh: 网格（版面网格） ¦ 一套不打印的线条框架，用来对齐栏、页边距和图形。 ¦ 日常英语中：方格组成的图案，或者电网。 ¦ 用三栏网格来放置文字和图片。
+pl: Siatka (grid) ¦ Układ niedrukowanych linii pomocniczych do wyrównywania szpalt, marginesów i grafiki. ¦ W zwykłym angielskim: wzór z kwadratów albo sieć elektryczna. ¦ Użyj siatki trzyszpaltowej, aby rozmieścić tekst i obrazy.
+ur: گرڈ (Grid) ¦ نہ چھپنے والی لکیروں کا ڈھانچہ جو کالموں، حاشیوں اور گرافکس کو سیدھ میں لانے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: چوکور خانوں کا نمونہ، یا بجلی کا نیٹ ورک۔ ¦ متن اور تصاویر رکھنے کے لیے تین کالم کا گرڈ استعمال کریں۔
+ar: الشبكة (Grid) ¦ إطار من خطوط غير مطبوعة يُستخدم لمحاذاة الأعمدة والهوامش والرسوم. ¦ في الإنجليزية اليومية: نمط من المربعات، أو شبكة الكهرباء. ¦ استخدم شبكة من ثلاثة أعمدة لوضع النص والصور.
+uk: Сітка (grid) ¦ Каркас із недрукованих ліній для вирівнювання колонок, полів і графіки. ¦ У звичайній англійській: візерунок із квадратів або електромережа. ¦ Використайте трьохколонкову сітку, щоб розмістити текст і зображення.
+## Graphic Communication|Grid structure
+zh: 网格结构 ¦ 对栏、行、页边距和栏间距的规划布置，用来组织版面。 ¦  ¦ 这本杂志使用四栏网格结构。
+pl: Struktura siatki ¦ Zaplanowany układ szpalt, wierszy, marginesów i odstępów między szpaltami, który porządkuje układ strony. ¦  ¦ Magazyn używa czteroszpaltowej struktury siatki.
+ur: گرڈ ڈھانچہ (Grid structure) ¦ کالموں، قطاروں، حاشیوں اور درمیانی خالی جگہوں (gutters) کی منصوبہ بند ترتیب جو لے آؤٹ کو منظم کرتی ہے۔ ¦  ¦ رسالہ چار کالم کا گرڈ ڈھانچہ استعمال کرتا ہے۔
+ar: بنية الشبكة (Grid structure) ¦ الترتيب المخطَّط للأعمدة والصفوف والهوامش والمسافات بين الأعمدة الذي ينظّم التخطيط. ¦  ¦ تستخدم المجلة بنية شبكة من أربعة أعمدة.
+uk: Структура сітки ¦ Спланований розподіл колонок, рядків, полів і проміжків, що організовує макет. ¦  ¦ Журнал використовує структуру сітки з чотирьох колонок.
+## Graphic Communication|Guide
+zh: 参考线 ¦ 一条不打印的线，你把它拖到页面上用来对齐对象。 ¦ 日常英语中：带你参观某个地方的人（导游）。 ¦ 拖出一条参考线来标出页边距的位置。
+pl: Prowadnica (guide) ¦ Niedrukowana linia, którą przeciągasz na stronę, aby wyrównać obiekty. ¦ W zwykłym angielskim: przewodnik, osoba oprowadzająca po miejscu. ¦ Przeciągnij prowadnicę, aby zaznaczyć margines.
+ur: گائیڈ (Guide) ¦ نہ چھپنے والی لکیر جسے آپ صفحے پر کھینچ کر چیزوں کو سیدھ میں لاتے ہیں۔ ¦ عام انگریزی میں: وہ شخص جو آپ کو کسی جگہ کی سیر کراتا ہے۔ ¦ حاشیہ نشان زد کرنے کے لیے ایک گائیڈ کھینچیں۔
+ar: خط الإرشاد (Guide) ¦ خط غير مطبوع تسحبه إلى الصفحة لمحاذاة العناصر. ¦ في الإنجليزية اليومية: شخص يُرشدك في مكان (دليل). ¦ اسحب خط إرشاد لتحديد موضع الهامش.
+uk: Напрямна (guide) ¦ Недрукована лінія, яку перетягують на сторінку, щоб вирівняти об'єкти. ¦ У звичайній англійській: людина, що проводить екскурсію. ¦ Перетягніть напрямну, щоб позначити поле.
+## Graphic Communication|Handle
+zh: 控制点（手柄） ¦ 选中的框或形状边缘上的小方块，拖动它可以改变大小。 ¦ 日常英语中：门或杯子上用来握的部分（把手）。 ¦ 拖动角上的控制点把图片放大。
+pl: Uchwyt (handle) ¦ Mały kwadracik na krawędzi zaznaczonej ramki lub kształtu. Przeciągasz go, aby zmienić rozmiar. ¦ W zwykłym angielskim: część drzwi lub kubka, którą się trzyma. ¦ Przeciągnij uchwyt w rogu, aby powiększyć obraz.
+ur: ہینڈل (Handle) ¦ منتخب فریم یا شکل کے کنارے پر چھوٹا چوکور نشان۔ آپ اسے کھینچ کر سائز بدلتے ہیں۔ ¦ عام انگریزی میں: دروازے یا پیالے کا وہ حصہ جسے پکڑتے ہیں۔ ¦ تصویر کو بڑا کرنے کے لیے کونے کا ہینڈل کھینچیں۔
+ar: المقبض (Handle) ¦ مربع صغير على حافة إطار أو شكل محدد. تسحبه لتغيير الحجم. ¦ في الإنجليزية اليومية: الجزء الذي تمسكه في الباب أو الكوب. ¦ اسحب مقبض الزاوية لتكبير الصورة.
+uk: Маркер зміни розміру (handle) ¦ Маленький квадратик на краю виділеної рамки чи форми. Його перетягують, щоб змінити розмір. ¦ У звичайній англійській: ручка дверей чи чашки. ¦ Перетягніть кутовий маркер, щоб збільшити малюнок.
+## Graphic Communication|Hardware
+zh: 硬件 ¦ 计算机系统的实体部分，例如显示器、鼠标和扫描仪。 ¦ 日常英语中：商店里卖的工具和金属物件（五金）。 ¦ 鼠标和显示器是硬件。
+pl: Sprzęt komputerowy (hardware) ¦ Fizyczne części systemu komputerowego, na przykład monitor, mysz i skaner. ¦ W zwykłym angielskim: narzędzia i metalowe przedmioty sprzedawane w sklepie. ¦ Mysz i monitor są sprzętem.
+ur: ہارڈ ویئر (Hardware) ¦ کمپیوٹر سسٹم کے مادی حصے، جیسے مانیٹر، ماؤس اور اسکینر۔ ¦ عام انگریزی میں: دکان میں بکنے والے اوزار اور دھات کی چیزیں۔ ¦ ماؤس اور مانیٹر ہارڈ ویئر ہیں۔
+ar: العتاد (Hardware) ¦ الأجزاء المادية لنظام الحاسوب، مثل الشاشة والفأرة والماسح الضوئي. ¦ في الإنجليزية اليومية: أدوات وأغراض معدنية تُباع في متجر (عدّة). ¦ الفأرة والشاشة من العتاد.
+uk: Апаратне забезпечення (hardware) ¦ Фізичні частини комп'ютерної системи, наприклад монітор, миша й сканер. ¦ У звичайній англійській: інструменти й металеві вироби, що продаються в магазині. ¦ Миша й монітор — апаратне забезпечення.
+## Graphic Communication|Hazard
+zh: 危险源（隐患） ¦ 可能伤到你的东西，例如拖在地上的电线、刺眼的反光或锋利的美工刀。 ¦ 日常英语中：与日常含义相同：危险。 ¦ 拖在地上的电线是一个危险源。
+pl: Zagrożenie (hazard) ¦ Coś, co może cię skrzywdzić, na przykład leżący kabel, odblask lub ostry nóż do papieru. ¦ Tak samo jak w zwykłym angielskim: niebezpieczeństwo. ¦ Leżący kabel jest zagrożeniem.
+ur: خطرہ (Hazard) ¦ ایسی چیز جو آپ کو نقصان پہنچا سکے، جیسے زمین پر پڑی تار، چکاچوند یا تیز کرافٹ چاقو۔ ¦ عام انگریزی میں: وہی مطلب: خطرہ۔ ¦ زمین پر پڑی تار ایک خطرہ ہے۔
+ar: الخطر (Hazard) ¦ شيء قد يؤذيك، مثل سلك ممدود أو وهج أو سكين حرفية حادة. ¦ في الإنجليزية اليومية: المعنى نفسه: خطر. ¦ السلك الممدود على الأرض خطر.
+uk: Небезпека (hazard) ¦ Те, що може вас поранити, наприклад кабель на підлозі, відблиск чи гострий макетний ніж. ¦ У звичайній англійській: те саме: небезпека. ¦ Кабель на підлозі — небезпека.
+## Graphic Communication|Header
+zh: 页眉 ¦ 页面顶部的一行文字或页码，每一页都重复出现。 ¦ 日常英语中：用头去顶球。 ¦ 页眉在每一页上显示杂志的名称。
+pl: Nagłówek strony (header) ¦ Wiersz tekstu lub numer strony na górze strony. Powtarza się na każdej stronie. ¦ W zwykłym angielskim: uderzenie piłki głową. ¦ Nagłówek strony pokazuje tytuł magazynu na każdej stronie.
+ur: ہیڈر (Header) ¦ صفحے کے اوپر متن کی لکیر یا صفحہ نمبر۔ یہ ہر صفحے پر دہرایا جاتا ہے۔ ¦ عام انگریزی میں: گیند کو سر سے مارنا۔ ¦ ہیڈر ہر صفحے پر رسالے کا عنوان دکھاتا ہے۔
+ar: الترويسة (Header) ¦ سطر نص أو رقم صفحة في أعلى الصفحة. تتكرر في كل صفحة. ¦ في الإنجليزية اليومية: ضرب الكرة بالرأس. ¦ تُظهر الترويسة اسم المجلة في كل صفحة.
+uk: Колонтитул угорі (header) ¦ Рядок тексту чи номер сторінки вгорі сторінки. Повторюється на кожній сторінці. ¦ У звичайній англійській: удар по м'ячу головою. ¦ Верхній колонтитул показує назву журналу на кожній сторінці.
+## Graphic Communication|Heading
+zh: 标题（小标题） ¦ 位于某一部分上方的一行较大或较粗的文字，告诉读者这一部分讲什么。 ¦ 日常英语中：与日常含义相同：文章上方的标题。 ¦ 标题是 24 磅粗体。
+pl: Nagłówek (heading) ¦ Wiersz tekstu nad sekcją, większą lub pogrubioną czcionką. Mówi czytelnikowi, o czym jest sekcja. ¦ Tak samo jak w zwykłym angielskim: tytuł nad tekstem. ¦ Nagłówek ma 24 pt, pogrubiony.
+ur: عنوان (Heading) ¦ کسی حصے کے اوپر بڑے یا موٹے ٹائپ میں متن کی لکیر۔ یہ قاری کو بتاتی ہے کہ حصہ کس بارے میں ہے۔ ¦ عام انگریزی میں: وہی مطلب: تحریر کے اوپر کا عنوان۔ ¦ عنوان 24 پوائنٹ موٹا ہے۔
+ar: العنوان (Heading) ¦ سطر نص فوق قسم، بخط أكبر أو أغمق. تخبر القارئ عن موضوع القسم. ¦ في الإنجليزية اليومية: المعنى نفسه: عنوان فوق نص. ¦ العنوان بحجم 24 نقطة غامق.
+uk: Заголовок (heading) ¦ Рядок тексту над розділом, більшим чи жирнішим шрифтом. Каже читачеві, про що розділ. ¦ У звичайній англійській: те саме: назва над текстом. ¦ Заголовок — 24 пт, напівжирний.
+## Graphic Communication|Helix
+zh: 螺旋线（螺旋） ¦ 一条三维曲线，以固定的螺距绕着轴线盘旋，像弹簧或螺纹。 ¦ 日常英语中：不是常用词。 ¦ 沿着螺旋线扫掠一个圆，做出弹簧模型。
+pl: Linia śrubowa (helix) ¦ Krzywa 3D, która owija się wokół osi ze stałym skokiem, jak sprężyna lub gwint. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Przeciągnij okrąg wzdłuż linii śrubowej, aby zamodelować sprężynę.
+ur: ہیلکس / پیچ دار منحنی (Helix) ¦ تین ابعادی منحنی جو ایک مقررہ فاصلے (pitch) کے ساتھ محور کے گرد لپٹتی ہے، جیسے اسپرنگ یا پیچ کا دھاگا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اسپرنگ کا ماڈل بنانے کے لیے دائرے کو ہیلکس کے ساتھ سویپ کریں۔
+ar: اللولب (Helix) ¦ منحنى ثلاثي الأبعاد يلتف حول محور بخطوة ثابتة، مثل النابض أو سنّ المسمار. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اكنس دائرة على طول اللولب لنمذجة نابض.
+uk: Гвинтова лінія (helix) ¦ 3D-крива, що обвивається навколо осі з постійним кроком, як пружина чи різьба. ¦ У звичайній англійській: це не повсякденне слово. ¦ Протягніть коло вздовж гвинтової лінії, щоб змоделювати пружину.
+## Graphic Communication|Hidden detail
+zh: 隐藏细节（虚线） ¦ 用虚线表示在该视图中看不见的边或特征。 ¦  ¦ 这些虚线就是隐藏细节。
+pl: Ukryty szczegół ¦ Linie kreskowe pokazujące krawędzie lub elementy, których nie widać w danym widoku. ¦  ¦ Linie kreskowe to ukryte szczegóły.
+ur: چھپی ہوئی تفصیل (Hidden detail) ¦ ٹوٹی ہوئی لکیریں جو ان کناروں یا خصوصیات کو دکھاتی ہیں جو اس منظر میں نظر نہیں آتیں۔ ¦  ¦ ٹوٹی ہوئی لکیریں چھپی ہوئی تفصیل ہیں۔
+ar: التفاصيل المخفية (Hidden detail) ¦ خطوط متقطعة تُظهر حوافّ أو ميزات لا يمكن رؤيتها في ذلك المنظر. ¦  ¦ الخطوط المتقطعة هي التفاصيل المخفية.
+uk: Прихована деталь ¦ Штрихові лінії, що показують ребра чи елементи, яких не видно в цьому вигляді. ¦  ¦ Штрихові лінії — це прихована деталь.
+## Graphic Communication|Hidden detail line
+zh: 隐藏线（虚线） ¦ 一条虚线，表示在该视图中看不见的边或特征。 ¦  ¦ 虚线形式的隐藏线显示了里面的孔。
+pl: Linia niewidoczna (hidden detail line) ¦ Linia kreskowa pokazująca krawędź lub element, którego nie widać w danym widoku. ¦  ¦ Kreskowa linia niewidoczna pokazuje otwór w środku.
+ur: چھپی ہوئی تفصیل کی لکیر (Hidden detail line) ¦ ٹوٹی ہوئی لکیر جو اس کنارے یا خصوصیت کو دکھاتی ہے جو اس منظر میں نظر نہیں آتی۔ ¦  ¦ ٹوٹی ہوئی لکیر اندر کا سوراخ دکھاتی ہے۔
+ar: خط التفاصيل المخفية (Hidden detail line) ¦ خط متقطع يُظهر حافة أو ميزة لا يمكن رؤيتها في ذلك المنظر. ¦  ¦ يُظهر الخط المتقطع الثقب في الداخل.
+uk: Лінія прихованої деталі ¦ Штрихова лінія, що показує ребро чи елемент, якого не видно в цьому вигляді. ¦  ¦ Штрихова лінія показує отвір усередині.
+## Graphic Communication|Hierarchy
+zh: 层级（视觉层次） ¦ 按大小、粗细、颜色和位置来安排各项内容，让观看者先读最重要的内容。 ¦ 日常英语中：从最重要到最不重要排列的一列人或事物。 ¦ 大标题位于层级的最顶端。
+pl: Hierarchia ¦ Porządkowanie elementów według rozmiaru, grubości, koloru i położenia, aby odbiorca najpierw czytał to, co najważniejsze. ¦ W zwykłym angielskim: lista osób lub rzeczy od najważniejszej do najmniej ważnej. ¦ Duży nagłówek jest na szczycie hierarchii.
+ur: درجہ بندی (Hierarchy) ¦ چیزوں کو سائز، موٹائی، رنگ اور جگہ کے مطابق ترتیب دینا تاکہ دیکھنے والا سب سے اہم چیز پہلے پڑھے۔ ¦ عام انگریزی میں: لوگوں یا چیزوں کی فہرست سب سے اہم سے کم اہم تک۔ ¦ بڑا عنوان درجہ بندی کی چوٹی پر ہے۔
+ar: التسلسل الهرمي (Hierarchy) ¦ ترتيب العناصر حسب الحجم والسُّمك واللون والموضع ليقرأ المشاهد الأهم أولًا. ¦ في الإنجليزية اليومية: قائمة بأشخاص أو أشياء من الأهم إلى الأقل أهمية. ¦ العنوان الكبير في أعلى التسلسل الهرمي.
+uk: Ієрархія ¦ Упорядкування елементів за розміром, жирністю, кольором і розташуванням, щоб глядач спершу прочитав найважливіше. ¦ У звичайній англійській: перелік людей чи речей від найважливішого до найменш важливого. ¦ Великий заголовок — на вершині ієрархії.

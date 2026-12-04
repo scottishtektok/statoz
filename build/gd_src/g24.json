@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Right prism",
+"term": "Right prism",
+"simple": "A prism whose sides are at 90 degrees to its top and bottom faces.",
+"everyday": "In everyday English: right can also mean correct.",
+"example": "A box is a right prism."
+},
+{
+"k": "Graphic Communication|Risk",
+"term": "Risk",
+"simple": "How likely it is that a hazard will cause harm, and how serious the harm would be.",
+"everyday": "Same as everyday English: a chance of something bad.",
+"example": "The risk of tripping on the cable is high."
+},
+{
+"k": "Graphic Communication|Risk assessment",
+"term": "Risk assessment",
+"simple": "Looking for hazards, deciding how big the risk is and deciding how to reduce it before starting work.",
+"everyday": "Not an everyday phrase.",
+"example": "The risk assessment says to wear goggles when cutting."
+},
+{
+"k": "Graphic Communication|Rotate",
+"term": "Rotate",
+"simple": "To turn an object, a model or a view around a centre point or axis by an angle.",
+"everyday": "Same as everyday English: to turn around.",
+"example": "Rotate the shape by 90 degrees."
+},
+{
+"k": "Graphic Communication|Ruled surface",
+"term": "Ruled surface",
+"simple": "A surface made by straight lines joining matching points on two curves or edges.",
+"everyday": "Not an everyday phrase. \"Ruled\" here does not mean ruled with a ruler.",
+"example": "A ruled surface joins the top curve to the bottom curve with straight lines."
+},
+{
+"k": "Graphic Communication|Ruler",
+"term": "Ruler",
+"simple": "A straight measuring tool, marked in millimetres, used to measure lengths and draw straight lines.",
+"everyday": "In everyday English: a king or queen.",
+"example": "Use a ruler to measure the line."
+},
+{
+"k": "Graphic Communication|Running headline",
+"term": "Running headline",
+"simple": "A line of type that is repeated at the top margin of every page, or of every second page.",
+"everyday": "Not an everyday phrase.",
+"example": "The running headline shows the name of the book at the top of each page."
+},
+{
+"k": "Graphic Communication|STEP",
+"term": "STEP",
+"simple": "A neutral file type for moving 3D product models between different CAD systems.",
+"everyday": "In everyday English: a movement of your foot, or one stage in a process.",
+"example": "Save the model as a STEP file to send to the manufacturer."
+},
+{
+"k": "Graphic Communication|SVG",
+"term": "SVG",
+"simple": "A vector file type (.svg). It stays sharp at any size and is used on websites and laser cutters.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Save the logo as an SVG so it can be enlarged without losing quality."
+},
+{
+"k": "Graphic Communication|Safe working",
+"term": "Safe working",
+"simple": "Following safety rules in a studio or workshop to avoid accidents or injury.",
+"everyday": "Same as everyday English.",
+"example": "Safe working includes adjusting your seat and taking screen breaks."
+},
+{
+"k": "Graphic Communication|Safe working practice",
+"term": "Safe working practice",
+"simple": "Safety routines, such as setting the monitor height, taking breaks and using a safety rule when cutting.",
+"everyday": "Same as everyday English.",
+"example": "Cut paper on a mat to follow safe working practice."
+},
+{
+"k": "Graphic Communication|Sans serif",
+"term": "Sans serif",
+"simple": "Type with no serifs, so the ends of the letters are plain. Arial and Helvetica are sans serif typefaces.",
+"everyday": "In French, \"sans\" means \"without\".",
+"example": "Use a sans serif typeface for the title because it is clear and plain."
+},
+{
+"k": "Graphic Communication|Sans serif font",
+"term": "Sans serif font",
+"simple": "A font with no serifs, so the ends of the letters are plain. Arial is a sans serif font.",
+"everyday": "In French, \"sans\" means \"without\".",
+"example": "Use a sans serif font for the heading."
+},
+{
+"k": "Graphic Communication|Sans serif type",
+"term": "Sans serif type",
+"simple": "Type with no serifs, so the ends of the letters are plain. Arial and Helvetica are sans serif typefaces.",
+"everyday": "In French, \"sans\" means \"without\".",
+"example": "Sans serif type is easy to read on a screen."
+},
+{
+"k": "Graphic Communication|Saturation",
+"term": "Saturation",
+"simple": "How strong and bright a colour is. A colour with high saturation is vivid and pure. A colour with low saturation looks dull and grey.",
+"everyday": "In everyday English: completely wet.",
+"example": "A red traffic sign has high saturation. A faded red brick has low saturation."
+},
+{
+"k": "Graphic Communication|Scale rule",
+"term": "Scale rule",
+"simple": "A special ruler with several scales, such as 1:20 or 1:50, so you can measure drawings at those scales.",
+"everyday": "In everyday English: scale can mean the skin of a fish.",
+"example": "Use a scale rule to measure the plan at 1:50."
+},
+{
+"k": "Graphic Communication|Scanner",
+"term": "Scanner",
+"simple": "A device that turns a paper drawing, sketch or photograph into a digital file.",
+"everyday": "Same as everyday English.",
+"example": "Use a scanner to put the hand drawing on the computer."
+},
+{
+"k": "Graphic Communication|Scene",
+"term": "Scene",
+"simple": "The complete 3D set-up for a render, with the model, the ground, the background, materials, lights and camera.",
+"everyday": "In everyday English: part of a film or play, or a place where something happened.",
+"example": "Place the model in a scene with a plain white background."
+},
+{
+"k": "Graphic Communication|Script font",
+"term": "Script font",
+"simple": "A font that looks like joined-up handwriting.",
+"everyday": "In everyday English: the written words of a play or film.",
+"example": "A script font on an invitation looks elegant, but it is hard to read in long paragraphs."
+},
+{
+"k": "Graphic Communication|Section",
+"term": "Section",
+"simple": "A drawing that shows the inside of an object, as if a cutting plane had cut through it. A line on the main view shows where the cutting plane is.",
+"everyday": "In everyday English: one part of something bigger, like a section of a book.",
+"example": "A section through a cup shows how thick the walls are and the empty space inside."
+},
+{
+"k": "Graphic Communication|Section hatching",
+"term": "Section hatching",
+"simple": "Thin lines drawn at 45 degrees on a section. They show the material that the cutting plane has cut through.",
+"everyday": "Not an everyday phrase.",
+"example": "Section hatching fills the cut surface."
+},
+{
+"k": "Graphic Communication|Section symbol",
+"term": "Section symbol",
+"simple": "The arrows and letters, such as A-A, at the ends of a cutting plane line. They show where the cut is and the direction you look.",
+"everyday": "Not an everyday phrase.",
+"example": "The section symbol A-A shows where the cutting plane is."
+},
+{
+"k": "Graphic Communication|Sectional shape",
+"term": "Sectional shape",
+"simple": "The shape of the cut face where a cutting plane passes through a solid.",
+"everyday": "Not an everyday phrase.",
+"example": "The sectional shape of the cylinder is a circle."
+},
+{
+"k": "Graphic Communication|Sectional view",
+"term": "Sectional view",
+"simple": "A view that shows the inside of an object as if it has been cut by a cutting plane.",
+"everyday": "In everyday English: a section is one part of something.",
+"example": "The sectional view shows the thickness of the walls."
+},
+{
+"k": "Graphic Communication|Sectioned exploded view",
+"term": "Sectioned exploded view",
+"simple": "An exploded view with part of the outside cut away to show both the order of the parts and the inside.",
+"everyday": "Not an everyday phrase.",
+"example": "The sectioned exploded view shows the parts inside the casing."
+},
+{
+"k": "Graphic Communication|Serif",
+"term": "Serif",
+"simple": "The small stroke at the end of the main stroke of a letter. Times New Roman is a typeface with serifs.",
+"everyday": "Not an everyday word.",
+"example": "The letters in a newspaper often have serifs on the ends of their strokes."
+},
+{
+"k": "Graphic Communication|Serif font",
+"term": "Serif font",
+"simple": "A font that has serifs, which are small strokes at the ends of the letters. Times New Roman is a serif font.",
+"everyday": "Not an everyday word.",
+"example": "Use a serif font for the body text of the report."
+},
+{
+"k": "Graphic Communication|Serif type",
+"term": "Serif type",
+"simple": "Type that has serifs, which are small strokes at the ends of the letters. Times New Roman is a serif typeface.",
+"everyday": "Not an everyday word.",
+"example": "Serif type is often used for long passages of text in books."
+},
+{
+"k": "Graphic Communication|Set square",
+"term": "Set square",
+"simple": "A triangle-shaped drawing tool with a right angle, used to draw lines at 90, 45, 30 or 60 degrees.",
+"everyday": "In everyday English: a square can be a shape, or an open space in a town.",
+"example": "Use a 30-60 set square to draw the isometric axes."
+},
+{
+"k": "Graphic Communication|Shadow",
+"term": "Shadow",
+"simple": "A dark area where an object blocks the light. It adds depth and realism.",
+"everyday": "Same as everyday English.",
+"example": "Add a shadow under the product so it does not look like it is floating."
+}
+]

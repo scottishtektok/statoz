@@ -1,0 +1,902 @@
+[
+{
+"k": "Engineering Science|NAND gate",
+"es": {
+"t": "Puerta NAND",
+"s": "Una puerta lógica cuya salida es 0 solo cuando todas las entradas son 1.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Con las dos entradas a 1, la salida de la puerta NAND es 0."
+}
+},
+{
+"k": "Engineering Science|Negative feedback",
+"es": {
+"t": "Realimentación negativa",
+"s": "Realimentación que reduce la diferencia entre la salida y el valor deseado.",
+"e": "En inglés cotidiano: «negative» significa malo.",
+"x": "Un termostato usa realimentación negativa para mantener estable la habitación."
+}
+},
+{
+"k": "Engineering Science|Neutral axis",
+"es": {
+"t": "Eje neutro",
+"s": "La línea de una viga en la que no hay tracción ni compresión cuando se dobla.",
+"e": "En inglés cotidiano: «neutral» significa que no está de ningún lado.",
+"x": "El eje neutro está en el centro de la viga."
+}
+},
+{
+"k": "Engineering Science|Nodal analysis",
+"es": {
+"t": "Análisis de nudos",
+"s": "Un método para hallar las fuerzas de un armazón estudiando las fuerzas en cada unión.",
+"e": "En inglés cotidiano: un «node» es un punto de conexión.",
+"x": "Usa el análisis de nudos para hallar las fuerzas de la cercha."
+}
+},
+{
+"k": "Engineering Science|Non-inverting amplifier",
+"es": {
+"t": "Amplificador no inversor",
+"s": "Un circuito con amplificador operacional que hace mayor la señal y mantiene el mismo signo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La salida de un amplificador no inversor está en fase con la entrada."
+}
+},
+{
+"k": "Engineering Science|Npn transistor",
+"es": {
+"t": "Transistor npn",
+"s": "Un transistor BJT que se activa con una tensión positiva en la base. La corriente fluye del colector al emisor.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un transistor npn se activa cuando la base está en alto."
+}
+},
+{
+"k": "Engineering Science|Open-loop control",
+"es": {
+"t": "Control en lazo abierto",
+"s": "Un sistema de control sin realimentación. No comprueba la salida.",
+"e": "En inglés cotidiano: un «loop» es una forma circular.",
+"x": "El temporizador de una tostadora es un control en lazo abierto."
+}
+},
+{
+"k": "Engineering Science|Operational amplifier",
+"es": {
+"t": "Amplificador operacional",
+"s": "Un chip que amplifica o compara tensiones. También se llama «op-amp».",
+"e": "En inglés cotidiano: una «operation» puede ser una operación quirúrgica.",
+"x": "El amplificador operacional hace mayor la señal del sensor."
+}
+},
+{
+"k": "Engineering Science|Output",
+"es": {
+"t": "Salida",
+"s": "En tu curso, la señal o la acción que sale de un sistema, como una lámpara o un motor.",
+"e": "Igual que en inglés cotidiano: lo que sale.",
+"x": "El motor es la salida."
+}
+},
+{
+"k": "Engineering Science|Pawl and ratchet",
+"es": {
+"t": "Trinquete y rueda dentada",
+"s": "Una rueda dentada y un gatillo que deja que la rueda gire en un solo sentido.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una llave de carraca funciona con un trinquete."
+}
+},
+{
+"k": "Engineering Science|Pin-jointed framework",
+"es": {
+"t": "Armazón articulado",
+"s": "Una estructura hecha de barras rectas unidas con pasadores. Las barras soportan solo tracción o compresión.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La cercha de un puente es un armazón articulado."
+}
+},
+{
+"k": "Engineering Science|Pneumatic system",
+"es": {
+"t": "Sistema neumático",
+"s": "Un sistema que usa aire comprimido para producir movimiento.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «new-matic».",
+"x": "Un sistema neumático abre la puerta del autobús."
+}
+},
+{
+"k": "Engineering Science|Point load",
+"es": {
+"t": "Carga puntual",
+"s": "Una carga que actúa en un solo punto.",
+"e": "En inglés cotidiano: un «point» es una posición.",
+"x": "Una persona de pie sobre una viga es una carga puntual."
+}
+},
+{
+"k": "Engineering Science|Power",
+"es": {
+"t": "Potencia",
+"s": "Lo rápido que se usa la energía o se realiza un trabajo. Se mide en vatios.",
+"e": "En inglés cotidiano: fuerza o control.",
+"x": "Una lámpara de 60 W usa 60 julios cada segundo."
+}
+},
+{
+"k": "Engineering Science|Process",
+"es": {
+"t": "Proceso",
+"s": "La acción de un sistema que convierte la entrada en la salida.",
+"e": "En inglés cotidiano: una serie de pasos.",
+"x": "El microcontrolador lleva a cabo el proceso."
+}
+},
+{
+"k": "Engineering Science|Proportional control",
+"es": {
+"t": "Control proporcional",
+"s": "Un método de control en el que la corrección es mayor cuanto mayor es el error.",
+"e": "En inglés cotidiano: «proportional» significa en la misma proporción.",
+"x": "Un error mayor hace que el motor gire más rápido."
+}
+},
+{
+"k": "Engineering Science|Pulse-width modulation (PWM)",
+"es": {
+"t": "Modulación por ancho de pulso (PWM)",
+"s": "Una forma de controlar la potencia cambiando cuánto tiempo está activada una señal digital en cada ciclo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una señal PWM controla el brillo del LED."
+}
+},
+{
+"k": "Engineering Science|Rack and pinion",
+"es": {
+"t": "Piñón y cremallera",
+"s": "Un engranaje pequeño (el piñón) gira sobre una barra recta dentada (la cremallera). Convierte el giro en movimiento recto.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La dirección de piñón y cremallera hace girar las ruedas del coche."
+}
+},
+{
+"k": "Engineering Science|Radial bearing",
+"es": {
+"t": "Cojinete radial",
+"s": "Un cojinete que soporta cargas a 90 grados del eje.",
+"e": "En inglés cotidiano: «radial» significa alrededor de un centro.",
+"x": "El cojinete de una rueda es un cojinete radial."
+}
+},
+{
+"k": "Engineering Science|Reaction force",
+"es": {
+"t": "Fuerza de reacción",
+"s": "La fuerza de un apoyo que equilibra las cargas.",
+"e": "En inglés cotidiano: una «reaction» es cómo respondes.",
+"x": "Cada extremo de la viga tiene una fuerza de reacción."
+}
+},
+{
+"k": "Engineering Science|Relay",
+"es": {
+"t": "Relé",
+"s": "Un interruptor eléctrico que usa una corriente pequeña para conmutar una corriente mayor.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un relé permite que un circuito pequeño conmute un motor."
+}
+},
+{
+"k": "Engineering Science|Resistance",
+"es": {
+"t": "Resistencia",
+"s": "Cuánto se opone una pieza al paso de la corriente. Se mide en ohmios.",
+"e": "En inglés cotidiano: negarse a algo o luchar contra ello.",
+"x": "La resistencia eléctrica de este componente es de 100 ohmios."
+}
+},
+{
+"k": "Engineering Science|Resultant force",
+"es": {
+"t": "Fuerza resultante",
+"s": "Una sola fuerza que tiene el mismo efecto que varias fuerzas juntas.",
+"e": "En inglés cotidiano: un «result» es un resultado.",
+"x": "La fuerza resultante es de 5 N hacia la derecha."
+}
+},
+{
+"k": "Engineering Science|Rigid coupling",
+"es": {
+"t": "Acoplamiento rígido",
+"s": "Una pieza que une dos ejes con tanta firmeza que giran juntos sin ningún movimiento entre ellos.",
+"e": "En inglés cotidiano: «rigid» significa rígido.",
+"x": "Un acoplamiento rígido necesita ejes perfectamente alineados."
+}
+},
+{
+"k": "Engineering Science|Sankey diagram",
+"es": {
+"t": "Diagrama de Sankey",
+"s": "Un diagrama con flechas. La anchura de cada flecha muestra cuánta energía es útil o se pierde.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El diagrama de Sankey muestra un 80 % de energía útil y un 20 % de pérdida de calor."
+}
+},
+{
+"k": "Engineering Science|Saturation (Transistor / Op-amp)",
+"es": {
+"t": "Saturación (transistor / amplificador operacional)",
+"s": "Cuando un transistor está totalmente activado, o cuando la salida de un amplificador operacional está en su tensión máxima.",
+"e": "En inglés cotidiano: completamente lleno de agua.",
+"x": "El transistor está en saturación cuando la lámpara brilla al máximo."
+}
+},
+{
+"k": "Engineering Science|Second moment of area",
+"es": {
+"t": "Segundo momento de área",
+"s": "Un número que depende de la forma de una sección transversal y muestra lo bien que resiste la flexión.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una viga en I tiene un segundo momento de área alto."
+}
+},
+{
+"k": "Engineering Science|Sensor",
+"es": {
+"t": "Sensor",
+"s": "Una pieza que detecta una magnitud física, como la luz o el calor, y da una señal.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «sen-sor».",
+"x": "Un termistor es un sensor de temperatura."
+}
+},
+{
+"k": "Engineering Science|Shear force",
+"es": {
+"t": "Fuerza cortante",
+"s": "Una fuerza que actúa transversalmente sobre una pieza e intenta deslizar una capa sobre la siguiente.",
+"e": "En inglés cotidiano: «to shear» es esquilar la lana de una oveja.",
+"x": "Un perno sometido a cortante se puede cortar transversalmente."
+}
+},
+{
+"k": "Engineering Science|Shear stress",
+"es": {
+"t": "Tensión cortante",
+"s": "La fuerza por unidad de área cuando las capas de un material intentan deslizarse.",
+"e": "En inglés cotidiano: «stress» significa preocupación.",
+"x": "Tensión cortante = fuerza cortante dividida por el área."
+}
+},
+{
+"k": "Engineering Science|Shuttle valve (OR gate)",
+"es": {
+"t": "Válvula selectora (puerta OR)",
+"s": "Una válvula de aire con dos entradas y una salida. El aire de cualquiera de las dos entradas llega a la salida. Es una función OR.",
+"e": "En inglés cotidiano: un «shuttle» es un autobús o una nave espacial.",
+"x": "Una válvula selectora permite que cualquiera de los dos pulsadores ponga en marcha el cilindro."
+}
+},
+{
+"k": "Engineering Science|Single-acting cylinder",
+"es": {
+"t": "Cilindro de simple efecto",
+"s": "Un cilindro en el que el aire empuja el pistón hacia fuera y un muelle lo devuelve.",
+"e": "En inglés cotidiano: un «cylinder» es una forma de tubo.",
+"x": "Un cilindro de simple efecto tiene una sola conexión de aire."
+}
+},
+{
+"k": "Engineering Science|Solenoid valve",
+"es": {
+"t": "Electroválvula",
+"s": "Una válvula de aire o de líquido que se abre y se cierra con un electroimán.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La electroválvula controla el cilindro."
+}
+},
+{
+"k": "Engineering Science|Specific heat capacity",
+"es": {
+"t": "Capacidad calorífica específica",
+"s": "La energía necesaria para calentar 1 kg de un material 1 grado.",
+"e": "En inglés cotidiano: «heat» significa estar caliente.",
+"x": "El agua tiene una capacidad calorífica específica alta."
+}
+},
+{
+"k": "Engineering Science|Strain",
+"es": {
+"t": "Deformación unitaria",
+"s": "Cuánto se alarga un material en comparación con su longitud original.",
+"e": "En inglés cotidiano: «to strain» es esforzarse mucho.",
+"x": "Una deformación unitaria de 0,01 significa un alargamiento del 1 %."
+}
+},
+{
+"k": "Engineering Science|Stress",
+"es": {
+"t": "Tensión (esfuerzo)",
+"s": "La fuerza sobre un material dividida por su área.",
+"e": "En inglés cotidiano: sentirse preocupado.",
+"x": "Tensión = fuerza dividida por área."
+}
+},
+{
+"k": "Engineering Science|Subroutine",
+"es": {
+"t": "Subrutina",
+"s": "Un pequeño programa guardado aparte y llamado cuando lo necesita el programa principal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La subrutina hace parpadear el LED."
+}
+},
+{
+"k": "Engineering Science|Subsystem",
+"es": {
+"t": "Subsistema",
+"s": "Un sistema más pequeño que forma parte de un sistema mayor.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un sensor es un subsistema de la alarma."
+}
+},
+{
+"k": "Engineering Science|Summing amplifier",
+"es": {
+"t": "Amplificador sumador",
+"s": "Un circuito con amplificador operacional que suma dos o más tensiones.",
+"e": "En inglés cotidiano: «to sum up» significa sumar.",
+"x": "El amplificador sumador mezcla dos señales de audio."
+}
+},
+{
+"k": "Engineering Science|System",
+"es": {
+"t": "Sistema",
+"s": "Partes que trabajan juntas para hacer una tarea.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Un sistema de calefacción tiene un sensor, un controlador y una caldera."
+}
+},
+{
+"k": "Engineering Science|Tensile member",
+"es": {
+"t": "Elemento traccionado",
+"s": "Una parte de una estructura que soporta una fuerza de tracción.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El cable es un elemento traccionado."
+}
+},
+{
+"k": "Engineering Science|Tension",
+"es": {
+"t": "Tracción",
+"s": "Una fuerza de tirón que intenta alargar una pieza.",
+"e": "En inglés cotidiano: sentirse nervioso.",
+"x": "Una cuerda sometida a tracción está siendo estirada."
+}
+},
+{
+"k": "Engineering Science|Thermistor",
+"es": {
+"t": "Termistor",
+"s": "Una resistencia cuyo valor cambia con la temperatura.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un termistor se usa como sensor de calor."
+}
+},
+{
+"k": "Engineering Science|Thrust bearing",
+"es": {
+"t": "Cojinete axial",
+"s": "Un cojinete que soporta cargas en la dirección del eje.",
+"e": "En inglés cotidiano: «thrust» significa un empujón fuerte.",
+"x": "El cojinete axial impide que el eje se deslice a lo largo."
+}
+},
+{
+"k": "Engineering Science|Time delay",
+"es": {
+"t": "Retardo de tiempo",
+"s": "Una espera programada antes de la siguiente acción.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Añade un retardo de 2 segundos antes de que el motor se pare."
+}
+},
+{
+"k": "Engineering Science|Torque",
+"es": {
+"t": "Par de torsión",
+"s": "La fuerza de giro sobre un eje. Se mide en newton metro.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El motor da un par de 5 N·m."
+}
+},
+{
+"k": "Engineering Science|Transducer",
+"es": {
+"t": "Transductor",
+"s": "Un dispositivo que convierte un tipo de energía o de señal en otro.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un micrófono es un transductor."
+}
+},
+{
+"k": "Engineering Science|Truth table",
+"es": {
+"t": "Tabla de verdad",
+"s": "Una tabla con todas las entradas posibles y la salida de cada una.",
+"e": "En inglés cotidiano: una «table» es un mueble.",
+"x": "La tabla de verdad muestra que una puerta AND da 1 solo cuando las dos entradas son 1."
+}
+},
+{
+"k": "Engineering Science|Two-state feedback",
+"es": {
+"t": "Realimentación de dos estados",
+"s": "Realimentación en la que la salida solo está activada o desactivada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un termostato usa realimentación de dos estados."
+}
+},
+{
+"k": "Engineering Science|Ultimate tensile strength (UTS)",
+"es": {
+"t": "Resistencia última a la tracción (UTS)",
+"s": "La mayor tensión de tracción que un material puede soportar antes de romperse.",
+"e": "En inglés cotidiano: «ultimate» significa el máximo.",
+"x": "El acero tiene una UTS alta."
+}
+},
+{
+"k": "Engineering Science|Unidirectional restrictor",
+"es": {
+"t": "Restrictor unidireccional",
+"s": "Una válvula de aire que frena el aire en un sentido y lo deja pasar libremente en el otro.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El restrictor frena la salida del vástago del cilindro."
+}
+},
+{
+"k": "Engineering Science|Uniformly distributed load",
+"es": {
+"t": "Carga uniformemente distribuida",
+"s": "Una carga repartida de forma uniforme a lo largo de una longitud o sobre una superficie.",
+"e": "En inglés cotidiano: «uniform» significa todo igual.",
+"x": "La arena extendida de forma uniforme sobre una viga es una carga uniformemente distribuida."
+}
+},
+{
+"k": "Engineering Science|Useful energy output",
+"es": {
+"t": "Energía útil de salida",
+"s": "La parte de la energía de salida que hace el trabajo que quieres.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La energía útil de salida de una lámpara es la luz."
+}
+},
+{
+"k": "Engineering Science|Variable resistor",
+"es": {
+"t": "Resistencia variable",
+"s": "Una resistencia cuyo valor puedes cambiar.",
+"e": "En inglés cotidiano: «variable» significa que cambia.",
+"x": "Un control de volumen es una resistencia variable."
+}
+},
+{
+"k": "Engineering Science|Velocity ratio",
+"es": {
+"t": "Relación de velocidades",
+"s": "La distancia que se mueve el esfuerzo dividida por la distancia que se mueve la carga.",
+"e": "En inglés cotidiano: «velocity» significa velocidad.",
+"x": "Una relación de velocidades de 4 significa que el esfuerzo se mueve 4 veces más lejos."
+}
+},
+{
+"k": "Engineering Science|Voltage",
+"es": {
+"t": "Tensión eléctrica (voltaje)",
+"s": "El empuje que hace circular la corriente por un circuito. Se mide en voltios.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La tensión de la pila es de 9 V."
+}
+},
+{
+"k": "Engineering Science|Voltage divider",
+"es": {
+"t": "Divisor de tensión",
+"s": "Dos resistencias en serie que dan una tensión de salida menor a partir de una alimentación.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un divisor de tensión da 3 V a partir de una alimentación de 9 V."
+}
+},
+{
+"k": "Engineering Science|Voltage follower",
+"es": {
+"t": "Seguidor de tensión",
+"s": "Un circuito con amplificador operacional con una ganancia de 1. Copia la tensión y no carga el sensor.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un seguidor de tensión se usa como separador."
+}
+},
+{
+"k": "Engineering Science|Work done",
+"es": {
+"t": "Trabajo realizado",
+"s": "La energía que se usa cuando una fuerza mueve un objeto. Trabajo = fuerza × distancia.",
+"e": "En inglés cotidiano: un trabajo terminado.",
+"x": "Levantar 10 N una altura de 2 m es un trabajo de 20 J."
+}
+},
+{
+"k": "Engineering Science|Worm and nut",
+"es": {
+"t": "Tornillo sin fin y tuerca",
+"s": "Un tornillo que gira (el tornillo sin fin) mueve una tuerca a lo largo de su longitud.",
+"e": "En inglés cotidiano: un «worm» es un gusano.",
+"x": "Un husillo mueve la mesa con un tornillo sin fin y tuerca."
+}
+},
+{
+"k": "Engineering Science|Worm and wheel",
+"es": {
+"t": "Tornillo sin fin y rueda dentada",
+"s": "Un tornillo (el tornillo sin fin) hace girar una rueda dentada. Da una gran reducción de velocidad.",
+"e": "En inglés cotidiano: un «worm» es un gusano.",
+"x": "Un tornillo sin fin y rueda dentada puede hacer girar una clavija de afinación de guitarra."
+}
+},
+{
+"k": "Engineering Science|Yield stress",
+"es": {
+"t": "Límite elástico",
+"s": "La tensión a partir de la cual un material empieza a doblarse y no recupera su forma.",
+"e": "En inglés cotidiano: «to yield» significa ceder.",
+"x": "Un clip doblado más allá del límite elástico se queda doblado."
+}
+},
+{
+"k": "Engineering Science|Young's modulus",
+"es": {
+"t": "Módulo de Young",
+"s": "Un número que indica lo rígido que es un material: tensión dividida por deformación unitaria.",
+"e": "No es una palabra de uso cotidiano. Se llama así por Thomas Young.",
+"x": "El acero tiene un módulo de Young alto."
+}
+},
+{
+"k": "Graphic Communication|2D CAD",
+"es": {
+"t": "CAD 2D",
+"s": "Usar un ordenador para hacer dibujos planos que muestran solo la longitud y la anchura.",
+"e": "No es una expresión de uso cotidiano. «2D» significa dos dimensiones.",
+"x": "Un plano de planta se dibuja en CAD 2D."
+}
+},
+{
+"k": "Graphic Communication|2D chamfer",
+"es": {
+"t": "Chaflán 2D",
+"s": "Un comando de croquis que sustituye la esquina entre dos líneas por un borde recto inclinado.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «sham-fer».",
+"x": "Aplica un chaflán 2D de 3 mm a la esquina del croquis."
+}
+},
+{
+"k": "Graphic Communication|2D constraint",
+"es": {
+"t": "Restricción 2D",
+"s": "Una regla aplicada a un croquis, como paralela, perpendicular o fija. Mantiene las formas en las posiciones correctas.",
+"e": "En inglés cotidiano: una «constraint» es un límite a lo que puedes hacer.",
+"x": "Una restricción 2D perpendicular mantiene dos líneas a 90 grados."
+}
+},
+{
+"k": "Graphic Communication|2D drawing",
+"es": {
+"t": "Dibujo 2D",
+"s": "Un dibujo plano que muestra la longitud y la anchura en un solo plano, como una vista ortográfica.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El alzado es un dibujo 2D de la parte frontal de la pieza."
+}
+},
+{
+"k": "Graphic Communication|2D fillet",
+"es": {
+"t": "Redondeo 2D",
+"s": "Un comando de croquis que une dos líneas con un arco curvo de radio fijo, de modo que la esquina queda redondeada.",
+"e": "En inglés cotidiano: un «fillet» es un filete de pescado o de carne sin huesos.",
+"x": "Aplica un redondeo 2D de radio 5 mm para redondear la esquina."
+}
+},
+{
+"k": "Graphic Communication|3D CAD",
+"es": {
+"t": "CAD 3D",
+"s": "Usar un ordenador para hacer un modelo de un objeto con longitud, anchura y profundidad. Puedes girar el modelo y verlo desde cualquier lado.",
+"e": "No es una expresión de uso cotidiano. «3D» significa tres dimensiones.",
+"x": "El diseñador construye un modelo CAD 3D de la taza."
+}
+},
+{
+"k": "Graphic Communication|3D chamfer",
+"es": {
+"t": "Chaflán 3D",
+"s": "Una operación de CAD que sustituye una arista viva de un sólido por una cara plana inclinada.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «sham-fer».",
+"x": "Aplica un chaflán 3D a la arista superior del bloque."
+}
+},
+{
+"k": "Graphic Communication|3D constraint",
+"es": {
+"t": "Restricción 3D",
+"s": "Una regla entre piezas de un ensamblaje, como coincidente, alineada o eje central. Coloca las piezas y limita cómo se pueden mover.",
+"e": "En inglés cotidiano: una «constraint» es un límite a lo que puedes hacer.",
+"x": "Una restricción de coincidencia fija la tapa en la parte superior de la caja."
+}
+},
+{
+"k": "Graphic Communication|3D fillet",
+"es": {
+"t": "Redondeo 3D",
+"s": "Una operación de CAD que redondea una arista de un sólido con un radio elegido.",
+"e": "En inglés cotidiano: un «fillet» es un filete de pescado o de carne sin huesos.",
+"x": "Aplica un redondeo 3D de 4 mm a la arista de la esquina."
+}
+},
+{
+"k": "Graphic Communication|3D modelling",
+"es": {
+"t": "Modelado 3D",
+"s": "Crear una versión digital tridimensional de un objeto con un programa de CAD.",
+"e": "En inglés cotidiano: «modelling» puede ser trabajar de modelo mostrando ropa.",
+"x": "El modelado 3D permite al diseñador probar la forma antes de fabricarla."
+}
+},
+{
+"k": "Graphic Communication|3D rendering",
+"es": {
+"t": "Renderizado 3D",
+"s": "Crear una imagen realista a partir de un modelo CAD 3D añadiendo materiales, texturas, luces y un punto de vista de cámara.",
+"e": "En inglés cotidiano: «to render» puede significar dar, o enlucir una pared.",
+"x": "El renderizado 3D muestra cómo se verá el producto en una tienda."
+}
+},
+{
+"k": "Graphic Communication|3DS",
+"es": {
+"t": "3DS",
+"s": "Un tipo de archivo 3D (.3ds) que usan algunos programas de modelado y visualización.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Exporta la escena como archivo 3DS."
+}
+},
+{
+"k": "Graphic Communication|Accent colour",
+"es": {
+"t": "Color de acento",
+"s": "Un color vivo o distinto que se usa en pequeñas cantidades para llamar la atención sobre información importante.",
+"e": "En inglés cotidiano: un «accent» es la forma de hablar de una persona.",
+"x": "Usa el rojo como color de acento para el precio de oferta."
+}
+},
+{
+"k": "Graphic Communication|Add",
+"es": {
+"t": "Unir (Add)",
+"s": "Una operación booleana que une dos o más elementos sólidos que se solapan en un solo cuerpo.",
+"e": "Igual que en inglés cotidiano: poner una cosa con otra.",
+"x": "Une el cilindro con el bloque para formar un solo cuerpo sólido."
+}
+},
+{
+"k": "Graphic Communication|Add operation",
+"es": {
+"t": "Operación de unión",
+"s": "Una operación booleana que une sólidos que se solapan en un solo cuerpo.",
+"e": "Igual que en inglés cotidiano: juntar cosas.",
+"x": "Usa la operación de unión para unir el asa a la taza."
+}
+},
+{
+"k": "Graphic Communication|Additive colour",
+"es": {
+"t": "Color aditivo",
+"s": "Color que se obtiene sumando luz. La luz roja, verde y azul juntas dan luz blanca.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La pantalla de un ordenador usa color aditivo."
+}
+},
+{
+"k": "Graphic Communication|Advancing colour",
+"es": {
+"t": "Color que avanza",
+"s": "Un color cálido, como el rojo o el naranja, que parece acercarse al observador.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El botón rojo parece más cercano porque el rojo es un color que avanza."
+}
+},
+{
+"k": "Graphic Communication|Advantage",
+"es": {
+"t": "Ventaja",
+"s": "Un punto bueno de un método, una herramienta o un proceso en comparación con otro.",
+"e": "Igual que en inglés cotidiano: algo bueno que te ayuda.",
+"x": "Una ventaja del CAD es que puedes cambiar el dibujo rápidamente."
+}
+},
+{
+"k": "Graphic Communication|Align",
+"es": {
+"t": "Alinear",
+"s": "Poner aristas, ejes o centros sobre la misma línea recta.",
+"e": "Igual que en inglés cotidiano: poner las cosas en línea recta.",
+"x": "Alinea el centro del agujero con el centro de la placa."
+}
+},
+{
+"k": "Graphic Communication|Align constraint",
+"es": {
+"t": "Restricción de alineación",
+"s": "Una relación de ensamblaje que alinea ejes, caras o aristas elegidos.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Usa una restricción de alineación para alinear las dos caras."
+}
+},
+{
+"k": "Graphic Communication|Alignment",
+"es": {
+"t": "Alineación",
+"s": "Poner el texto y los gráficos en el mismo borde o en la misma línea central. El texto se puede alinear a la izquierda, a la derecha, centrado o justificado.",
+"e": "En inglés cotidiano: un acuerdo estrecho entre grupos.",
+"x": "La alineación a la izquierda mantiene todos los títulos y el texto en el mismo borde."
+}
+},
+{
+"k": "Graphic Communication|Alpha channel",
+"es": {
+"t": "Canal alfa",
+"s": "Una parte de un archivo de imagen que guarda qué zonas son transparentes.",
+"e": "En inglés cotidiano: «alpha» es la primera letra del alfabeto griego.",
+"x": "El canal alfa hace transparente el fondo del logotipo."
+}
+},
+{
+"k": "Graphic Communication|Analogous colours",
+"es": {
+"t": "Colores análogos",
+"s": "Colores que están uno al lado del otro en el círculo cromático, como azul, azul verdoso y verde. Se ven relacionados.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una maquetación con azul, azul verdoso y verde usa colores análogos."
+}
+},
+{
+"k": "Graphic Communication|Angular dimension",
+"es": {
+"t": "Cota angular",
+"s": "Una cota que muestra el ángulo entre dos líneas, aristas o superficies.",
+"e": "En inglés cotidiano: «angular» puede significar flaco y huesudo, o de mal genio.",
+"x": "La cota angular es de 45 grados."
+}
+},
+{
+"k": "Graphic Communication|Annotation",
+"es": {
+"t": "Anotación",
+"s": "Notas breves añadidas a un croquis, un dibujo o una maquetación para explicar medidas, materiales o decisiones de diseño.",
+"e": "No es una palabra de uso cotidiano. «To annotate» significa añadir notas.",
+"x": "La anotación dice que el mango es de aluminio."
+}
+},
+{
+"k": "Graphic Communication|Appropriate scale",
+"es": {
+"t": "Escala adecuada",
+"s": "Una escala elegida para que el objeto quepa en la hoja y todos los detalles se vean con claridad.",
+"e": "Igual que en inglés cotidiano: apropiada.",
+"x": "Elige una escala adecuada de 1:2 para que la pieza quepa en la hoja A3."
+}
+},
+{
+"k": "Graphic Communication|Arc of contact",
+"es": {
+"t": "Arco de contacto",
+"s": "La parte curva de un círculo entre los dos puntos donde toca una tangente. Se usa para unir curvas con suavidad.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El arco de contacto es la parte de la polea que toca la correa."
+}
+},
+{
+"k": "Graphic Communication|Array",
+"es": {
+"t": "Matriz (patrón)",
+"s": "Una operación de CAD que hace copias de un elemento en un patrón, en línea o alrededor de un centro.",
+"e": "En inglés cotidiano: un conjunto grande de cosas.",
+"x": "Haz una matriz de seis agujeros alrededor del círculo."
+}
+},
+{
+"k": "Graphic Communication|Ascender",
+"es": {
+"t": "Ascendente",
+"s": "La parte superior de una letra minúscula que sube por encima de la altura de la x, como en b, d, f, h, k y l.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La letra d tiene un ascendente."
+}
+},
+{
+"k": "Graphic Communication|Aspect ratio",
+"es": {
+"t": "Relación de aspecto",
+"s": "La relación entre el ancho y el alto de una imagen, como 16:9.",
+"e": "En inglés cotidiano: un «aspect» es una parte de una situación.",
+"x": "Mantén la relación de aspecto para que la imagen no se estire."
+}
+},
+{
+"k": "Graphic Communication|Assembly",
+"es": {
+"t": "Ensamblaje",
+"s": "Un modelo CAD de dos o más piezas colocadas juntas.",
+"e": "En inglés cotidiano: una reunión de todo el colegio, o juntar algo.",
+"x": "El ensamblaje muestra la tapa, la caja y la bisagra juntas."
+}
+},
+{
+"k": "Graphic Communication|Assembly drawing",
+"es": {
+"t": "Dibujo de conjunto",
+"s": "Un dibujo que muestra cómo encajan las piezas separadas para formar el producto completo.",
+"e": "En inglés cotidiano: «assembly» puede ser una reunión de todo el colegio.",
+"x": "El dibujo de conjunto muestra la tapa, la caja y los tornillos."
+}
+},
+{
+"k": "Graphic Communication|Audience",
+"es": {
+"t": "Público objetivo",
+"s": "El grupo de personas para el que se hace un gráfico, definido por la edad, los intereses o las necesidades.",
+"e": "En inglés cotidiano: las personas que ven un espectáculo.",
+"x": "El público objetivo del cartel son los adolescentes."
+}
+},
+{
+"k": "Graphic Communication|Auxiliary view",
+"es": {
+"t": "Vista auxiliar",
+"s": "Una vista adicional que mira el objeto en ángulo recto desde una cara inclinada.",
+"e": "En inglés cotidiano: «auxiliary» significa adicional.",
+"x": "Una vista auxiliar se dibuja mirando de frente la cara inclinada, de modo que la cara no se deforma."
+}
+},
+{
+"k": "Graphic Communication|Axis",
+"es": {
+"t": "Eje",
+"s": "Una línea recta imaginaria alrededor de la cual gira un elemento, o con la que se refleja o se alinea.",
+"e": "En inglés cotidiano: las potencias del Eje en la Segunda Guerra Mundial.",
+"x": "Revoluciona el perfil alrededor del eje vertical para hacer un cono."
+}
+},
+{
+"k": "Graphic Communication|Balance",
+"es": {
+"t": "Equilibrio",
+"s": "Cómo se reparte el peso visual en una maquetación. Puede ser simétrico (igual en los dos lados) o asimétrico (distinto en cada lado).",
+"e": "En inglés cotidiano: mantenerse de pie sin caerse, o la cantidad de dinero de una cuenta bancaria.",
+"x": "La maquetación está equilibrada porque la fotografía pesada de la izquierda se compensa con el texto oscuro de la derecha."
+}
+},
+{
+"k": "Graphic Communication|Baseline",
+"es": {
+"t": "Línea base",
+"s": "La línea sobre la que se apoyan las letras.",
+"e": "En inglés cotidiano: un nivel de partida que se usa para comparar otros resultados.",
+"x": "Las letras g e y cuelgan por debajo de la línea base."
+}
+}
+]

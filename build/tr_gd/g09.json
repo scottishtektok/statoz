@@ -1,0 +1,272 @@
+[
+{
+"k": "Practical Woodworking|Haunch",
+"gd": {
+"t": "Haunch",
+"s": "Ceum beag air tenon. Bidh e a’ stad an rail bho bhith a’ toinneamh.",
+"e": "Anns a’ Bheurla làitheil: mullach cas.",
+"x": "Gearr an haunch air an tenon."
+}
+},
+{
+"k": "Practical Woodworking|Jack plane",
+"gd": {
+"t": "Locair-jack (jack plane)",
+"s": "Locair meadhanach mòr airson fiodh a dhèanamh còmhnard agus dìreach.",
+"e": "Anns a’ Bheurla làitheil: is e ainm fir a th’ ann an Jack.",
+"x": "Cleachd locair-jack gus am bòrd a dhèanamh còmhnard."
+}
+},
+{
+"k": "Practical Woodworking|Knot",
+"gd": {
+"t": "Snaidhm (knot)",
+"s": "Pàirt chruaidh, dhorcha, chruinn san fhiodh far an do dh’fhàs meur.",
+"e": "Anns a’ Bheurla làitheil: tha snaidhm ann an ròpa.",
+"x": "Bidh an snaidhm a’ fàgail an fhiodha lag."
+}
+},
+{
+"k": "Practical Woodworking|MDF",
+"gd": {
+"t": "MDF",
+"s": "Bòrd rèidh air a dhèanamh à fìobraichean mìne fiodha air am brùthadh còmhla. Canar medium-density fibreboard ris.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh MDF airson àirneis pheantaichte."
+}
+},
+{
+"k": "Practical Woodworking|Mitre cramp",
+"gd": {
+"t": "Cramp mitre (mitre cramp)",
+"s": "Cramp a chumas dà phìos a chaidh a ghearradh aig 45 ceum gus ceàrn cheart a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: is e ad easbaig a th’ ann am mitre.",
+"x": "Cleachd cramp mitre airson frèam dhealbhan."
+}
+},
+{
+"k": "Practical Woodworking|Mouth (plane mouth)",
+"gd": {
+"t": "Beul (plane mouth)",
+"s": "An fhosgladh chaol ann am bonn locair far a bheil an lann a’ tighinn a-mach.",
+"e": "Anns a’ Bheurla làitheil: an fhosgladh nad aodann.",
+"x": "Bidh sliseagan a’ fàgail tro bheul na locaire."
+}
+},
+{
+"k": "Practical Woodworking|Paring",
+"gd": {
+"t": "Rùsgadh (paring)",
+"s": "A’ toirt air falbh sliseagan tana fiodha le gilb gheur (chisel), le brùthadh làimhe a-mhàin.",
+"e": "Anns a’ Bheurla làitheil: tha pare a’ ciallachadh pìosan tana a ghearradh bho mheasan.",
+"x": "Rùisg an gualainn le gilb oir-chlaonach (bevel-edged chisel)."
+}
+},
+{
+"k": "Practical Woodworking|Pillar drill",
+"gd": {
+"t": "Drile-cholbh (pillar drill)",
+"s": "Inneal drileadh air colbh dìreach. Bidh e a’ dèanamh thuill dhìreach, chruinn.",
+"e": "Anns a’ Bheurla làitheil: is e colbh àrd a th’ ann am pillar.",
+"x": "Cleachd an drile-cholbh gus toll dìreach a dhrileadh."
+}
+},
+{
+"k": "Practical Woodworking|Pin and tail (dovetail joint)",
+"gd": {
+"t": "Prìne is earball (pin and tail, dovetail joint)",
+"s": "Is e na prìneachan is na h-earbaill na cumaidhean geòidh a bhios a’ glasadh còmhla ann an co-cheangal earbaill-chalmain.",
+"e": "Anns a’ Bheurla làitheil: is e àite meatailt tana a th’ ann am pin, agus is e pàirt de bheathach a th’ ann an tail.",
+"x": "Gearr na h-earbaill an toiseach, agus an uair sin comharraich na prìneachan."
+}
+},
+{
+"k": "Practical Woodworking|Plywood",
+"gd": {
+"t": "Fiodh-sreathach (plywood)",
+"s": "Bòrd air a dhèanamh à sreathan tana fiodha air an glaodhadh le gràinne aig 90 ceum.",
+"e": "Anns a’ Bheurla làitheil: tha ply a’ ciallachadh sreath.",
+"x": "Tha fiodh-sreathach làidir agus cha lùb e mòran."
+}
+},
+{
+"k": "Practical Woodworking|Seasoning",
+"gd": {
+"t": "Tiormachadh fiodha (seasoning)",
+"s": "A’ tiormachadh fiodha ùr-ghearrta gu slaodach gus nach lùb no nach sgàin e.",
+"e": "Anns a’ Bheurla làitheil: a’ cur salainn no spìosraidh ri biadh.",
+"x": "Bidh tiormachadh fiodha a’ toirt beagan bhliadhnaichean ann an èadhar no beagan làithean ann an àmhainn."
+}
+},
+{
+"k": "Practical Woodworking|Shooting board",
+"gd": {
+"t": "Shooting board (bòrd airson ceann fiodha a locradh)",
+"s": "Jig fiodha a chumas am fiodh fhad ’s a locraicheas tu an ceann ceàrnagach.",
+"e": "Anns a’ Bheurla làitheil: tha shooting a’ ciallachadh a bhith a’ losgadh armachd.",
+"x": "Cleachd shooting board gus gràinne a’ chinn a locradh aig 90 ceum."
+}
+},
+{
+"k": "Practical Woodworking|Shoulder line",
+"gd": {
+"t": "Loidhne guailne (shoulder line)",
+"s": "Loidhne air a gearradh le sgian tarsainn an fhiodha. Tha i a’ sealltainn far a bheil an tenon a’ crìochnachadh.",
+"e": "Anns a’ Bheurla làitheil: tha do ghualainn na pàirt de do chorp.",
+"x": "Gearr an loidhne guailne le sgian-comharrachaidh."
+}
+},
+{
+"k": "Practical Woodworking|Softwood",
+"gd": {
+"t": "Fiodh bog (softwood)",
+"s": "Fiodh o chraobhan le snàthadan, leithid giuthas. Bidh e a’ fàs gu luath agus gu tric tha e nas buige.",
+"e": "Anns a’ Bheurla làitheil: fiodh bog, ach chan eil e an-còmhnaidh bog airson a ghearradh.",
+"x": "Thathar a’ cleachdadh fiodh bog airson togail."
+}
+},
+{
+"k": "Practical Woodworking|Sole (plane sole)",
+"gd": {
+"t": "Bonn (plane sole)",
+"s": "Bonn còmhnard locaire.",
+"e": "Anns a’ Bheurla làitheil: bonn bròige, no seòrsa èisg.",
+"x": "Cùm bonn na locaire còmhnard."
+}
+},
+{
+"k": "Practical Woodworking|Spokeshave",
+"gd": {
+"t": "Spokeshave (inneal-làimhe airson fiodh lùbte a chumadh)",
+"s": "Inneal-làimhe le lann ghoirid airson fiodh lùbte a chumadh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cleachd spokeshave gus cas lùbte na cathrach a dhèanamh rèidh."
+}
+},
+{
+"k": "Practical Woodworking|Stile and rail",
+"gd": {
+"t": "Stile agus rail (stile and rail)",
+"s": "Ann am frèam, is e an stile an taobh dìreach agus is e an rail am pìos tarsainn.",
+"e": "Anns a’ Bheurla làitheil: is e ceumannan thairis air feansa a th’ ann an stile.",
+"x": "Tha dà stile agus trì rails air doras."
+}
+},
+{
+"k": "Practical Woodworking|Stopped mortise (blind mortise)",
+"gd": {
+"t": "Mortise stad (stopped mortise, blind mortise)",
+"s": "Sloc nach eil a’ dol tron stuth gu lèir, agus mar sin tha an co-cheangal falaichte.",
+"e": "Anns a’ Bheurla làitheil: tha blind a’ ciallachadh nach eil e comasach fradharc a bhith agad.",
+"x": "Tha mortise stad falaichte on aghaidh."
+}
+},
+{
+"k": "Practical Woodworking|Stopping",
+"gd": {
+"t": "Lìonadh (stopping)",
+"s": "A’ lìonadh thuill bheaga no bhearraidhean san fhiodh mus tèid a chrìochnachadh.",
+"e": "Anns a’ Bheurla làitheil: gun a bhith a’ gluasad tuilleadh.",
+"x": "Cleachd stopping gus tuill nan tairngean a lìonadh."
+}
+},
+{
+"k": "Practical Woodworking|Tailstock",
+"gd": {
+"t": "Tailstock (ceann-taice)",
+"s": "Pàirt de lathe a tha a’ toirt taic do cheann an fhiodha.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh an tailstock a’ cumail ceann an spindle."
+}
+},
+{
+"k": "Practical Woodworking|Varnish",
+"gd": {
+"t": "Lacar (varnish)",
+"s": "Còta soilleir a thiormaicheas cruaidh air fiodh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cuir dà chòta lacair air a’ bhòrd le bruis."
+}
+},
+{
+"k": "Practical Woodworking|Wasting (waste wood)",
+"gd": {
+"t": "Sgudal (waste wood)",
+"s": "A’ toirt air falbh an fhiodha nach eil a dhìth eadar na gearraidhean sàbhaidh.",
+"e": "Anns a’ Bheurla làitheil: tha wasting a’ ciallachadh rud a chleachdadh gu dona.",
+"x": "Comharraich an sgudal le crois, agus an uair sin thoir air falbh e."
+}
+},
+{
+"k": "Practical Woodworking|Winding sticks",
+"gd": {
+"t": "Slatan-toinneimh (winding sticks)",
+"s": "Dà shlat dhìreach a chuireas tu tarsainn bùird gus faicinn a bheil e toinnte.",
+"e": "Anns a’ Bheurla làitheil: tha winding a’ ciallachadh a’ dol timcheall is timcheall.",
+"x": "Cleachd slatan-toinneimh gus sgrùdadh airson toinneamh."
+}
+},
+{
+"k": "Practical Metalworking|Allowance",
+"gd": {
+"t": "Cuibhreann (allowance)",
+"s": "Stuth a bharrachd a thèid a chur ri pàtran rèidh gus an gabh e lùbadh no a cheangal.",
+"e": "Anns a’ Bheurla làitheil: airgead a gheibh thu gu cunbhalach, no rudeigin a tha ceadaichte.",
+"x": "Cuir cuibhreann ris airson an t-seam air a’ mheatailt-siota."
+}
+},
+{
+"k": "Practical Metalworking|Annealing",
+"gd": {
+"t": "Annealing (bogachadh le teas)",
+"s": "A’ teasachadh meatailt agus ga fhuarachadh gu slaodach gus a dhèanamh bog.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Dèan annealing air a’ chopar gus am bi e bog gu leòr airson a lùbadh."
+}
+},
+{
+"k": "Practical Metalworking|Blanking",
+"gd": {
+"t": "Blanking (gearradh bhàrr)",
+"s": "A’ gearradh cumadh rèidh à meatailt-siota. Is e am pìos a ghearras tu a-mach am pàirt a tha thu ag iarraidh.",
+"e": "Anns a’ Bheurla làitheil: a’ fàgail rudeigin falamh.",
+"x": "Bidh blanking a’ gearradh cumadh an washer às an t-siota."
+}
+},
+{
+"k": "Practical Metalworking|Blind hole",
+"gd": {
+"t": "Toll dall (blind hole)",
+"s": "Toll nach eil a’ dol tron stuth gu lèir.",
+"e": "Anns a’ Bheurla làitheil: tha blind a’ ciallachadh nach eil e comasach fradharc a bhith agad.",
+"x": "Bor toll dall 10 mm a dhoimhne."
+}
+},
+{
+"k": "Practical Metalworking|Brazing",
+"gd": {
+"t": "Brazing (tàthadh umha)",
+"s": "A’ ceangal mheatailtean le filler umha leaghte. Chan eil am prìomh mheatailt a’ leaghadh.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “bray-zing”.",
+"x": "Bidh brazing a’ ceangal phàirtean stàilinn le spelter."
+}
+},
+{
+"k": "Practical Metalworking|Cold chisel",
+"gd": {
+"t": "Gilb fhuar (cold chisel)",
+"s": "Gilb stàilinn chruaidh a bhuaileas tu le òrd gus meatailt fhuar a ghearradh.",
+"e": "Anns a’ Bheurla làitheil: tha cold a’ ciallachadh nach eil e teth.",
+"x": "Cleachd gilb fhuar gus ceann an rivet a ghearradh dheth."
+}
+},
+{
+"k": "Practical Metalworking|Compound slide (top slide)",
+"gd": {
+"t": "Sleamhnag cho-fhillte (compound slide, top slide)",
+"s": "Pàirt de lathe as urrainn dhut a shuidheachadh aig ceàrn airson tapers goirid.",
+"e": "Anns a’ Bheurla làitheil: tha slide ann am pàirc-cluiche.",
+"x": "Suidhich an sleamhnag cho-fhillte aig 15 ceum."
+}
+}
+]

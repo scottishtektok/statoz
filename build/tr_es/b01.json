@@ -1,0 +1,902 @@
+[
+{
+"k": "Design & Manufacture|Product life expectancy",
+"es": {
+"t": "Vida útil del producto",
+"s": "Cuánto tiempo se espera que dure un producto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un teléfono móvil tiene una vida útil de tres años."
+}
+},
+{
+"k": "Design & Manufacture|Prototype",
+"es": {
+"t": "Prototipo",
+"s": "Una primera versión de un producto que se hace para probar el diseño.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El prototipo de la silla se rompió, así que lo hicimos más resistente."
+}
+},
+{
+"k": "Design & Manufacture|Psychology (Design)",
+"es": {
+"t": "Psicología (diseño)",
+"s": "Cómo piensan y sienten los usuarios cuando usan un producto, por ejemplo cómo les hacen sentir los colores y los sonidos.",
+"e": "En inglés cotidiano: el estudio de la mente.",
+"x": "Los botones rojos significan parar. Esto usa la psicología."
+}
+},
+{
+"k": "Design & Manufacture|Quality assurance",
+"es": {
+"t": "Garantía de calidad",
+"s": "Pasos planificados durante la fabricación que evitan los fallos antes de que ocurran.",
+"e": "En inglés cotidiano: «assurance» significa una promesa.",
+"x": "La garantía de calidad incluye formar a los trabajadores."
+}
+},
+{
+"k": "Design & Manufacture|Quality control",
+"es": {
+"t": "Control de calidad",
+"s": "Comprobar los productos para encontrar fallos o productos que están fuera de tolerancia.",
+"e": "En inglés cotidiano: «control» significa estar al mando.",
+"x": "El control de calidad mide cada pieza con un calibre."
+}
+},
+{
+"k": "Design & Manufacture|Questionnaire",
+"es": {
+"t": "Cuestionario",
+"s": "Un conjunto de preguntas que sirve para averiguar lo que piensa la gente.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Da un cuestionario a 20 usuarios."
+}
+},
+{
+"k": "Design & Manufacture|Red pine",
+"es": {
+"t": "Pino rojo",
+"s": "Una madera blanda que se usa en construcción y carpintería.",
+"e": "En inglés cotidiano: «pine» es un árbol.",
+"x": "El pino rojo se usa para marcos de puertas."
+}
+},
+{
+"k": "Design & Manufacture|Registered design",
+"es": {
+"t": "Diseño registrado",
+"s": "Protección legal del aspecto de un producto, como su forma o su dibujo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un diseño registrado impide que otros copien la forma de la botella."
+}
+},
+{
+"k": "Design & Manufacture|Retailer",
+"es": {
+"t": "Minorista",
+"s": "Una empresa que vende productos a los clientes en tiendas o por internet.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una tienda es un minorista."
+}
+},
+{
+"k": "Design & Manufacture|Rotational moulding",
+"es": {
+"t": "Moldeo rotacional",
+"s": "Fabricar productos de plástico huecos calentando plástico dentro de un molde que gira en todas direcciones.",
+"e": "En inglés cotidiano: «rotational» significa que gira.",
+"x": "Un depósito de agua de plástico se fabrica por moldeo rotacional."
+}
+},
+{
+"k": "Design & Manufacture|Sand casting",
+"es": {
+"t": "Fundición en arena",
+"s": "Una forma de fabricar piezas de metal vertiendo metal fundido en un molde de arena.",
+"e": "En inglés cotidiano: la arena está en la playa.",
+"x": "Las piezas grandes de motor se pueden fabricar por fundición en arena."
+}
+},
+{
+"k": "Design & Manufacture|Secondary function",
+"es": {
+"t": "Función secundaria",
+"s": "Un trabajo extra que hace un producto, además del principal.",
+"e": "En inglés cotidiano: «secondary» significa segundo.",
+"x": "Un teléfono tiene una linterna como función secundaria."
+}
+},
+{
+"k": "Design & Manufacture|Sketch model",
+"es": {
+"t": "Maqueta rápida (sketch model)",
+"s": "Un modelo rápido y sencillo para probar la forma y las ideas al principio del diseño.",
+"e": "En inglés cotidiano: un «sketch» es un dibujo rápido.",
+"x": "Una maqueta rápida de cartón muestra la forma del soporte."
+}
+},
+{
+"k": "Design & Manufacture|Smart material",
+"es": {
+"t": "Material inteligente",
+"s": "Un material que cambia una propiedad cuando cambia algo a su alrededor, como el calor o la luz.",
+"e": "En inglés cotidiano: «smart» significa listo.",
+"x": "La tinta termocrómica es un material inteligente que cambia de color con el calor."
+}
+},
+{
+"k": "Design & Manufacture|Specification",
+"es": {
+"t": "Especificación",
+"s": "Una lista de requisitos medibles que debe cumplir el producto.",
+"e": "En inglés cotidiano: una descripción detallada.",
+"x": "La especificación dice que el tamaño debe ser de 200 mm."
+}
+},
+{
+"k": "Design & Manufacture|Spruce",
+"es": {
+"t": "Abeto rojo",
+"s": "Una madera blanda que se usa en construcción y carpintería. Es resistente para su peso.",
+"e": "En inglés cotidiano: elegante y ordenado, o un árbol.",
+"x": "El abeto rojo se usa para armazones de tejado."
+}
+},
+{
+"k": "Design & Manufacture|Stainless steel",
+"es": {
+"t": "Acero inoxidable",
+"s": "Un acero con cromo que no se oxida con facilidad.",
+"e": "En inglés cotidiano: «stain» es una mancha difícil de quitar.",
+"x": "Los fregaderos de cocina son de acero inoxidable."
+}
+},
+{
+"k": "Design & Manufacture|Standard component",
+"es": {
+"t": "Componente estándar",
+"s": "Una pieza ya hecha, de un tamaño común, como un tornillo o un perno.",
+"e": "En inglés cotidiano: «standard» significa normal.",
+"x": "Los pernos M6 son componentes estándar."
+}
+},
+{
+"k": "Design & Manufacture|Target market",
+"es": {
+"t": "Mercado objetivo",
+"s": "El grupo de personas para el que se hace un producto.",
+"e": "En inglés cotidiano: un «target» es algo a lo que apuntas.",
+"x": "El mercado objetivo del juego son los adolescentes."
+}
+},
+{
+"k": "Design & Manufacture|Technology push",
+"es": {
+"t": "Impulso tecnológico (technology push)",
+"s": "Cuando una tecnología nueva crea un producto nuevo, aunque los clientes todavía no lo hayan pedido.",
+"e": "En inglés cotidiano: «to push» es alejar algo de ti.",
+"x": "La invención de la pantalla táctil dio lugar a un impulso tecnológico."
+}
+},
+{
+"k": "Design & Manufacture|Tensile strength",
+"es": {
+"t": "Resistencia a la tracción",
+"s": "La mayor fuerza de tracción que un material puede soportar antes de romperse.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El acero tiene una resistencia a la tracción alta."
+}
+},
+{
+"k": "Design & Manufacture|Thermoplastic",
+"es": {
+"t": "Termoplástico",
+"s": "Un plástico que se ablanda al calentarlo y se puede volver a moldear.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El acrílico es un termoplástico. Se puede calentar y doblar."
+}
+},
+{
+"k": "Design & Manufacture|Thermosetting plastic",
+"es": {
+"t": "Plástico termoestable",
+"s": "Un plástico que se endurece al calentarlo. No se puede volver a ablandar.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un enchufe está hecho de plástico termoestable."
+}
+},
+{
+"k": "Design & Manufacture|Tolerance",
+"es": {
+"t": "Tolerancia",
+"s": "La diferencia permitida respecto al tamaño exacto.",
+"e": "En inglés cotidiano: paciencia, o la capacidad de aceptar algo.",
+"x": "El agujero mide 10 mm con una tolerancia de más o menos 0,1 mm."
+}
+},
+{
+"k": "Design & Manufacture|Ultrasonic welding",
+"es": {
+"t": "Soldadura por ultrasonidos",
+"s": "Unir piezas de plástico con vibraciones rápidas que producen calor en la unión.",
+"e": "En inglés cotidiano: «ultrasonic» es un sonido demasiado agudo para oírlo.",
+"x": "La soldadura por ultrasonidos une las dos mitades de una carcasa de plástico."
+}
+},
+{
+"k": "Design & Manufacture|Urea formaldehyde",
+"es": {
+"t": "Urea-formaldehído",
+"s": "Un plástico termoestable que se usa como pegamento y en tableros como el aglomerado.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El aglomerado usa urea-formaldehído como pegamento."
+}
+},
+{
+"k": "Design & Manufacture|User profile",
+"es": {
+"t": "Perfil de usuario",
+"s": "Una descripción de la persona que usará el producto: su edad, sus necesidades y su situación.",
+"e": "En inglés cotidiano: un perfil de redes sociales.",
+"x": "El perfil de usuario dice que el usuario es un niño de ocho años."
+}
+},
+{
+"k": "Design & Manufacture|User trial",
+"es": {
+"t": "Prueba con usuarios",
+"s": "Una prueba en la que usuarios reales prueban un producto y dan su opinión.",
+"e": "En inglés cotidiano: un «trial» puede ser un juicio.",
+"x": "En la prueba con usuarios, los niños abrieron la botella."
+}
+},
+{
+"k": "Design & Manufacture|User trip",
+"es": {
+"t": "Recorrido del usuario",
+"s": "Un registro de los pasos que da un usuario cuando usa un producto.",
+"e": "En inglés cotidiano: un «trip» es un viaje.",
+"x": "El recorrido del usuario muestra dónde tiene dificultades."
+}
+},
+{
+"k": "Design & Manufacture|User-centred design",
+"es": {
+"t": "Diseño centrado en el usuario",
+"s": "Diseñar un producto pensando primero en las necesidades del usuario.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El diseño centrado en el usuario pregunta a los usuarios lo que quieren."
+}
+},
+{
+"k": "Design & Manufacture|Value for money",
+"es": {
+"t": "Relación calidad-precio",
+"s": "Lo bueno que es el producto para su precio.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El bolígrafo barato tiene buena relación calidad-precio."
+}
+},
+{
+"k": "Engineering Science|3/2 valve",
+"es": {
+"t": "Válvula 3/2",
+"s": "Una válvula de aire con 3 vías y 2 posiciones. Controla un cilindro de simple efecto.",
+"e": "No es una expresión de uso cotidiano. Los números significan 3 vías y 2 posiciones.",
+"x": "Una válvula 3/2 deja entrar aire en el cilindro o lo deja salir."
+}
+},
+{
+"k": "Engineering Science|5/2 valve",
+"es": {
+"t": "Válvula 5/2",
+"s": "Una válvula de aire con 5 vías y 2 posiciones. Controla un cilindro de doble efecto.",
+"e": "No es una expresión de uso cotidiano. Los números significan 5 vías y 2 posiciones.",
+"x": "Una válvula 5/2 envía aire a un lado del pistón y después al otro."
+}
+},
+{
+"k": "Engineering Science|Actuator",
+"es": {
+"t": "Actuador",
+"s": "Una pieza que convierte una señal o energía en movimiento, como un motor o un cilindro.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un motor es un actuador que hace girar el ventilador."
+}
+},
+{
+"k": "Engineering Science|Analogue signal",
+"es": {
+"t": "Señal analógica",
+"s": "Una señal eléctrica que cambia de forma continua y puede tener cualquier valor dentro de un intervalo.",
+"e": "En inglés cotidiano: «analogue» significa no digital, como un reloj antiguo con agujas.",
+"x": "Un sensor de temperatura da una señal analógica."
+}
+},
+{
+"k": "Engineering Science|Back-EMF",
+"es": {
+"t": "Fuerza contraelectromotriz (Back-EMF)",
+"s": "Una tensión que se produce en un motor o en la bobina de un relé y que se opone a la corriente. Un motor que gira la produce todo el rato. Al desconectar la bobina se produce un pico brusco de tensión, así que un diodo protege el circuito.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un diodo conectado en paralelo con la bobina del relé evita los daños de la fuerza contraelectromotriz."
+}
+},
+{
+"k": "Engineering Science|Bearing",
+"es": {
+"t": "Rodamiento",
+"s": "Una pieza que sostiene un eje que gira y reduce la fricción.",
+"e": "En inglés cotidiano: «bearing» es la dirección en la que te mueves, o la forma en que te comportas.",
+"x": "Un rodamiento permite que la rueda gire con suavidad sobre el eje."
+}
+},
+{
+"k": "Engineering Science|Belt drive",
+"es": {
+"t": "Transmisión por correa",
+"s": "Un mecanismo en el que una correa pasa por dos poleas y transmite el movimiento de giro de una a otra.",
+"e": "En inglés cotidiano: un «belt» es un cinturón que sujeta los pantalones.",
+"x": "Una transmisión por correa une el motor con el ventilador."
+}
+},
+{
+"k": "Engineering Science|Bending moment",
+"es": {
+"t": "Momento flector",
+"s": "El efecto de giro dentro de una viga que hace que se doble.",
+"e": "En inglés cotidiano: un «moment» es un instante muy corto.",
+"x": "El momento flector es mayor en el centro de la viga."
+}
+},
+{
+"k": "Engineering Science|Bending stress",
+"es": {
+"t": "Tensión de flexión",
+"s": "La tensión dentro de una viga cuando se dobla. Un lado se estira y el otro se comprime.",
+"e": "En inglés cotidiano: «stress» significa sentirse preocupado.",
+"x": "La parte inferior de la viga tiene una tensión de flexión de tracción."
+}
+},
+{
+"k": "Engineering Science|Bipolar junction transistor (BJT)",
+"es": {
+"t": "Transistor de unión bipolar (BJT)",
+"s": "Un transistor con tres patillas. Una corriente pequeña en la base controla una corriente mayor. Se usa como interruptor o como amplificador.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una pequeña corriente de base activa el BJT y la lámpara se enciende."
+}
+},
+{
+"k": "Engineering Science|Boolean expression",
+"es": {
+"t": "Expresión booleana",
+"s": "Una operación corta con símbolos lógicos, como A AND B, que muestra cómo las entradas dan una salida.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La expresión booleana Q = A AND B significa que las dos entradas deben estar activadas."
+}
+},
+{
+"k": "Engineering Science|Brake",
+"es": {
+"t": "Freno",
+"s": "Una pieza que usa la fricción para frenar o detener un movimiento.",
+"e": "Igual que en inglés cotidiano: la pieza que detiene una bicicleta o un coche.",
+"x": "Un freno de disco detiene la rueda."
+}
+},
+{
+"k": "Engineering Science|Cam and follower",
+"es": {
+"t": "Leva y seguidor",
+"s": "Un mecanismo en el que una rueda giratoria con forma especial (la leva) empuja una varilla (el seguidor) hacia arriba y hacia abajo.",
+"e": "En inglés cotidiano: «cam» también es una cámara.",
+"x": "La leva gira y el seguidor sube y baja."
+}
+},
+{
+"k": "Engineering Science|Capacitor",
+"es": {
+"t": "Condensador",
+"s": "Una pieza que almacena carga eléctrica. Se usa en circuitos temporizadores y para suavizar la tensión.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un condensador y una resistencia forman un retardo."
+}
+},
+{
+"k": "Engineering Science|Chain drive",
+"es": {
+"t": "Transmisión por cadena",
+"s": "Un mecanismo en el que una cadena pasa por dos ruedas dentadas (piñones) y transmite el movimiento de giro.",
+"e": "En inglés cotidiano: una «chain» puede ser un collar de joyería o una cadena de tiendas.",
+"x": "Una bicicleta tiene una transmisión por cadena."
+}
+},
+{
+"k": "Engineering Science|Closed-loop control",
+"es": {
+"t": "Control en lazo cerrado",
+"s": "Un sistema de control que mide la salida y la usa para corregirse a sí mismo.",
+"e": "En inglés cotidiano: un «loop» es una forma circular.",
+"x": "Un sistema de calefacción con termostato es un control en lazo cerrado."
+}
+},
+{
+"k": "Engineering Science|Clutch",
+"es": {
+"t": "Embrague",
+"s": "Una pieza que une o separa dos ejes, de modo que la fuerza de giro se transmite o no.",
+"e": "Igual que en inglés cotidiano: el pedal de un coche manual.",
+"x": "El embrague desconecta el motor de las ruedas."
+}
+},
+{
+"k": "Engineering Science|Combinational logic",
+"es": {
+"t": "Lógica combinacional",
+"s": "Un circuito de puertas lógicas en el que la salida depende solo de las entradas del momento.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una puerta AND y una puerta NOT juntas forman una lógica combinacional."
+}
+},
+{
+"k": "Engineering Science|Comparator",
+"es": {
+"t": "Comparador",
+"s": "Un circuito que compara dos tensiones y activa o desactiva su salida según cuál sea mayor.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un comparador enciende la lámpara cuando el nivel de luz es bajo."
+}
+},
+{
+"k": "Engineering Science|Compound gear train",
+"es": {
+"t": "Tren de engranajes compuesto",
+"s": "Un conjunto de engranajes en el que un eje lleva dos engranajes. Da un gran cambio de velocidad.",
+"e": "En inglés cotidiano: un «compound» es una mezcla, o un recinto cercado.",
+"x": "Un tren de engranajes compuesto reduce mucho la velocidad."
+}
+},
+{
+"k": "Engineering Science|Compression",
+"es": {
+"t": "Compresión",
+"s": "Una fuerza de empuje que aprieta una pieza y la hace más corta.",
+"e": "En inglés cotidiano: hacer algo más pequeño, como un archivo zip.",
+"x": "La columna está sometida a compresión."
+}
+},
+{
+"k": "Engineering Science|Compressive member",
+"es": {
+"t": "Elemento comprimido",
+"s": "Una parte de una estructura que soporta una fuerza de empuje.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La barra superior del armazón es un elemento comprimido."
+}
+},
+{
+"k": "Engineering Science|Control diagram",
+"es": {
+"t": "Diagrama de control",
+"s": "Un diagrama de cajas y flechas que muestra las partes de un sistema de control y las señales entre ellas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El diagrama de control muestra el sensor, el procesador y la salida."
+}
+},
+{
+"k": "Engineering Science|Control routine",
+"es": {
+"t": "Rutina de control",
+"s": "Un conjunto de instrucciones de un programa que lee entradas, toma decisiones y activa salidas.",
+"e": "En inglés cotidiano: una «routine» es lo que haces cada día.",
+"x": "La rutina de control enciende la calefacción si hace frío."
+}
+},
+{
+"k": "Engineering Science|Crank and slider",
+"es": {
+"t": "Mecanismo biela-manivela (crank and slider)",
+"s": "Un mecanismo que convierte un movimiento giratorio en un movimiento de vaivén.",
+"e": "En inglés cotidiano: un «crank» es una persona rara, o una manivela que se gira.",
+"x": "Un motor de coche tiene un mecanismo biela-manivela."
+}
+},
+{
+"k": "Engineering Science|Current",
+"es": {
+"t": "Corriente",
+"s": "El flujo de carga eléctrica por un circuito. Se mide en amperios (A).",
+"e": "En inglés cotidiano: que ocurre ahora, o el agua que se mueve en un río.",
+"x": "La corriente del circuito es de 2 A."
+}
+},
+{
+"k": "Engineering Science|Current gain",
+"es": {
+"t": "Ganancia de corriente",
+"s": "Cuántas veces mayor es la corriente de salida que la de entrada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una ganancia de corriente de 100 significa que 1 mA de entrada da 100 mA de salida."
+}
+},
+{
+"k": "Engineering Science|Difference amplifier",
+"es": {
+"t": "Amplificador diferencial",
+"s": "Un circuito con amplificador operacional que da una salida basada en la diferencia entre dos tensiones de entrada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un amplificador diferencial compara dos sensores."
+}
+},
+{
+"k": "Engineering Science|Digital signal",
+"es": {
+"t": "Señal digital",
+"s": "Una señal que solo tiene dos estados: alto (1) o bajo (0).",
+"e": "En inglés cotidiano: «digital» significa que usa ordenadores.",
+"x": "Un interruptor da una señal digital."
+}
+},
+{
+"k": "Engineering Science|Diode",
+"es": {
+"t": "Diodo",
+"s": "Una pieza que deja pasar la corriente en un solo sentido.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un diodo protege el circuito si la pila se pone al revés."
+}
+},
+{
+"k": "Engineering Science|Distributed load",
+"es": {
+"t": "Carga distribuida",
+"s": "Una carga repartida a lo largo de una longitud o sobre una superficie en lugar de en un punto.",
+"e": "En inglés cotidiano: «to distribute» significa repartir.",
+"x": "La nieve sobre un tejado es una carga distribuida."
+}
+},
+{
+"k": "Engineering Science|Double-acting cylinder",
+"es": {
+"t": "Cilindro de doble efecto",
+"s": "Un cilindro en el que el aire empuja el pistón hacia fuera y después lo empuja de nuevo hacia dentro.",
+"e": "En inglés cotidiano: un «cylinder» es una forma de tubo.",
+"x": "Un cilindro de doble efecto usa aire para los dos movimientos."
+}
+},
+{
+"k": "Engineering Science|Efficiency",
+"es": {
+"t": "Rendimiento",
+"s": "Qué parte de la energía que entra da una salida útil. A menudo se expresa como porcentaje.",
+"e": "Igual que en inglés cotidiano: funcionar bien sin desperdicio.",
+"x": "El motor tiene un rendimiento del 80 %."
+}
+},
+{
+"k": "Engineering Science|Electrical energy",
+"es": {
+"t": "Energía eléctrica",
+"s": "Energía transportada por una corriente eléctrica.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La lámpara transforma la energía eléctrica en luz y calor."
+}
+},
+{
+"k": "Engineering Science|Energy audit",
+"es": {
+"t": "Auditoría energética",
+"s": "Una revisión de adónde va la energía en un sistema: cuánta se usa, cuánta es útil y cuánta se pierde.",
+"e": "En inglés cotidiano: una «audit» es una revisión oficial del dinero.",
+"x": "La auditoría energética muestra que la mayor parte de la energía se pierde en forma de calor."
+}
+},
+{
+"k": "Engineering Science|Energy input",
+"es": {
+"t": "Energía de entrada",
+"s": "La energía total que entra en un sistema.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La energía de entrada del motor es de 100 J."
+}
+},
+{
+"k": "Engineering Science|Energy loss",
+"es": {
+"t": "Pérdida de energía",
+"s": "Energía que pasa al entorno y no es útil, como el calor de la fricción.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La pérdida de energía en la caja de cambios es calor."
+}
+},
+{
+"k": "Engineering Science|EOR gate",
+"es": {
+"t": "Puerta EOR",
+"s": "Una puerta lógica que da salida 1 solo cuando sus dos entradas son distintas. Es lo mismo que XOR.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Con entradas 1 y 0, la salida de la puerta EOR es 1."
+}
+},
+{
+"k": "Engineering Science|Equilibrant",
+"es": {
+"t": "Equilibrante",
+"s": "Una fuerza del mismo tamaño que la resultante pero en sentido contrario. Equilibra las demás fuerzas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La equilibrante impide que el objeto se mueva."
+}
+},
+{
+"k": "Engineering Science|Equilibrium",
+"es": {
+"t": "Equilibrio",
+"s": "Un estado en el que las fuerzas y los momentos están equilibrados. El objeto no se mueve ni gira.",
+"e": "En inglés cotidiano: un balance.",
+"x": "La viga está en equilibrio."
+}
+},
+{
+"k": "Engineering Science|Error detection",
+"es": {
+"t": "Detección de errores",
+"s": "Hallar la diferencia entre el valor deseado y el valor real medido.",
+"e": "En inglés cotidiano: encontrar un fallo.",
+"x": "El comparador detecta errores comparando temperaturas."
+}
+},
+{
+"k": "Engineering Science|Error signal",
+"es": {
+"t": "Señal de error",
+"s": "La diferencia entre el valor deseado y el valor medido.",
+"e": "En inglés cotidiano: un «error» es un fallo.",
+"x": "La señal de error es de 5 grados."
+}
+},
+{
+"k": "Engineering Science|Exclusive OR (XOR)",
+"es": {
+"t": "O exclusivo (XOR)",
+"s": "Una función lógica que da 1 solo cuando sus dos entradas son distintas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "XOR da 0 cuando las dos entradas son 1."
+}
+},
+{
+"k": "Engineering Science|Factor of safety",
+"es": {
+"t": "Factor de seguridad",
+"s": "Cuántas veces más resistente se hace una pieza que la carga que soporta, por seguridad.",
+"e": "Igual que en inglés cotidiano: estar seguro.",
+"x": "Un factor de seguridad de 3 significa que la pieza podría soportar 3 veces la carga."
+}
+},
+{
+"k": "Engineering Science|Feedback",
+"es": {
+"t": "Realimentación",
+"s": "Información sobre la salida que se envía de vuelta a la entrada para cambiar lo que ocurre después.",
+"e": "En inglés cotidiano: comentarios sobre tu trabajo.",
+"x": "El sensor envía realimentación al controlador."
+}
+},
+{
+"k": "Engineering Science|Finite loop",
+"es": {
+"t": "Bucle finito",
+"s": "Un bucle de programa que se repite un número fijo de veces y luego se detiene.",
+"e": "En inglés cotidiano: «finite» significa con un final.",
+"x": "El bucle finito hace parpadear el LED cinco veces."
+}
+},
+{
+"k": "Engineering Science|Flexible coupling",
+"es": {
+"t": "Acoplamiento flexible",
+"s": "Una pieza que une dos ejes y permite un pequeño desalineamiento.",
+"e": "En inglés cotidiano: «flexible» significa que se puede doblar.",
+"x": "Un acoplamiento flexible une el motor y la bomba."
+}
+},
+{
+"k": "Engineering Science|Flowchart",
+"es": {
+"t": "Diagrama de flujo",
+"s": "Un diagrama de un programa que usa formas estándar unidas por flechas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El diagrama de flujo tiene un rombo para una decisión."
+}
+},
+{
+"k": "Engineering Science|Free-body diagram",
+"es": {
+"t": "Diagrama de cuerpo libre",
+"s": "Un dibujo sencillo de una pieza que muestra todas las fuerzas que actúan sobre ella, incluidas las reacciones de los apoyos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El diagrama de cuerpo libre de la viga muestra dos reacciones y una carga puntual."
+}
+},
+{
+"k": "Engineering Science|Gear ratio",
+"es": {
+"t": "Relación de transmisión",
+"s": "La relación entre el número de dientes, o las velocidades, de dos engranajes.",
+"e": "En inglés cotidiano: una «ratio» compara dos números.",
+"x": "La relación de transmisión es de 3:1."
+}
+},
+{
+"k": "Engineering Science|Gravitational potential energy",
+"es": {
+"t": "Energía potencial gravitatoria",
+"s": "Energía almacenada en un objeto por su altura.",
+"e": "En inglés cotidiano: «potential» significa posible.",
+"x": "Un libro en una estantería tiene energía potencial gravitatoria."
+}
+},
+{
+"k": "Engineering Science|Hydraulic system",
+"es": {
+"t": "Sistema hidráulico",
+"s": "Un sistema que usa un líquido a presión, normalmente aceite, para transmitir potencia.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un gato de coche es un sistema hidráulico."
+}
+},
+{
+"k": "Engineering Science|Idler gear",
+"es": {
+"t": "Engranaje intermedio",
+"s": "Un engranaje colocado entre otros dos que cambia el sentido de giro pero no la relación de transmisión.",
+"e": "En inglés cotidiano: un «idler» es una persona perezosa.",
+"x": "Un engranaje intermedio hace que los dos engranajes giren en el mismo sentido."
+}
+},
+{
+"k": "Engineering Science|Infinite loop",
+"es": {
+"t": "Bucle infinito",
+"s": "Un bucle de programa que nunca se detiene.",
+"e": "En inglés cotidiano: «infinite» significa sin final.",
+"x": "El programa sigue comprobando el sensor en un bucle infinito."
+}
+},
+{
+"k": "Engineering Science|Input",
+"es": {
+"t": "Entrada",
+"s": "En tu curso, una señal o energía que entra en un sistema, como un interruptor o la señal de un sensor.",
+"e": "Igual que en inglés cotidiano: lo que se introduce.",
+"x": "El sensor de luz es la entrada."
+}
+},
+{
+"k": "Engineering Science|Input-process-output",
+"es": {
+"t": "Entrada-proceso-salida",
+"s": "Una forma de describir un sistema: lo que entra, lo que ocurre y lo que sale.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Entrada: interruptor. Proceso: microcontrolador. Salida: lámpara."
+}
+},
+{
+"k": "Engineering Science|Inverting amplifier",
+"es": {
+"t": "Amplificador inversor",
+"s": "Un circuito con amplificador operacional que hace mayor la señal y la invierte.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La salida de un amplificador inversor tiene el signo contrario al de la entrada."
+}
+},
+{
+"k": "Engineering Science|Journal bearing",
+"es": {
+"t": "Cojinete de fricción",
+"s": "Un cojinete sencillo en el que un eje gira dentro de un agujero liso y engrasado.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El cigüeñal gira en un cojinete de fricción."
+}
+},
+{
+"k": "Engineering Science|Kinetic energy",
+"es": {
+"t": "Energía cinética",
+"s": "La energía que tiene un objeto porque se está moviendo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un coche en movimiento tiene energía cinética."
+}
+},
+{
+"k": "Engineering Science|Light-dependent resistor (LDR)",
+"es": {
+"t": "Resistencia dependiente de la luz (LDR)",
+"s": "Una resistencia cuyo valor baja cuando le llega más luz.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una LDR puede encender una farola por la noche."
+}
+},
+{
+"k": "Engineering Science|Light-emitting diode (LED)",
+"es": {
+"t": "Diodo emisor de luz (LED)",
+"s": "Un diodo que emite luz. Necesita una resistencia en serie para protegerlo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El LED necesita una resistencia de 330 ohmios."
+}
+},
+{
+"k": "Engineering Science|Logic gate",
+"es": {
+"t": "Puerta lógica",
+"s": "Un circuito que sigue una regla lógica, como AND, OR o NOT.",
+"e": "En inglés cotidiano: una «gate» es una puerta en una valla.",
+"x": "Una puerta AND da 1 solo si las dos entradas son 1."
+}
+},
+{
+"k": "Engineering Science|Mechanical advantage",
+"es": {
+"t": "Ventaja mecánica",
+"s": "Cuántas veces multiplica un mecanismo la fuerza que aplicas.",
+"e": "En inglés cotidiano: «advantage» significa un punto a favor.",
+"x": "Una ventaja mecánica de 4 significa que empujas con 1 N para levantar 4 N."
+}
+},
+{
+"k": "Engineering Science|Member force",
+"es": {
+"t": "Fuerza en una barra",
+"s": "La fuerza de tracción o de compresión en una barra de un armazón.",
+"e": "En inglés cotidiano: un «member» es una persona de un grupo.",
+"x": "La fuerza en la barra superior es de 10 kN de compresión."
+}
+},
+{
+"k": "Engineering Science|Microcontroller",
+"es": {
+"t": "Microcontrolador",
+"s": "Un ordenador pequeño en un solo chip que lee entradas y controla salidas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El microcontrolador enciende el motor."
+}
+},
+{
+"k": "Engineering Science|Moment",
+"es": {
+"t": "Momento",
+"s": "El efecto de giro de una fuerza. Momento = fuerza × distancia perpendicular.",
+"e": "En inglés cotidiano: un instante muy corto.",
+"x": "Una llave da un momento de 20 N·m."
+}
+},
+{
+"k": "Engineering Science|MOSFET",
+"es": {
+"t": "MOSFET",
+"s": "Un transistor que se usa como interruptor. Una tensión en la puerta lo activa.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «moss-fet».",
+"x": "El MOSFET activa el motor."
+}
+},
+{
+"k": "Engineering Science|N-channel enhancement MOSFET",
+"es": {
+"t": "MOSFET de canal N de enriquecimiento",
+"s": "Un MOSFET que se activa cuando la tensión de la puerta es mayor que la tensión de la fuente.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El MOSFET de canal N se activa cuando la puerta está en alto."
+}
+},
+{
+"k": "Engineering Science|NAND equivalent",
+"es": {
+"t": "Equivalente NAND",
+"s": "El mismo circuito lógico hecho solo con puertas NAND.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una puerta AND se puede construir como un equivalente NAND."
+}
+}
+]

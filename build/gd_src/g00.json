@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Advancing colour",
+"term": "Advancing colour",
+"simple": "A warm colour, such as red or orange, that seems to come towards the viewer.",
+"everyday": "Not an everyday phrase.",
+"example": "The red button looks closer because red is an advancing colour."
+},
+{
+"k": "Graphic Communication|Alignment",
+"term": "Alignment",
+"simple": "Lining up text and graphics along the same edge or centre line. Text can be aligned left, aligned right, centred or justified.",
+"everyday": "In everyday English: a close agreement between groups.",
+"example": "Left alignment keeps all the headings and the text on the same edge."
+},
+{
+"k": "Graphic Communication|Array",
+"term": "Array",
+"simple": "A CAD feature that makes copies of a feature in a pattern, in a line or around a centre.",
+"everyday": "In everyday English: a large group or collection of things.",
+"example": "Make an array of six holes around the circle."
+},
+{
+"k": "Graphic Communication|Ascender",
+"term": "Ascender",
+"simple": "The top part of a lowercase letter that rises above the x-height, such as in b, d, f, h, k and l.",
+"everyday": "Not an everyday word.",
+"example": "The letter d has an ascender."
+},
+{
+"k": "Graphic Communication|Assembly",
+"term": "Assembly",
+"simple": "A CAD model of two or more parts positioned together.",
+"everyday": "In everyday English: a meeting of the whole school, or putting something together.",
+"example": "The assembly shows the lid, the box and the hinge together."
+},
+{
+"k": "Graphic Communication|Assembly constraint hierarchy",
+"term": "Assembly constraint hierarchy",
+"simple": "The parent and child order of mates, aligns, inserts and sub-assemblies in an assembly.",
+"everyday": "Not an everyday phrase.",
+"example": "The assembly constraint hierarchy shows which part is fixed first."
+},
+{
+"k": "Graphic Communication|Auxiliary elevation",
+"term": "Auxiliary elevation",
+"simple": "An extra view projected from the plan onto a sloping plane to show the true shape of a sloping face.",
+"everyday": "In everyday English: auxiliary means extra.",
+"example": "The auxiliary elevation shows the true shape of the sloping face."
+},
+{
+"k": "Graphic Communication|Auxiliary plan",
+"term": "Auxiliary plan",
+"simple": "An extra view projected from the elevation onto a sloping plane to show the true shape of a sloping face.",
+"everyday": "In everyday English: auxiliary means extra.",
+"example": "The auxiliary plan shows the true shape of the sloping face."
+},
+{
+"k": "Graphic Communication|Auxiliary view",
+"term": "Auxiliary view",
+"simple": "An extra view projected onto a sloping plane to show the true shape of a sloping surface.",
+"everyday": "In everyday English: auxiliary means extra.",
+"example": "An auxiliary view shows the true shape of the sloping face."
+},
+{
+"k": "Graphic Communication|Barrel nut",
+"term": "Barrel nut",
+"simple": "A round metal fastener with a threaded hole through its side. A bolt screws into it. It is used in flat-pack furniture.",
+"everyday": "In everyday English: a barrel is a large round container.",
+"example": "The bolt screws into the barrel nut."
+},
+{
+"k": "Graphic Communication|Bill of Materials (BOM)",
+"term": "Bill of Materials (BOM)",
+"simple": "A table on an assembly drawing that lists the numbered parts, their names, and how many are needed.",
+"everyday": "Not an everyday phrase.",
+"example": "The bill of materials lists four bolts and one plate."
+},
+{
+"k": "Graphic Communication|Bleed",
+"term": "Bleed",
+"simple": "Extra artwork that goes past the edge of the page. After printing, the paper is trimmed in line with the crop marks and the extra part is removed. This stops thin white edges.",
+"everyday": "In everyday English: to lose blood.",
+"example": "A poster has a blue background. The blue goes 3 mm past the crop marks, so there is no white edge after the paper is trimmed."
+},
+{
+"k": "Graphic Communication|Blind hole",
+"term": "Blind hole",
+"simple": "A hole that does not go all the way through the material.",
+"everyday": "In everyday English: blind means not able to see.",
+"example": "Drill a blind hole 10 mm deep."
+},
+{
+"k": "Graphic Communication|Boss",
+"term": "Boss",
+"simple": "A raised round part on a surface, such as a pillar that holds a screw.",
+"everyday": "In everyday English: the person in charge of a workplace.",
+"example": "The case has four bosses for the screws."
+},
+{
+"k": "Graphic Communication|Bounce line",
+"term": "Bounce line",
+"simple": "A 45 degree construction line used to turn a projection from the plan to the end elevation.",
+"everyday": "In everyday English: to jump back after hitting something.",
+"example": "Draw the bounce line at 45 degrees to move the projectors across."
+},
+{
+"k": "Graphic Communication|Boundary representation (B-rep)",
+"term": "Boundary representation (B-rep)",
+"simple": "A way of storing a 3D solid by describing its faces, edges and corners.",
+"everyday": "Not an everyday phrase.",
+"example": "A B-rep model stores each face and edge of the part."
+},
+{
+"k": "Graphic Communication|Brief",
+"term": "Brief",
+"simple": "A written document that sets out what a project needs, such as the audience and the limits.",
+"everyday": "In everyday English: short.",
+"example": "The brief says the poster must be A3."
+},
+{
+"k": "Graphic Communication|Bump map",
+"term": "Bump map",
+"simple": "A grey image that makes a surface look bumpy in a render without changing the shape of the model.",
+"everyday": "In everyday English: a bump is a small raised part on a road or on your head.",
+"example": "A bump map makes the leather look rough."
+},
+{
+"k": "Graphic Communication|Bush (Bushing)",
+"term": "Bush (Bushing)",
+"simple": "A removable round sleeve that is fitted into a hole to reduce wear or to guide a shaft.",
+"everyday": "In everyday English: a small bushy plant.",
+"example": "A bush in the pulley lets the shaft turn smoothly."
+},
+{
+"k": "Graphic Communication|CAD/CAM",
+"term": "CAD/CAM",
+"simple": "Using one digital model for both designing (CAD) and making (CAM). The model is used to control the machine that makes the part.",
+"everyday": "Not an everyday word.",
+"example": "The CAD/CAM system sends the 3D model to the CNC machine."
+},
+{
+"k": "Graphic Communication|CAM bolt",
+"term": "CAM bolt",
+"simple": "A fastener for flat-pack furniture. The head has a hole at one side, so it pulls parts together when turned.",
+"everyday": "In everyday English: a cam is also a camera.",
+"example": "The CAM bolt pulls the panels together."
+},
+{
+"k": "Graphic Communication|Cap height",
+"term": "Cap height",
+"simple": "The height of capital letters in a typeface, measured from the baseline.",
+"everyday": "Not an everyday phrase. \"Cap\" is short for \"capital letter\".",
+"example": "The cap height of the letter H is taller than the x-height."
+},
+{
+"k": "Graphic Communication|Cavity wall",
+"term": "Cavity wall",
+"simple": "A wall built with two layers of brick or block and a gap between them.",
+"everyday": "In everyday English: a cavity can be a hole in a tooth.",
+"example": "The cavity wall has insulation in the gap."
+},
+{
+"k": "Graphic Communication|Chamfer",
+"term": "Chamfer",
+"simple": "A sloping edge made by removing material at an angle from a corner or edge.",
+"everyday": "Not an everyday word. It is said \"sham-fer\".",
+"example": "Add a 2 mm chamfer to the edge of the plate."
+},
+{
+"k": "Graphic Communication|Clearance fit",
+"term": "Clearance fit",
+"simple": "A fit where the hole is always larger than the shaft, so the parts can move easily.",
+"everyday": "In everyday English: clearance can mean a clear space.",
+"example": "A shaft in a bearing is a clearance fit."
+},
+{
+"k": "Graphic Communication|Collation",
+"term": "Collation",
+"simple": "Putting printed sheets or sections in the correct order before binding.",
+"everyday": "Not an everyday word.",
+"example": "Collation puts the printed sections of the book in order."
+},
+{
+"k": "Graphic Communication|Computational fluid dynamics (CFD)",
+"term": "Computational fluid dynamics (CFD)",
+"simple": "Computer software that shows how air or liquid flows around a model, for example air around a car.",
+"everyday": "Not an everyday word.",
+"example": "CFD shows how air flows over the bicycle helmet."
+},
+{
+"k": "Graphic Communication|Computer numeric control (CNC)",
+"term": "Computer numeric control (CNC)",
+"simple": "Machines such as mills, lathes, routers and laser cutters that are controlled by a computer program.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "The CNC router cuts the shape from the CAD file."
+},
+{
+"k": "Graphic Communication|Concentricity tolerance",
+"term": "Concentricity tolerance",
+"simple": "A tolerance that says how closely two round features must share the same centre.",
+"everyday": "Not an everyday phrase.",
+"example": "The concentricity tolerance keeps the shaft and the hole on the same centre."
+},
+{
+"k": "Graphic Communication|Constraint fixing point",
+"term": "Constraint fixing point",
+"simple": "A place in an FEA test where the part is held still, such as a face or a bolt hole.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "The bolt holes are the constraint fixing points."
+}
+]

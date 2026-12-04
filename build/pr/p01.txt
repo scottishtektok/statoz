@@ -1,0 +1,134 @@
+## Graphic Communication
+2D CAD ¦ 图迪 卡德 ¦ tu di kad ¦ ٹو ڈی کیڈ ¦ تو دي كاد ¦ ту ді кед
+2D chamfer ¦ 图迪 尚弗 ¦ tu di szemfer ¦ ٹو ڈی چیمفر ¦ تو دي شامفر ¦ ту ді чемфер
+2D constraint ¦ 图迪 肯斯特雷恩特 ¦ tu di konstrejnt ¦ ٹو ڈی کنسٹرینٹ ¦ تو دي كونسترينت ¦ ту ді констрейнт
+2D drawing ¦ 图迪 卓因 ¦ tu di drołing ¦ ٹو ڈی ڈرائنگ ¦ تو دي دراوينغ ¦ ту ді дроїнг
+2D fillet ¦ 图迪 菲利特 ¦ tu di filit ¦ ٹو ڈی فلیٹ ¦ تو دي فيليت ¦ ту ді філіт
+3D CAD ¦ 斯里迪 卡德 ¦ fri di kad ¦ تھری ڈی کیڈ ¦ ثري دي كاد ¦ сгрі ді кед
+3D chamfer ¦ 斯里迪 尚弗 ¦ fri di szemfer ¦ تھری ڈی چیمفر ¦ ثري دي شامفر ¦ сгрі ді чемфер
+3D constraint ¦ 斯里迪 肯斯特雷恩特 ¦ fri di konstrejnt ¦ تھری ڈی کنسٹرینٹ ¦ ثري دي كونسترينت ¦ сгрі ді констрейнт
+3D fillet ¦ 斯里迪 菲利特 ¦ fri di filit ¦ تھری ڈی فلیٹ ¦ ثري دي فيليت ¦ сгрі ді філіт
+3D modelling ¦ 斯里迪 莫德陵 ¦ fri di modeling ¦ تھری ڈی ماڈلنگ ¦ ثري دي مودلينغ ¦ сгрі ді моделінг
+3D rendering ¦ 斯里迪 伦德陵 ¦ fri di renderyng ¦ تھری ڈی رینڈرنگ ¦ ثري دي رندرينغ ¦ сгрі ді рендерінг
+3DS ¦ 斯里迪艾斯 ¦ fri di es ¦ تھری ڈی ایس ¦ ثري دي إس ¦ сгрі ді ес
+Accent colour ¦ 阿克森特 卡勒 ¦ aksent kalor ¦ ایکسنٹ کلر ¦ أكسنت كالر ¦ ексент калер
+Add ¦ 阿德 ¦ ed ¦ ایڈ ¦ آد ¦ ед
+Add operation ¦ 阿德 奥普雷申 ¦ ed operejszyn ¦ ایڈ آپریشن ¦ آد أوبريشن ¦ ед оперейшн
+Additive colour ¦ 阿迪提夫 卡勒 ¦ edytyw kalor ¦ ایڈیٹو کلر ¦ أديتيف كالر ¦ едитів калер
+Advancing colour ¦ 阿德万辛 卡勒 ¦ edwansing kalor ¦ ایڈوانسنگ کلر ¦ أدفانسينغ كالر ¦ едвенсінг калер
+Advantage ¦ 阿德万提奇 ¦ edwantydż ¦ ایڈوانٹیج ¦ أدفانتيج ¦ едвантідж
+Align ¦ 阿莱因 ¦ elajn ¦ الائن ¦ ألاين ¦ елайн
+Align constraint ¦ 阿莱因 肯斯特雷恩特 ¦ elajn konstrejnt ¦ الائن کنسٹرینٹ ¦ ألاين كونسترينت ¦ елайн констрейнт
+Alignment ¦ 阿莱因门特 ¦ elajnment ¦ الائنمنٹ ¦ ألاينمنت ¦ елайнмент
+Alpha channel ¦ 阿尔法 钱奈尔 ¦ alfa czenel ¦ الفا چینل ¦ ألفا تشانل ¦ альфа ченел
+Analogous colours ¦ 阿纳洛格斯 卡勒斯 ¦ enelogas kalors ¦ اینالوگس کلرز ¦ أنالوغاس كالرز ¦ енелогас калерз
+Angular dimension ¦ 安古勒 迪门申 ¦ engjular dajmenszyn ¦ اینگولر ڈائمینشن ¦ أنغيولار دايمنشن ¦ енґюлар даймеошн
+Annotation ¦ 阿诺特申 ¦ enotejszyn ¦ اینوٹیشن ¦ أنوتيشن ¦ анотейшн
+Appropriate scale ¦ 阿普罗普里特 斯凯尔 ¦ aproprijet skejl ¦ اپروپریئیٹ اسکیل ¦ أبروبرييت سكيل ¦ апроуприєт скейл
+Arc of contact ¦ 阿克 奥夫 康塔克特 ¦ ark of kontakt ¦ آرک آف کانٹیکٹ ¦ آرك أوف كونتاكت ¦ арк оф контакт
+Array ¦ 阿雷 ¦ arej ¦ ارے ¦ أري ¦ арей
+Ascender ¦ 阿森德 ¦ asender ¦ اسینڈر ¦ أسندر ¦ асендер
+Aspect ratio ¦ 阿斯佩克特 雷肖 ¦ aspekt rejszjo ¦ اسپیکٹ ریشیو ¦ أسبكت ريشيو ¦ аспект рейшіо
+Assembly ¦ 阿森布利 ¦ asembli ¦ اسمبلی ¦ أسمبلي ¦ асембли
+Assembly constraint hierarchy ¦ 阿森布利 肯斯特雷恩特 海勒奇 ¦ asembli konstrejnt hajerarki ¦ اسمبلی کنسٹرینٹ ہائرارکی ¦ أسمبلي كونسترينت هايراركي ¦ асембли констрейнт гайєрарклі
+Assembly drawing ¦ 阿森布利 卓因 ¦ asembli drołing ¦ اسمبلی ڈرائنگ ¦ أسمبلي دراوينغ ¦ асембли дроїнг
+Audience ¦ 奥迪恩斯 ¦ odiens ¦ آڈینس ¦ أوديانس ¦ одієнс
+Auxiliary elevation ¦ 奥格齐利亚里 埃利维申 ¦ ogzylijari elewejszyn ¦ آگزیلیری ایلیویشن ¦ أوغزيلياري إليفيشن ¦ оґзіліарі елевейшн
+Auxiliary plan ¦ 奥格齐利亚里 普兰 ¦ ogzylijari plen ¦ آگزیلیری پلان ¦ أوغزيلياري بلان ¦ оґзіліарі плен
+Auxiliary view ¦ 奥格齐利亚里 维尤 ¦ ogzylijari wju ¦ آگزیلیری ویو ¦ أوغزيلياري فيو ¦ оґзіліарі в'ю
+Axis ¦ 阿克西斯 ¦ aksys ¦ ایکسس ¦ أكسيس ¦ ексіс
+BMP ¦ 比艾姆皮 ¦ bi em pi ¦ بی ایم پی ¦ بي إم بي ¦ бі ем пі
+BS 8888 ¦ 比艾斯 八八八八 ¦ bi es ejt ejt ejt ejt ¦ بی ایس ایٹ ایٹ ایٹ ایٹ ¦ بي إس إيت إيت إيت إيت ¦ бі ес ейт ейт ейт ейт
+Balance ¦ 巴伦斯 ¦ belans ¦ بیلنس ¦ بالانس ¦ беленс
+Barrel nut ¦ 巴雷尔 纳特 ¦ berel nat ¦ بیرل نٹ ¦ باريل نات ¦ берел нат
+Baseline ¦ 贝斯莱因 ¦ bejslajn ¦ بیس لائن ¦ بيسلاين ¦ бейслайн
+Bill of Materials (BOM) ¦ 比尔 奥夫 马特里亚尔斯 ¦ bil of materijals bom ¦ بل آف میٹیریئلز (بی او ایم) ¦ بيل أوف ماتيريالز (بوم) ¦ біл оф матіріалз (бом)
+Bitmap ¦ 比特马普 ¦ bitmep ¦ بٹ میپ ¦ بيتماب ¦ бітмеп
+Bleed ¦ 布利德 ¦ blid ¦ بلیڈ ¦ بليد ¦ бліід
+Blind hole ¦ 布莱因德 霍尔 ¦ blajnd hol ¦ بلائنڈ ہول ¦ بلايند هول ¦ блайнд голл
+Boolean intersection ¦ 布尔 因特塞克申 ¦ bulijan intersekszyn ¦ بولین انٹرسیکشن ¦ بوليان إنترسكشن ¦ буліан інтерсекшн
+Boolean subtraction ¦ 布尔 萨布特拉克申 ¦ bulijan sabtrakszyn ¦ بولین سب ٹریکشن ¦ بوليان سابتراكشن ¦ буліан сабтракшн
+Boolean union ¦ 布尔 尤尼恩 ¦ bulijan junjen ¦ بولین یونین ¦ بوليان يونيون ¦ буліан юніон
+Boss ¦ 博斯 ¦ bos ¦ باس ¦ بوس ¦ бос
+Bottom-up modelling ¦ 波顿 阿普 莫德陵 ¦ botom ap modeling ¦ باٹم اپ ماڈلنگ ¦ بوتوم أب مودلينغ ¦ ботом ап моделінг
+Bounce line ¦ 邦斯 莱因 ¦ bałns lajn ¦ باؤنس لائن ¦ باونس لاين ¦ баунс лайн
+Boundary representation (B-rep) ¦ 邦德里 雷普里森特申 ¦ baundari reprezentejszyn bi rep ¦ باؤنڈری ریپریزنٹیشن (بی ریپ) ¦ باونداري ريبريزنتيشن (بي ريب) ¦ баундарі репрезентейшн (бі реп)
+Box array ¦ 博克斯 阿雷 ¦ boks arej ¦ باکس ارے ¦ بوكس أري ¦ бокс арей
+Branch pipe ¦ 布兰奇 派普 ¦ brancz pajp ¦ برانچ پائپ ¦ برانش بايب ¦ бранч пайп
+Break line ¦ 布雷克 莱因 ¦ brejk lajn ¦ بریک لائن ¦ بريك لاين ¦ брейк лайн
+Brief ¦ 布里夫 ¦ brif ¦ بریف ¦ بريف ¦ бріф
+Building construction ¦ 比尔丁 肯斯特拉克申 ¦ bilding konstrakszyn ¦ بلڈنگ کنسٹرکشن ¦ بيلدينغ كونستركشن ¦ білдінг констракшн
+Building standards ¦ 比尔丁 斯坦达兹 ¦ bilding stendards ¦ بلڈنگ اسٹینڈرڈز ¦ بيلدينغ ستاندردز ¦ білдінг стендердз
+Bump map ¦ 邦普 马普 ¦ bamp mep ¦ بمپ میپ ¦ بامب ماب ¦ бамп мап
+Bush (Bushing) ¦ 布什（布欣） ¦ busz (buszing) ¦ بش (بشنگ) ¦ بوش (بوشينغ) ¦ буш (бушінг)
+CAD ¦ 卡德 ¦ kad ¦ کیڈ ¦ كاد ¦ кед
+CAD library ¦ 卡德 莱布拉里 ¦ kad lajbrari ¦ کیڈ لائبریری ¦ كاد لايبراري ¦ кед лайбрарі
+CAD/CAM ¦ 卡德 卡姆 ¦ kad kam ¦ کیڈ کیم ¦ كاد كام ¦ кед кем
+CAG ¦ 西艾吉 ¦ si ej dżi ¦ سی اے جی ¦ سي إيه جي ¦ сі ей джі
+CAM ¦ 卡姆 ¦ kam ¦ کیم ¦ كام ¦ кем
+CAM bolt ¦ 卡姆 波尔特 ¦ kam bolt ¦ کیم بولٹ ¦ كام بولت ¦ кем болт
+CFD ¦ 西艾弗迪 ¦ si ef di ¦ سی ایف ڈی ¦ سي إف دي ¦ сі еф ді
+CMYK ¦ 西艾姆外凯 ¦ si em laj kej ¦ سی ایم وائی کے ¦ سي إم واي كي ¦ сі ем вай кей
+Cabinet projection ¦ 卡比内特 普罗杰克申 ¦ kebinet prodżekszyn ¦ کیبنٹ پروجیکشن ¦ كابينت بروجكشن ¦ кебінет проджекшн
+Cap height ¦ 卡普 海特 ¦ kep hajt ¦ کیپ ہائٹ ¦ كاب هايت ¦ кеп гайт
+Caption ¦ 凯普申 ¦ kepszyn ¦ کیپشن ¦ كابشن ¦ кепшн
+Cast shadow ¦ 卡斯特 谢多 ¦ kast szedoł ¦ کاسٹ شیڈو ¦ كاست شادو ¦ каст шадоу
+Cavalier projection ¦ 卡瓦利尔 普罗杰克申 ¦ kewalir prodżekszyn ¦ کیولیئر پروجیکشن ¦ كافاليير بروجكشن ¦ кавалір проджекшн
+Cavity wall ¦ 卡维提 沃尔 ¦ kewiti łol ¦ کیویٹی وال ¦ كافيتي وول ¦ кевіті вол
+Centre axis ¦ 森特 阿克西斯 ¦ senter aksys ¦ سینٹر ایکسس ¦ سنتر أكسيس ¦ сентер ексіс
+Centre line ¦ 森特 莱因 ¦ senter lajn ¦ سینٹر لائن ¦ سنتر لاين ¦ сентер лайн
+Centre-axis constraint ¦ 森特 阿克西斯 肯斯特雷恩特 ¦ senter aksys konstrejnt ¦ سینٹر ایکسس کنسٹرینٹ ¦ سنتر أكسيس كونسترينت ¦ сентер ексіс констрейнт
+Chamfer ¦ 尚弗 ¦ szamfer ¦ چیمفر ¦ شامفر ¦ чемфер
+Circle ¦ 瑟克尔 ¦ serkl ¦ سرکل ¦ سيركل ¦ серкл
+Clearance fit ¦ 克利尔伦斯 菲特 ¦ klirens fit ¦ کلیئرنس فٹ ¦ كلييرنس فيت ¦ кліренс фіт
+Client group ¦ 克莱恩特 格鲁普 ¦ klajent grup ¦ کلائنٹ گروپ ¦ كلاينت غروب ¦ клайєнт груп
+Cloud computing ¦ 克劳德 肯皮尤廷 ¦ klaud kompjuting ¦ کلاؤڈ کمپیوٹنگ ¦ كلاود كومبيوتينغ ¦ клауд компьютінг
+Cloud storage ¦ 克劳德 斯托雷奇 ¦ klaud storydż ¦ کلاؤڈ اسٹوریج ¦ كلاود ستوريج ¦ клауд стореідж
+Collation ¦ 科莱申 ¦ kolejszyn ¦ کولیشن ¦ كوليشن ¦ колейшн
+Colour ¦ 卡勒 ¦ kalor ¦ کلر ¦ كالر ¦ калер
+Colour contrast ¦ 卡勒 康特拉斯特 ¦ kalor kontrast ¦ کلر کانٹراسٹ ¦ كالر كونتراست ¦ калер контраст
+Colour fill ¦ 卡勒 菲尔 ¦ kalor fil ¦ کلر فل ¦ كالر فيل ¦ калер філ
+Colour harmony ¦ 卡勒 哈莫尼 ¦ kalor harmoni ¦ کلر ہارمنی ¦ كالر هارموني ¦ калер гармоні
+Colour picker ¦ 卡勒 皮克尔 ¦ kalor piker ¦ کلر پکر ¦ كالر بيكر ¦ калер пікер
+Colour theory ¦ 卡勒 西奥里 ¦ kalor tiori ¦ کلر تھیوری ¦ كالر ثيوري ¦ калер тіорі
+Coloured pencil ¦ 卡勒德 彭索 ¦ kalord pensl ¦ کلرڈ پنسل ¦ كالورد بنسل ¦ калерд пенсл
+Column ¦ 科勒姆 ¦ kolem ¦ کالم ¦ كولوم ¦ колем
+Column rule ¦ 科勒姆 鲁尔 ¦ kolem rul ¦ کالم رول ¦ كولوم رول ¦ колем рул
+Communication ¦ 科缪尼凯申 ¦ komjunikejszyn ¦ کمیونیکیشن ¦ كوميونيكيشن ¦ комюнікейшн
+Compass ¦ 肯帕斯 ¦ kompas ¦ کمپاس ¦ كومباس ¦ компас
+Complementary colours ¦ 康普利门特里 卡勒斯 ¦ komplimentari kalors ¦ کمپلیمنٹری کلرز ¦ كومبليمنتاري كالرز ¦ комплементарі калерз
+Component ¦ 肯颇嫩特 ¦ komponent ¦ کمپوننٹ ¦ كومبوننت ¦ компонент
+Composition ¦ 康普齐申 ¦ kompozyszyn ¦ کمپوزیشن ¦ كومبوزيشن ¦ композішн
+Computational fluid dynamics (CFD) ¦ 康普塔申纳尔 弗鲁伊德 戴纳米克斯 ¦ kompjutejszynal flujd dajnamiks ¦ کمپیوٹیشنل فلوئڈ ڈائنامکس (سی ایف ڈی) ¦ كومبيوتيشنال فلويد ديناميكس (سي إف دي) ¦ компютейшнл флюїд динемікс (сі еф ді)
+Computer numeric control (CNC) ¦ 肯皮尤特 纽梅里克 肯特罗尔 ¦ kompjuter njumeryk kontrol ¦ کمپیوٹر نیومیرک کنٹرول (سی این سی) ¦ كمبيوتر نيوميريك كونترول (سي إن سي) ¦ комп'ютер нюмерік контрол (сі ен сі)
+Computer system ¦ 肯皮尤特 西斯特姆 ¦ kompjuter system ¦ کمپیوٹر سسٹم ¦ كمبيوتر سيستم ¦ комп'ютер сістем
+Computer-aided design (CAD) ¦ 肯皮尤特 艾德 迪赞 ¦ kompjuter ejded dyzajn ¦ کمپیوٹر ایڈڈ ڈیزائن (کیڈ) ¦ كمبيوتر أيدد ديزاين (كاد) ¦ комп'ютер ейдід дизайн (кед)
+Computer-aided drawing ¦ 肯皮尤特 艾德 卓因 ¦ kompjuter ejded drołing ¦ کمپیوٹر ایڈڈ ڈرائنگ ¦ كمبيوتر أيدد دراوينغ ¦ комп'ютер ейдід дроїнг
+Concentric ¦ 肯森特里克 ¦ konsentryk ¦ کنسینٹرک ¦ كونسنتريك ¦ консентрік
+Concentric constraint ¦ 肯森特里克 肯斯特雷恩特 ¦ konsentryk konstrejnt ¦ کنسینٹرک کنسٹرینٹ ¦ كونسنتريك كونسترينت ¦ консентрік констрейнт
+Concentricity tolerance ¦ 康森特里西提 托勒伦斯 ¦ konsentrysyti tolerans ¦ کنسینٹرسٹی ٹالرنس ¦ كونسنتريسيتي تولرنس ¦ консентрісіті толеранс
+Cone ¦ 科恩 ¦ koun ¦ کون ¦ كون ¦ коун
+Conic section ¦ 科尼克 塞克申 ¦ konyk sekszyn ¦ کونک سیکشن ¦ كونيك سكشن ¦ коонік секшн
+Connecting arc ¦ 肯奈克廷 阿克 ¦ konektyng ark ¦ کنیکٹنگ آرک ¦ كونكتينغ آرك ¦ конектінг арк
+Consistency ¦ 肯西斯滕西 ¦ konsystensi ¦ کنسسٹنسی ¦ كونسيستنسي ¦ консістенсі
+Constraint fixing point ¦ 肯斯特雷恩特 菲克辛 波因特 ¦ konstrejnt fiksing pojnt ¦ کنسٹرینٹ فکسنگ پوائنٹ ¦ كونسترينت فيكسينغ بوينت ¦ констрейнт фіксінг пойнт
+Construction line ¦ 肯斯特拉克申 莱因 ¦ konstrakszyn lajn ¦ کنسٹرکشن لائن ¦ كونستركشن لاين ¦ констракшн лайн
+Context ¦ 康特克斯特 ¦ kontekst ¦ کانٹیکسٹ ¦ كونتكست ¦ контекст
+Contour line ¦ 康图尔 莱因 ¦ kontur lajn ¦ کنٹور لائن ¦ كونتور لاين ¦ контур лайн
+Contrast ¦ 康特拉斯特 ¦ kontrast ¦ کانٹراسٹ ¦ كونتراست ¦ контраст
+Convention ¦ 肯文申 ¦ konwenszyn ¦ کنونشن ¦ كونفنشن ¦ конвеншн
+Cool colour ¦ 库尔 卡勒 ¦ kul kalor ¦ کول کلر ¦ كول كالر ¦ кул калер
+Coordinate system ¦ 科奥迪内特 西斯特姆 ¦ koordynat system ¦ کوآرڈینیٹ سسٹم ¦ كوأورديـنيت سيستم ¦ коордінейт сістем
+Copy ¦ 科皮 ¦ kopi ¦ کاپی ¦ كوبي ¦ копі
+Copyright ¦ 科皮莱特 ¦ kopirajt ¦ کاپی رائٹ ¦ كوبيرايت ¦ копірайт
+Cosmetic thread ¦ 科兹梅提克 思雷德 ¦ kozmetyk tred ¦ کاسمیٹک تھریڈ ¦ كوزمتيك ثريد ¦ козметік сгред
+Creativity ¦ 克里艾提维提 ¦ kriejtywiti ¦ کریئیٹوٹی ¦ كرياتيفيتي ¦ кріейтівіті
+Crop ¦ 克罗普 ¦ krop ¦ کراپ ¦ كروب ¦ кроп
+Crop mark ¦ 克罗普 马克 ¦ krop mark ¦ کراپ مارک ¦ كروب مارك ¦ кроп марк
+Crop marks ¦ 克罗普 马克斯 ¦ krop marks ¦ کراپ مارکس ¦ كروب ماركس ¦ кроп маркс
+Cross-section ¦ 克罗斯 塞克申 ¦ kros sekszyn ¦ کراس سیکشن ¦ كروس سكشن ¦ крос секшн
+Curvature continuity (G2) ¦ 柯维彻 康提纽伊提 ¦ kerwicze kontinjuiti dżi tu ¦ کرویچر کنٹینیوٹی (جی ٹو) ¦ كيرفتشر كونتينيوتي (جي تو) ¦ кервечер контінюїті (джі ту)
+Curved surface ¦ 柯维德 瑟费斯 ¦ kerwd serfys ¦ کرولڈ سرفیس ¦ كيرفد سيرفس ¦ кервд серфіс
+Cut-away ¦ 卡特 阿威 ¦ kat ełej ¦ کٹ اوے ¦ كات أواي ¦ кат авей
+Cutting plane ¦ 卡廷 普雷恩 ¦ kating plejn ¦ کٹنگ پلین ¦ كاتينغ بلين ¦ катінг плейн
+Cylinder ¦ 西林德 ¦ sylinder ¦ سلنڈر ¦ سيلندر ¦ сіліндер

@@ -1,0 +1,212 @@
+[
+{
+"k": "Engineering Science|Negative feedback",
+"term": "Negative feedback",
+"simple": "Feedback that reduces the difference between the output and the wanted value.",
+"everyday": "In everyday English: negative means bad.",
+"example": "A thermostat uses negative feedback to keep the room steady."
+},
+{
+"k": "Engineering Science|Neutral axis",
+"term": "Neutral axis",
+"simple": "The line in a beam where there is no tension or compression when it bends.",
+"everyday": "In everyday English: neutral means not on any side.",
+"example": "The neutral axis is in the middle of the beam."
+},
+{
+"k": "Engineering Science|Nodal analysis",
+"term": "Nodal analysis",
+"simple": "A method to find the forces in a frame by looking at the forces at each joint.",
+"everyday": "In everyday English: a node is a connection point.",
+"example": "Use nodal analysis to find the forces in the truss."
+},
+{
+"k": "Engineering Science|Non-inverting amplifier",
+"term": "Non-inverting amplifier",
+"simple": "An op-amp circuit that makes the signal bigger and keeps the same sign.",
+"everyday": "Not an everyday phrase.",
+"example": "The output of a non-inverting amplifier is in phase with the input."
+},
+{
+"k": "Engineering Science|Npn transistor",
+"term": "Npn transistor",
+"simple": "A BJT transistor with a positive base voltage that turns it on. Current flows from collector to emitter.",
+"everyday": "Not an everyday word.",
+"example": "An npn transistor turns on when the base is high."
+},
+{
+"k": "Engineering Science|Open-loop control",
+"term": "Open-loop control",
+"simple": "A control system with no feedback. It does not check the output.",
+"everyday": "In everyday English: a loop is a circle shape.",
+"example": "A toaster timer is open-loop control."
+},
+{
+"k": "Engineering Science|Operational amplifier",
+"term": "Operational amplifier",
+"simple": "A chip that amplifies or compares voltages. It is also called an op-amp.",
+"everyday": "In everyday English: an operation can be a surgery.",
+"example": "The op-amp makes the sensor signal larger."
+},
+{
+"k": "Engineering Science|Pin-jointed framework",
+"term": "Pin-jointed framework",
+"simple": "A structure made of straight bars joined by pins. The bars carry only tension or compression.",
+"everyday": "Not an everyday phrase.",
+"example": "A bridge truss is a pin-jointed framework."
+},
+{
+"k": "Engineering Science|Pneumatic system",
+"term": "Pneumatic system",
+"simple": "A system that uses compressed air to make movement.",
+"everyday": "Not an everyday word. It is said \"new-matic\".",
+"example": "A pneumatic system opens the bus door."
+},
+{
+"k": "Engineering Science|Point load",
+"term": "Point load",
+"simple": "A load that acts at one point only.",
+"everyday": "In everyday English: a point is a position.",
+"example": "A person standing on a beam is a point load."
+},
+{
+"k": "Engineering Science|Proportional control",
+"term": "Proportional control",
+"simple": "A control method where the correction is bigger when the error is bigger.",
+"everyday": "In everyday English: proportional means in the same ratio.",
+"example": "A bigger error makes the motor turn faster."
+},
+{
+"k": "Engineering Science|Pulse-width modulation (PWM)",
+"term": "Pulse-width modulation (PWM)",
+"simple": "A way to control power by changing how long a digital signal is on in each cycle.",
+"everyday": "Not an everyday phrase.",
+"example": "A PWM signal controls the brightness of the LED."
+},
+{
+"k": "Engineering Science|Rack and pinion",
+"term": "Rack and pinion",
+"simple": "A small gear (pinion) turns on a straight toothed bar (rack). It changes turning to straight movement.",
+"everyday": "Not an everyday word.",
+"example": "Rack and pinion steering turns the car wheels."
+},
+{
+"k": "Engineering Science|Radial bearing",
+"term": "Radial bearing",
+"simple": "A bearing that carries loads at 90 degrees to the shaft.",
+"everyday": "In everyday English: radial means round a centre.",
+"example": "A wheel bearing is a radial bearing."
+},
+{
+"k": "Engineering Science|Resistance",
+"term": "Resistance",
+"simple": "How much a part opposes the flow of current. It is measured in ohms.",
+"everyday": "In everyday English: refusing or fighting something.",
+"example": "The resistance of the resistor is 100 ohms."
+},
+{
+"k": "Engineering Science|Resultant force",
+"term": "Resultant force",
+"simple": "One force that has the same effect as several forces together.",
+"everyday": "In everyday English: a result is an outcome.",
+"example": "The resultant force is 5 N to the right."
+},
+{
+"k": "Engineering Science|Rigid coupling",
+"term": "Rigid coupling",
+"simple": "A part that joins two shafts so tightly that they turn together with no movement between them.",
+"everyday": "In everyday English: rigid means stiff.",
+"example": "A rigid coupling needs perfectly aligned shafts."
+},
+{
+"k": "Engineering Science|Second moment of area",
+"term": "Second moment of area",
+"simple": "A number for the shape of a cross-section that shows how well it resists bending.",
+"everyday": "Not an everyday phrase.",
+"example": "An I-beam has a high second moment of area."
+},
+{
+"k": "Engineering Science|Sensor",
+"term": "Sensor",
+"simple": "A part that detects a physical quantity, such as light or heat, and gives a signal.",
+"everyday": "Not an everyday word. It is said \"sen-sor\".",
+"example": "A thermistor is a temperature sensor."
+},
+{
+"k": "Engineering Science|Shear force",
+"term": "Shear force",
+"simple": "A force that acts across a part and tries to slide one layer over the next.",
+"everyday": "In everyday English: to shear is to cut wool off a sheep.",
+"example": "A bolt in shear can be cut across."
+},
+{
+"k": "Engineering Science|Shear stress",
+"term": "Shear stress",
+"simple": "The force per area when layers of a material are trying to slide.",
+"everyday": "In everyday English: stress means worry.",
+"example": "Shear stress = shear force divided by area."
+},
+{
+"k": "Engineering Science|Solenoid valve",
+"term": "Solenoid valve",
+"simple": "An air or liquid valve that opens and closes with an electromagnet.",
+"everyday": "Not an everyday word.",
+"example": "The solenoid valve controls the cylinder."
+},
+{
+"k": "Engineering Science|Specific heat capacity",
+"term": "Specific heat capacity",
+"simple": "How much energy is needed to heat 1 kg of a material by 1 degree.",
+"everyday": "In everyday English: heat means being warm.",
+"example": "Water has a high specific heat capacity."
+},
+{
+"k": "Engineering Science|Summing amplifier",
+"term": "Summing amplifier",
+"simple": "An op-amp circuit that adds two or more voltages together.",
+"everyday": "In everyday English: to sum up means to add.",
+"example": "The summing amplifier mixes two audio signals."
+},
+{
+"k": "Engineering Science|Tensile member",
+"term": "Tensile member",
+"simple": "A part of a structure that carries a pulling force.",
+"everyday": "Not an everyday phrase.",
+"example": "The cable is a tensile member."
+},
+{
+"k": "Engineering Science|Tension",
+"term": "Tension",
+"simple": "A pulling force that tries to make a part longer.",
+"everyday": "In everyday English: feeling nervous.",
+"example": "A rope in tension is being pulled."
+},
+{
+"k": "Engineering Science|Thermistor",
+"term": "Thermistor",
+"simple": "A resistor whose resistance changes with temperature.",
+"everyday": "Not an everyday word.",
+"example": "A thermistor is used as a heat sensor."
+},
+{
+"k": "Engineering Science|Thrust bearing",
+"term": "Thrust bearing",
+"simple": "A bearing that carries loads along the shaft.",
+"everyday": "In everyday English: thrust means a strong push.",
+"example": "The thrust bearing stops the shaft from sliding along."
+},
+{
+"k": "Engineering Science|Time delay",
+"term": "Time delay",
+"simple": "A programmed wait before the next action.",
+"everyday": "Same as everyday English.",
+"example": "Add a time delay of 2 seconds before the motor stops."
+},
+{
+"k": "Engineering Science|Truth table",
+"term": "Truth table",
+"simple": "A table of all possible inputs and the output for each.",
+"everyday": "In everyday English: a table is furniture.",
+"example": "The truth table shows an AND gate gives 1 only when both inputs are 1."
+}
+]

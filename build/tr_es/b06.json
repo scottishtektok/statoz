@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Mirror",
+"es": {
+"t": "Simetría (espejo)",
+"s": "Un comando que hace una copia exacta de una forma al otro lado de una línea o un plano, como un reflejo.",
+"e": "En inglés cotidiano: un trozo de cristal que muestra tu reflejo.",
+"x": "Haz una simetría del lado izquierdo del croquis para crear el lado derecho."
+}
+},
+{
+"k": "Graphic Communication|Mirror feature",
+"es": {
+"t": "Operación de simetría",
+"s": "Una operación de CAD que hace una copia de un elemento reflejada respecto a un plano o una línea.",
+"e": "En inglés cotidiano: un «mirror» es un trozo de cristal que muestra tu reflejo.",
+"x": "Usa la operación de simetría para copiar el agujero al otro lado."
+}
+},
+{
+"k": "Graphic Communication|Model",
+"es": {
+"t": "Modelo",
+"s": "Una versión digital 3D de un objeto, o un objeto físico de prueba. Se usa para probar y mostrar un diseño.",
+"e": "En inglés cotidiano: una persona que luce ropa, o una copia pequeña de algo.",
+"x": "Haz un modelo de la silla con cartón."
+}
+},
+{
+"k": "Graphic Communication|Model space",
+"es": {
+"t": "Espacio de modelo",
+"s": "La zona del CAD donde haces el modelo a su tamaño real.",
+"e": "En inglés cotidiano: espacio para una modelo o un modelo de juguete.",
+"x": "Haz la pieza en el espacio de modelo a tamaño real y luego coloca las vistas en la hoja de dibujo."
+}
+},
+{
+"k": "Graphic Communication|Modelling edit",
+"es": {
+"t": "Edición del modelado",
+"s": "Cambiar una operación ya existente del modelo, como la profundidad de una extrusión o el radio de un redondeo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Haz una edición del modelado para cambiar la placa de 5 mm a 8 mm de grosor."
+}
+},
+{
+"k": "Graphic Communication|Modelling feature",
+"es": {
+"t": "Operación de modelado",
+"s": "Una operación 3D, como extruir, revolucionar, solevar, barrer, agujero, vaciado o redondeo, que construye una pieza digital.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Extruir es una operación de modelado."
+}
+},
+{
+"k": "Graphic Communication|Modelling history tree",
+"es": {
+"t": "Árbol de historial de modelado",
+"s": "Una lista en un lado de la pantalla que muestra todos los croquis y operaciones en el orden en que los hiciste.",
+"e": "En inglés cotidiano: un «tree» es una planta.",
+"x": "Haz clic en un elemento del árbol de historial de modelado para editarlo."
+}
+},
+{
+"k": "Graphic Communication|Modelling plan",
+"es": {
+"t": "Plan de modelado",
+"s": "Una lista planificada, en orden, de los croquis y operaciones que usarás para construir un modelo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El plan de modelado empieza con un rectángulo extruido 20 mm."
+}
+},
+{
+"k": "Graphic Communication|Modelling tree",
+"es": {
+"t": "Árbol de modelado",
+"s": "Una lista de los croquis, operaciones y acciones en el orden en que se hicieron.",
+"e": "En inglés cotidiano: un «tree» es una planta.",
+"x": "Haz clic con el botón derecho en la operación del árbol de modelado para editarla."
+}
+},
+{
+"k": "Graphic Communication|Monitor",
+"es": {
+"t": "Monitor",
+"s": "Una pantalla que se usa para ver modelos CAD, maquetaciones de autoedición y pruebas de color.",
+"e": "En inglés cotidiano: «to monitor» es vigilar algo con atención.",
+"x": "Calibra el monitor para que los colores sean correctos."
+}
+},
+{
+"k": "Graphic Communication|Multi-page format",
+"es": {
+"t": "Formato de varias páginas",
+"s": "Una maquetación con varias páginas conectadas, como una revista o un folleto. Usa páginas maestras y una cuadrícula.",
+"e": "Igual que en inglés cotidiano: más de una página.",
+"x": "Una revista es un formato de varias páginas."
+}
+},
+{
+"k": "Graphic Communication|Network",
+"es": {
+"t": "Red",
+"s": "Ordenadores conectados entre sí para que las personas puedan compartir archivos, bibliotecas y almacenamiento.",
+"e": "En inglés cotidiano: un grupo de personas o cosas conectadas.",
+"x": "Guarda el archivo en la red del colegio."
+}
+},
+{
+"k": "Graphic Communication|Nominal size",
+"es": {
+"t": "Medida nominal",
+"s": "La medida básica de un dibujo, como 6 mm, antes de añadir la tolerancia.",
+"e": "En inglés cotidiano: «nominal» puede significar muy pequeño.",
+"x": "La medida nominal del agujero es de 20 mm."
+}
+},
+{
+"k": "Graphic Communication|Nutritional traffic light label",
+"es": {
+"t": "Etiqueta nutricional de semáforo",
+"s": "Una etiqueta en el envase de un alimento que usa verde, ámbar y rojo para mostrar los niveles de grasa, azúcar y sal.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La etiqueta de semáforo roja muestra que el alimento tiene mucho azúcar."
+}
+},
+{
+"k": "Graphic Communication|Oblique drawing",
+"es": {
+"t": "Dibujo oblicuo",
+"s": "Un método de dibujo 3D que muestra la cara frontal en verdadera forma, con las líneas de profundidad yendo hacia atrás en ángulo.",
+"e": "En inglés cotidiano: «oblique» significa no recto.",
+"x": "Un dibujo oblicuo mantiene los círculos de la cara frontal como círculos."
+}
+},
+{
+"k": "Graphic Communication|Oblique projection",
+"es": {
+"t": "Proyección oblicua",
+"s": "Un método de dibujo en el que la cara frontal se muestra en verdadera forma y la profundidad va hacia atrás en ángulo.",
+"e": "En inglés cotidiano: «oblique» significa no recto.",
+"x": "Una proyección oblicua muestra el frente del armario en verdadera forma."
+}
+},
+{
+"k": "Graphic Communication|Oblique view",
+"es": {
+"t": "Vista oblicua",
+"s": "Un dibujo 3D que muestra la cara frontal en verdadera forma y las líneas de profundidad a 45 grados.",
+"e": "En inglés cotidiano: indirecto, no recto.",
+"x": "La vista oblicua muestra el frente del armario sin deformación."
+}
+},
+{
+"k": "Graphic Communication|Off-set lithography",
+"es": {
+"t": "Litografía offset",
+"s": "Un método de impresión para grandes tiradas. La tinta pasa de cuatro planchas de impresión (CMYK) a mantillas de caucho y de ahí al papel.",
+"e": "En inglés cotidiano: «offset» significa compensar una cosa con otra.",
+"x": "Los periódicos y las revistas se imprimen por litografía offset."
+}
+},
+{
+"k": "Graphic Communication|Offset",
+"es": {
+"t": "Equidistancia (offset)",
+"s": "Un comando de CAD que hace una copia paralela de una línea, o una copia de una curva con el mismo centro, a una distancia fijada.",
+"e": "En inglés cotidiano: compensar una cosa con otra.",
+"x": "Aplica una equidistancia de 2 mm al contorno para mostrar el grosor de la pared."
+}
+},
+{
+"k": "Graphic Communication|One-point perspective",
+"es": {
+"t": "Perspectiva de un punto",
+"s": "Un dibujo en perspectiva en el que todas las líneas que se alejan se encuentran en un punto de fuga.",
+"e": "En inglés cotidiano: una «perspective» es un punto de vista.",
+"x": "Una perspectiva de un punto de un pasillo muestra un punto de fuga."
+}
+},
+{
+"k": "Graphic Communication|Opacity",
+"es": {
+"t": "Opacidad",
+"s": "Cuánta luz bloquea un objeto. Una opacidad baja significa que se puede ver a través de él.",
+"e": "No es una palabra de uso cotidiano. «Opaque» significa que no se ve a través.",
+"x": "Pon la opacidad de la forma al 50 por ciento."
+}
+},
+{
+"k": "Graphic Communication|Open web joist",
+"es": {
+"t": "Vigueta de alma abierta",
+"s": "Una viga de suelo o de tejado hecha con un armazón de madera y tirantes diagonales de metal en lugar de un alma maciza.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una vigueta de alma abierta deja pasar tuberías a través de ella."
+}
+},
+{
+"k": "Graphic Communication|Ordnance Survey (OS) map",
+"es": {
+"t": "Mapa de Ordnance Survey (OS)",
+"s": "El mapa oficial de Gran Bretaña hecho por la agencia cartográfica nacional, llamada Ordnance Survey.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El plano de situación está basado en un mapa de Ordnance Survey."
+}
+},
+{
+"k": "Graphic Communication|Orientate",
+"es": {
+"t": "Orientar",
+"s": "Girar un modelo o una vista para que una cara elegida mire hacia el observador.",
+"e": "Igual que en inglés cotidiano: colocarse en una posición.",
+"x": "Orienta el modelo para que la cara frontal sea el alzado."
+}
+},
+{
+"k": "Graphic Communication|Orphan",
+"es": {
+"t": "Línea huérfana",
+"s": "La primera línea de un párrafo que queda sola al final de una página o columna. Hay que evitarla.",
+"e": "En inglés cotidiano: un niño cuyos padres han muerto.",
+"x": "La primera línea del párrafo está sola al final de la columna. Esto es una línea huérfana."
+}
+},
+{
+"k": "Graphic Communication|Orthographic projection",
+"es": {
+"t": "Proyección ortográfica",
+"s": "Una forma de mostrar un objeto 3D con vistas planas, dibujadas en ángulo recto entre sí, como el alzado y la planta.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La proyección ortográfica muestra la forma y las medidas exactas de la pieza."
+}
+},
+{
+"k": "Graphic Communication|Orthographic sketch",
+"es": {
+"t": "Boceto ortográfico",
+"s": "Un dibujo a mano alzada o con instrumentos que muestra un objeto con vistas alineadas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Haz un boceto ortográfico de la planta y el alzado."
+}
+},
+{
+"k": "Graphic Communication|Orthographic view",
+"es": {
+"t": "Vista ortográfica",
+"s": "Una vista plana de un objeto en proyección ortográfica. En tu curso las vistas se llaman alzado, planta y alzado lateral.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La planta es una vista ortográfica desde arriba."
+}
+},
+{
+"k": "Graphic Communication|Output",
+"es": {
+"t": "Salida",
+"s": "El dibujo terminado, el renderizado, el PDF o la impresión 3D que produce un sistema informático.",
+"e": "Igual que en inglés cotidiano: lo que se produce.",
+"x": "La salida es un dibujo impreso en A3."
+}
+},
+{
+"k": "Graphic Communication|Output device",
+"es": {
+"t": "Dispositivo de salida",
+"s": "Hardware que muestra o produce información de un ordenador, como un monitor, una impresora o un trazador.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una impresora es un dispositivo de salida."
+}
+},
+{
+"k": "Graphic Communication|Oversized (OS) paper",
+"es": {
+"t": "Papel sobredimensionado (OS)",
+"s": "Papel más grande que el tamaño final de la página. El impresor imprime en él el sangrado, las marcas de corte y las marcas de registro, y luego lo recorta. Se usa SRA3 para A3.",
+"e": "En inglés cotidiano: «oversized» significa demasiado grande.",
+"x": "Un cartel A3 se imprime en papel SRA3 para que haya espacio para el sangrado y las marcas de corte."
+}
+},
+{
+"k": "Graphic Communication|Page orientation",
+"es": {
+"t": "Orientación de página",
+"s": "Si la página es vertical (retrato) u horizontal (paisaje).",
+"e": "En inglés cotidiano: la «orientation» puede significar la dirección en la que miras.",
+"x": "Cambia la orientación de la página a horizontal."
+}
+},
+{
+"k": "Graphic Communication|Page size",
+"es": {
+"t": "Tamaño de página",
+"s": "El tamaño de la página, como A4, A3 o A5.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Pon el tamaño de página en A4."
+}
+},
+{
+"k": "Graphic Communication|Paper",
+"es": {
+"t": "Papel",
+"s": "Hojas que se usan para dibujar o imprimir, en tamaños ISO A y de distintos gramajes (g/m²).",
+"e": "Igual que en inglés cotidiano.",
+"x": "Imprime el dibujo en papel A3."
+}
+},
+{
+"k": "Graphic Communication|Paperless office",
+"es": {
+"t": "Oficina sin papel",
+"s": "Una forma de trabajar en la que los dibujos y documentos se comparten en ordenadores en lugar de en papel.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una oficina sin papel ahorra papel e impresión."
+}
+},
+{
+"k": "Graphic Communication|Parabola",
+"es": {
+"t": "Parábola",
+"s": "Una curva que se forma cuando un plano corta un cono paralelamente a su lado inclinado.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La sección transversal de una antena parabólica es una parábola."
+}
+},
+{
+"k": "Graphic Communication|Parallel",
+"es": {
+"t": "Paralelo",
+"s": "Líneas o caras que siempre están a la misma distancia y nunca se encuentran.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Los bordes superior e inferior del rectángulo son paralelos."
+}
+},
+{
+"k": "Graphic Communication|Parallel dimensioning",
+"es": {
+"t": "Acotación en paralelo",
+"s": "Colocar varias cotas una al lado de otra. Todas empiezan en la misma línea.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La acotación en paralelo mide todos los agujeros desde el borde izquierdo."
+}
+},
+{
+"k": "Graphic Communication|Parametric modelling",
+"es": {
+"t": "Modelado paramétrico",
+"s": "Hacer un modelo cuyas medidas y relaciones están controladas por valores que puedes editar. Al cambiar un valor, el modelo se actualiza.",
+"e": "No es una expresión de uso cotidiano. Un «parameter» es un valor que puede cambiar.",
+"x": "Cambia el diámetro del agujero de 8 mm a 10 mm y todo el modelo se actualiza."
+}
+},
+{
+"k": "Graphic Communication|Part section",
+"es": {
+"t": "Sección parcial (de una zona)",
+"s": "Una sección en la que solo se corta una zona pequeña para mostrar un detalle del interior.",
+"e": "En inglés cotidiano: una «part» es una pieza de algo.",
+"x": "La sección parcial muestra el perno dentro del agujero."
+}
+},
+{
+"k": "Graphic Communication|Partial cut",
+"es": {
+"t": "Corte parcial",
+"s": "Quitar solo una parte de un modelo o de una vista para mostrar el detalle del interior manteniendo el exterior.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un corte parcial muestra el tornillo dentro de la carcasa."
+}
+},
+{
+"k": "Graphic Communication|Partial section",
+"es": {
+"t": "Sección parcial",
+"s": "Una sección que muestra solo una parte elegida cortada para mostrar el detalle del interior.",
+"e": "En inglés cotidiano: «partial» significa no completo.",
+"x": "La sección parcial muestra solo la rosca del tornillo."
+}
+},
+{
+"k": "Graphic Communication|Paste",
+"es": {
+"t": "Pegar",
+"s": "Poner en una maquetación el texto, las imágenes o las formas que se han copiado o cortado.",
+"e": "En inglés cotidiano: una pasta blanda y pegajosa, como el pegamento.",
+"x": "Copia el logotipo y pégalo en la página siguiente."
+}
+},
+{
+"k": "Graphic Communication|PCD",
+"es": {
+"t": "PCD",
+"s": "Diámetro del círculo primitivo. El diámetro de un círculo imaginario que pasa por los centros de un anillo de agujeros.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Los cuatro agujeros de los pernos están en un PCD de 50 mm."
+}
+},
+{
+"k": "Graphic Communication|PDF",
+"es": {
+"t": "PDF",
+"s": "Formato de documento portátil (Portable Document Format). Un tipo de archivo que mantiene igual la maquetación de una página en cualquier dispositivo.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Guarda el dibujo como PDF para enviarlo al cliente."
+}
+},
+{
+"k": "Graphic Communication|Pencil",
+"es": {
+"t": "Lápiz",
+"s": "Una herramienta de dibujo con una mina de distintas durezas, de dura (H) a blanda (B).",
+"e": "Igual que en inglés cotidiano.",
+"x": "Usa un lápiz duro H para las líneas de construcción."
+}
+},
+{
+"k": "Graphic Communication|Perpendicular",
+"es": {
+"t": "Perpendicular",
+"s": "Que se encuentra o se cruza exactamente a 90 grados.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La pared es perpendicular a la base."
+}
+},
+{
+"k": "Graphic Communication|Perpendicular constraint",
+"es": {
+"t": "Restricción de perpendicularidad",
+"s": "Una regla de croquis que mantiene dos líneas a 90 grados una de otra.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Aplica una restricción de perpendicularidad entre las dos líneas."
+}
+},
+{
+"k": "Graphic Communication|Perspective",
+"es": {
+"t": "Perspectiva",
+"s": "Un método de dibujo que muestra la profundidad con líneas que se dirigen a uno o más puntos de fuga.",
+"e": "En inglés cotidiano: un punto de vista, o una opinión.",
+"x": "Un dibujo en perspectiva hace que la calle parezca alejarse mucho."
+}
+},
+{
+"k": "Graphic Communication|Perspective convergence",
+"es": {
+"t": "Convergencia en perspectiva",
+"s": "Líneas paralelas que parecen encontrarse en un punto de fuga en un dibujo en perspectiva.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Las vías del tren muestran convergencia en perspectiva."
+}
+},
+{
+"k": "Graphic Communication|Perspective drawing",
+"es": {
+"t": "Dibujo en perspectiva",
+"s": "Un dibujo 3D realista en el que las líneas paralelas que se alejan parecen encontrarse en un punto de fuga.",
+"e": "En inglés cotidiano: un punto de vista o una opinión.",
+"x": "Un dibujo en perspectiva de la habitación muestra cómo la ve un observador."
+}
+},
+{
+"k": "Graphic Communication|Pictorial view",
+"es": {
+"t": "Vista pictórica",
+"s": "Un dibujo de estilo 3D que muestra tres caras de un objeto, como un dibujo isométrico, oblicuo, planométrico o en perspectiva.",
+"e": "En inglés cotidiano: relacionado con las imágenes.",
+"x": "Un dibujo isométrico es una vista pictórica."
+}
+},
+{
+"k": "Graphic Communication|Pivot window",
+"es": {
+"t": "Ventana pivotante",
+"s": "Una ventana que se abre girando alrededor de un punto situado en el medio de sus lados.",
+"e": "En inglés cotidiano: girar alrededor de un punto.",
+"x": "La ventana pivotante gira sobre su centro."
+}
+},
+{
+"k": "Graphic Communication|Pixel",
+"es": {
+"t": "Píxel",
+"s": "El cuadrado de color más pequeño de una imagen ráster.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La imagen mide 800 píxeles de ancho."
+}
+},
+{
+"k": "Graphic Communication|Pixel density (PPI)",
+"es": {
+"t": "Densidad de píxeles (PPI)",
+"s": "El número de píxeles en una pulgada. Un número mayor de píxeles por pulgada significa una imagen más nítida.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una imagen para imprimir debe tener 300 píxeles por pulgada."
+}
+},
+{
+"k": "Graphic Communication|Placeholder text",
+"es": {
+"t": "Texto de relleno",
+"s": "Texto provisional que se pone en un marco de texto para mostrar la fuente, la alineación y la disposición de columnas antes de que esté listo el texto real.",
+"e": "En inglés cotidiano: un «placeholder» es algo que guarda el sitio de otra cosa.",
+"x": "Usa texto de relleno para probar la maquetación."
+}
+},
+{
+"k": "Graphic Communication|Plan",
+"es": {
+"t": "Planta",
+"s": "Una vista plana de un objeto o edificio desde justo encima, como si miraras hacia abajo desde el techo. Muestra la forma sobre el suelo.",
+"e": "En inglés cotidiano: una idea de lo que vas a hacer.",
+"x": "La planta de un aula muestra las paredes, la puerta y los pupitres vistos desde arriba."
+}
+},
+{
+"k": "Graphic Communication|Plan view",
+"es": {
+"t": "Vista en planta",
+"s": "Otro nombre para la planta: la vista que mira de frente hacia abajo desde arriba. Usa la palabra planta en tu curso.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La vista en planta también se llama planta."
+}
+},
+{
+"k": "Graphic Communication|Plane",
+"es": {
+"t": "Plano (de trabajo)",
+"s": "Una superficie plana en un programa de CAD. Primero eliges un plano, como el plano frontal, y luego dibujas tu croquis 2D sobre él.",
+"e": "En inglés cotidiano: un avión, o una herramienta para alisar madera.",
+"x": "Selecciona el plano frontal, dibuja un círculo en él y luego extruye el círculo para hacer un cilindro."
+}
+},
+{
+"k": "Graphic Communication|Plane surface",
+"es": {
+"t": "Superficie plana",
+"s": "Una superficie totalmente plana de un sólido.",
+"e": "En inglés cotidiano: un «plane» es un avión.",
+"x": "La cara superior de un cubo es una superficie plana."
+}
+},
+{
+"k": "Graphic Communication|Planning department",
+"es": {
+"t": "Departamento de urbanismo",
+"s": "La oficina del ayuntamiento que decide si se puede construir un edificio.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El departamento de urbanismo revisa el plano de situación."
+}
+},
+{
+"k": "Graphic Communication|Planometric drawing",
+"es": {
+"t": "Dibujo planométrico",
+"s": "Un dibujo 3D hecho a partir de una planta girada en ángulo, con líneas verticales proyectadas hacia arriba. Se usa a menudo para edificios.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un dibujo planométrico muestra las habitaciones de una casa desde arriba."
+}
+},
+{
+"k": "Graphic Communication|Planometric projection",
+"es": {
+"t": "Proyección planométrica",
+"s": "Un método de dibujo que muestra una vista en planta con líneas verticales proyectadas hacia arriba.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una proyección planométrica muestra la distribución de las habitaciones en 3D."
+}
+},
+{
+"k": "Graphic Communication|Planometric view",
+"es": {
+"t": "Vista planométrica",
+"s": "Una vista 3D hecha a partir de una planta girada en ángulo, con líneas verticales proyectadas hacia arriba.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La vista planométrica muestra la distribución de la tienda."
+}
+},
+{
+"k": "Graphic Communication|Plotter",
+"es": {
+"t": "Trazador (plotter)",
+"s": "Una impresora grande que imprime dibujos grandes, como hojas A1 y A0.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El arquitecto imprime el plano de situación en un trazador."
+}
+},
+{
+"k": "Graphic Communication|PNG",
+"es": {
+"t": "PNG",
+"s": "Un tipo de archivo (.png) que conserva todo el detalle y puede tener un fondo transparente. Es bueno para logotipos.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra, o «ping».",
+"x": "Guarda el logotipo como PNG para que el fondo sea transparente."
+}
+},
+{
+"k": "Graphic Communication|Point of sale (POS)",
+"es": {
+"t": "Punto de venta (POS)",
+"s": "El lugar de una tienda donde la gente paga. Se usa para expositores y envases diseñados para verse allí.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un expositor de punto de venta se coloca junto a la caja."
+}
+},
+{
+"k": "Graphic Communication|Portrait",
+"es": {
+"t": "Vertical (retrato)",
+"s": "Una página más alta que ancha. Es vertical.",
+"e": "En inglés cotidiano: un «portrait» es un cuadro o una fotografía de una persona.",
+"x": "La carta está en orientación vertical."
+}
+},
+{
+"k": "Graphic Communication|Pre-flight",
+"es": {
+"t": "Revisión previa (pre-flight)",
+"s": "Comprobar un archivo digital antes de enviarlo a la imprenta. Se comprueba que las fuentes, las imágenes, el sangrado, las marcas de corte y los colores sean correctos.",
+"e": "En inglés cotidiano: antes de un vuelo en avión.",
+"x": "Haz la revisión previa del archivo para comprobar que están incluidas todas las fuentes."
+}
+},
+{
+"k": "Graphic Communication|Pre-press",
+"es": {
+"t": "Preimpresión",
+"s": "El trabajo que se hace entre terminar el diseño y empezar a imprimir, como separar los colores en CMYK y hacer las planchas de impresión.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La preimpresión se asegura de que los archivos estén listos para la imprenta."
+}
+},
+{
+"k": "Graphic Communication|Pre-press proof",
+"es": {
+"t": "Prueba de preimpresión",
+"s": "Una impresión de prueba hecha antes de la tirada final. Se comprueba si hay errores en la maquetación, el texto y el color.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El cliente revisa la prueba de preimpresión y la aprueba."
+}
+},
+{
+"k": "Graphic Communication|Preliminary graphic",
+"es": {
+"t": "Gráfico preliminar",
+"s": "Un boceto a mano alzada inicial, una miniatura o un tablero de inspiración que se usa para explorar ideas.",
+"e": "En inglés cotidiano: «preliminary» significa que va primero.",
+"x": "Una miniatura es un gráfico preliminar."
+}
+},
+{
+"k": "Graphic Communication|Preliminary graphics",
+"es": {
+"t": "Gráficos preliminares",
+"s": "Gráficos iniciales que exploran y desarrollan ideas en respuesta a un planteamiento.",
+"e": "En inglés cotidiano: «preliminary» significa que va primero.",
+"x": "Los bocetos en miniatura son gráficos preliminares."
+}
+},
+{
+"k": "Graphic Communication|Presentation",
+"es": {
+"t": "Presentación",
+"s": "Mostrar un diseño terminado a un cliente o a un público con dibujos, renderizados o modelos.",
+"e": "En inglés cotidiano: dar una charla.",
+"x": "La presentación muestra el renderizado del producto."
+}
+},
+{
+"k": "Graphic Communication|Primitive",
+"es": {
+"t": "Primitiva",
+"s": "Una forma 3D básica ya hecha, como un cubo o un cilindro, que se usa como punto de partida.",
+"e": "En inglés cotidiano: muy sencillo o muy antiguo.",
+"x": "Empieza con una primitiva de caja y luego córtala hasta darle forma."
+}
+},
+{
+"k": "Graphic Communication|Printer",
+"es": {
+"t": "Impresora",
+"s": "Una máquina que imprime texto y gráficos digitales en papel u otro material.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Una impresora láser imprime la prueba."
+}
+},
+{
+"k": "Graphic Communication|Prism",
+"es": {
+"t": "Prisma",
+"s": "Un sólido con dos extremos iguales y paralelos y caras laterales planas que los unen.",
+"e": "En inglés cotidiano: una pieza de cristal que separa la luz en colores.",
+"x": "Un prisma triangular tiene dos extremos triangulares."
+}
+},
+{
+"k": "Graphic Communication|Product",
+"es": {
+"t": "Producto",
+"s": "Un artículo fabricado o una publicación hechos para satisfacer una necesidad.",
+"e": "Igual que en inglés cotidiano: algo que se fabrica y se vende.",
+"x": "El producto es una botella de agua nueva."
+}
+},
+{
+"k": "Graphic Communication|Production graphic",
+"es": {
+"t": "Gráfico de producción",
+"s": "Un dibujo detallado, como una vista ortográfica acotada o una sección, que se usa para fabricar o construir el producto.",
+"e": "En inglés cotidiano: «production» significa hacer algo.",
+"x": "El alzado acotado es un gráfico de producción."
+}
+},
+{
+"k": "Graphic Communication|Production graphics",
+"es": {
+"t": "Gráficos de producción",
+"s": "Gráficos que muestran la información necesaria para fabricar o producir un diseño.",
+"e": "En inglés cotidiano: «production» significa hacer algo.",
+"x": "Un dibujo ortográfico con cotas es un gráfico de producción."
+}
+},
+{
+"k": "Graphic Communication|Profile",
+"es": {
+"t": "Perfil",
+"s": "Un contorno 2D cerrado dibujado en CAD, antes de extruirlo, revolucionarlo o barrerlo.",
+"e": "En inglés cotidiano: la vista lateral de una cara, o la descripción de una persona.",
+"x": "Dibuja el perfil de la sección transversal y luego extrúyelo."
+}
+},
+{
+"k": "Graphic Communication|Project edge",
+"es": {
+"t": "Proyectar arista",
+"s": "Un comando de CAD que copia las aristas de un modelo existente sobre un plano de croquis para usarlas como líneas de referencia.",
+"e": "En inglés cotidiano: un «project» es un trabajo planificado.",
+"x": "Proyecta la arista de la cara sobre el nuevo plano de croquis."
+}
+},
+{
+"k": "Graphic Communication|Projected geometry",
+"es": {
+"t": "Geometría proyectada",
+"s": "Aristas o caras de una pieza existente copiadas sobre el plano de croquis actual para usarlas como referencia.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La geometría proyectada muestra la arista de la cara de abajo."
+}
+},
+{
+"k": "Graphic Communication|Projection",
+"es": {
+"t": "Proyección",
+"s": "Un método para trasladar puntos y aristas de un objeto 3D a un dibujo plano.",
+"e": "En inglés cotidiano: una previsión, o mostrar una imagen en una pared.",
+"x": "Las líneas de proyección unen el alzado con la planta."
+}
+},
+{
+"k": "Graphic Communication|Projection symbol",
+"es": {
+"t": "Símbolo de proyección",
+"s": "Un símbolo estándar en un dibujo que muestra si es una proyección en primer diedro o en tercer diedro.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El símbolo de proyección está en el cajetín."
+}
+},
+{
+"k": "Graphic Communication|Promotional activity",
+"es": {
+"t": "Actividad promocional",
+"s": "Acciones que anuncian un producto, como carteles, folletos, envases y rotulación de vehículos.",
+"e": "No es una expresión de uso cotidiano. Una «promotion» es publicidad o una oferta especial.",
+"x": "Una campaña de carteles es una actividad promocional."
+}
+},
+{
+"k": "Graphic Communication|Promotional display",
+"es": {
+"t": "Expositor promocional",
+"s": "Una disposición visual que anuncia un producto o un evento.",
+"e": "En inglés cotidiano: «promotion» significa publicidad.",
+"x": "El escaparate de una tienda es un expositor promocional."
+}
+},
+{
+"k": "Graphic Communication|Promotional graphic",
+"es": {
+"t": "Gráfico promocional",
+"s": "Un gráfico llamativo, como un cartel, un envase o un anuncio, hecho para promocionar un producto.",
+"e": "En inglés cotidiano: «promotion» significa publicidad.",
+"x": "El cartel es un gráfico promocional."
+}
+},
+{
+"k": "Graphic Communication|Promotional graphics",
+"es": {
+"t": "Gráficos promocionales",
+"s": "Gráficos que promocionan o presentan un producto, servicio o idea a un público.",
+"e": "En inglés cotidiano: «promotion» significa publicidad.",
+"x": "Un cartel es un gráfico promocional."
+}
+},
+{
+"k": "Graphic Communication|Proof",
+"es": {
+"t": "Prueba (proof)",
+"s": "Una impresión de prueba que se revisa para detectar errores antes de la tirada final.",
+"e": "En inglés cotidiano: una prueba de que algo es verdad.",
+"x": "Imprime una prueba y revisa la ortografía antes de la tirada completa."
+}
+},
+{
+"k": "Graphic Communication|Proportion",
+"es": {
+"t": "Proporción",
+"s": "El tamaño de una parte comparado con otra parte o con el conjunto.",
+"e": "En inglés cotidiano: una parte de un todo, como un porcentaje.",
+"x": "El logotipo tiene una buena proporción respecto al cartel."
+}
+},
+{
+"k": "Graphic Communication|Proposal",
+"es": {
+"t": "Propuesta",
+"s": "Una idea de diseño que se muestra con bocetos, modelos CAD y notas para explicar cómo resuelve el planteamiento.",
+"e": "En inglés cotidiano: una sugerencia, o pedirle a alguien que se case contigo.",
+"x": "La propuesta incluye un renderizado y una sección."
+}
+},
+{
+"k": "Graphic Communication|Protocol",
+"es": {
+"t": "Protocolo",
+"s": "Un conjunto acordado de reglas para nombrar, guardar y dar formato a los archivos de diseño compartidos.",
+"e": "En inglés cotidiano: reglas oficiales de comportamiento.",
+"x": "El protocolo dice que el nombre de cada archivo debe incluir la fecha."
+}
+},
+{
+"k": "Graphic Communication|Protractor",
+"es": {
+"t": "Transportador",
+"s": "Una herramienta en forma de semicírculo marcada en grados. Se usa para medir y dibujar ángulos.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa un transportador para dibujar un ángulo de 60 grados."
+}
+},
+{
+"k": "Graphic Communication|Proximity",
+"es": {
+"t": "Proximidad",
+"s": "Colocar elementos cerca unos de otros para mostrar que van juntos.",
+"e": "En inglés cotidiano: estar cerca de algo.",
+"x": "La fotografía y su pie de foto están juntos, usando la proximidad."
+}
+},
+{
+"k": "Graphic Communication|Publication",
+"es": {
+"t": "Publicación",
+"s": "Una obra impresa o digital de varias páginas, como una revista, un folleto o un libro.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Una revista es una publicación."
+}
+},
+{
+"k": "Graphic Communication|Pull quote",
+"es": {
+"t": "Cita destacada",
+"s": "Una frase corta e importante tomada del artículo e impresa en letra grande para llamar la atención del lector.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una cita destacada en cursiva grande está entre las dos columnas."
+}
+},
+{
+"k": "Graphic Communication|Purpose",
+"es": {
+"t": "Propósito",
+"s": "La razón por la que se hace un gráfico: preliminar (explorar), de producción (fabricar), promocional (anunciar) o informativo (informar).",
+"e": "Igual que en inglés cotidiano: la razón de algo.",
+"x": "El propósito del cartel es anunciar el concierto."
+}
+},
+{
+"k": "Graphic Communication|Pyramid",
+"es": {
+"t": "Pirámide",
+"s": "Un sólido 3D con una base poligonal plana y caras triangulares que se encuentran en una punta arriba.",
+"e": "Igual que en inglés cotidiano: la forma de las pirámides de Egipto.",
+"x": "Una pirámide de base cuadrada tiene cuatro caras triangulares y una base cuadrada."
+}
+},
+{
+"k": "Graphic Communication|Radial array",
+"es": {
+"t": "Matriz polar",
+"s": "Un patrón de CAD que repite un elemento alrededor de un punto central o un eje.",
+"e": "En inglés cotidiano: un «array» es un grupo de cosas.",
+"x": "Haz una matriz polar de ocho agujeros alrededor del centro."
+}
+}
+]

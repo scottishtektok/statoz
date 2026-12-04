@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Graphic Communication|Gutter",
+  "it": {
+   "t": "Grondaia",
+   "s": "Lo spazio vuoto tra due colonne di testo in una pagina. Può anche indicare lo spazio al centro tra due pagine affiancate di un libro.",
+   "e": "In inglese comune: il canale al bordo di una strada o di un tetto che porta via l'acqua piovana.",
+   "x": "Una pagina di giornale ha tre colonne. Lo spazio tra ogni coppia di colonne è la grondaia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Handle",
+  "it": {
+   "t": "Maniglia",
+   "s": "Un piccolo quadrato sul bordo di un riquadro o di una forma selezionata. Si trascina per cambiare la dimensione.",
+   "e": "In inglese comune: la parte di una porta o di una tazza che si impugna.",
+   "x": "Trascina una maniglia d'angolo per ingrandire l'immagine."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hanging indent",
+  "it": {
+   "t": "Rientro sospeso",
+   "s": "La prima riga di un paragrafo inizia al margine sinistro. Tutte le altre righe del paragrafo sono rientrate.",
+   "e": "Non è un'espressione comune.",
+   "x": "In un elenco di riferimenti, ogni voce ha un rientro sospeso."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hardware",
+  "it": {
+   "t": "Hardware",
+   "s": "Le parti fisiche di un sistema informatico, come il monitor, il mouse e lo scanner.",
+   "e": "In inglese comune: gli attrezzi e gli oggetti di metallo venduti in un negozio di ferramenta.",
+   "x": "Il mouse e il monitor sono hardware."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hatching",
+  "it": {
+   "t": "Tratteggio",
+   "s": "Linee sottili tracciate vicine tra loro, di solito a 45 gradi, in un disegno in sezione. Mostrano il materiale tagliato dal piano di sezione.",
+   "e": "In inglese comune: un pulcino che esce dall'uovo.",
+   "x": "Nella sezione di un blocco di metallo, il materiale tagliato dal piano di sezione è riempito con linee a 45 gradi. Queste linee sono il tratteggio."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hazard",
+  "it": {
+   "t": "Pericolo",
+   "s": "Qualcosa che potrebbe farti male, come un cavo a terra, un riflesso fastidioso o un taglierino affilato.",
+   "e": "Come in inglese comune: un pericolo.",
+   "x": "Un cavo a terra è un pericolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Header",
+  "it": {
+   "t": "Intestazione",
+   "s": "Una riga di testo o un numero di pagina nella parte alta di una pagina. Si ripete su ogni pagina.",
+   "e": "In inglese comune: colpire un pallone con la testa.",
+   "x": "L'intestazione mostra il titolo della rivista su ogni pagina."
+  }
+ },
+ {
+  "k": "Graphic Communication|Heading",
+  "it": {
+   "t": "Titolo",
+   "s": "Una riga di testo sopra una sezione, in carattere più grande o più spesso. Dice al lettore di cosa parla la sezione.",
+   "e": "Come in inglese comune: il titolo sopra un testo scritto.",
+   "x": "Il titolo è in grassetto da 24 pt."
+  }
+ },
+ {
+  "k": "Graphic Communication|Helix",
+  "it": {
+   "t": "Elica",
+   "s": "Una curva 3D che si avvolge attorno a un asse con un passo costante, come una molla o una filettatura.",
+   "e": "Non è una parola comune. ",
+   "x": "Fai scorrere un cerchio lungo un'elica per modellare una molla."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hexagon across corners (A/C)",
+  "it": {
+   "t": "Esagono sugli spigoli (S/S)",
+   "s": "La dimensione di un esagono misurata da uno spigolo a quello opposto.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il dado misura 17 mm sulle facce piane e 19,6 mm sugli spigoli."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hexagon across flats (A/F)",
+  "it": {
+   "t": "Esagono sulle facce piane (S/F)",
+   "s": "La dimensione di un esagono misurata tra due lati piani opposti. È la misura della chiave.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il dado misura 17 mm sulle facce piane, quindi serve una chiave da 17 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hidden detail",
+  "it": {
+   "t": "Contorni nascosti",
+   "s": "Linee tratteggiate che mostrano spigoli o forme che non si vedono in quella vista.",
+   "e": "Non è un'espressione comune.",
+   "x": "Le linee tratteggiate sono contorni nascosti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hidden detail line",
+  "it": {
+   "t": "Linea di contorno nascosto",
+   "s": "Una linea tratteggiata che mostra uno spigolo o una forma che non si vede in quella vista.",
+   "e": "Non è un'espressione comune.",
+   "x": "La linea tratteggiata di contorno nascosto mostra il foro all'interno."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hierarchy",
+  "it": {
+   "t": "Gerarchia visiva",
+   "s": "Organizzare gli elementi per dimensione, spessore, colore e posizione, così chi guarda legge per primo l'elemento più importante.",
+   "e": "In inglese comune: un elenco di persone o cose dalla più importante alla meno importante.",
+   "x": "Il titolo grande è in cima alla gerarchia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Highlight",
+  "it": {
+   "t": "Riflesso luminoso",
+   "s": "Il punto più luminoso su una superficie lucida, dove la luce si riflette verso chi guarda.",
+   "e": "In inglese comune: evidenziare un testo con una penna colorata, oppure la parte migliore di un evento.",
+   "x": "Aggiungi un riflesso bianco sulla parte alta della bottiglia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Horizon line",
+  "it": {
+   "t": "Linea d'orizzonte",
+   "s": "L'altezza degli occhi dell'osservatore in un disegno in prospettiva. I punti di fuga si trovano su questa linea.",
+   "e": "Come in inglese comune: la linea dove il cielo incontra la terra.",
+   "x": "Disegna la linea d'orizzonte, poi segna il punto di fuga."
+  }
+ },
+ {
+  "k": "Graphic Communication|Housekeeping",
+  "it": {
+   "t": "Ordine e pulizia",
+   "s": "Tenere in ordine banchi, tavoli e pavimenti perché nessuno si faccia male.",
+   "e": "In inglese comune: pulire e curare la casa.",
+   "x": "Un buon ordine tiene i cavi lontani dal pavimento."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hue",
+  "it": {
+   "t": "Tinta",
+   "s": "Il nome puro di un colore, come rosso, blu o verde. La tinta dice a quale famiglia appartiene il colore, non quanto è chiaro o brillante.",
+   "e": "Non è una parola comune. Di solito si dice «colour».",
+   "x": "Il blu chiaro e il blu scuro hanno la stessa tinta (blu) ma un valore diverso."
+  }
+ },
+ {
+  "k": "Graphic Communication|Hyperbola",
+  "it": {
+   "t": "Iperbole",
+   "s": "Una curva che si ottiene quando un piano taglia le due metà di un doppio cono.",
+   "e": "Non è una parola comune. ",
+   "x": "Un piano che taglia un doppio cono forma un'iperbole."
+  }
+ },
+ {
+  "k": "Graphic Communication|IGES",
+  "it": {
+   "t": "IGES",
+   "s": "Un tipo di file neutro per spostare forme CAD 2D e 3D tra programmi diversi.",
+   "e": "Non è una parola comune. Si pronuncia «ai-gess».",
+   "x": "Esporta il modello come file IGES per l'altra azienda."
+  }
+ },
+ {
+  "k": "Graphic Communication|Illustration",
+  "it": {
+   "t": "Illustrazione",
+   "s": "Un'immagine disegnata o digitale che spiega, decora o promuove un prodotto o un'idea.",
+   "e": "In inglese comune: un'immagine in un libro.",
+   "x": "L'illustrazione mostra le parti del prodotto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Image based lighting (IBL)",
+  "it": {
+   "t": "Illuminazione basata su immagine (IBL)",
+   "s": "Illuminare una scena 3D con una fotografia a 360 gradi, così il modello riceve i colori e la luce di un luogo reale.",
+   "e": "Non è un'espressione comune.",
+   "x": "Usa l'illuminazione basata su immagine così l'auto sembra all'aperto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Image resolution",
+  "it": {
+   "t": "Risoluzione dell'immagine",
+   "s": "La quantità di dettagli di un'immagine, indicata in pixel per pollice o nel numero totale di pixel.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una risoluzione dell'immagine di 300 pixel per pollice va bene per la stampa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Import",
+  "it": {
+   "t": "Importazione",
+   "s": "Portare un file o un modello da un altro programma al programma che stai usando.",
+   "e": "In inglese comune: portare merci in un paese.",
+   "x": "Importa il logo nell'impaginazione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Improvement",
+  "it": {
+   "t": "Miglioramento",
+   "s": "Una modifica fatta dopo la valutazione per rispondere meglio al brief.",
+   "e": "Come in inglese comune: rendere qualcosa migliore.",
+   "x": "Un miglioramento è ingrandire il titolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Indent",
+  "it": {
+   "t": "Rientro",
+   "s": "Iniziare una riga di testo più all'interno rispetto al margine sinistro delle altre righe.",
+   "e": "In inglese comune: ordinare merci, oppure un'ammaccatura su una superficie.",
+   "x": "Applica un rientro di 5 mm alla prima riga di ogni paragrafo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Industry",
+  "it": {
+   "t": "Settore",
+   "s": "Un tipo di attività o di lavoro, come l'architettura, l'ingegneria o la stampa.",
+   "e": "In inglese comune: il lavoro duro.",
+   "x": "Il settore della grafica comprende l'editoria e la pubblicità."
+  }
+ },
+ {
+  "k": "Graphic Communication|Infographics",
+  "it": {
+   "t": "Infografica",
+   "s": "Un'immagine che usa grafici, simboli e un po' di testo per mostrare informazioni in modo rapido e chiaro.",
+   "e": "Non è una parola comune. ",
+   "x": "Un'infografica mostra quanta acqua usa ogni persona in un giorno."
+  }
+ },
+ {
+  "k": "Graphic Communication|Information",
+  "it": {
+   "t": "Informazioni",
+   "s": "Fatti, misure, istruzioni o dati mostrati chiaramente in disegni, grafici o testo.",
+   "e": "Come in inglese comune.",
+   "x": "Il disegno dà informazioni sulle misure."
+  }
+ },
+ {
+  "k": "Graphic Communication|Informational graphic",
+  "it": {
+   "t": "Grafica informativa",
+   "s": "Una grafica fatta per dare fatti, istruzioni o dati in modo chiaro a un pubblico.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una mappa è una grafica informativa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Input",
+  "it": {
+   "t": "Input",
+   "s": "Dati, comandi o immagini che entrano in un computer, per esempio da un mouse, una tastiera o uno scanner.",
+   "e": "Come in inglese comune: ciò che si inserisce.",
+   "x": "Lo scanner si usa per l'input."
+  }
+ },
+ {
+  "k": "Graphic Communication|Input device",
+  "it": {
+   "t": "Periferica di input",
+   "s": "Hardware che invia informazioni o comandi a un computer, come un mouse, una tastiera, uno scanner o una tavoletta grafica.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una tavoletta grafica è una periferica di input."
+  }
+ },
+ {
+  "k": "Graphic Communication|Interference fit",
+  "it": {
+   "t": "Accoppiamento con interferenza",
+   "s": "Un accoppiamento in cui l'albero è un po' più grande del foro, così i pezzi vengono forzati insieme e restano ben stretti.",
+   "e": "In inglese comune: «interference» significa mettersi di mezzo.",
+   "x": "Uno spinotto premuto in un foro stretto è un accoppiamento con interferenza."
+  }
+ },
+ {
+  "k": "Graphic Communication|Internal radius",
+  "it": {
+   "t": "Raggio interno",
+   "s": "Un angolo interno arrotondato dove si incontrano due superfici.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il raggio interno arrotonda l'angolo interno della staffa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Internal tangency",
+  "it": {
+   "t": "Tangenza interna",
+   "s": "Un cerchio che tocca un altro cerchio dall'interno in un solo punto.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un cerchio piccolo dentro un cerchio grande, che lo tocca in un solo punto, mostra una tangenza interna."
+  }
+ },
+ {
+  "k": "Graphic Communication|International communication",
+  "it": {
+   "t": "Comunicazione internazionale",
+   "s": "Condividere disegni e grafiche tra paesi senza problemi di lingua, usando simboli e convenzioni standard.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un disegno BS 8888 può essere letto da ingegneri di paesi diversi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Interpenetration",
+  "it": {
+   "t": "Compenetrazione",
+   "s": "Quando due forme 3D si attraversano. La linea dove si incontrano si chiama linea di intersezione. Nel corso si dice di solito intersezione.",
+   "e": "Non è una parola comune. ",
+   "x": "Due tubi che si attraversano formano un'intersezione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Interrupted view",
+  "it": {
+   "t": "Vista interrotta",
+   "s": "Una vista di un pezzo lungo con la parte centrale omessa. Le linee di rottura mostrano dove è accorciato.",
+   "e": "In inglese comune: «interrupted» significa fermato per un po'.",
+   "x": "La mensola lunga è disegnata in vista interrotta."
+  }
+ },
+ {
+  "k": "Graphic Communication|Intersect",
+  "it": {
+   "t": "Intersecare",
+   "s": "Incrociarsi o sovrapporsi. Nel CAD 3D, mantiene solo il volume in comune dove due solidi si sovrappongono.",
+   "e": "Come in inglese comune: incrociarsi.",
+   "x": "Interseca i due cilindri per mantenere solo il volume in comune."
+  }
+ },
+ {
+  "k": "Graphic Communication|Intersect operation",
+  "it": {
+   "t": "Operazione di intersezione",
+   "s": "Un'operazione booleana che mantiene solo il volume in comune tra solidi che si sovrappongono.",
+   "e": "Come in inglese comune: incrociarsi.",
+   "x": "Usa l'operazione di intersezione per mantenere solo la parte in comune."
+  }
+ },
+ {
+  "k": "Graphic Communication|Intersecting surfaces",
+  "it": {
+   "t": "Superfici intersecanti",
+   "s": "Due superfici o solidi che si attraversano e formano una linea dove si incontrano.",
+   "e": "Come in inglese comune: superfici che si incrociano.",
+   "x": "Due tubi intersecanti formano una linea di intersezione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Intersection",
+  "it": {
+   "t": "Intersezione",
+   "s": "Il punto o la linea dove due linee, superfici o solidi si incontrano.",
+   "e": "In inglese comune: un luogo dove due strade si incrociano.",
+   "x": "La linea di intersezione è dove si incontrano i due tubi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Investigation",
+  "it": {
+   "t": "Indagine preliminare",
+   "s": "Fare ricerche su prodotti, utenti, mercati e limiti all'inizio di un progetto.",
+   "e": "In inglese comune: un'indagine della polizia.",
+   "x": "L'indagine preliminare ha mostrato che gli utenti vogliono una custodia più piccola."
+  }
+ },
+ {
+  "k": "Graphic Communication|Involute",
+  "it": {
+   "t": "Evolvente",
+   "s": "Una curva tracciata dall'estremità di un filo teso che si svolge da un cerchio. Si usa per la forma dei denti degli ingranaggi.",
+   "e": "Non è una parola comune. ",
+   "x": "I denti degli ingranaggi hanno un profilo a evolvente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Irregular chamfer",
+  "it": {
+   "t": "Smusso variabile",
+   "s": "Uno spigolo tagliato la cui larghezza cambia lungo la sua lunghezza.",
+   "e": "Non è un'espressione comune.",
+   "x": "Lo smusso variabile è largo a un'estremità dello spigolo e stretto all'altra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Irregular fillet",
+  "it": {
+   "t": "Raccordo variabile",
+   "s": "Uno spigolo arrotondato il cui raggio cambia gradualmente lungo la sua lunghezza.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il raccordo variabile è più grande a un'estremità dello spigolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric axis",
+  "it": {
+   "t": "Asse isometrico",
+   "s": "Una delle tre linee di un disegno isometrico. Sono distanziate di 120 gradi: una verticale e due a 30 gradi.",
+   "e": "In inglese comune: le potenze dell'«Axis» (l'Asse) nella Seconda guerra mondiale.",
+   "x": "Disegna i tre assi isometrici partendo dall'angolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric drawing",
+  "it": {
+   "t": "Disegno isometrico",
+   "s": "Un metodo di disegno 3D con le linee verticali dritte e gli altri due assi a 30 gradi rispetto all'orizzontale.",
+   "e": "Non è una parola comune. ",
+   "x": "Un disegno isometrico di un cubo mostra tre facce."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric ellipse",
+  "it": {
+   "t": "Ellisse isometrica",
+   "s": "Un cerchio disegnato in isometria. Sembra un'ellisse e si costruisce con un rombo.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il foro nella vista isometrica è disegnato come un'ellisse isometrica."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric projection",
+  "it": {
+   "t": "Proiezione isometrica",
+   "s": "Un metodo di disegno 3D in cui i tre assi sono accorciati della stessa quantità.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una proiezione isometrica si disegna con linee a 30 gradi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric scale",
+  "it": {
+   "t": "Scala isometrica",
+   "s": "Una scala per i disegni isometrici in cui le lunghezze lungo gli assi sono più corte delle lunghezze reali.",
+   "e": "Non è un'espressione comune.",
+   "x": "La scala isometrica è circa l'82 per cento della lunghezza reale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Isometric view",
+  "it": {
+   "t": "Vista isometrica",
+   "s": "Un disegno 3D con le linee verticali dritte e gli altri due assi a 30 gradi rispetto all'orizzontale.",
+   "e": "Non è una parola comune. ",
+   "x": "La vista isometrica mostra tre facce del cubo."
+  }
+ },
+ {
+  "k": "Graphic Communication|JPEG",
+  "it": {
+   "t": "JPEG",
+   "s": "Un tipo di file (.jpg) per le fotografie. Rende il file più piccolo eliminando un po' di dettagli.",
+   "e": "Non è una parola comune. Si pronuncia «gei-peg».",
+   "x": "Salva la fotografia come JPEG per tenere il file piccolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Justification",
+  "it": {
+   "t": "Giustificazione",
+   "s": "Impostare il testo in modo che ogni riga abbia la stessa lunghezza, con bordi dritti a sinistra e a destra. Lo spazio tra le parole cambia perché funzioni.",
+   "e": "In inglese comune: una buona ragione per fare qualcosa.",
+   "x": "Il testo giustificato ha bordi dritti su entrambi i lati, come in una colonna di giornale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Kerning",
+  "it": {
+   "t": "Crenatura",
+   "s": "Cambiare lo spazio tra due sole lettere vicine. Alcune coppie, come A e V, sembrano troppo distanti, quindi si avvicinano.",
+   "e": "Non è una parola comune. ",
+   "x": "Nella parola AVOCADO lo spazio tra A e V sembra troppo grande, quindi il grafico usa la crenatura per avvicinarle."
+  }
+ },
+ {
+  "k": "Graphic Communication|Keyframe",
+  "it": {
+   "t": "Fotogramma chiave",
+   "s": "Un fotogramma di un'animazione che fissa una posizione importante. Il computer crea i fotogrammi tra un fotogramma chiave e l'altro.",
+   "e": "In inglese comune: «key» significa importante.",
+   "x": "Imposta un fotogramma chiave all'inizio e uno alla fine del movimento."
+  }
+ },
+ {
+  "k": "Graphic Communication|Knurling",
+  "it": {
+   "t": "Zigrinatura",
+   "s": "Un motivo di piccole scanalature premute su una superficie tonda per renderla più facile da impugnare.",
+   "e": "Non è una parola comune. Si pronuncia «nurling».",
+   "x": "Il manico dell'utensile ha una zigrinatura per fare presa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Landscape",
+  "it": {
+   "t": "Orizzontale",
+   "s": "Una pagina più larga che alta. È in orizzontale.",
+   "e": "In inglese comune: una vista del territorio, con colline e campi.",
+   "x": "Il volantino è impostato con orientamento orizzontale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Layer",
+  "it": {
+   "t": "Livello",
+   "s": "Un foglio digitale trasparente in un programma CAD o DTP. Le diverse parti di un progetto sono tenute su livelli separati per modificarle facilmente.",
+   "e": "In inglese comune: un piano di qualcosa, come uno strato di vestiti.",
+   "x": "Metti il testo su un livello e la fotografia su un altro livello."
+  }
+ },
+ {
+  "k": "Graphic Communication|Layout",
+  "it": {
+   "t": "Impaginazione",
+   "s": "Il modo in cui testo, titoli, immagini e spazi bianchi sono disposti su una pagina o su uno schermo.",
+   "e": "In inglese comune: il modo in cui le cose sono disposte in un luogo.",
+   "x": "L'impaginazione ha una grande fotografia e due colonne di testo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Leader line",
+  "it": {
+   "t": "Linea di richiamo",
+   "s": "Una linea sottile che collega una nota o un simbolo all'elemento che descrive.",
+   "e": "In inglese comune: un «leader» è una persona che guida un gruppo.",
+   "x": "La linea di richiamo va dalla nota al foro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Leading",
+  "it": {
+   "t": "Interlinea",
+   "s": "Lo spazio tra una riga di testo e la riga successiva. Più interlinea significa uno spazio maggiore tra le righe, quindi un testo lungo si legge più facilmente.",
+   "e": "In inglese comune: stare davanti, o essere al comando. (In questa materia si dice «ledding».)",
+   "x": "Il testo normale è da 10 pt con interlinea di 12 pt. Questo lascia un piccolo spazio regolare tra le righe."
+  }
+ },
+ {
+  "k": "Graphic Communication|Library component",
+  "it": {
+   "t": "Componente di libreria",
+   "s": "Un pezzo standard o un simbolo già pronto, salvato in una libreria CAD, come un bullone, un dado o una porta.",
+   "e": "In inglese comune: una «library» è un edificio dove si prendono in prestito i libri.",
+   "x": "Inserisci un componente di libreria per il bullone M6."
+  }
+ },
+ {
+  "k": "Graphic Communication|Light",
+  "it": {
+   "t": "Luce",
+   "s": "In un rendering, la luce che crea i riflessi, le mezzetinte e le ombre. Mostra la forma dell'oggetto.",
+   "e": "In inglese comune: non pesante, oppure la luminosità del sole o di una lampada.",
+   "x": "Aggiungi luce da in alto a sinistra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Light source",
+  "it": {
+   "t": "Sorgente luminosa",
+   "s": "Il punto, la direzione e il tipo di luce in un rendering, come il sole, un faretto o una luce puntiforme.",
+   "e": "Non è un'espressione comune.",
+   "x": "La sorgente luminosa è in alto a sinistra, quindi l'ombra cade a destra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Lighting rig",
+  "it": {
+   "t": "Impianto di illuminazione",
+   "s": "Un insieme pianificato di luci digitali usate per illuminare una scena 3D.",
+   "e": "In inglese comune: un «rig» è un'attrezzatura, come una piattaforma petrolifera («oil rig»).",
+   "x": "Prepara un impianto di illuminazione con tre luci."
+  }
+ },
+ {
+  "k": "Graphic Communication|Limit of size",
+  "it": {
+   "t": "Limiti dimensionali",
+   "s": "La dimensione più grande e quella più piccola consentite per un pezzo dopo aver applicato la tolleranza.",
+   "e": "In inglese comune: un «limit» è un punto che non si può superare.",
+   "x": "I limiti dimensionali sono 19,5 mm e 20,5 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Limitation",
+  "it": {
+   "t": "Limitazione",
+   "s": "Un punto debole o una restrizione di uno strumento, di un tipo di file o di un processo.",
+   "e": "Come in inglese comune: qualcosa che ti limita.",
+   "x": "Una limitazione del JPEG è che perde un po' di dettagli."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line",
+  "it": {
+   "t": "Linea",
+   "s": "Un elemento base del design che unisce due punti. Si usa per i contorni e per guidare lo sguardo.",
+   "e": "In inglese comune: una fila di persone in attesa, oppure una linea telefonica.",
+   "x": "La linea spessa mostra il contorno del pezzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line of intersection",
+  "it": {
+   "t": "Linea di intersezione",
+   "s": "La linea o la curva dove due superfici o solidi si incontrano, disegnata nelle viste.",
+   "e": "Non è un'espressione comune.",
+   "x": "Traccia la linea di intersezione dei due tubi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line of symmetry",
+  "it": {
+   "t": "Asse di simmetria",
+   "s": "Una linea d'asse nel disegno. La forma da un lato è uguale alla forma dall'altro lato.",
+   "e": "Non è un'espressione comune.",
+   "x": "L'asse di simmetria passa per il centro della bottiglia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line quality",
+  "it": {
+   "t": "Qualità del tratto",
+   "s": "Quanto è chiara, uniforme e pulita una linea disegnata.",
+   "e": "Non è un'espressione comune.",
+   "x": "Usa una matita ben appuntita per una buona qualità del tratto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line spacing",
+  "it": {
+   "t": "Interlinea",
+   "s": "Lo spazio tra le righe di testo. Nel DTP si chiama anche leading.",
+   "e": "Come in inglese comune: lo spazio tra le righe.",
+   "x": "Aumenta l'interlinea per rendere il paragrafo più facile da leggere."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line tool",
+  "it": {
+   "t": "Strumento Linea",
+   "s": "Un comando di disegno di base che traccia linee rette tra punti.",
+   "e": "Come in inglese comune: uno strumento per fare linee.",
+   "x": "Usa lo strumento Linea per disegnare il contorno."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line type",
+  "it": {
+   "t": "Tipo di linea",
+   "s": "Uno stile di linea standard, come spessa, tratteggiata o mista, che ha un significato preciso nella norma BS 8888.",
+   "e": "In inglese comune: un tipo di lenza da pesca, o un tipo di corda.",
+   "x": "Un tipo di linea tratteggiata mostra i contorni nascosti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Line weight",
+  "it": {
+   "t": "Spessore della linea",
+   "s": "Quanto è spessa o scura una linea. Le linee spesse mostrano il contorno, e le linee sottili mostrano la costruzione e le quote.",
+   "e": "In inglese comune: il «weight» significa quanto è pesante qualcosa.",
+   "x": "Disegna il contorno con una linea spessa e le linee di quota con una linea sottile."
+  }
+ },
+ {
+  "k": "Graphic Communication|Linear array",
+  "it": {
+   "t": "Serie lineare",
+   "s": "Uno schema CAD che ripete una forma lungo una linea retta a distanze uguali.",
+   "e": "In inglese comune: un «array» è un gruppo di cose.",
+   "x": "Crea una serie lineare di cinque asole."
+  }
+ },
+ {
+  "k": "Graphic Communication|Linear constraint",
+  "it": {
+   "t": "Vincolo lineare",
+   "s": "Una regola dello schizzo che fissa una distanza in linea retta tra punti o linee.",
+   "e": "In inglese comune: un «constraint» è un limite.",
+   "x": "Applica un vincolo lineare di 30 mm tra i due punti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Linear dimension",
+  "it": {
+   "t": "Quota lineare",
+   "s": "Una quota che indica una distanza in linea retta, per esempio orizzontale, verticale o inclinata.",
+   "e": "Non è un'espressione comune.",
+   "x": "La quota lineare indica che la piastra è lunga 80 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Lintel",
+  "it": {
+   "t": "Architrave",
+   "s": "Una trave sopra una finestra o una porta che regge il peso del muro sopra.",
+   "e": "Non è una parola comune. ",
+   "x": "L'architrave in acciaio è sopra la finestra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Location plan",
+  "it": {
+   "t": "Planimetria di inquadramento",
+   "s": "Un disegno in scala piccola, basato su una mappa, che mostra dove si trova un lotto nella città.",
+   "e": "Non è un'espressione comune.",
+   "x": "La planimetria di inquadramento è in scala 1:1250."
+  }
+ },
+ {
+  "k": "Graphic Communication|Locus",
+  "it": {
+   "t": "Luogo geometrico",
+   "s": "Il percorso dei punti che seguono una regola data, come un punto che si muove su una ruota.",
+   "e": "Non è una parola comune. ",
+   "x": "Il luogo geometrico di un punto su una ruota che rotola è una curva."
+  }
+ },
+ {
+  "k": "Graphic Communication|Loft",
+  "it": {
+   "t": "Loft",
+   "s": "Una funzione CAD che crea un passaggio graduale tra due o più profili su piani diversi.",
+   "e": "In inglese comune: una stanza sotto il tetto di una casa, la soffitta.",
+   "x": "Crea un loft tra il cerchio e il quadrato per fare un imbuto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Lorem ipsum",
+  "it": {
+   "t": "Lorem ipsum",
+   "s": "Un testo segnaposto in latino senza significato. Si usa per provare un'impaginazione prima che il testo vero sia scritto.",
+   "e": "Non è un'espressione comune.",
+   "x": "Riempi le colonne con lorem ipsum per controllare l'impaginazione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manhole",
+  "it": {
+   "t": "Pozzetto d'ispezione",
+   "s": "Un'apertura coperta in uno scarico che le persone possono aprire per controllare o pulire lo scarico.",
+   "e": "In inglese comune: un buco nella strada con un coperchio.",
+   "x": "Il pozzetto d'ispezione è indicato sulla planimetria del sito."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manual process",
+  "it": {
+   "t": "Processo manuale",
+   "s": "Fare disegni a mano con strumenti come matite e tavoli da disegno, non al computer.",
+   "e": "In inglese comune: fatto a mano.",
+   "x": "Disegnare con la matita è un processo manuale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manual technique",
+  "it": {
+   "t": "Tecnica manuale",
+   "s": "Un'abilità manuale, come l'impostazione a volumi, l'ombreggiatura o lo spessore della linea.",
+   "e": "Come in inglese comune: un'abilità fatta a mano.",
+   "x": "Ombreggiare con la matita è una tecnica manuale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manufacturing",
+  "it": {
+   "t": "Produzione",
+   "s": "Fare prodotti fisici in fabbrica a partire da materie prime, usando disegni di produzione.",
+   "e": "Come in inglese comune: fabbricare cose.",
+   "x": "La produzione usa disegni quotati."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manufacturing industry",
+  "it": {
+   "t": "Industria manifatturiera",
+   "s": "Le aziende e le fabbriche che fanno prodotti fisici, spesso in grandi quantità.",
+   "e": "Come in inglese comune.",
+   "x": "L'industria manifatturiera usa disegni CAD per fare i prodotti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Margin",
+  "it": {
+   "t": "Margine",
+   "s": "Lo spazio vuoto tra il bordo della pagina e il contenuto, come testo e immagini. Evita che gli elementi siano tagliati o troppo vicini al bordo.",
+   "e": "In inglese comune: la differenza tra due numeri, oppure un guadagno in più.",
+   "x": "La pagina ha un margine di 15 mm su tutti e quattro i lati, quindi nessun testo tocca il bordo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Marker",
+  "it": {
+   "t": "Pennarello",
+   "s": "Un pennarello usato per aggiungere colore in fretta ai disegni.",
+   "e": "In inglese comune: una penna per scrivere sulla lavagna.",
+   "x": "Usa un pennarello per colorare il prodotto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Marketing",
+  "it": {
+   "t": "Marketing",
+   "s": "Promuovere e vendere prodotti ai clienti usando marchio, confezioni, manifesti e pubblicità.",
+   "e": "Come in inglese comune.",
+   "x": "Il marketing usa un manifesto per pubblicizzare il prodotto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Mass",
+  "it": {
+   "t": "Massa visiva",
+   "s": "Il peso visivo di un elemento. Un elemento grande o scuro ha più massa sulla pagina.",
+   "e": "In inglese comune: una grande quantità di qualcosa.",
+   "x": "La grande forma nera ha più massa della piccola forma grigia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Master page",
+  "it": {
+   "t": "Pagina mastro",
+   "s": "Un modello di pagina che contiene gli elementi ripetuti sulle altre pagine, come numeri di pagina, intestazioni e guide.",
+   "e": "In inglese comune: «master» significa una persona che comanda, oppure un esperto.",
+   "x": "Metti il numero di pagina e il titolo corrente sulla pagina mastro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Mate",
+  "it": {
+   "t": "Accoppiamento",
+   "s": "In un assieme 3D, un vincolo che porta due facce, assi o spigoli a contatto in modo che si tocchino.",
+   "e": "In inglese comune: un amico («mate» nel gergo britannico).",
+   "x": "Accoppia la faccia inferiore del coperchio con la faccia superiore della scatola."
+  }
+ },
+ {
+  "k": "Graphic Communication|Mate constraint",
+  "it": {
+   "t": "Vincolo di accoppiamento",
+   "s": "Una relazione di assieme che mette a contatto facce o forme scelte.",
+   "e": "In inglese comune: un «mate» è un amico.",
+   "x": "Applica un vincolo di accoppiamento tra il coperchio e la scatola."
+  }
+ },
+ {
+  "k": "Graphic Communication|Material",
+  "it": {
+   "t": "Materiale",
+   "s": "La sostanza di cui è fatto un prodotto, oppure il tipo di superficie in un rendering, come metallo, plastica, legno, vetro o cartoncino.",
+   "e": "In inglese comune: stoffa, oppure informazioni usate per un lavoro.",
+   "x": "Applica un materiale acciaio al modello."
+  }
+ },
+ {
+  "k": "Graphic Communication|Measured perspective",
+  "it": {
+   "t": "Prospettiva misurata",
+   "s": "Un disegno in prospettiva fatto con misure reali e un punto di vista dato.",
+   "e": "Non è un'espressione comune.",
+   "x": "La prospettiva misurata usa un punto di stazione e un quadro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Mediated reality",
+  "it": {
+   "t": "Realtà mediata",
+   "s": "Inserire un modello 3D realistico in una fotografia vera, facendo coincidere la luce e il punto di vista.",
+   "e": "Non è un'espressione comune.",
+   "x": "La realtà mediata mostra il divano nella fotografia della stanza del cliente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Mesh",
+  "it": {
+   "t": "Mesh",
+   "s": "Un gruppo di punti, spigoli e facce collegati che forma una forma 3D nel computer.",
+   "e": "In inglese comune: una rete fatta di filo metallico o di spago.",
+   "x": "Il file STL salva il modello come una mesh di piccoli triangoli."
+  }
+ }
+]

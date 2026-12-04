@@ -1,0 +1,272 @@
+[
+{
+"k": "Design & Manufacture|Concept generation",
+"gd": {
+"t": "Cruthachadh bheachdan (concept generation)",
+"s": "A’ dèanamh mòran de dh’ideachan eadar-dhealaichte mus tagh thu fear.",
+"e": "Anns a’ Bheurla làitheil: is e beachd a th’ ann an concept.",
+"x": "Thug cruthachadh bheachdan deich dealbhaidhean."
+}
+},
+{
+"k": "Design & Manufacture|Concept screening",
+"gd": {
+"t": "Sìoladh bheachdan (concept screening)",
+"s": "A’ dèanamh coimeas eadar ideachan tràth agus slatan-tomhais gus na tha as fheàrr a lorg.",
+"e": "Anns a’ Bheurla làitheil: bidh sgrìon a’ sealltainn dhealbhan.",
+"x": "Thug sìoladh bheachdan air falbh trì ideachan lag."
+}
+},
+{
+"k": "Design & Manufacture|Consumer",
+"gd": {
+"t": "Neach-cleachdaidh (consumer)",
+"s": "Neach a cheannaicheas no a chleachdas toradh.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tha an neach-cleachdaidh ag iarraidh baga saor is làidir."
+}
+},
+{
+"k": "Design & Manufacture|Continuous production",
+"gd": {
+"t": "Cinneasachadh leantainneach (continuous production)",
+"s": "A’ dèanamh toraidh gun stad, 24 uairean sa latha, ann an àireamhan mòra.",
+"e": "Anns a’ Bheurla làitheil: tha continuous a’ ciallachadh gun stad.",
+"x": "Thèid peatrail a dhèanamh le cinneasachadh leantainneach ann an refinery."
+}
+},
+{
+"k": "Design & Manufacture|Copper",
+"gd": {
+"t": "Copar (copper)",
+"s": "Meatailt dhearg-dhonn a ghiùlaineas dealan agus teas glè mhath.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tha uèirichean dealain air an dèanamh à copar."
+}
+},
+{
+"k": "Design & Manufacture|Design brief",
+"gd": {
+"t": "Brath dealbhaidh (design brief)",
+"s": "Aithris ghoirid a tha a’ mìneachadh an duilgheadais no an fheuma a dh’fheumas dealbhadh fhuasgladh.",
+"e": "Anns a’ Bheurla làitheil: tha brief a’ ciallachadh goirid.",
+"x": "Tha am brath dealbhaidh ag iarraidh lampa airson deasg oileanaich."
+}
+},
+{
+"k": "Design & Manufacture|Design development",
+"gd": {
+"t": "Leasachadh dealbhaidh (design development)",
+"s": "A’ leasachadh beachd taghte le bhith ag obrachadh a-mach nam mion-phuingean, nam meudan, nan stuthan agus mar a thèid a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: tha development a’ ciallachadh fàs.",
+"x": "Tha leasachadh dealbhaidh a’ gabhail a-steach sgriubhaichean a thaghadh."
+}
+},
+{
+"k": "Design & Manufacture|Design factor",
+"gd": {
+"t": "Factar dealbhaidh (design factor)",
+"s": "Rudeigin a bheir buaidh air an dealbhadh, leithid gnìomh, coltas, stuthan no ergonomachd.",
+"e": "Anns a’ Bheurla làitheil: is e rudeigin a bheir buaidh a th’ ann am factor.",
+"x": "Is e cosgais factar dealbhaidh."
+}
+},
+{
+"k": "Design & Manufacture|Design loop",
+"gd": {
+"t": "Cearcall dealbhaidh (design loop)",
+"s": "A’ dèanamh ath-aithris air ceumannan dealbhaidh, dèanamh, deuchainn is leasachadh.",
+"e": "Anns a’ Bheurla làitheil: is e cumadh cearcaill a th’ ann an loop.",
+"x": "Leanaidh an lùb dealbhaidh gus an obraich an toradh gu math."
+}
+},
+{
+"k": "Design & Manufacture|Design specification",
+"gd": {
+"t": "Specification dealbhaidh (design specification)",
+"s": "Liosta de riatanasan so-thomhaiste a dh’fheumas an toradh a choileanadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an specification dealbhaidh ag ràdh gum feum an cuideam a bhith fo 1 kg."
+}
+},
+{
+"k": "Design & Manufacture|Design validation",
+"gd": {
+"t": "Dearbhadh dealbhaidh (design validation)",
+"s": "A’ sgrùdadh gun dèan an toradh crìochnaichte na tha a dhìth air an neach-cleachdaidh.",
+"e": "Anns a’ Bheurla làitheil: tha validate a’ ciallachadh dearbhadh.",
+"x": "Tha dearbhadh dealbhaidh a’ sealltainn gun urrainn do luchd-cleachdaidh am bogsa fhosgladh gu furasta."
+}
+},
+{
+"k": "Design & Manufacture|Design/make/test",
+"gd": {
+"t": "Dealbhadh/dèanamh/deuchainn (design/make/test)",
+"s": "Cearcall: dealbhadh fuasgladh, dèanamh modail, a dheuchainn agus a leasachadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Chleachd na h-oileanaich dealbhadh/dèanamh/deuchainn gus an drochaid a leasachadh."
+}
+},
+{
+"k": "Design & Manufacture|Die casting",
+"gd": {
+"t": "Teilgeadh bàis (die casting)",
+"s": "Dòigh air pàirtean meatailt a dhèanamh le bhith a’ sparradh meatailt leaghte a-steach do mhùld stàilinn (die) fo chuideam.",
+"e": "Anns a’ Bheurla làitheil: tha die a’ ciallachadh bàsachadh.",
+"x": "Thèid càraichean-dèideig a dhèanamh le teilgeadh die."
+}
+},
+{
+"k": "Design & Manufacture|Disassembly",
+"gd": {
+"t": "Dì-chruinneachadh (disassembly)",
+"s": "A’ toirt toraidh o chèile gus faicinn mar a tha e air a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: a chaochladh de cho-chruinneachadh.",
+"x": "Bidh dì-chruinneachadh solais-làimhe a’ sealltainn nam pàirtean a-staigh."
+}
+},
+{
+"k": "Design & Manufacture|Evaluation",
+"gd": {
+"t": "Measadh (evaluation)",
+"s": "A’ breithneachadh toraidh chrìochnaichte an aghaidh a’ bhrath dealbhaidh agus an specification.",
+"e": "Mar a tha sa Bheurla làitheil: a’ breithneachadh dè cho math ’s a tha rudeigin.",
+"x": "Tha am measadh ag ràdh gu bheil an toradh ro throm."
+}
+},
+{
+"k": "Design & Manufacture|Fitness for purpose",
+"gd": {
+"t": "Freagarrachd airson adhbhair (fitness for purpose)",
+"s": "Cho math ’s a nì toradh an obair airson a bheil e air a dhèanamh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha deagh fhreagarrachd airson adhbhair aig sgian gheur."
+}
+},
+{
+"k": "Design & Manufacture|Flexi-ply",
+"gd": {
+"t": "Flexi-ply",
+"s": "Fiodh-sreathach tana a lùbas timcheall lùban.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh flexi-ply gus suidheachan lùbte a dhèanamh."
+}
+},
+{
+"k": "Design & Manufacture|High-carbon steel",
+"gd": {
+"t": "Stàilinn àrd-charbon (high-carbon steel)",
+"s": "Stàilinn le barrachd carbon na stàilinn bhog. Faodar a dhèanamh glè chruaidh.",
+"e": "Anns a’ Bheurla làitheil: tha carbon ann an luaidhe peansail.",
+"x": "Thèid gilbean a dhèanamh à stàilinn àrd-charbon."
+}
+},
+{
+"k": "Design & Manufacture|Inclusive design",
+"gd": {
+"t": "Dealbhadh cuimsichte (inclusive design)",
+"s": "A’ dealbhadh toraidh gus an urrainn do mhòran dhaoine a chleachdadh, a’ gabhail a-steach daoine le diofar chomasan.",
+"e": "Anns a’ Bheurla làitheil: tha inclusive a’ ciallachadh a’ gabhail a-steach a h-uile duine.",
+"x": "Is e dealbhadh cuimsichte a th’ ann an doras le fosgladh farsaing."
+}
+},
+{
+"k": "Design & Manufacture|Iterative design",
+"gd": {
+"t": "Dealbhadh ath-aithriseach (iterative design)",
+"s": "A’ dealbhadh le ath-aithris: leasachadh, deuchainn agus leasachadh a-rithist is a-rithist.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Leasaich dealbhadh ath-aithriseach am prototype còig tursan."
+}
+},
+{
+"k": "Design & Manufacture|Knock-down fitting",
+"gd": {
+"t": "Ceangal sgaoilte (knock-down fitting)",
+"s": "Ceangal a leigeas leat àirneis a thogail agus a thoirt o chèile iomadh turas, air a chleachdadh ann an flat-pack.",
+"e": "Anns a’ Bheurla làitheil: tha knock down a’ ciallachadh sgrios.",
+"x": "Is e ceangal sgaoilte a th’ ann am bolt cam."
+}
+},
+{
+"k": "Design & Manufacture|Laser cutter",
+"gd": {
+"t": "Gearradair leusair (laser cutter)",
+"s": "Inneal a chleachdas gath laisear gus stuth a ghearradh no a ghràbhaladh bho fhaidhle didseatach.",
+"e": "Anns a’ Bheurla làitheil: is e gath làidir solais a th’ ann an laisear.",
+"x": "Bidh gearradair laisear a’ gearradh acrylic gu cumadh fàinne-iuchrach."
+}
+},
+{
+"k": "Design & Manufacture|Life-cycle analysis",
+"gd": {
+"t": "Mion-sgrùdadh cearcall-beatha (life-cycle analysis)",
+"s": "A’ coimhead air buaidh toraidh rè gach ìre: stuthan, dèanamh, cleachdadh agus faighinn cuidhteas.",
+"e": "Anns a’ Bheurla làitheil: is e baidhsagal no pàtran ath-aithriseach a th’ ann an cycle.",
+"x": "Tha mion-sgrùdadh cearcall-beatha a’ sealltainn gu bheil a’ mhòr-chuid de lùth air a chleachdadh nuair a thèid an toradh a dhèanamh."
+}
+},
+{
+"k": "Design & Manufacture|Life-cycle assessment",
+"gd": {
+"t": "Measadh cearcall-beatha (life-cycle assessment)",
+"s": "Sgrùdadh air mar a bheir toradh buaidh air an àrainneachd bho stuth amh gu faighinn cuidhteas.",
+"e": "Anns a’ Bheurla làitheil: is e deuchainn a th’ ann an assessment.",
+"x": "Tha am measadh cearcall-beatha a’ dèanamh coimeas eadar pocannan pàipeir is plastaig."
+}
+},
+{
+"k": "Design & Manufacture|Mahogany",
+"gd": {
+"t": "Mahogany",
+"s": "Fiodh cruaidh dearg-dhonn a thathar a’ cleachdadh airson àirneis.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh mahogany airson bòrd àrd-chàileachd."
+}
+},
+{
+"k": "Design & Manufacture|Maintenance",
+"gd": {
+"t": "Cumail suas (maintenance)",
+"s": "Obair a thathar a’ dèanamh gus toradh a chumail ag obair gu sàbhailte.",
+"e": "Mar a tha sa Bheurla làitheil: a’ cumail rudeigin ann an deagh staid.",
+"x": "Cuir ola air an t-slabhraidh mar phàirt de chumail suas."
+}
+},
+{
+"k": "Design & Manufacture|Market pull",
+"gd": {
+"t": "Iarrtas a’ mhargaidh (market pull)",
+"s": "Nuair a bheir iarrtas luchd-ceannach gu toradh ùr.",
+"e": "Anns a’ Bheurla làitheil: tha pull a’ ciallachadh tarraing a dh’ionnsaigh.",
+"x": "Bha luchd-ceannach ag iarraidh laptop nas aotroime, agus mar sin chruthaich tarraing margaidh dealbhadh ùr."
+}
+},
+{
+"k": "Design & Manufacture|Market research",
+"gd": {
+"t": "Rannsachadh margaidh (market research)",
+"s": "A’ lorg dè tha luchd-ceannach ag iarraidh agus dè na toraidhean eile a tha ri fhaighinn.",
+"e": "Anns a’ Bheurla làitheil: is e àite airson rudan a cheannach a th’ ann am margadh.",
+"x": "Tha rannsachadh margaidh a’ sealltainn gu bheil daoine ag iarraidh neach-labhairt nas lugha."
+}
+},
+{
+"k": "Design & Manufacture|Mass production",
+"gd": {
+"t": "Cinneasachadh mòr-sgèile (mass production)",
+"s": "A’ dèanamh àireamh glè mhòr den aon thoradh, gu tric air loidhne-chinneasachaidh.",
+"e": "Anns a’ Bheurla làitheil: tha mass a’ ciallachadh mòran.",
+"x": "Thèid càraichean a dhèanamh le cinneasachadh mòr-sgèile."
+}
+},
+{
+"k": "Design & Manufacture|Melamine formaldehyde",
+"gd": {
+"t": "Melamine formaldehyde",
+"s": "Plastaig teirmeachruaidh a thathar a’ cleachdadh airson uachdar chidsinean agus truinnsearan.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha cuid de thruinnsearan cuirm-chnuic air an dèanamh à melamine formaldehyde."
+}
+}
+]

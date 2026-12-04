@@ -1,0 +1,272 @@
+[
+{
+"k": "Graphic Communication|Mate",
+"gd": {
+"t": "Mate (cur ri chèile)",
+"s": "Ann an co-chruinneachadh 3D, bacadh a tha a’ toirt dà aghaidh, axis no oir còmhla gus am bi iad a’ suathadh.",
+"e": "Anns a’ Bheurla làitheil: caraid.",
+"x": "Dèan mate de aghaidh ìosal a’ chaip ri aghaidh àrd a’ bhogsa."
+}
+},
+{
+"k": "Graphic Communication|Mediated reality",
+"gd": {
+"t": "Fìrinn-eadar-mheadhanaichte (mediated reality)",
+"s": "A’ cur modail 3D fìrinneach a-steach do dhealbh-camara fìor, a’ maidseadh an t-solais agus an t-seallaidh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha fìrinn-eadar-mheadhanaichte a’ sealltainn an t-sòfa ann an dealbh-camara de sheòmar a’ chustaiseir."
+}
+},
+{
+"k": "Graphic Communication|Modelling history tree",
+"gd": {
+"t": "Craobh eachdraidh modail (modelling history tree)",
+"s": "Liosta air taobh an sgrìn a tha a’ sealltainn gach sgeidse agus feart san òrdugh anns an do rinn thu iad.",
+"e": "Anns a’ Bheurla làitheil: is e planntrais a th’ ann an tree (craobh).",
+"x": "Briog air nì ann an craobh eachdraidh a’ mhodail gus a dheasachadh."
+}
+},
+{
+"k": "Graphic Communication|Multi-section lofting",
+"gd": {
+"t": "Loftadh ioma-earrannach (multi-section lofting)",
+"s": "A’ dèanamh cumadh 3D a tha a’ measgachadh gu rèidh tro thrì pròifilean no barrachd.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Cleachd loftadh ioma-earrannach gus botal a mhodaladh bho thrì pròifilean."
+}
+},
+{
+"k": "Graphic Communication|NURBS curve",
+"gd": {
+"t": "Lùb NURBS (NURBS curve)",
+"s": "Lùb rèidh matamataigeach a tha air a smachdachadh le puingean. Thathar ga cleachdadh gus cumaidhean lùbte rèidh a dhealbhadh.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “nerbs”.",
+"x": "Bidh an dealbhaiche a’ tarraing lùb NURBS airson cumadh na làimhe."
+}
+},
+{
+"k": "Graphic Communication|Nominal size",
+"gd": {
+"t": "Meud ainmichte (nominal size)",
+"s": "Am bun-mheud air dealbh, leithid 6 mm, mus tèid am fulangas a chur ris.",
+"e": "Anns a’ Bheurla làitheil: faodaidh nominal a bhith a’ ciallachadh glè bheag.",
+"x": "Is e 20 mm meud ainmichte an tuill."
+}
+},
+{
+"k": "Graphic Communication|Nutritional traffic light label",
+"gd": {
+"t": "Bileag solais-trafaig beathachaidh (nutritional traffic light label)",
+"s": "Bileag air pacaid bìdh a tha a’ cleachdadh uaine, òmar is dearg gus ìrean geir, siùcar is salainn a shealltainn.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha a’ bhileag solais-trafaig dhearg a’ sealltainn gu bheil mòran siùcair anns a’ bhiadh."
+}
+},
+{
+"k": "Graphic Communication|Off-set lithography",
+"gd": {
+"t": "Lìotagrafaidh offset (off-set lithography)",
+"s": "Dòigh clò-bhualaidh airson mòran lethbhreacan. Thèid an inc bho cheithir truinnsearan clò-bhualaidh (CMYK) gu blanagan rubair agus an uair sin chun a’ phàipeir.",
+"e": "Anns a’ Bheurla làitheil: tha “offset” a’ ciallachadh aon rud a chothromachadh an aghaidh rud eile.",
+"x": "Thèid pàipearan-naidheachd agus irisean a chlò-bhualadh le lìotagrafaidh offset."
+}
+},
+{
+"k": "Graphic Communication|Offset",
+"gd": {
+"t": "Offset (loidhne co-shìnte)",
+"s": "Òrdugh CAD a nì lethbhreac co-shìnte de loidhne, no lethbhreac de lùb leis an aon mheadhan, aig astar suidhichte.",
+"e": "Anns a’ Bheurla làitheil: aon rud a chothromachadh an aghaidh rud eile.",
+"x": "Dèan offset de lìnigeadh a-muigh le 2 mm gus tiugh a’ bhalla a shealltainn."
+}
+},
+{
+"k": "Graphic Communication|Offset lithography",
+"gd": {
+"t": "Lìotagrafaidh offset (offset lithography)",
+"s": "Dòigh clò-bhualaidh airson mòran lethbhreacan. Thèid an inc bho thruinnsear clò-bhualaidh gu blanag rubair agus an uair sin chun a’ phàipeir.",
+"e": "Anns a’ Bheurla làitheil: tha “offset” a’ ciallachadh aon rud a chothromachadh an aghaidh rud eile.",
+"x": "Thèid irisean a chlò-bhualadh le lìotagrafaidh offset."
+}
+},
+{
+"k": "Graphic Communication|Open web joist",
+"gd": {
+"t": "Sparr-lìn fosgailte (open web joist)",
+"s": "Sparr làir no mullaich air a dhèanamh le frèam fiodha agus taic-chlaon meatailt an àite lìn chruaidh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Leigidh sparr-lìn fosgailte le pìoban a dhol troimhe."
+}
+},
+{
+"k": "Graphic Communication|Ordnance Survey (OS) map",
+"gd": {
+"t": "Mapa Ordnance Survey (OS map)",
+"s": "Am mapa oifigeil de Bhreatainn Mhòir a rinn buidheann mapaidh na dùthcha, ris an canar Ordnance Survey.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha plana na làraich stèidhichte air mapa Ordnance Survey."
+}
+},
+{
+"k": "Graphic Communication|Orphan",
+"gd": {
+"t": "Dilleachdan (orphan)",
+"s": "A’ chiad loidhne de phàragraf air fhàgail na aonar aig bonn duilleige no colbh. Bu chòir seo a sheachnadh.",
+"e": "Anns a’ Bheurla làitheil: leanabh aig a bheil na pàrantan air bàsachadh.",
+"x": "Tha a’ chiad loidhne den phàragraf na h-aonar aig bonn a’ cholbh. Is e dilleachdan a tha seo."
+}
+},
+{
+"k": "Graphic Communication|Parametric surface patching",
+"gd": {
+"t": "Pasgadh uachdair paramadaireach (parametric surface patching)",
+"s": "A’ dèanamh uachdar lùbte rèidh bho cheithir lùban-oire no barrachd. Faodaidh tu na lùban atharrachadh gus an cumadh atharrachadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh an dealbhaiche a’ cleachdadh pasgadh uachdair gus bonaid càir rèidh a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Perpendicularity tolerance",
+"gd": {
+"t": "Fulangas ceart-cheàrnachd (perpendicularity tolerance)",
+"s": "Fulangas a tha ag innse dè cho dlùth ri 90 ceum ’s a dh’fheumas feart a bhith ri datum.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e 0.05 mm am fulangas ceart-cheàrnachd."
+}
+},
+{
+"k": "Graphic Communication|Perspective",
+"gd": {
+"t": "Sealladh-fhaire (perspective)",
+"s": "Dòigh tarraing a tha a’ sealltainn doimhneachd le loidhnichean a tha a’ dol air ais gu aon phuing-fhalbhaidh (vanishing point) no barrachd.",
+"e": "Anns a’ Bheurla làitheil: sealladh no beachd.",
+"x": "Bidh dealbh sealladh-fhaire a’ toirt air an t-sràid coimhead mar gu bheil i a’ dol fada air falbh."
+}
+},
+{
+"k": "Graphic Communication|Pivot window",
+"gd": {
+"t": "Uinneag-chuairteachaidh (pivot window)",
+"s": "Uinneag a bhios a’ fosgladh le bhith a’ tionndadh timcheall puing ann am meadhan a taobhan.",
+"e": "Anns a’ Bheurla làitheil: tionndadh timcheall puing.",
+"x": "Bidh an uinneag-chuairteachaidh a’ tionndadh air a meadhan."
+}
+},
+{
+"k": "Graphic Communication|Pixel density (PPI)",
+"gd": {
+"t": "Dùmhlachd phioxel (PPI)",
+"s": "An àireamh de phioxelan ann an aon òirleach. Tha barrachd phioxelan gach òirleach a’ ciallachadh dealbh nas gèire.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bu chòir 300 pioxel gach òirleach a bhith ann an dealbh airson clò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Plan",
+"gd": {
+"t": "Plana (plan)",
+"s": "Sealladh rèidh de nì no togalach dìreach on àirde, mar gum biodh tu a’ coimhead sìos on mhullach. Tha e a’ sealltainn a’ chumaidh air an talamh.",
+"e": "Anns a’ Bheurla làitheil: beachd air na nì thu.",
+"x": "Tha plana seòmar-teagaisg a’ sealltainn nam ballachan, an dorais agus nan deasgaichean on àirde."
+}
+},
+{
+"k": "Graphic Communication|Plan view",
+"gd": {
+"t": "Sealladh-planaidh (plan view)",
+"s": "Ainm eile air a’ Phlana: an sealladh a tha a’ coimhead dìreach sìos on àirde. Cleachd am facal Plana sa chùrsa agad.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Canar am Plana ris an t-sealladh-planaidh."
+}
+},
+{
+"k": "Graphic Communication|Planning department",
+"gd": {
+"t": "Roinn-dealbhachaidh (planning department)",
+"s": "Oifis na comhairle ionadail a cho-dhùineas an urrainnear togalach a thogail.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Bidh an roinn-dealbhachaidh a’ sgrùdadh plana na làraich."
+}
+},
+{
+"k": "Graphic Communication|Planometric drawing",
+"gd": {
+"t": "Dealbh planometrach (planometric drawing)",
+"s": "Dealbh 3D air a dhèanamh bho phlana a chaidh a thionndadh aig ceàrn, le loidhnichean dìreach air an tilgeil suas bhuaithe. Thathar ga chleachdadh gu tric airson togalaichean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha dealbh planometrach a’ sealltainn seòmraichean taighe on àirde."
+}
+},
+{
+"k": "Graphic Communication|Pre-flight",
+"gd": {
+"t": "Sgrùdadh ro-chlò-bhualaidh (pre-flight)",
+"s": "A’ sgrùdadh faidhle didseatach mus tèid e chun a’ chlò-bhualadair. Bidh thu a’ dèanamh cinnteach gu bheil na cruthan-clò, na dealbhan, an taomadh (bleed), na comharran-bearraidh agus na dathan ceart.",
+"e": "Anns a’ Bheurla làitheil: ro itealan ann an itealan.",
+"x": "Dèan sgrùdadh ro-chlò-bhualaidh air an fhaidhle gus dèanamh cinnteach gu bheil a h-uile cruth-clò air a ghabhail a-steach."
+}
+},
+{
+"k": "Graphic Communication|Pre-flighting",
+"gd": {
+"t": "A’ sgrùdadh ro-chlò-bhualaidh (pre-flighting)",
+"s": "A’ sgrùdadh faidhle didseatach mus tèid e chun a’ chlò-bhualadair. Bidh thu a’ dèanamh cinnteach gu bheil na cruthan-clò, na dealbhan, an taomadh (bleed), na comharran-bearraidh agus na dathan ceart.",
+"e": "Anns a’ Bheurla làitheil: ro itealan ann an itealan.",
+"x": "Lorg an sgrùdadh ro-chlò-bhualaidh gun robh fuasgladh ìosal aig aon dealbh."
+}
+},
+{
+"k": "Graphic Communication|Pre-press",
+"gd": {
+"t": "Ro-chlò-bhualadh (pre-press)",
+"s": "An obair a thèid a dhèanamh eadar crìochnachadh an dealbhaidh agus tòiseachadh air clò-bhualadh, leithid roinn nan dathan gu CMYK agus dèanamh nan truinnsearan clò-bhualaidh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh ro-chlò-bhualadh a’ dèanamh cinnteach gu bheil na faidhlichean deiseil airson a’ chlò-bhualadair."
+}
+},
+{
+"k": "Graphic Communication|Pre-press colour management",
+"gd": {
+"t": "Riaghladh dathan ro-chlò-bhualaidh (pre-press colour management)",
+"s": "A’ suidheachadh agus a’ sgrùdadh dhathan gus am bi na dathan air an sgrìon (RGB) a’ maidseadh nan dathan clò-bhuailte (CMYK) cho dlùth ’s a ghabhas.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh riaghladh dathan a’ stad an dearg air an sgrìon bho bhith a’ coimhead maol nuair a thèid a chlò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Print production workflow",
+"gd": {
+"t": "Sruth-obrach cinneachadh clò-bhualaidh (print production workflow)",
+"s": "Na ceumannan bhon dealbhadh chun a’ chlò-bhualaidh chrìochnaichte: cruth-dhealbh, ro-chlò-bhualadh, dearbhadh, dèanamh truinnsearan, clò-bhualadh agus crìochnachadh.",
+"e": "Chan e abairt làitheil a th’ ann. Is e sruth-obrach (workflow) òrdugh nan ceumannan ann an obair.",
+"x": "Bidh an sruth-obrach cinneachadh clò-bhualaidh a’ crìochnachadh le crìochnachadh, leithid pasgadh."
+}
+},
+{
+"k": "Graphic Communication|Project edge",
+"gd": {
+"t": "Tilg oir (project edge)",
+"s": "Òrdugh CAD a nì lethbhreac de dh’oirean modail a tha ann mar-thà air plèana sgeidse gus an cleachdadh mar loidhnichean iùlaidh.",
+"e": "Anns a’ Bheurla làitheil: is e pìos obrach ullaichte a th’ ann am “project”.",
+"x": "Tilg oir na h-aghaidh air a’ phlèana sgeidse ùr."
+}
+},
+{
+"k": "Graphic Communication|Projected geometry",
+"gd": {
+"t": "Geoimeatraidh tilgte (projected geometry)",
+"s": "Oirean no aghaidhean de phàirt a tha ann mar-thà air an lethbhreacadh air a’ phlèana sgeidse làithreach airson an cleachdadh mar iùlaire.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an geoimeatraidh tilgte a’ sealltainn oir na h-aghaidh shìos."
+}
+},
+{
+"k": "Graphic Communication|Proof",
+"gd": {
+"t": "Dearbhadh (proof)",
+"s": "Clò-bhualadh deuchainn a thèid a sgrùdadh airson mhearachdan ron chlò-bhualadh mu dheireadh.",
+"e": "Anns a’ Bheurla làitheil: fianais gu bheil rudeigin fìor.",
+"x": "Clò-bhuail dearbhadh agus dèan sgrùdadh air an litreachadh ron chlò-bhualadh slàn."
+}
+}
+]

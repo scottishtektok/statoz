@@ -1,0 +1,597 @@
+{
+ "Practical Metalworking|Allowance": {
+  "simple": "Extra material added to a flat pattern so it can be bent or joined.",
+  "everyday": "In everyday English: money you get regularly, or something that is permitted.",
+  "example": "Add an allowance for the seam on the sheet metal."
+ },
+ "Practical Metalworking|Annealing": {
+  "simple": "Heating metal and cooling it slowly to make it soft.",
+  "everyday": "Not an everyday word.",
+  "example": "Anneal the copper so it is soft enough to bend."
+ },
+ "Practical Metalworking|Ball-pein hammer": {
+  "simple": "A hammer with a flat face on one side and a round end on the other.",
+  "everyday": "In everyday English: a ball is round.",
+  "example": "Use a ball-pein hammer to hit the chisel."
+ },
+ "Practical Metalworking|Bending allowance": {
+  "simple": "Extra length of metal that is needed for the bend when you work out the flat size.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Add the bending allowance to the length of the blank."
+ },
+ "Practical Metalworking|Bending bars": {
+  "simple": "Strong bars that hold sheet metal so you can bend it along a straight line.",
+  "everyday": "In everyday English: a bar is a pub or a long piece of metal.",
+  "example": "Hold the sheet in the bending bars and hammer it over to make a sharp fold."
+ },
+ "Practical Metalworking|Blanking": {
+  "simple": "Cutting a flat shape from sheet metal. The piece you cut out is the part you want.",
+  "everyday": "In everyday English: leaving something empty.",
+  "example": "Blanking cuts the washer shape from the sheet."
+ },
+ "Practical Metalworking|Blind rivet": {
+  "simple": "A rivet that can be fitted from one side only. It is often called a pop rivet.",
+  "everyday": "In everyday English: blind means not able to see.",
+  "example": "Use a blind rivet when you can only reach one side."
+ },
+ "Practical Metalworking|Brazing": {
+  "simple": "Joining metals using a melted brass filler. The parent metal does not melt.",
+  "everyday": "Not an everyday word. It is said \"bray-zing\".",
+  "example": "Brazing joins steel parts with spelter."
+ },
+ "Practical Metalworking|Case hardening": {
+  "simple": "Making only the outside of a steel part hard, so the inside stays tough.",
+  "everyday": "In everyday English: a case is a box, and hardening means making hard.",
+  "example": "A gear is case hardened to resist wear."
+ },
+ "Practical Metalworking|Centre punch": {
+  "simple": "A pointed tool that makes a small dent to guide a drill.",
+  "everyday": "In everyday English: to punch is to hit with a fist.",
+  "example": "Use a centre punch before you drill."
+ },
+ "Practical Metalworking|Clearance hole": {
+  "simple": "A hole bigger than the bolt so the bolt passes through freely.",
+  "everyday": "In everyday English: clearance means a space.",
+  "example": "Drill a 6.5 mm clearance hole for an M6 bolt."
+ },
+ "Practical Metalworking|Cold chisel": {
+  "simple": "A hard steel chisel you hit with a hammer to cut cold metal.",
+  "everyday": "In everyday English: cold means not hot.",
+  "example": "Use a cold chisel to cut off the rivet head."
+ },
+ "Practical Metalworking|Countersink": {
+  "simple": "A cone-shaped recess around a hole so a screw head sits flush.",
+  "everyday": "Not an everyday word.",
+  "example": "Make a countersink for the flat-head screw."
+ },
+ "Practical Metalworking|Countersinking": {
+  "simple": "Cutting a cone shape around a hole so the screw head sits flush.",
+  "everyday": "Not an everyday word.",
+  "example": "Countersinking stops the screw head sticking out."
+ },
+ "Practical Metalworking|Cross filing": {
+  "simple": "Filing by pushing the file diagonally across the metal to remove material fast and keep the surface flat.",
+  "everyday": "In everyday English: cross can mean angry or an X shape.",
+  "example": "Use cross filing to flatten the edge."
+ },
+ "Practical Metalworking|Cross-pein hammer": {
+  "simple": "A hammer with a wedge-shaped end across the handle.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a cross-pein hammer to shape the metal."
+ },
+ "Practical Metalworking|Datum": {
+  "simple": "A fixed starting edge or point from which you measure.",
+  "everyday": "Not an everyday word.",
+  "example": "Measure all holes from the datum edge."
+ },
+ "Practical Metalworking|Datum edge": {
+  "simple": "A flat, straight edge that is the starting point for all measuring and marking.",
+  "everyday": "Not an everyday phrase.",
+  "example": "File the datum edge first."
+ },
+ "Practical Metalworking|Deburring": {
+  "simple": "Removing sharp edges and rough bits left after cutting.",
+  "everyday": "Not an everyday word.",
+  "example": "Deburring makes the edge safe to touch."
+ },
+ "Practical Metalworking|Depth stop": {
+  "simple": "A setting on a drill that stops it going deeper than you want.",
+  "everyday": "In everyday English: depth is how deep something is.",
+  "example": "Set the depth stop to 10 mm."
+ },
+ "Practical Metalworking|Die": {
+  "simple": "A tool for cutting an external screw thread on a rod.",
+  "everyday": "In everyday English: to die means to stop living.",
+  "example": "Use a die to cut a thread on the bolt."
+ },
+ "Practical Metalworking|Die stock": {
+  "simple": "A holder with two handles that holds and turns the die.",
+  "everyday": "Not an everyday word.",
+  "example": "Put the die in the die stock and turn it."
+ },
+ "Practical Metalworking|Dip coating": {
+  "simple": "Heating a metal part and dipping it in plastic powder so it gets a smooth plastic layer.",
+  "everyday": "In everyday English: to dip is to put something into liquid.",
+  "example": "A tool handle is dip coated in plastic."
+ },
+ "Practical Metalworking|Dividers": {
+  "simple": "A tool with two sharp points for marking circles and copying measurements.",
+  "everyday": "In everyday English: things that separate.",
+  "example": "Use dividers to mark a circle."
+ },
+ "Practical Metalworking|Dot punch": {
+  "simple": "A pointed tool that makes small dots on a scribed line so it stays visible.",
+  "everyday": "In everyday English: a dot is a small round mark.",
+  "example": "Use a dot punch along the marked line."
+ },
+ "Practical Metalworking|Draw filing": {
+  "simple": "Filing by holding the file across the work and pulling it along for a smooth finish.",
+  "everyday": "In everyday English: to draw is to make a picture.",
+  "example": "Draw filing gives a smooth finish."
+ },
+ "Practical Metalworking|Drilling": {
+  "simple": "Making a round hole with a turning drill bit.",
+  "everyday": "Same as everyday English.",
+  "example": "Drilling makes a 5 mm hole."
+ },
+ "Practical Metalworking|Emery cloth": {
+  "simple": "A cloth with rough grit, used to smooth metal.",
+  "everyday": "Not an everyday word.",
+  "example": "Rub the rust off with emery cloth."
+ },
+ "Practical Metalworking|Engineer's square": {
+  "simple": "A precision square for marking and checking 90 degrees on metal.",
+  "everyday": "In everyday English: a square is a shape.",
+  "example": "Check the edge with the engineer's square."
+ },
+ "Practical Metalworking|Facing": {
+  "simple": "Cutting the end of a spinning piece in a lathe to make it flat.",
+  "everyday": "In everyday English: the front of something.",
+  "example": "Facing makes the end of the bar flat."
+ },
+ "Practical Metalworking|Ferrous metal": {
+  "simple": "A metal that contains iron, such as steel.",
+  "everyday": "Not an everyday word.",
+  "example": "Mild steel is a ferrous metal."
+ },
+ "Practical Metalworking|File": {
+  "simple": "A hard steel tool with rows of teeth for removing small amounts of metal.",
+  "everyday": "In everyday English: a folder for papers.",
+  "example": "Use a file to smooth the edge."
+ },
+ "Practical Metalworking|Filing": {
+  "simple": "Using a file to shape or smooth metal.",
+  "everyday": "In everyday English: putting papers in a folder.",
+  "example": "Filing removes the sharp edge."
+ },
+ "Practical Metalworking|Filler metal": {
+  "simple": "Metal that is added to make a joint, such as solder or brazing rod.",
+  "everyday": "In everyday English: a filler is something that fills a gap.",
+  "example": "Brass is the filler metal for brazing."
+ },
+ "Practical Metalworking|Flux": {
+  "simple": "A paste or powder that cleans the metal and helps the solder or brazing metal flow.",
+  "everyday": "Not an everyday word.",
+  "example": "Apply flux to the joint before heating."
+ },
+ "Practical Metalworking|Folding": {
+  "simple": "Bending sheet metal along a straight line.",
+  "everyday": "In everyday English: folding paper or clothes.",
+  "example": "Folding makes the sides of the tray."
+ },
+ "Practical Metalworking|Forging": {
+  "simple": "Shaping hot metal by hammering or pressing it.",
+  "everyday": "Not an everyday word.",
+  "example": "A blacksmith uses forging to shape a hook."
+ },
+ "Practical Metalworking|Four-jaw chuck": {
+  "simple": "A lathe chuck with four jaws that you move one by one. It holds square or odd shapes.",
+  "everyday": "In everyday English: a jaw is part of your face.",
+  "example": "Use a four-jaw chuck to hold square bar."
+ },
+ "Practical Metalworking|Guillotine": {
+  "simple": "A machine with a long blade that cuts straight lines in sheet metal.",
+  "everyday": "In everyday English: a machine used in the past for executions.",
+  "example": "Cut the sheet on the guillotine."
+ },
+ "Practical Metalworking|Hacksaw": {
+  "simple": "A saw with a thin replaceable blade for cutting metal.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a hacksaw to cut the steel bar."
+ },
+ "Practical Metalworking|Hardening": {
+  "simple": "Heating steel and cooling it quickly to make it hard.",
+  "everyday": "In everyday English: becoming hard.",
+  "example": "Hardening makes the chisel hard."
+ },
+ "Practical Metalworking|Hazard": {
+  "simple": "Something that could cause harm, such as a sharp edge or a hot surface.",
+  "everyday": "Same as everyday English: a danger.",
+  "example": "Swarf is a hazard because it is sharp."
+ },
+ "Practical Metalworking|Heat treatment": {
+  "simple": "Heating and cooling metal in a controlled way to change its properties.",
+  "everyday": "In everyday English: a treatment is medical care.",
+  "example": "Hardening is a heat treatment that makes steel harder."
+ },
+ "Practical Metalworking|Heat-affected zone": {
+  "simple": "The area of metal next to a weld that has changed because of heat but has not melted.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The heat-affected zone can be weaker."
+ },
+ "Practical Metalworking|High-carbon steel": {
+  "simple": "Steel with a lot of carbon. It can be made very hard.",
+  "everyday": "In everyday English: carbon is in pencil lead.",
+  "example": "A chisel is made from high-carbon steel."
+ },
+ "Practical Metalworking|Junior hacksaw": {
+  "simple": "A small hacksaw for cutting thin metal.",
+  "everyday": "In everyday English: junior means younger.",
+  "example": "Use a junior hacksaw for a thin rod."
+ },
+ "Practical Metalworking|Knurling": {
+  "simple": "Pressing a pattern of small ridges on a round surface to give grip.",
+  "everyday": "Not an everyday word. It is said \"nurling\".",
+  "example": "The handle is knurled so it does not slip."
+ },
+ "Practical Metalworking|Lathe": {
+  "simple": "A machine that spins the work while a cutting tool shapes it.",
+  "everyday": "Not an everyday word.",
+  "example": "Turn the round bar on the lathe."
+ },
+ "Practical Metalworking|Mandrel": {
+  "simple": "The thin pin that is pulled through a blind rivet to set it.",
+  "everyday": "Not an everyday word.",
+  "example": "The mandrel snaps off when the rivet is set."
+ },
+ "Practical Metalworking|Marking out": {
+  "simple": "Drawing lines and marks on metal before you cut or shape it.",
+  "everyday": "In everyday English: marking is correcting homework.",
+  "example": "Do the marking out with a scriber."
+ },
+ "Practical Metalworking|Micrometer": {
+  "simple": "A precise tool that measures very small sizes using a screw.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a micrometer to measure the 5 mm rod."
+ },
+ "Practical Metalworking|MIG welding": {
+  "simple": "Welding that uses a wire fed through a gun and a shielding gas.",
+  "everyday": "MIG means metal inert gas.",
+  "example": "MIG welding is fast for steel."
+ },
+ "Practical Metalworking|Mild steel": {
+  "simple": "A common steel with low carbon. It is easy to cut, bend and weld.",
+  "everyday": "In everyday English: mild means not strong.",
+  "example": "The frame is made from mild steel."
+ },
+ "Practical Metalworking|MMA welding": {
+  "simple": "Welding with a coated stick (electrode) that melts. It is also called stick welding.",
+  "everyday": "MMA means manual metal arc.",
+  "example": "MMA welding is used outdoors."
+ },
+ "Practical Metalworking|Non-ferrous metal": {
+  "simple": "A metal without iron, such as copper or aluminium.",
+  "everyday": "Not an everyday word.",
+  "example": "Copper is a non-ferrous metal."
+ },
+ "Practical Metalworking|Normalising": {
+  "simple": "Heating steel and letting it cool in air to make the structure even.",
+  "everyday": "Not an everyday word.",
+  "example": "Normalising removes stress in the steel."
+ },
+ "Practical Metalworking|Odd-leg calipers": {
+  "simple": "A marking tool with one bent leg that scribes a line parallel to an edge.",
+  "everyday": "Not an everyday word.",
+  "example": "Use odd-leg calipers to mark a line 10 mm from the edge."
+ },
+ "Practical Metalworking|Parallel turning": {
+  "simple": "Cutting a lathe bar so the diameter is the same along its length.",
+  "everyday": "In everyday English: parallel lines never meet.",
+  "example": "Parallel turning makes a smooth cylinder."
+ },
+ "Practical Metalworking|Parent metal": {
+  "simple": "The metal that is being joined.",
+  "everyday": "In everyday English: a parent is a mother or father.",
+  "example": "The parent metal does not melt during brazing."
+ },
+ "Practical Metalworking|Parting off": {
+  "simple": "Cutting through the work in a lathe to separate the finished part.",
+  "everyday": "In everyday English: to part is to separate.",
+  "example": "Use parting off to cut the part from the bar."
+ },
+ "Practical Metalworking|Personal protective equipment": {
+  "simple": "Safety gear such as goggles, gloves and boots.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Wear personal protective equipment when you use the grinder."
+ },
+ "Practical Metalworking|Pickling (Acid bath)": {
+  "simple": "Putting hot metal in a weak acid to remove scale and flux.",
+  "everyday": "In everyday English: preserving food in vinegar.",
+  "example": "Pickling cleans the brazed copper."
+ },
+ "Practical Metalworking|Pillar drill": {
+  "simple": "A drilling machine on a vertical column. It drills accurate straight holes.",
+  "everyday": "In everyday English: a pillar is a tall column.",
+  "example": "Use the pillar drill to make the hole."
+ },
+ "Practical Metalworking|Polishing compound": {
+  "simple": "A paste with very fine grit used to make metal shiny.",
+  "everyday": "In everyday English: a compound is a mixture.",
+  "example": "Rub polishing compound on the buffing wheel."
+ },
+ "Practical Metalworking|Pop-rivet gun": {
+  "simple": "A tool that pulls the mandrel to set a blind rivet.",
+  "everyday": "In everyday English: to pop is to burst.",
+  "example": "Squeeze the pop-rivet gun to set the rivet."
+ },
+ "Practical Metalworking|PPE": {
+  "simple": "Safety gear such as goggles and gloves. It means personal protective equipment.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "Always wear PPE in the workshop."
+ },
+ "Practical Metalworking|Quenching": {
+  "simple": "Cooling hot metal quickly by putting it in water or oil.",
+  "everyday": "Not an everyday word.",
+  "example": "Quench the steel in oil after heating."
+ },
+ "Practical Metalworking|Reaming": {
+  "simple": "Making a drilled hole slightly bigger and smoother with a reamer.",
+  "everyday": "Not an everyday word.",
+  "example": "Reaming makes the hole accurate."
+ },
+ "Practical Metalworking|Risk assessment": {
+  "simple": "Looking for hazards and deciding how to stay safe before work.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The risk assessment says wear goggles when drilling."
+ },
+ "Practical Metalworking|Rivet": {
+  "simple": "A metal pin used to join parts permanently.",
+  "everyday": "Same as everyday English.",
+  "example": "Join the two plates with a rivet."
+ },
+ "Practical Metalworking|Scriber": {
+  "simple": "A pointed tool for scratching lines on metal.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a scriber to mark the line."
+ },
+ "Practical Metalworking|Silver soldering": {
+  "simple": "Joining metals with a strong silver-based filler metal at high temperature.",
+  "everyday": "In everyday English: silver is a metal.",
+  "example": "Silver soldering joins brass parts."
+ },
+ "Practical Metalworking|Snap-head rivet": {
+  "simple": "A solid rivet with a round head. Its tail is hammered into a dome.",
+  "everyday": "In everyday English: to snap is to break.",
+  "example": "Use a snap-head rivet to join two plates."
+ },
+ "Practical Metalworking|Soft soldering": {
+  "simple": "Joining metals with a low-melting alloy and a soldering iron.",
+  "everyday": "In everyday English: soft means not hard.",
+  "example": "Soft soldering joins wires."
+ },
+ "Practical Metalworking|Soldering": {
+  "simple": "Joining metals with a melted filler metal that flows into the joint.",
+  "everyday": "Not an everyday word.",
+  "example": "Soldering joins the copper pipes."
+ },
+ "Practical Metalworking|Spelter": {
+  "simple": "A brass filler rod used for brazing.",
+  "everyday": "Not an everyday word.",
+  "example": "Use spelter with flux to braze the steel."
+ },
+ "Practical Metalworking|Steel rule": {
+  "simple": "A metal ruler for measuring and marking straight lines.",
+  "everyday": "In everyday English: a rule is a law.",
+  "example": "Use a steel rule to measure 100 mm."
+ },
+ "Practical Metalworking|Step turning": {
+  "simple": "Cutting a lathe bar to make two or more diameters.",
+  "everyday": "In everyday English: a step is a stair.",
+  "example": "Step turning makes a shoulder on the shaft."
+ },
+ "Practical Metalworking|Surface finish": {
+  "simple": "How the surface of a metal part looks and feels, for example filed, polished, brushed or painted.",
+  "everyday": "In everyday English: finish means the end.",
+  "example": "Polishing the bracket gives it a shiny surface finish."
+ },
+ "Practical Metalworking|Surface plate": {
+  "simple": "A very flat block of cast iron or granite that is used as a reference when marking out.",
+  "everyday": "In everyday English: a plate is for food.",
+  "example": "Put the metal on the surface plate to mark it out."
+ },
+ "Practical Metalworking|Tap": {
+  "simple": "A tool for cutting a thread inside a hole.",
+  "everyday": "In everyday English: a tap gives water.",
+  "example": "Use a tap to cut a thread in the hole."
+ },
+ "Practical Metalworking|Tap wrench": {
+  "simple": "A handle that holds the tap and turns it.",
+  "everyday": "In everyday English: a wrench is a spanner.",
+  "example": "Hold the tap in the tap wrench."
+ },
+ "Practical Metalworking|Taper turning": {
+  "simple": "Cutting a lathe bar so one end is thinner than the other.",
+  "everyday": "In everyday English: to taper is to become thinner.",
+  "example": "Taper turning makes a cone shape."
+ },
+ "Practical Metalworking|Tapping drill size": {
+  "simple": "The drill size you use before cutting a thread. For M6 it is 5 mm.",
+  "everyday": "Not an everyday word.",
+  "example": "Drill a 5 mm hole before tapping an M6 thread."
+ },
+ "Practical Metalworking|Tempering": {
+  "simple": "Heating hardened steel gently to make it less brittle.",
+  "everyday": "Not an everyday word.",
+  "example": "Temper the chisel after hardening it."
+ },
+ "Practical Metalworking|Three-jaw chuck": {
+  "simple": "A lathe chuck with three jaws that move together to hold round bar.",
+  "everyday": "In everyday English: a jaw is part of your face.",
+  "example": "Hold the bar in the three-jaw chuck."
+ },
+ "Practical Metalworking|TIG welding": {
+  "simple": "Welding with a tungsten electrode that does not melt, and a shielding gas.",
+  "everyday": "TIG means tungsten inert gas.",
+  "example": "TIG welding makes neat welds on thin steel."
+ },
+ "Practical Metalworking|Tin snips": {
+  "simple": "Hand shears for cutting thin sheet metal.",
+  "everyday": "Not an everyday word.",
+  "example": "Cut the sheet with tin snips."
+ },
+ "Practical Metalworking|Tolerance": {
+  "simple": "The allowed difference from the exact size.",
+  "everyday": "In everyday English: patience.",
+  "example": "The tolerance is plus or minus 0.2 mm."
+ },
+ "Practical Metalworking|Tool post": {
+  "simple": "The part on the lathe that holds the cutting tool.",
+  "everyday": "In everyday English: a post is a pole, or a letter service.",
+  "example": "Tighten the tool in the tool post."
+ },
+ "Practical Metalworking|Turning": {
+  "simple": "Cutting a spinning piece of metal on a lathe to make a round shape.",
+  "everyday": "In everyday English: to turn is to change direction.",
+  "example": "Turning reduces the diameter of the bar."
+ },
+ "Practical Metalworking|Vernier calipers": {
+  "simple": "A tool that measures outside, inside and depth very accurately.",
+  "everyday": "Not an everyday word.",
+  "example": "Use vernier calipers to measure the diameter."
+ },
+ "Practical Metalworking|Weld bead": {
+  "simple": "The line of metal made when you weld.",
+  "everyday": "In everyday English: a bead is a small round ball.",
+  "example": "The weld bead should be smooth and even."
+ },
+ "Practical Metalworking|Weld distortion": {
+  "simple": "When a part changes shape because of the heat from welding.",
+  "everyday": "In everyday English: distortion means a change of shape.",
+  "example": "Tack welds help to reduce weld distortion."
+ },
+ "Practical Metalworking|Weld penetration": {
+  "simple": "How deep the weld goes into the metal.",
+  "everyday": "In everyday English: to penetrate is to go into.",
+  "example": "Good weld penetration makes a strong joint."
+ },
+ "Practical Metalworking|Welding": {
+  "simple": "Joining metals by melting them together, often with a filler.",
+  "everyday": "In everyday English: joining.",
+  "example": "Welding joins two steel plates."
+ },
+ "Practical Metalworking|Wet-and-dry paper": {
+  "simple": "A waterproof sandpaper that you can use with water.",
+  "everyday": "In everyday English: wet is with water and dry is without.",
+  "example": "Use wet-and-dry paper to smooth the metal."
+ },
+ "Practical Metalworking|Work holding": {
+  "simple": "Holding the work firmly so it cannot move while you work on it.",
+  "everyday": "In everyday English: work is a job.",
+  "example": "Work holding in a vice is safer."
+ },
+ "Practical Metalworking|Working drawing": {
+  "simple": "A technical drawing with sizes that tells you how to make the part.",
+  "everyday": "In everyday English: working means doing a job.",
+  "example": "The working drawing shows the hole sizes."
+ },
+ "Practical Metalworking|Engineer's blue (marking-out fluid)": {
+  "simple": "A blue liquid painted on metal so scribed lines show clearly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Paint engineer's blue on the metal before marking out."
+ },
+ "Practical Metalworking|Vernier height gauge": {
+  "simple": "A tool on a heavy base that scribes accurate lines at a set height.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a vernier height gauge on the surface plate."
+ },
+ "Practical Metalworking|Vee block (V-block)": {
+  "simple": "A steel block with a V-shaped groove that holds round bar.",
+  "everyday": "In everyday English: a V is the shape of the letter V.",
+  "example": "Put the bar in a V-block to mark the centre."
+ },
+ "Practical Metalworking|Pinning (file pinning)": {
+  "simple": "When small bits of metal get stuck in the file teeth and scratch the surface.",
+  "everyday": "In everyday English: a pin is a thin pointed piece of metal.",
+  "example": "Pinning leaves scratches on the work."
+ },
+ "Practical Metalworking|File card": {
+  "simple": "A wire brush that cleans the teeth of a file.",
+  "everyday": "In everyday English: a card is a piece of stiff paper.",
+  "example": "Clean the file with a file card."
+ },
+ "Practical Metalworking|Pilot hole": {
+  "simple": "A small first hole that guides a larger drill.",
+  "everyday": "In everyday English: a pilot flies an aeroplane.",
+  "example": "Drill a pilot hole before the big hole."
+ },
+ "Practical Metalworking|Centre drill (combined drill and countersink)": {
+  "simple": "A short, strong drill that makes a small starting hole with a cone shape.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use a centre drill to start the hole accurately."
+ },
+ "Practical Metalworking|Blind hole": {
+  "simple": "A hole that does not go all the way through.",
+  "everyday": "In everyday English: blind means not able to see.",
+  "example": "Drill a blind hole 10 mm deep."
+ },
+ "Practical Metalworking|Swarf": {
+  "simple": "Metal chips and curls made by drilling or turning. They are sharp.",
+  "everyday": "Not an everyday word.",
+  "example": "Brush swarf off the machine, do not use your hand."
+ },
+ "Practical Metalworking|Cutting fluid (coolant)": {
+  "simple": "A liquid that cools the tool and reduces friction when cutting.",
+  "everyday": "In everyday English: fluid is liquid.",
+  "example": "Use cutting fluid when you drill steel."
+ },
+ "Practical Metalworking|Spindle speed (RPM)": {
+  "simple": "How fast the drill or lathe spins, in revolutions per minute.",
+  "everyday": "In everyday English: a spindle is a thin rod for thread.",
+  "example": "Use a lower spindle speed for large drills."
+ },
+ "Practical Metalworking|Chuck key": {
+  "simple": "A key that tightens or loosens the chuck. Always remove it before you start.",
+  "everyday": "In everyday English: a key opens a lock.",
+  "example": "Take out the chuck key before turning on the machine."
+ },
+ "Practical Metalworking|Compound slide (top slide)": {
+  "simple": "A part of the lathe that you can set at an angle for short tapers.",
+  "everyday": "In everyday English: a slide is in a playground.",
+  "example": "Set the compound slide to 15 degrees."
+ },
+ "Practical Metalworking|Cross slide": {
+  "simple": "The part of the lathe that moves the tool towards or away from the work.",
+  "everyday": "In everyday English: a slide is in a playground.",
+  "example": "Move the cross slide to set the depth of cut."
+ },
+ "Practical Metalworking|Taper tap, second tap, and plug tap": {
+  "simple": "Three taps used in order to cut a thread: taper, second, then plug.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Start with the taper tap, then use the second tap and finish with the plug tap."
+ },
+ "Practical Metalworking|Capillary action (brazing & soldering)": {
+  "simple": "The way melted solder is pulled into a small gap in the joint.",
+  "everyday": "In everyday English: capillary is related to tiny tubes.",
+  "example": "Capillary action pulls solder into the joint."
+ },
+ "Practical Metalworking|Tinning": {
+  "simple": "Covering the soldering iron tip or metal with a thin layer of melted solder.",
+  "everyday": "In everyday English: tin is a metal, or a can.",
+  "example": "Tin the iron before soldering."
+ },
+ "Practical Metalworking|Tack weld": {
+  "simple": "A small temporary weld that holds parts in place before the full weld.",
+  "everyday": "In everyday English: a tack is a small nail.",
+  "example": "Tack weld the corners before welding the joint."
+ },
+ "Practical Metalworking|Slag": {
+  "simple": "The glassy crust on top of a weld from the coating on the electrode. You chip it off.",
+  "everyday": "Not an everyday word.",
+  "example": "Chip off the slag after MMA welding."
+ },
+ "Practical Metalworking|Planishing": {
+  "simple": "Lightly hammering shaped sheet metal on a smooth stake to remove marks.",
+  "everyday": "Not an everyday word.",
+  "example": "Planish the bowl to make it smooth."
+ }
+}

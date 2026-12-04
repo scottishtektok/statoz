@@ -1,0 +1,802 @@
+[
+{
+"k": "Graphic Communication|Bitmap",
+"term": "Bitmap",
+"s": "BMP is one of the five raster file formats. It stores an image as a grid of pixels. It is a raster format, not a vector format.",
+"e": "Not an everyday word.",
+"x": "A .bmp file is a bitmap. It is a raster image, not a vector image.",
+"es_ref": "Mapa de bits (Bitmap)"
+},
+{
+"k": "Graphic Communication|Bleed",
+"term": "Bleed",
+"s": "Extra artwork that goes past the edge of the page. After printing, the paper is trimmed in line with the crop marks and the extra part is removed. This stops thin white edges.",
+"e": "In everyday English: to lose blood.",
+"x": "A poster has a blue background. The blue goes 3 mm past the crop marks, so there is no white edge after the paper is trimmed.",
+"es_ref": "Sangrado"
+},
+{
+"k": "Graphic Communication|Blind hole",
+"term": "Blind hole",
+"s": "A hole that does not go all the way through the material.",
+"e": "In everyday English: blind means not able to see.",
+"x": "Drill a blind hole 10 mm deep.",
+"es_ref": "Agujero ciego"
+},
+{
+"k": "Graphic Communication|BMP",
+"term": "BMP",
+"s": "A file type (.bmp) that stores every pixel without compression. The files are very large.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "A BMP file is much larger than a JPEG of the same picture.",
+"es_ref": "BMP"
+},
+{
+"k": "Graphic Communication|Boolean intersection",
+"term": "Boolean intersection",
+"s": "A CAD operation that keeps only the part where two or more solids overlap.",
+"e": "Not an everyday phrase. \"Boolean\" is a type of maths with join, subtract and intersect.",
+"x": "Use a Boolean intersection to keep only the shared part of the two shapes.",
+"es_ref": "Intersección booleana"
+},
+{
+"k": "Graphic Communication|Boolean subtraction",
+"term": "Boolean subtraction",
+"s": "A CAD operation that removes the volume of one solid from another solid.",
+"e": "Not an everyday phrase.",
+"x": "Use a Boolean subtraction to cut a hole through the block.",
+"es_ref": "Resta booleana"
+},
+{
+"k": "Graphic Communication|Boolean union",
+"term": "Boolean union",
+"s": "A CAD operation that joins two or more solids into one body.",
+"e": "In everyday English: a union can be a group of workers.",
+"x": "Use a Boolean union to join the handle to the cup.",
+"es_ref": "Unión booleana"
+},
+{
+"k": "Graphic Communication|Boss",
+"term": "Boss",
+"s": "A raised round part on a surface, such as a pillar that holds a screw.",
+"e": "In everyday English: the person in charge of a workplace.",
+"x": "The case has four bosses for the screws.",
+"es_ref": "Saliente cilíndrico (boss)"
+},
+{
+"k": "Graphic Communication|Bottom-up modelling",
+"term": "Bottom-up modelling",
+"s": "Making each part by itself first and then putting the parts together in an assembly.",
+"e": "Not an everyday phrase.",
+"x": "In bottom-up modelling, the screw and the nut are modelled separately, then assembled.",
+"es_ref": "Modelado de abajo arriba"
+},
+{
+"k": "Graphic Communication|Bounce line",
+"term": "Bounce line",
+"s": "A 45 degree construction line used to turn a projection from the plan to the end elevation.",
+"e": "In everyday English: to jump back after hitting something.",
+"x": "Draw the bounce line at 45 degrees to move the projectors across.",
+"es_ref": "Línea de rebote"
+},
+{
+"k": "Graphic Communication|Box array",
+"term": "Box array",
+"s": "A CAD pattern that repeats a feature in two or more straight directions, to make a grid.",
+"e": "In everyday English: an array is a group of things.",
+"x": "Make a box array of holes, with 4 rows and 5 columns.",
+"es_ref": "Matriz rectangular"
+},
+{
+"k": "Graphic Communication|Branch pipe",
+"term": "Branch pipe",
+"s": "The smaller pipe that joins another pipe in an intersection or a sheet metal development.",
+"e": "In everyday English: a branch is part of a tree, or a local office of a bank.",
+"x": "The branch pipe meets the main pipe at 90 degrees.",
+"es_ref": "Tubo de derivación"
+},
+{
+"k": "Graphic Communication|Break line",
+"term": "Break line",
+"s": "A thin wavy or zigzag line used to show that part of a long object has been left out of the drawing.",
+"e": "In everyday English: a rest from work, or a gap.",
+"x": "Use a break line to shorten the long shaft in the drawing.",
+"es_ref": "Línea de rotura"
+},
+{
+"k": "Graphic Communication|Brief",
+"term": "Brief",
+"s": "A written document that sets out what a project needs, such as the audience and the limits.",
+"e": "In everyday English: short.",
+"x": "The brief says the poster must be A3.",
+"es_ref": "Planteamiento (brief)"
+},
+{
+"k": "Graphic Communication|BS 8888",
+"term": "BS 8888",
+"s": "The British Standard for technical drawings. It sets the rules for line types, projection, dimensions and tolerances.",
+"e": "Not an everyday word. It is said \"B S eight-eight-eight-eight\".",
+"x": "The drawing follows BS 8888.",
+"es_ref": "BS 8888"
+},
+{
+"k": "Graphic Communication|Building construction",
+"term": "Building construction",
+"s": "The methods and materials used to build a building, such as foundations, cavity walls, lintels and roofs.",
+"e": "Same as everyday English: building a house.",
+"x": "The section shows the building construction of the wall.",
+"es_ref": "Construcción de edificios"
+},
+{
+"k": "Graphic Communication|Building standards",
+"term": "Building standards",
+"s": "Rules from the government that say how safe and strong a building must be.",
+"e": "In everyday English: standards can mean how good something is.",
+"x": "The drawing must follow the building standards.",
+"es_ref": "Normas de edificación"
+},
+{
+"k": "Graphic Communication|Bump map",
+"term": "Bump map",
+"s": "A grey image that makes a surface look bumpy in a render without changing the shape of the model.",
+"e": "In everyday English: a bump is a small raised part on a road or on your head.",
+"x": "A bump map makes the leather look rough.",
+"es_ref": "Mapa de relieve (bump map)"
+},
+{
+"k": "Graphic Communication|Bush (Bushing)",
+"term": "Bush (Bushing)",
+"s": "A removable round sleeve that is fitted into a hole to reduce wear or to guide a shaft.",
+"e": "In everyday English: a small bushy plant.",
+"x": "A bush in the pulley lets the shaft turn smoothly.",
+"es_ref": "Casquillo"
+},
+{
+"k": "Graphic Communication|Cabinet projection",
+"term": "Cabinet projection",
+"s": "An oblique drawing where the depth lines are drawn at half size, so it looks more natural.",
+"e": "In everyday English: a cabinet is a cupboard.",
+"x": "In cabinet projection a depth of 40 mm is drawn as 20 mm.",
+"es_ref": "Proyección caballera reducida (cabinet)"
+},
+{
+"k": "Graphic Communication|CAD",
+"term": "CAD",
+"s": "Using computer software to make and change technical drawings or 3D models. CAD stands for computer-aided design.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Use CAD to draw the bracket before it is made.",
+"es_ref": "CAD"
+},
+{
+"k": "Graphic Communication|CAD library",
+"term": "CAD library",
+"s": "A collection of ready-made parts, symbols or model pieces that you can insert into your design.",
+"e": "In everyday English: a building where you borrow books.",
+"x": "Insert the bolt from the CAD library.",
+"es_ref": "Biblioteca CAD"
+},
+{
+"k": "Graphic Communication|CAD/CAM",
+"term": "CAD/CAM",
+"s": "Using one digital model for both designing (CAD) and making (CAM). The model is used to control the machine that makes the part.",
+"e": "Not an everyday word.",
+"x": "The CAD/CAM system sends the 3D model to the CNC machine.",
+"es_ref": "CAD/CAM"
+},
+{
+"k": "Graphic Communication|CAG",
+"term": "CAG",
+"s": "Computer-aided graphics: using digital tools to create and share graphics.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "CAG is used to create the poster.",
+"es_ref": "CAG"
+},
+{
+"k": "Graphic Communication|CAM",
+"term": "CAM",
+"s": "Using computer systems to plan or control making things. CAM stands for computer-aided manufacture.",
+"e": "In everyday English: a cam is also a part of an engine that turns a rotation into a push.",
+"x": "CAM turns the CAD model into instructions for the machine.",
+"es_ref": "CAM"
+},
+{
+"k": "Graphic Communication|CAM bolt",
+"term": "CAM bolt",
+"s": "A fastener for flat-pack furniture. The head has a hole at one side, so it pulls parts together when turned.",
+"e": "In everyday English: a cam is also a camera.",
+"x": "The CAM bolt pulls the panels together.",
+"es_ref": "Perno de excéntrica (CAM bolt)"
+},
+{
+"k": "Graphic Communication|Cap height",
+"term": "Cap height",
+"s": "The height of capital letters in a typeface, measured from the baseline.",
+"e": "Not an everyday phrase. \"Cap\" is short for \"capital letter\".",
+"x": "The cap height of the letter H is taller than the x-height.",
+"es_ref": "Altura de las mayúsculas"
+},
+{
+"k": "Graphic Communication|Caption",
+"term": "Caption",
+"s": "The text that describes a picture or illustration. It is placed next to the picture.",
+"e": "Not a common everyday word.",
+"x": "The caption under the photograph says where it was taken.",
+"es_ref": "Pie de foto"
+},
+{
+"k": "Graphic Communication|Cast shadow",
+"term": "Cast shadow",
+"s": "A dark shape on the ground or a nearby surface where an object blocks the light.",
+"e": "In everyday English: to cast is to throw.",
+"x": "The cast shadow of the bottle shows where the light comes from.",
+"es_ref": "Sombra proyectada"
+},
+{
+"k": "Graphic Communication|Cavalier projection",
+"term": "Cavalier projection",
+"s": "An oblique drawing where the depth lines are drawn at full size.",
+"e": "In everyday English: a cavalier is a soldier on a horse, or careless.",
+"x": "In cavalier projection a depth of 40 mm is drawn as 40 mm.",
+"es_ref": "Proyección caballera"
+},
+{
+"k": "Graphic Communication|Cavity wall",
+"term": "Cavity wall",
+"s": "A wall built with two layers of brick or block and a gap between them.",
+"e": "In everyday English: a cavity can be a hole in a tooth.",
+"x": "The cavity wall has insulation in the gap.",
+"es_ref": "Muro de cámara"
+},
+{
+"k": "Graphic Communication|Centre axis",
+"term": "Centre axis",
+"s": "The imaginary line through the centre of a cylinder or a symmetrical part.",
+"e": "Not an everyday phrase.",
+"x": "Use the centre axis to line up the shaft with the hole.",
+"es_ref": "Eje central"
+},
+{
+"k": "Graphic Communication|Centre line",
+"term": "Centre line",
+"s": "A chain line that marks the centre of a circle or the middle of a symmetrical part.",
+"e": "Same as everyday English: a line through the middle.",
+"x": "Draw a centre line through the middle of the hole.",
+"es_ref": "Línea de centro"
+},
+{
+"k": "Graphic Communication|Centre-axis constraint",
+"term": "Centre-axis constraint",
+"s": "An assembly relationship that lines up the centre lines of round parts, such as a bolt and a hole.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "Use a centre-axis constraint to put the bolt in the hole.",
+"es_ref": "Restricción de eje central"
+},
+{
+"k": "Graphic Communication|CFD",
+"term": "CFD",
+"s": "Computational fluid dynamics: computer software that shows how air or liquid flows.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "CFD shows how air flows around the car.",
+"es_ref": "CFD"
+},
+{
+"k": "Graphic Communication|Chamfer",
+"term": "Chamfer",
+"s": "A sloping edge made by removing material at an angle from a corner or edge.",
+"e": "Not an everyday word. It is said \"sham-fer\".",
+"x": "Add a 2 mm chamfer to the edge of the plate.",
+"es_ref": "Chaflán"
+},
+{
+"k": "Graphic Communication|Circle",
+"term": "Circle",
+"s": "A round shape. Every point on the line is the same distance from the centre.",
+"e": "Same as everyday English.",
+"x": "Draw a circle with a diameter of 20 mm.",
+"es_ref": "Círculo"
+},
+{
+"k": "Graphic Communication|Clearance fit",
+"term": "Clearance fit",
+"s": "A fit where the hole is always larger than the shaft, so the parts can move easily.",
+"e": "In everyday English: clearance can mean a clear space.",
+"x": "A shaft that turns freely in a bush is a clearance fit.",
+"es_ref": "Ajuste con juego"
+},
+{
+"k": "Graphic Communication|Client group",
+"term": "Client group",
+"s": "The people or company a graphic is made for.",
+"e": "In everyday English: a client is a customer.",
+"x": "The client group wants a leaflet for visitors.",
+"es_ref": "Grupo de clientes"
+},
+{
+"k": "Graphic Communication|Cloud computing",
+"term": "Cloud computing",
+"s": "Using computers and services on the internet instead of only on your own device.",
+"e": "In everyday English: a cloud is a white or grey shape in the sky.",
+"x": "Cloud computing lets two designers work on one model.",
+"es_ref": "Computación en la nube"
+},
+{
+"k": "Graphic Communication|Cloud storage",
+"term": "Cloud storage",
+"s": "Saving files on the internet so you can open them from different devices.",
+"e": "In everyday English: a cloud is a white or grey shape in the sky.",
+"x": "Save the file to cloud storage so you can open it at home.",
+"es_ref": "Almacenamiento en la nube"
+},
+{
+"k": "Graphic Communication|CMYK",
+"term": "CMYK",
+"s": "The four ink colours used in printing: cyan, magenta, yellow and black (K). Mixing the inks makes other colours.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Convert the poster to CMYK before it is printed.",
+"es_ref": "CMYK"
+},
+{
+"k": "Graphic Communication|Colour",
+"term": "Colour",
+"s": "What we see when light reflects from a surface or comes from a screen. Hue, saturation and value describe a colour.",
+"e": "Same as everyday English.",
+"x": "Describe the colour using its hue, saturation and value.",
+"es_ref": "Color"
+},
+{
+"k": "Graphic Communication|Colour contrast",
+"term": "Colour contrast",
+"s": "Using colours that are very different, such as complementary colours or light text on a dark background, so that items stand out.",
+"e": "Same as everyday English: a clear difference.",
+"x": "Yellow text on a black background has strong colour contrast.",
+"es_ref": "Contraste de color"
+},
+{
+"k": "Graphic Communication|Colour fill",
+"term": "Colour fill",
+"s": "A single solid colour inside a closed shape, frame or background.",
+"e": "In everyday English: to make something full.",
+"x": "Apply a red colour fill to the circle.",
+"es_ref": "Relleno de color"
+},
+{
+"k": "Graphic Communication|Colour harmony",
+"term": "Colour harmony",
+"s": "Using colours that look good together, such as analogous colours. The layout looks pleasing and unified.",
+"e": "In everyday English: harmony is also when music sounds good together.",
+"x": "The poster uses a harmony of blues and greens.",
+"es_ref": "Armonía de color"
+},
+{
+"k": "Graphic Communication|Colour picker",
+"term": "Colour picker",
+"s": "A software tool that copies an exact colour from a picture. It is also called an eyedropper.",
+"e": "Not an everyday phrase.",
+"x": "Use the colour picker to copy the blue from the logo.",
+"es_ref": "Selector de color"
+},
+{
+"k": "Graphic Communication|Colour theory",
+"term": "Colour theory",
+"s": "The rules about how colours mix, go together and make people feel.",
+"e": "Not an everyday phrase.",
+"x": "Colour theory says that blue and orange are complementary colours.",
+"es_ref": "Teoría del color"
+},
+{
+"k": "Graphic Communication|Coloured pencil",
+"term": "Coloured pencil",
+"s": "A pencil with coloured wax or oil lead. It is used to add colour and tone to a drawing.",
+"e": "Same as everyday English.",
+"x": "Use coloured pencil to add tone to the cylinder.",
+"es_ref": "Lápiz de color"
+},
+{
+"k": "Graphic Communication|Column",
+"term": "Column",
+"s": "A vertical strip on a page where text is placed.",
+"e": "In everyday English: a tall stone pillar, or a newspaper article by one writer.",
+"x": "The page has three columns of text.",
+"es_ref": "Columna"
+},
+{
+"k": "Graphic Communication|Column rule",
+"term": "Column rule",
+"s": "A thin line placed between two columns of text.",
+"e": "Not an everyday phrase.",
+"x": "A column rule separates the two columns of the article.",
+"es_ref": "Filete de columna"
+},
+{
+"k": "Graphic Communication|Communication",
+"term": "Communication",
+"s": "Giving information clearly to an audience using drawings, words or images.",
+"e": "Same as everyday English: sharing information.",
+"x": "The drawing is clear communication of the sizes.",
+"es_ref": "Comunicación"
+},
+{
+"k": "Graphic Communication|Compass",
+"term": "Compass",
+"s": "A drawing tool with two legs for drawing circles and arcs.",
+"e": "In everyday English: an instrument that shows north.",
+"x": "Use a compass to draw a circle with a radius of 30 mm.",
+"es_ref": "Compás"
+},
+{
+"k": "Graphic Communication|Complementary colours",
+"term": "Complementary colours",
+"s": "Colours that are opposite each other on the colour wheel, such as red and green. Together they make a strong contrast.",
+"e": "In everyday English: complementary means going well together. Do not confuse it with \"complimentary\", which means praising someone (a compliment) or free.",
+"x": "Orange text on a blue background uses complementary colours.",
+"es_ref": "Colores complementarios"
+},
+{
+"k": "Graphic Communication|Component",
+"term": "Component",
+"s": "One separate part inside a CAD assembly.",
+"e": "Same as everyday English: a part of something.",
+"x": "The hinge is a component of the assembly.",
+"es_ref": "Componente"
+},
+{
+"k": "Graphic Communication|Composition",
+"term": "Composition",
+"s": "How text, pictures, shapes and white space are arranged in a layout or illustration.",
+"e": "In everyday English: a piece of music or a piece of writing.",
+"x": "The composition places the logo in the top left and the text on the right.",
+"es_ref": "Composición"
+},
+{
+"k": "Graphic Communication|Computational fluid dynamics (CFD)",
+"term": "Computational fluid dynamics (CFD)",
+"s": "Computer software that shows how air or liquid flows around a model, for example air around a car.",
+"e": "Not an everyday word.",
+"x": "CFD shows how air flows over the bicycle helmet.",
+"es_ref": "Dinámica de fluidos computacional (CFD)"
+},
+{
+"k": "Graphic Communication|Computer numeric control (CNC)",
+"term": "Computer numeric control (CNC)",
+"s": "Machines such as mills, lathes, routers and laser cutters that are controlled by a computer program.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "The CNC router cuts the shape from the CAD file.",
+"es_ref": "Control numérico por ordenador (CNC)"
+},
+{
+"k": "Graphic Communication|Computer system",
+"term": "Computer system",
+"s": "The hardware (monitor, processor, input and output devices) and the software used to make and edit graphics.",
+"e": "Same as everyday English: a computer and its parts.",
+"x": "A computer system with a large monitor is used for CAD.",
+"es_ref": "Sistema informático"
+},
+{
+"k": "Graphic Communication|Computer-aided design (CAD)",
+"term": "Computer-aided design (CAD)",
+"s": "Using computer software to make, change and check accurate 2D drawings and 3D models.",
+"e": "Not an everyday word.",
+"x": "The designer uses computer-aided design to model the chair.",
+"es_ref": "Diseño asistido por ordenador (CAD)"
+},
+{
+"k": "Graphic Communication|Computer-aided drawing",
+"term": "Computer-aided drawing",
+"s": "Making accurate technical drawings on a computer instead of on a drawing board.",
+"e": "Not an everyday word.",
+"x": "A computer-aided drawing of the front view is printed on A3 paper.",
+"es_ref": "Dibujo asistido por ordenador"
+},
+{
+"k": "Graphic Communication|Concentric",
+"term": "Concentric",
+"s": "Two or more circles or arcs that have the same centre point.",
+"e": "Not an everyday word.",
+"x": "The hole and the counterbore are concentric.",
+"es_ref": "Concéntrico"
+},
+{
+"k": "Graphic Communication|Concentric constraint",
+"term": "Concentric constraint",
+"s": "A sketch rule that makes two or more circles or arcs share the same centre.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "Apply a concentric constraint to the two circles.",
+"es_ref": "Restricción de concentricidad"
+},
+{
+"k": "Graphic Communication|Cone",
+"term": "Cone",
+"s": "A solid with a round base and a curved side that narrows to a point at the top.",
+"e": "Same as everyday English: an ice-cream cone or a traffic cone.",
+"x": "A party hat has the shape of a cone.",
+"es_ref": "Cono"
+},
+{
+"k": "Graphic Communication|Conic section",
+"term": "Conic section",
+"s": "A curve made when a plane cuts through a cone, such as a circle, an ellipse, a parabola or a hyperbola.",
+"e": "Not an everyday word.",
+"x": "A plane cutting a cone at an angle makes an ellipse.",
+"es_ref": "Sección cónica"
+},
+{
+"k": "Graphic Communication|Connecting arc",
+"term": "Connecting arc",
+"s": "An arc of a set radius that joins two lines or curves smoothly in a tangent construction.",
+"e": "Not an everyday phrase.",
+"x": "A connecting arc of radius 20 mm joins the two lines.",
+"es_ref": "Arco de enlace"
+},
+{
+"k": "Graphic Communication|Consistency",
+"term": "Consistency",
+"s": "Repeating the same fonts, colours, margins and alignment on every page so that the publication looks unified.",
+"e": "In everyday English: always acting in the same way.",
+"x": "Use the same heading style on every page for consistency.",
+"es_ref": "Coherencia"
+},
+{
+"k": "Graphic Communication|Construction line",
+"term": "Construction line",
+"s": "A thin, light guide line used to find geometry. It is not meant to stay on the final drawing.",
+"e": "In everyday English: construction means building.",
+"x": "Draw a construction line, then use it to find the centre.",
+"es_ref": "Línea de construcción"
+},
+{
+"k": "Graphic Communication|Context",
+"term": "Context",
+"s": "The place or background shown around a product in a picture. It shows how the product is used.",
+"e": "In everyday English: the situation in which something happens.",
+"x": "Show the chair in a living room to give it context.",
+"es_ref": "Contexto"
+},
+{
+"k": "Graphic Communication|Contours",
+"term": "Contours",
+"s": "A line on a map that joins points at the same height above sea level.",
+"e": "Not an everyday word. It is said \"con-tour\".",
+"x": "Close contour lines show a steep slope.",
+"es_ref": "Curvas de nivel"
+},
+{
+"k": "Graphic Communication|Contrast",
+"term": "Contrast",
+"s": "Placing opposites together, such as large and small, dark and light, or bold and thin. It creates interest and shows what is important.",
+"e": "Same as everyday English: a clear difference between two things.",
+"x": "Large white text on a dark background has strong contrast.",
+"es_ref": "Contraste"
+},
+{
+"k": "Graphic Communication|Convention",
+"term": "Convention",
+"s": "An agreed standard way of showing something, such as BS 8888 line types.",
+"e": "In everyday English: a large meeting of people.",
+"x": "A dashed line is a convention for hidden detail.",
+"es_ref": "Convención"
+},
+{
+"k": "Graphic Communication|Cool colour",
+"term": "Cool colour",
+"s": "A colour from the blue, green and violet side of the colour wheel. It feels calm and seems to move back.",
+"e": "Same as everyday English: cool means a little cold.",
+"x": "Use cool colours for a leaflet about a swimming pool.",
+"es_ref": "Color frío"
+},
+{
+"k": "Graphic Communication|Coordinate system",
+"term": "Coordinate system",
+"s": "A set of axes and a starting point used to say exactly where something is in a model.",
+"e": "Not an everyday phrase.",
+"x": "The coordinate system has an origin at the corner of the part.",
+"es_ref": "Sistema de coordenadas"
+},
+{
+"k": "Graphic Communication|Copy",
+"term": "Copy",
+"s": "In DTP, the written text of a publication. It can also mean to duplicate something.",
+"e": "In everyday English: to make a second version of something.",
+"x": "The copy for the leaflet is written by the client.",
+"es_ref": "Texto (copy)"
+},
+{
+"k": "Graphic Communication|Copyright",
+"term": "Copyright",
+"s": "The legal right of the person who made an original work. Other people must ask before they copy it.",
+"e": "In everyday English: \"right\" can also mean correct.",
+"x": "You must have permission to use a photograph that is under copyright.",
+"es_ref": "Derechos de autor"
+},
+{
+"k": "Graphic Communication|Cosmetic thread",
+"term": "Cosmetic thread",
+"s": "A simple drawing or model of a screw thread. It shows that a thread is there without modelling every turn.",
+"e": "In everyday English: cosmetic means about appearance, like make-up.",
+"x": "Add a cosmetic thread to the end of the bolt.",
+"es_ref": "Rosca cosmética"
+},
+{
+"k": "Graphic Communication|Creativity",
+"term": "Creativity",
+"s": "Having new, imaginative and useful visual ideas in response to a brief.",
+"e": "Same as everyday English.",
+"x": "The poster shows creativity in its layout.",
+"es_ref": "Creatividad"
+},
+{
+"k": "Graphic Communication|Crop",
+"term": "Crop",
+"s": "To remove the parts of a picture that you do not want, so that only the part you want is left.",
+"e": "In everyday English: a plant that a farmer grows.",
+"x": "Crop the photograph to show only the person's face.",
+"es_ref": "Recortar (crop)"
+},
+{
+"k": "Graphic Communication|Crop mark",
+"term": "Crop mark",
+"s": "Thin lines printed at the corners of the page. They show where the paper is trimmed.",
+"e": "In everyday English: a crop is a plant that a farmer grows.",
+"x": "The crop marks show where to trim the poster.",
+"es_ref": "Marca de corte"
+},
+{
+"k": "Graphic Communication|Crop marks",
+"term": "Crop marks",
+"s": "Thin lines printed at the corners of the page. They show where the paper is trimmed.",
+"e": "In everyday English: a crop is a plant that a farmer grows.",
+"x": "The crop marks show where to trim the poster.",
+"es_ref": "Marcas de corte"
+},
+{
+"k": "Graphic Communication|Cross-section",
+"term": "Cross-section",
+"s": "A view showing the inside shape of an object as if it was sliced straight through.",
+"e": "In everyday English: a typical group of people.",
+"x": "The cross-section of the pipe is a ring.",
+"es_ref": "Sección transversal"
+},
+{
+"k": "Graphic Communication|Curved surface",
+"term": "Curved surface",
+"s": "A surface that bends smoothly, such as the side of a cylinder.",
+"e": "Same as everyday English.",
+"x": "The side of a can is a curved surface.",
+"es_ref": "Superficie curva"
+},
+{
+"k": "Graphic Communication|Cut-away",
+"term": "Cut-away",
+"s": "A 3D drawing where part of the outside is removed to show the inside parts.",
+"e": "In everyday English: a cut-away is a scene shown in a film.",
+"x": "The cut-away drawing shows the motor inside the case.",
+"es_ref": "Corte parcial (cut-away)"
+},
+{
+"k": "Graphic Communication|Cutting plane",
+"term": "Cutting plane",
+"s": "An imaginary flat surface that cuts through an object to make a sectional view. A line on the drawing shows where it is.",
+"e": "In everyday English: a plane is also an aeroplane.",
+"x": "The cutting plane A-A goes through the middle of the hole.",
+"es_ref": "Plano de corte"
+},
+{
+"k": "Graphic Communication|Cylinder",
+"term": "Cylinder",
+"s": "A 3D shape with two equal round ends and one curved side.",
+"e": "Same as everyday English: a round tube shape.",
+"x": "A tin can is a cylinder.",
+"es_ref": "Cilindro"
+},
+{
+"k": "Graphic Communication|Datum",
+"term": "Datum",
+"s": "A reference plane, axis or point used to position or build model shapes.",
+"e": "In everyday English: a single piece of information. It is the singular of \"data\".",
+"x": "Use the front plane as the datum for the first sketch.",
+"es_ref": "Referencia (datum)"
+},
+{
+"k": "Graphic Communication|Decal",
+"term": "Decal",
+"s": "A picture placed on the surface of a 3D model, such as a label or a logo.",
+"e": "Not an everyday word.",
+"x": "Place a decal of the logo on the front of the bottle.",
+"es_ref": "Calcomanía (decal)"
+},
+{
+"k": "Graphic Communication|Densitometer bar",
+"term": "Densitometer bar",
+"s": "A strip of coloured blocks printed outside the trimmed area. The printer measures it to check that the ink strength is correct.",
+"e": "Not an everyday phrase.",
+"x": "The densitometer bar is trimmed off after printing.",
+"es_ref": "Barra de densitómetro"
+},
+{
+"k": "Graphic Communication|Depth",
+"term": "Depth",
+"s": "A way of making a flat picture look as if it has distance, with things in front and things behind.",
+"e": "In everyday English: how deep something is.",
+"x": "A drop shadow and overlapping shapes add depth.",
+"es_ref": "Profundidad"
+},
+{
+"k": "Graphic Communication|Depth of field (DoF)",
+"term": "Depth of field (DoF)",
+"s": "An effect in a picture where objects at one distance are sharp and the objects closer or further away look blurred.",
+"e": "Not an everyday phrase.",
+"x": "A shallow depth of field blurs the background.",
+"es_ref": "Profundidad de campo (DoF)"
+},
+{
+"k": "Graphic Communication|Descender",
+"term": "Descender",
+"s": "The part of a lowercase letter that hangs below the baseline, such as in g, j, p, q and y.",
+"e": "Not an everyday word.",
+"x": "The letter p has a descender.",
+"es_ref": "Descendente"
+},
+{
+"k": "Graphic Communication|Design element",
+"term": "Design element",
+"s": "A basic building block of a design, such as a line, shape, form, colour, texture or space.",
+"e": "In everyday English: an element is a part of something.",
+"x": "Line is a design element.",
+"es_ref": "Elemento de diseño"
+},
+{
+"k": "Graphic Communication|Design principle",
+"term": "Design principle",
+"s": "A rule for arranging design elements well, such as balance, alignment, contrast or proximity.",
+"e": "In everyday English: a principle is a belief about what is right.",
+"x": "Balance is a design principle.",
+"es_ref": "Principio de diseño"
+},
+{
+"k": "Graphic Communication|Desktop publishing",
+"term": "Desktop publishing",
+"s": "Using a computer to create a whole publication, such as a poster or a magazine, and prepare it for printing.",
+"e": "Not an everyday phrase.",
+"x": "Create the leaflet using desktop publishing software.",
+"es_ref": "Autoedición"
+},
+{
+"k": "Graphic Communication|Desktop publishing (DTP)",
+"term": "Desktop publishing (DTP)",
+"s": "Using a computer to create a whole publication, such as a poster or a magazine, and prepare it for printing. DTP is the short form.",
+"e": "Not an everyday phrase.",
+"x": "Produce the leaflet using DTP software.",
+"es_ref": "Autoedición (DTP)"
+},
+{
+"k": "Graphic Communication|Detail",
+"term": "Detail",
+"s": "A close-up, larger drawing of a small or complex part, such as a joint.",
+"e": "In everyday English: a small piece of information.",
+"x": "A detail shows how the window frame joins the wall.",
+"es_ref": "Detalle"
+},
+{
+"k": "Graphic Communication|Detail view",
+"term": "Detail view",
+"s": "A larger view of a small area of a drawing so that the features are clearer.",
+"e": "In everyday English: a close look at something small.",
+"x": "The detail view is drawn at a scale of 5:1.",
+"es_ref": "Vista de detalle"
+},
+{
+"k": "Graphic Communication|Device",
+"term": "Device",
+"s": "A piece of hardware such as a scanner, graphics tablet, plotter or 3D printer.",
+"e": "Same as everyday English: a small machine.",
+"x": "A graphics tablet is an input device.",
+"es_ref": "Dispositivo"
+},
+{
+"k": "Graphic Communication|Diameter",
+"term": "Diameter",
+"s": "The distance straight across a circle through the centre.",
+"e": "Same as everyday English.",
+"x": "The diameter of the hole is 12 mm.",
+"es_ref": "Diámetro"
+}
+]

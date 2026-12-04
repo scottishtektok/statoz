@@ -1,0 +1,272 @@
+[
+{
+"k": "Practical Metalworking|Tack weld",
+"gd": {
+"t": "Tack weld (tàthadh-tacaid)",
+"s": "Tàthadh beag sealach a chumas phàirtean nan àite ron tàthadh slàn.",
+"e": "Anns a’ Bheurla làitheil: is e tarrag bheag a th’ ann an tack.",
+"x": "Dèan tack weld air na h-oiseanan mus tàth thu an co-cheangal."
+}
+},
+{
+"k": "Practical Metalworking|Tap",
+"gd": {
+"t": "Tap (tap)",
+"s": "Inneal airson snàithlean a ghearradh a-staigh ann an toll.",
+"e": "Anns a’ Bheurla làitheil: bidh tap a’ toirt uisge.",
+"x": "Cleachd tap gus snàithlean a ghearradh san toll."
+}
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"gd": {
+"t": "Tap wrench",
+"s": "Làmh a chumas an tap agus a thionndaidheas e.",
+"e": "Anns a’ Bheurla làitheil: is e spanair a th’ ann an wrench.",
+"x": "Cùm an tap anns an tap wrench."
+}
+},
+{
+"k": "Practical Metalworking|Taper tap, second tap, and plug tap",
+"gd": {
+"t": "Taper tap, second tap agus plug tap",
+"s": "Trì taps a thathar a’ cleachdadh san òrdugh gus snàithlean a ghearradh: taper, second, agus an uair sin plug.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tòisich leis an taper tap, an uair sin cleachd an second tap agus crìochnaich leis an plug tap."
+}
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"gd": {
+"t": "Meud drile tapaidh (tapping drill size)",
+"s": "Am meud drile a chleachdas tu mus gearr thu snàithlean. Airson M6 is e 5 mm a th’ ann.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bor toll 5 mm mus tap thu snàithlean M6."
+}
+},
+{
+"k": "Practical Metalworking|Tempering",
+"gd": {
+"t": "Tempering (teòthachadh stàilinn chruaidh)",
+"s": "A’ teasachadh stàilinn chruaidh gu socair gus a dhèanamh nas lugha brisg.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Dèan tempering air a’ ghilb às dèidh a cruadhachadh."
+}
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"gd": {
+"t": "Chuck trì-ghialach (three-jaw chuck)",
+"s": "Chuck lathe le trì giallan a ghluaiseas còmhla gus bàr cruinn a chumail.",
+"e": "Anns a’ Bheurla làitheil: tha jaw na phàirt de d’ aodann.",
+"x": "Cùm am bàr anns a’ chuck trì-ghialach."
+}
+},
+{
+"k": "Practical Metalworking|Tinning",
+"gd": {
+"t": "Tinning (còmhdach tana de sholder)",
+"s": "A’ còmhdach bàrr an iarainn-tàthaidh no meatailt le sreath tana de sholder leaghte.",
+"e": "Anns a’ Bheurla làitheil: tha tin na mheatailt, no na channa.",
+"x": "Dèan tinning air an iarann mus tàth thu."
+}
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"gd": {
+"t": "Fulangas (tolerance)",
+"s": "An diofar a tha ceadaichte on mheud cheart.",
+"e": "Anns a’ Bheurla làitheil: foighidinn.",
+"x": "Is e plus no minus 0.2 mm am fulangas."
+}
+},
+{
+"k": "Practical Metalworking|Tool post",
+"gd": {
+"t": "Tool post (pàirt a chumas an t-inneal-gearraidh)",
+"s": "A’ phàirt air an lathe a chumas an inneal-gearraidh.",
+"e": "Anns a’ Bheurla làitheil: is e cuaille a th’ ann am post, no seirbheis litrichean.",
+"x": "Teannaich an t-inneal anns an tool post."
+}
+},
+{
+"k": "Practical Metalworking|Turning",
+"gd": {
+"t": "Tionndadh (turning)",
+"s": "A’ gearradh pìos meatailt a tha a’ cuairteachadh air lathe gus cumadh cruinn a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: tha turn a’ ciallachadh stiùireadh atharrachadh.",
+"x": "Bidh tionndadh a’ lùghdachadh trast-thomhas a’ bhàr."
+}
+},
+{
+"k": "Practical Metalworking|Welding",
+"gd": {
+"t": "Tàthadh (welding)",
+"s": "A’ ceangal mheatailtean le bhith gan leaghadh còmhla, gu tric le filler.",
+"e": "Anns a’ Bheurla làitheil: a’ ceangal.",
+"x": "Bidh tàthadh a’ ceangal dà phlàta stàilinn."
+}
+},
+{
+"k": "Graphic Communication|2D CAD",
+"gd": {
+"t": "CAD 2D (2D CAD)",
+"s": "A’ cleachdadh coimpiutair gus dealbhan rèidh a dhèanamh a tha a’ sealltainn fad is leud a-mhàin.",
+"e": "Chan e abairt làitheil a th’ ann. Tha “2D” a’ ciallachadh dà thomhas.",
+"x": "Tha plana làir air a tharraing ann an CAD 2D."
+}
+},
+{
+"k": "Graphic Communication|2D chamfer",
+"gd": {
+"t": "Oir-chlaon 2D (2D chamfer)",
+"s": "Òrdugh sgeidse a chuireas oir dhìreach claonach an àite oisean eadar dà loidhne.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “sham-fer”.",
+"x": "Cuir oir-chlaon 2D de 3 mm ri oisean an sgeidse."
+}
+},
+{
+"k": "Graphic Communication|2D constraint",
+"gd": {
+"t": "Cuingealachadh 2D (2D constraint)",
+"s": "Riaghailt a thèid a chur air sgeidse, leithid co-shìnte, ceart-cheàrnach no stèidhichte. Bidh e a’ cumail nan cumaidhean anns na h-àiteachan ceart.",
+"e": "Anns a’ Bheurla làitheil: is e crìoch air na ghabhas dèanamh a th’ ann an constraint.",
+"x": "Bidh cuingealachadh 2D ceart-cheàrnach a’ cumail dà loidhne aig 90 ceum."
+}
+},
+{
+"k": "Graphic Communication|2D drawing",
+"gd": {
+"t": "Dealbh 2D (2D drawing)",
+"s": "Dealbh rèidh a tha a’ sealltainn fad is leud air aon phlèana, leithid sealladh orthografach.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e an àirde-sheallaidh dealbh 2D de aghaidh na pàirt."
+}
+},
+{
+"k": "Graphic Communication|2D fillet",
+"gd": {
+"t": "Oir-chruinn 2D (2D fillet)",
+"s": "Òrdugh sgeidse a cheanglas dà loidhne le bogha lùbte de radius suidhichte, gus an oisean a dhèanamh cruinn.",
+"e": "Anns a’ Bheurla làitheil: pìos èisg no feòla gun chnàmhan.",
+"x": "Cuir oir-chruinn 2D le radius 5 mm ri oisean an sgeidse."
+}
+},
+{
+"k": "Graphic Communication|3D CAD",
+"gd": {
+"t": "CAD 3D (3D CAD)",
+"s": "A’ cleachdadh coimpiutair gus modail de nì a dhèanamh le fad, leud is doimhneachd. Faodaidh tu am modail a thionndadh agus coimhead air bho thaobh sam bith.",
+"e": "Chan e abairt làitheil a th’ ann. Tha “3D” a’ ciallachadh trì tomhasan.",
+"x": "Bidh an dealbhaiche a’ togail modail CAD 3D den mhuga."
+}
+},
+{
+"k": "Graphic Communication|3D chamfer",
+"gd": {
+"t": "Oir-chlaon 3D (3D chamfer)",
+"s": "Feart CAD a chuireas aghaidh chlaonach rèidh an àite oir bhiorach air solid.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “sham-fer”.",
+"x": "Cuir oir-chlaon 3D ri oir àrd a’ bhloc."
+}
+},
+{
+"k": "Graphic Communication|3D constraint",
+"gd": {
+"t": "Cuingealachadh 3D (3D constraint)",
+"s": "Riaghailt eadar pàirtean ann an co-chruinneachadh, leithid mate, align no centre axis. Bidh e a’ suidheachadh nam pàirtean agus a’ cuingealachadh mar a ghluaiseas iad.",
+"e": "Anns a’ Bheurla làitheil: is e crìoch air na ghabhas dèanamh a th’ ann an constraint.",
+"x": "Bidh cuingealachadh mate a’ cumail a’ chaip air mullach a’ bhogsa."
+}
+},
+{
+"k": "Graphic Communication|3D fillet",
+"gd": {
+"t": "Oir-chruinn 3D (3D fillet)",
+"s": "Feart CAD a nì oir solid cruinn gu radius taghte.",
+"e": "Anns a’ Bheurla làitheil: pìos èisg no feòla gun chnàmhan.",
+"x": "Cuir oir-chruinn 3D de 4 mm ri oir an oisein."
+}
+},
+{
+"k": "Graphic Communication|3D modelling",
+"gd": {
+"t": "Modaladh 3D (3D modelling)",
+"s": "A’ dèanamh dreach didseatach trì-thomhasach de nì ann am bathar-bog CAD.",
+"e": "Anns a’ Bheurla làitheil: faodaidh modelling a bhith a’ ciallachadh a bhith a’ sealltainn aodaich mar dhreuchd.",
+"x": "Leigidh modaladh 3D leis an dealbhaiche an cumadh a dheuchainn mus dèan e e."
+}
+},
+{
+"k": "Graphic Communication|3D rendering",
+"gd": {
+"t": "Renderadh 3D (3D rendering)",
+"s": "A’ dèanamh dealbh fìrinneach bho mhodail CAD 3D le bhith a’ cur stuthan, uachdaran, solais agus sealladh camara ris.",
+"e": "Anns a’ Bheurla làitheil: faodaidh render a bhith a’ ciallachadh toirt seachad, no balla a chòmhdachadh.",
+"x": "Tha renderadh 3D a’ sealltainn cò ris a bhios an toradh coltach ann am bùth."
+}
+},
+{
+"k": "Graphic Communication|3DS",
+"gd": {
+"t": "3DS",
+"s": "Seòrsa faidhle 3D (.3ds) a thathar a’ cleachdadh le cuid de bhathar-bog modalaidh is lèirsinn.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Às-phort an sealladh mar fhaidhle 3DS."
+}
+},
+{
+"k": "Graphic Communication|Accent colour",
+"gd": {
+"t": "Dath-cuideachaidh (accent colour)",
+"s": "Dath soilleir no eadar-dhealaichte a thathar a’ cleachdadh ann am beagan gus aire a tharraing gu fiosrachadh cudromach.",
+"e": "Anns a’ Bheurla làitheil: is e an dòigh anns a bheil duine a’ bruidhinn a th’ ann an accent.",
+"x": "Cleachd dearg mar dhath-cuideachaidh airson prìs an reic."
+}
+},
+{
+"k": "Graphic Communication|Add",
+"gd": {
+"t": "Aonaich (add)",
+"s": "Obrachadh Boolean a cheanglas dà fheart solid no barrachd a tha a’ trasnadh gu aon bhodhaig.",
+"e": "Mar a tha sa Bheurla làitheil: aon rud a chur ri rud eile.",
+"x": "Cuir an siolandair ris a’ bhloc gus aon bhodhaig solid a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Add operation",
+"gd": {
+"t": "Obrachadh aonachaidh (add operation)",
+"s": "Obrachadh Boolean a cheanglas solids a tha a’ trasnadh gu aon bhodhaig.",
+"e": "Mar a tha sa Bheurla làitheil: rudan a chur ri chèile.",
+"x": "Cleachd an obrachadh cur ris gus an làmh a cheangal ris a’ chupa."
+}
+},
+{
+"k": "Graphic Communication|Additive colour",
+"gd": {
+"t": "Dath cur-ris (additive colour)",
+"s": "Dath a thig bho bhith a’ cur solas ri chèile. Bidh solas dearg, uaine is gorm còmhla a’ dèanamh solas geal.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh sgrìon coimpiutair a’ cleachdadh dath cur-ri."
+}
+},
+{
+"k": "Graphic Communication|Advantage",
+"gd": {
+"t": "Buannachd (advantage)",
+"s": "Deagh phuing de dhòigh, inneal no pròiseas an coimeas ri fear eile.",
+"e": "Mar a tha sa Bheurla làitheil: rud math a chuidicheas thu.",
+"x": "Is e aon bhuannachd de CAD gum faodar an dealbh atharrachadh gu luath."
+}
+},
+{
+"k": "Graphic Communication|Align",
+"gd": {
+"t": "Co-thaobhaich (align)",
+"s": "A bhith a’ cur oirean, axes no meadhanan air an aon loidhne dhìreach.",
+"e": "Mar a tha sa Bheurla làitheil: rudan a chur ann an loidhne dhìreach.",
+"x": "Co-thaobhaich meadhan an tuill ri meadhan a’ phlàta."
+}
+}
+]

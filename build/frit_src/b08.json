@@ -1,0 +1,802 @@
+[
+{
+"k": "Graphic Communication|Symbol",
+"term": "Symbol",
+"s": "A simple picture or sign with an agreed meaning, such as the projection symbol on a drawing.",
+"e": "In everyday English: a sign that stands for something.",
+"x": "The projection symbol shows third-angle projection.",
+"es_ref": "Símbolo"
+},
+{
+"k": "Graphic Communication|Tangency",
+"term": "Tangency",
+"s": "A smooth meeting of two curves, or a curve and a line, at a point, with no corner.",
+"e": "Not an everyday word.",
+"x": "Tangency makes the line flow smoothly into the arc.",
+"es_ref": "Tangencia"
+},
+{
+"k": "Graphic Communication|Tangent",
+"term": "Tangent",
+"s": "A straight line that touches a curve at one point and has the same direction as the curve there.",
+"e": "In everyday English: going off the main subject when you talk.",
+"x": "Draw a tangent to the circle at point A.",
+"es_ref": "Tangente"
+},
+{
+"k": "Graphic Communication|Tangent constraint",
+"term": "Tangent constraint",
+"s": "A sketch rule that makes a curve and a line, or two curves, touch smoothly at one point.",
+"e": "In everyday English: a tangent is also a side topic in a conversation.",
+"x": "Apply a tangent constraint between the line and the arc.",
+"es_ref": "Restricción de tangencia"
+},
+{
+"k": "Graphic Communication|Taper",
+"term": "Taper",
+"s": "A gradual change in width or diameter along a form, with a sloping side.",
+"e": "In everyday English: to become narrower at one end, or a thin candle.",
+"x": "Apply a taper to the extrusion so the top is narrower than the base.",
+"es_ref": "Conicidad (taper)"
+},
+{
+"k": "Graphic Communication|Technical pen",
+"term": "Technical pen",
+"s": "A drawing pen that draws lines of exactly the same width, such as 0.25 mm or 0.5 mm.",
+"e": "Same as everyday English.",
+"x": "Use a 0.5 mm technical pen to draw the outline.",
+"es_ref": "Bolígrafo técnico"
+},
+{
+"k": "Graphic Communication|Text box",
+"term": "Text box",
+"s": "A frame on a DTP page that holds text. You can move it and change its size.",
+"e": "Same as everyday English: a box for text.",
+"x": "Draw a text box, then type the heading inside it.",
+"es_ref": "Cuadro de texto"
+},
+{
+"k": "Graphic Communication|Text wrap",
+"term": "Text wrap",
+"s": "Text that flows around the edge of a picture or shape instead of going over it.",
+"e": "In everyday English: to cover a present in paper.",
+"x": "Turn on text wrap so the paragraph flows around the photograph.",
+"es_ref": "Ajuste de texto"
+},
+{
+"k": "Graphic Communication|Texture",
+"term": "Texture",
+"s": "The roughness, grain or pattern of a surface, such as wood, metal, fabric or concrete.",
+"e": "Same as everyday English: how something feels.",
+"x": "Apply a wood texture to the table.",
+"es_ref": "Textura"
+},
+{
+"k": "Graphic Communication|Texture map",
+"term": "Texture map",
+"s": "An image wrapped around a 3D model to make it look like a material.",
+"e": "In everyday English: a map shows places.",
+"x": "Apply a texture map of brick to the wall.",
+"es_ref": "Mapa de textura"
+},
+{
+"k": "Graphic Communication|Texture tessellation",
+"term": "Texture tessellation",
+"s": "Making a texture image so that its top matches its bottom and its left matches its right. It repeats without a visible join.",
+"e": "Not an everyday phrase. A tessellation is a repeating pattern of tiles.",
+"x": "A tessellated brick texture covers the whole wall with no join.",
+"es_ref": "Teselado de textura"
+},
+{
+"k": "Graphic Communication|Textured fill",
+"term": "Textured fill",
+"s": "A repeating surface pattern or texture inside a shape, instead of a flat colour.",
+"e": "Not an everyday phrase.",
+"x": "Use a textured fill of wood grain on the rectangle.",
+"es_ref": "Relleno con textura"
+},
+{
+"k": "Graphic Communication|Third-angle projection",
+"term": "Third-angle projection",
+"s": "The standard UK way of arranging orthographic views. The plan is drawn above the elevation and the end elevation is drawn to the right of it.",
+"e": "In everyday English: an angle is the space between two lines.",
+"x": "The drawing uses third-angle projection, so the plan is above the elevation.",
+"es_ref": "Proyección en tercer diedro"
+},
+{
+"k": "Graphic Communication|Thumbnail",
+"term": "Thumbnail",
+"s": "A very small, quick, rough sketch used to try out many layout ideas fast.",
+"e": "In everyday English: a thumbnail is also the small picture shown for a video, or the nail on your thumb.",
+"x": "Draw six thumbnails of the poster layout in five minutes.",
+"es_ref": "Boceto en miniatura (thumbnail)"
+},
+{
+"k": "Graphic Communication|TIFF",
+"term": "TIFF",
+"s": "A high-quality file type (.tiff) that keeps all the detail. It is used for printing.",
+"e": "Not an everyday word.",
+"x": "Save the image as a TIFF for the printer.",
+"es_ref": "TIFF"
+},
+{
+"k": "Graphic Communication|Title",
+"term": "Title",
+"s": "The main name of a publication, poster or technical drawing.",
+"e": "In everyday English: a name of a book, or a word like Mr or Dr.",
+"x": "The title is in the title block of the drawing.",
+"es_ref": "Título"
+},
+{
+"k": "Graphic Communication|Title block",
+"term": "Title block",
+"s": "A box on a drawing with the title, the scale, the date, the drawer's name and other information.",
+"e": "Not an everyday phrase.",
+"x": "The title block shows that the drawing is at 1:2.",
+"es_ref": "Cajetín"
+},
+{
+"k": "Graphic Communication|Tolerance",
+"term": "Tolerance",
+"s": "The amount a measurement is allowed to be bigger or smaller than the size on the drawing. Parts outside this range are not accepted.",
+"e": "In everyday English: being patient with things or people you do not like.",
+"x": "A hole is 20 mm with a tolerance of plus or minus 0.5 mm. Any hole from 19.5 mm to 20.5 mm is correct.",
+"es_ref": "Tolerancia"
+},
+{
+"k": "Graphic Communication|Tolerance dimension",
+"term": "Tolerance dimension",
+"s": "A dimension that includes the allowed variation, such as 20 ± 0.5 mm.",
+"e": "Not an everyday phrase.",
+"x": "The tolerance dimension is 20 ± 0.5 mm.",
+"es_ref": "Cota con tolerancia"
+},
+{
+"k": "Graphic Communication|Tone",
+"term": "Tone",
+"s": "A colour with grey added to it. The colour looks softer, duller and less bright than the pure colour.",
+"e": "In everyday English: the sound of a voice, or the mood of a message.",
+"x": "Mix pure red with grey paint to make a soft, dull red. This is a tone of red.",
+"es_ref": "Tono (color con gris)"
+},
+{
+"k": "Graphic Communication|Tongue and groove (T&G)",
+"term": "Tongue and groove (T&G)",
+"s": "A joint where a raised strip (tongue) fits into a slot (groove). It is used for floorboards and wall panels.",
+"e": "Not an everyday phrase.",
+"x": "The floorboards use a tongue and groove joint.",
+"es_ref": "Machihembrado"
+},
+{
+"k": "Graphic Communication|Top-down modelling",
+"term": "Top-down modelling",
+"s": "Making the parts inside the assembly, so that the shape of one part is based on the others.",
+"e": "Not an everyday phrase.",
+"x": "In top-down modelling, the lid is sized to fit the box in the assembly.",
+"es_ref": "Modelado de arriba abajo"
+},
+{
+"k": "Graphic Communication|Tracing paper",
+"term": "Tracing paper",
+"s": "Thin see-through paper placed over a drawing so you can trace or develop it.",
+"e": "Same as everyday English.",
+"x": "Place tracing paper over the sketch and draw a new version.",
+"es_ref": "Papel de calco"
+},
+{
+"k": "Graphic Communication|Tracking",
+"term": "Tracking",
+"s": "Changing the space between all the letters in a word, a line or a paragraph at the same time. More tracking makes the text look wide and open.",
+"e": "In everyday English: following someone, or checking where a parcel is.",
+"x": "The designer adds more tracking to the title so every letter in it is spaced further apart.",
+"es_ref": "Tracking (espaciado entre letras)"
+},
+{
+"k": "Graphic Communication|Transparency",
+"term": "Transparency",
+"s": "Making a shape, layer or material partly see-through, so you can see the objects behind it.",
+"e": "In everyday English: being honest and open.",
+"x": "Increase the transparency of the shape so the photograph shows through.",
+"es_ref": "Transparencia"
+},
+{
+"k": "Graphic Communication|Trapped white space",
+"term": "Trapped white space",
+"s": "An unplanned gap of empty space surrounded by text and pictures. It looks like a hole in the layout.",
+"e": "Not an everyday phrase.",
+"x": "The gap between the picture and the pull quote is trapped white space. Move the picture to fix it.",
+"es_ref": "Espacio en blanco atrapado"
+},
+{
+"k": "Graphic Communication|Trim",
+"term": "Trim",
+"s": "A CAD command that removes part of a line or curve, up to where it crosses another line.",
+"e": "In everyday English: to cut a small amount off something.",
+"x": "Trim the extra part of the line inside the circle.",
+"es_ref": "Recortar (trim)"
+},
+{
+"k": "Graphic Communication|Trim size",
+"term": "Trim size",
+"s": "The final size of the printed page after the paper has been trimmed.",
+"e": "Not an everyday phrase.",
+"x": "The trim size of the leaflet is A5.",
+"es_ref": "Tamaño final (trim size)"
+},
+{
+"k": "Graphic Communication|True length",
+"term": "True length",
+"s": "The real length of a sloping edge, found by using a projection that shows it at its full size.",
+"e": "In everyday English: true means correct.",
+"x": "An auxiliary view shows the true length of the sloping edge.",
+"es_ref": "Longitud real"
+},
+{
+"k": "Graphic Communication|True shape",
+"term": "True shape",
+"s": "The real shape and size of a face, shown with no shortening.",
+"e": "In everyday English: the real shape.",
+"x": "An auxiliary view shows the true shape of the sloping face.",
+"es_ref": "Forma real"
+},
+{
+"k": "Graphic Communication|Two-point perspective",
+"term": "Two-point perspective",
+"s": "A perspective drawing where two sets of lines going away meet at two vanishing points.",
+"e": "In everyday English: a perspective is a point of view.",
+"x": "A two-point perspective shows a building from a corner.",
+"es_ref": "Perspectiva de dos puntos de fuga"
+},
+{
+"k": "Graphic Communication|Type hierarchy",
+"term": "Type hierarchy",
+"s": "Using different sizes and weights of type to show which text is most important. The reader sees the headline first, then the subheading, then the body text.",
+"e": "Not an everyday phrase. A hierarchy is a list from most important to least important.",
+"x": "The headline is 36 pt bold, the subheading is 18 pt and the body text is 10 pt. This creates a clear type hierarchy.",
+"es_ref": "Jerarquía tipográfica"
+},
+{
+"k": "Graphic Communication|Typeface",
+"term": "Typeface",
+"s": "A matching set of letters, numbers and symbols with one design and one name, such as Arial or Helvetica. It comes in many sizes.",
+"e": "Not an everyday word.",
+"x": "Use a sans serif typeface for the body text.",
+"es_ref": "Tipografía (familia de letra)"
+},
+{
+"k": "Graphic Communication|Typography",
+"term": "Typography",
+"s": "Choosing and arranging type so that text is easy to read and looks good.",
+"e": "Not an everyday word.",
+"x": "Good typography uses a few typefaces and a clear type hierarchy.",
+"es_ref": "Tipografía (arte de componer)"
+},
+{
+"k": "Graphic Communication|Unity",
+"term": "Unity",
+"s": "All parts of a design work together and look like one whole.",
+"e": "In everyday English: being together as one group.",
+"x": "Repeating the same colours and fonts gives the layout unity.",
+"es_ref": "Unidad"
+},
+{
+"k": "Graphic Communication|Value",
+"term": "Value",
+"s": "How light or how dark a colour is. Light colours have a high value and dark colours have a low value. You can see value if you make the picture black and white.",
+"e": "In everyday English: how much something costs, or how important it is.",
+"x": "In a black and white copy, light yellow looks almost white (high value) and dark navy looks almost black (low value).",
+"es_ref": "Valor (luminosidad)"
+},
+{
+"k": "Graphic Communication|Vanishing point",
+"term": "Vanishing point",
+"s": "A point on the horizon line where the lines that go back into the picture meet. It makes a drawing look 3D.",
+"e": "In everyday English: a place where something disappears.",
+"x": "In a perspective drawing of a road, the two sides of the road meet at the vanishing point in the distance.",
+"es_ref": "Punto de fuga"
+},
+{
+"k": "Graphic Communication|Vector graphic",
+"term": "Vector graphic",
+"s": "An image built from mathematical paths and shapes, not pixels.",
+"e": "Not an everyday phrase.",
+"x": "The logo is a vector graphic and stays sharp when enlarged.",
+"es_ref": "Gráfico vectorial"
+},
+{
+"k": "Graphic Communication|Vector image",
+"term": "Vector image",
+"s": "An image made from mathematical lines and shapes, not pixels. It stays sharp at any size.",
+"e": "Not an everyday phrase.",
+"x": "A logo is saved as a vector image so it can be enlarged for a poster.",
+"es_ref": "Imagen vectorial"
+},
+{
+"k": "Graphic Communication|Vehicle wrap",
+"term": "Vehicle wrap",
+"s": "A large graphic printed on vinyl and stuck onto a vehicle to advertise something.",
+"e": "In everyday English: to cover something in paper or cloth.",
+"x": "The van has a vehicle wrap with the company logo.",
+"es_ref": "Rotulación de vehículo"
+},
+{
+"k": "Graphic Communication|Vertex",
+"term": "Vertex",
+"s": "A point where edges of a model meet, such as the corner of a cube.",
+"e": "Not an everyday word.",
+"x": "Each corner of a cube is a vertex.",
+"es_ref": "Vértice"
+},
+{
+"k": "Graphic Communication|Vertices",
+"term": "Vertices",
+"s": "The corner points where edges meet. It is the plural of vertex.",
+"e": "Not an everyday word.",
+"x": "A cube has eight vertices.",
+"es_ref": "Vértices"
+},
+{
+"k": "Graphic Communication|Viewing direction",
+"term": "Viewing direction",
+"s": "The direction you look at an object from to make a particular view.",
+"e": "Same as everyday English.",
+"x": "The arrow shows the viewing direction for the end elevation.",
+"es_ref": "Dirección de observación"
+},
+{
+"k": "Graphic Communication|Visible outline",
+"term": "Visible outline",
+"s": "A continuous thick line that shows the edges you can see in a view.",
+"e": "Not an everyday phrase.",
+"x": "Draw the visible outline with a thick line.",
+"es_ref": "Contorno visible"
+},
+{
+"k": "Graphic Communication|Visual",
+"term": "Visual",
+"s": "In layout design, a more detailed drawing than a thumbnail. It shows what the final layout will look like.",
+"e": "In everyday English: relating to seeing.",
+"x": "The client looks at the visual before the final layout is made.",
+"es_ref": "Visual (boceto de maquetación)"
+},
+{
+"k": "Graphic Communication|Visual enhancement",
+"term": "Visual enhancement",
+"s": "Adding thick and thin outlines, shading, highlights or drop shadows to make a sketch look more 3D.",
+"e": "Not an everyday phrase.",
+"x": "Add visual enhancement to the sketch with a thick outline and a shadow.",
+"es_ref": "Mejora visual"
+},
+{
+"k": "Graphic Communication|Visual hierarchy",
+"term": "Visual hierarchy",
+"s": "Arranging items so the viewer looks at the most important one first, then the next. Size, colour and position are used.",
+"e": "Not an everyday phrase. A hierarchy is a list from most important to least important.",
+"x": "The large red headline is seen first, so it is at the top of the visual hierarchy.",
+"es_ref": "Jerarquía visual"
+},
+{
+"k": "Graphic Communication|Visual impact",
+"term": "Visual impact",
+"s": "How strongly and quickly a graphic attracts the viewer's attention, using contrast, scale or colour.",
+"e": "Same as everyday English: impact means a strong effect.",
+"x": "The large red heading gives the poster strong visual impact.",
+"es_ref": "Impacto visual"
+},
+{
+"k": "Graphic Communication|Visual literacy",
+"term": "Visual literacy",
+"s": "The ability to read, understand and make clear visual messages.",
+"e": "In everyday English: literacy means being able to read and write.",
+"x": "Visual literacy helps you understand a diagram.",
+"es_ref": "Alfabetización visual"
+},
+{
+"k": "Graphic Communication|Volumetric lighting",
+"term": "Volumetric lighting",
+"s": "A render effect that shows beams of light in the air, for example sunlight through a window.",
+"e": "Not an everyday phrase.",
+"x": "Volumetric lighting shows beams of light through the dusty air.",
+"es_ref": "Iluminación volumétrica"
+},
+{
+"k": "Graphic Communication|Wall tie",
+"term": "Wall tie",
+"s": "A metal strip or wire that joins the two layers of a cavity wall.",
+"e": "In everyday English: a tie is a piece of clothing, or to fasten something.",
+"x": "Wall ties hold the inner and outer wall together.",
+"es_ref": "Tirante de muro"
+},
+{
+"k": "Graphic Communication|Warm colour",
+"term": "Warm colour",
+"s": "A colour from the red, orange and yellow side of the colour wheel. It feels energetic and seems to come forward.",
+"e": "Same as everyday English: warm means a little hot.",
+"x": "Use warm colours for a poster about a summer festival.",
+"es_ref": "Color cálido"
+},
+{
+"k": "Graphic Communication|Web (Rib)",
+"term": "Web (Rib)",
+"s": "A thin strengthening wall on a moulded or cast part.",
+"e": "In everyday English: a spider web, or the internet.",
+"x": "A rib stops the plastic case from bending.",
+"es_ref": "Nervio (costilla)"
+},
+{
+"k": "Graphic Communication|Weight",
+"term": "Weight",
+"s": "How strongly an item draws the eye on a page. In type, weight also means how thick the strokes are, such as bold.",
+"e": "In everyday English: how heavy something is.",
+"x": "The bold heading has more visual weight than the body text.",
+"es_ref": "Peso (visual)"
+},
+{
+"k": "Graphic Communication|White space",
+"term": "White space",
+"s": "Empty space on a page with no text or pictures. It makes a layout clear and helps the reader notice important items.",
+"e": "Same as everyday English, but here the space does not have to be white.",
+"x": "The wide white space around the logo makes it stand out.",
+"es_ref": "Espacio en blanco"
+},
+{
+"k": "Graphic Communication|Widow",
+"term": "Widow",
+"s": "The last line of a paragraph left alone at the top of a page or column. It should be avoided.",
+"e": "In everyday English: a woman whose husband has died.",
+"x": "Move the text so there is no widow at the top of the next column.",
+"es_ref": "Viuda (línea viuda)"
+},
+{
+"k": "Graphic Communication|Window sill",
+"term": "Window sill",
+"s": "The shelf at the bottom of a window frame that sticks out from the wall.",
+"e": "Not an everyday phrase.",
+"x": "The window sill is made from concrete.",
+"es_ref": "Alféizar"
+},
+{
+"k": "Graphic Communication|Work environment",
+"term": "Work environment",
+"s": "The conditions in a studio or workshop, such as light, air, noise and temperature.",
+"e": "Same as everyday English.",
+"x": "Good light is part of a safe work environment.",
+"es_ref": "Entorno de trabajo"
+},
+{
+"k": "Graphic Communication|Work plane",
+"term": "Work plane",
+"s": "A flat reference surface used to place sketches and features in a CAD model.",
+"e": "In everyday English: a plane is an aeroplane.",
+"x": "Create a work plane 20 mm above the base.",
+"es_ref": "Plano de trabajo"
+},
+{
+"k": "Graphic Communication|Workplace",
+"term": "Workplace",
+"s": "Any studio, classroom, workshop or office where design and making tasks are done.",
+"e": "Same as everyday English: a place of work.",
+"x": "The workshop is a workplace with hazards.",
+"es_ref": "Lugar de trabajo"
+},
+{
+"k": "Practical Metalworking|Allowance",
+"term": "Allowance",
+"s": "Extra material added to a flat pattern so it can be bent or joined.",
+"e": "In everyday English: money you get regularly, or something that is permitted.",
+"x": "Add an allowance for the seam on the sheet metal.",
+"es_ref": "Margen (sobrante)"
+},
+{
+"k": "Practical Metalworking|Annealing",
+"term": "Annealing",
+"s": "Heating metal and cooling it slowly to make it soft.",
+"e": "Not an everyday word.",
+"x": "Anneal the copper so it is soft enough to bend.",
+"es_ref": "Recocido"
+},
+{
+"k": "Practical Metalworking|Ball-pein hammer",
+"term": "Ball-pein hammer",
+"s": "A hammer with a flat face on one side and a round end on the other.",
+"e": "In everyday English: a ball is round.",
+"x": "Use a ball-pein hammer to hit the chisel.",
+"es_ref": "Martillo de bola"
+},
+{
+"k": "Practical Metalworking|Bending allowance",
+"term": "Bending allowance",
+"s": "Extra length of metal that is needed for the bend when you work out the flat size.",
+"e": "Not an everyday phrase.",
+"x": "Add the bending allowance to the length of the blank.",
+"es_ref": "Margen de plegado"
+},
+{
+"k": "Practical Metalworking|Bending bars",
+"term": "Bending bars",
+"s": "Strong bars that hold sheet metal so you can bend it along a straight line.",
+"e": "In everyday English: a bar is a pub or a long piece of metal.",
+"x": "Hold the sheet in the bending bars and hammer it over to make a sharp fold.",
+"es_ref": "Barras de plegar"
+},
+{
+"k": "Practical Metalworking|Blanking",
+"term": "Blanking",
+"s": "Cutting a flat shape from sheet metal. The piece you cut out is the part you want.",
+"e": "In everyday English: leaving something empty.",
+"x": "Blanking cuts the washer shape from the sheet.",
+"es_ref": "Troquelado (corte de pieza en bruto)"
+},
+{
+"k": "Practical Metalworking|Blind rivet",
+"term": "Blind rivet",
+"s": "A rivet that can be fitted from one side only. It is often called a pop rivet.",
+"e": "In everyday English: blind means not able to see.",
+"x": "Use a blind rivet when you can only reach one side.",
+"es_ref": "Remache ciego"
+},
+{
+"k": "Practical Metalworking|Brazing",
+"term": "Brazing",
+"s": "Joining metals using a melted brass filler. The parent metal does not melt.",
+"e": "Not an everyday word. It is said \"bray-zing\".",
+"x": "Brazing joins steel parts with spelter.",
+"es_ref": "Soldadura fuerte"
+},
+{
+"k": "Practical Metalworking|Case hardening",
+"term": "Case hardening",
+"s": "Making only the outside of a steel part hard, so the inside stays tough.",
+"e": "In everyday English: a case is a box, and hardening means making hard.",
+"x": "A gear is case hardened to resist wear.",
+"es_ref": "Cementación"
+},
+{
+"k": "Practical Metalworking|Centre punch",
+"term": "Centre punch",
+"s": "A pointed tool that makes a small dent to guide a drill.",
+"e": "In everyday English: to punch is to hit with a fist.",
+"x": "Use a centre punch before you drill.",
+"es_ref": "Granete"
+},
+{
+"k": "Practical Metalworking|Clearance hole",
+"term": "Clearance hole",
+"s": "A hole bigger than the bolt so the bolt passes through freely.",
+"e": "In everyday English: clearance means a space.",
+"x": "Drill a 6.5 mm clearance hole for an M6 bolt.",
+"es_ref": "Agujero de paso"
+},
+{
+"k": "Practical Metalworking|Cold chisel",
+"term": "Cold chisel",
+"s": "A hard steel chisel you hit with a hammer to cut cold metal.",
+"e": "In everyday English: cold means not hot.",
+"x": "Use a cold chisel to cut off the rivet head.",
+"es_ref": "Cincel en frío"
+},
+{
+"k": "Practical Metalworking|Countersink",
+"term": "Countersink",
+"s": "A cone-shaped recess around a hole so a screw head sits flush.",
+"e": "Not an everyday word.",
+"x": "Make a countersink for the flat-head screw.",
+"es_ref": "Avellanado (rebaje cónico)"
+},
+{
+"k": "Practical Metalworking|Countersinking",
+"term": "Countersinking",
+"s": "Cutting a cone shape around a hole so the screw head sits flush.",
+"e": "Not an everyday word.",
+"x": "Countersinking stops the screw head sticking out.",
+"es_ref": "Avellanar"
+},
+{
+"k": "Practical Metalworking|Cross filing",
+"term": "Cross filing",
+"s": "Filing by pushing the file diagonally across the metal to remove material fast and keep the surface flat.",
+"e": "In everyday English: cross can mean angry or an X shape.",
+"x": "Use cross filing to flatten the edge.",
+"es_ref": "Limado cruzado"
+},
+{
+"k": "Practical Metalworking|Cross-pein hammer",
+"term": "Cross-pein hammer",
+"s": "A hammer with a wedge-shaped end across the handle.",
+"e": "Not an everyday word.",
+"x": "Use a cross-pein hammer to shape the metal.",
+"es_ref": "Martillo de peña"
+},
+{
+"k": "Practical Metalworking|Datum",
+"term": "Datum",
+"s": "A fixed starting edge or point from which you measure.",
+"e": "Not an everyday word.",
+"x": "Measure all holes from the datum edge.",
+"es_ref": "Referencia (datum)"
+},
+{
+"k": "Practical Metalworking|Datum edge",
+"term": "Datum edge",
+"s": "A flat, straight edge that is the starting point for all measuring and marking.",
+"e": "Not an everyday phrase.",
+"x": "File the datum edge first.",
+"es_ref": "Borde de referencia"
+},
+{
+"k": "Practical Metalworking|Deburring",
+"term": "Deburring",
+"s": "Removing sharp edges and rough bits left after cutting.",
+"e": "Not an everyday word.",
+"x": "Deburring makes the edge safe to touch.",
+"es_ref": "Desbarbado"
+},
+{
+"k": "Practical Metalworking|Depth stop",
+"term": "Depth stop",
+"s": "A setting on a drill that stops it going deeper than you want.",
+"e": "In everyday English: depth is how deep something is.",
+"x": "Set the depth stop to 10 mm.",
+"es_ref": "Tope de profundidad"
+},
+{
+"k": "Practical Metalworking|Die",
+"term": "Die",
+"s": "A tool for cutting an external screw thread on a rod.",
+"e": "In everyday English: to die means to stop living.",
+"x": "Use a die to cut a thread on the bolt.",
+"es_ref": "Terraja (matriz de roscar)"
+},
+{
+"k": "Practical Metalworking|Die stock",
+"term": "Die stock",
+"s": "A holder with two handles that holds and turns the die.",
+"e": "Not an everyday word.",
+"x": "Put the die in the die stock and turn it.",
+"es_ref": "Portaterrajas"
+},
+{
+"k": "Practical Metalworking|Dip coating",
+"term": "Dip coating",
+"s": "Heating a metal part and dipping it in plastic powder so it gets a smooth plastic layer.",
+"e": "In everyday English: to dip is to put something into liquid.",
+"x": "A tool handle is dip coated in plastic.",
+"es_ref": "Recubrimiento por inmersión"
+},
+{
+"k": "Practical Metalworking|Dividers",
+"term": "Dividers",
+"s": "A tool with two sharp points for marking circles and copying measurements.",
+"e": "In everyday English: things that separate.",
+"x": "Use dividers to mark a circle.",
+"es_ref": "Compás de puntas"
+},
+{
+"k": "Practical Metalworking|Dot punch",
+"term": "Dot punch",
+"s": "A pointed tool that makes small dots on a scribed line so it stays visible.",
+"e": "In everyday English: a dot is a small round mark.",
+"x": "Use a dot punch along the marked line.",
+"es_ref": "Punzón de puntos"
+},
+{
+"k": "Practical Metalworking|Draw filing",
+"term": "Draw filing",
+"s": "Filing by holding the file across the work and pulling it along for a smooth finish.",
+"e": "In everyday English: to draw is to make a picture.",
+"x": "Draw filing gives a smooth finish.",
+"es_ref": "Limado de acabado (draw filing)"
+},
+{
+"k": "Practical Metalworking|Drilling",
+"term": "Drilling",
+"s": "Making a round hole with a turning drill bit.",
+"e": "Same as everyday English.",
+"x": "Drilling makes a 5 mm hole.",
+"es_ref": "Taladrado"
+},
+{
+"k": "Practical Metalworking|Emery cloth",
+"term": "Emery cloth",
+"s": "A cloth with rough grit, used to smooth metal.",
+"e": "Not an everyday word.",
+"x": "Rub the rust off with emery cloth.",
+"es_ref": "Tela de esmeril"
+},
+{
+"k": "Practical Metalworking|Engineer's square",
+"term": "Engineer's square",
+"s": "A precision square for marking and checking 90 degrees on metal.",
+"e": "In everyday English: a square is a shape.",
+"x": "Check the edge with the engineer's square.",
+"es_ref": "Escuadra de ajustador"
+},
+{
+"k": "Practical Metalworking|Facing",
+"term": "Facing",
+"s": "Cutting the end of a spinning piece in a lathe to make it flat.",
+"e": "In everyday English: the front of something.",
+"x": "Facing makes the end of the bar flat.",
+"es_ref": "Refrentado"
+},
+{
+"k": "Practical Metalworking|Ferrous metal",
+"term": "Ferrous metal",
+"s": "A metal that contains iron, such as steel.",
+"e": "Not an everyday word.",
+"x": "Mild steel is a ferrous metal.",
+"es_ref": "Metal ferroso"
+},
+{
+"k": "Practical Metalworking|File",
+"term": "File",
+"s": "A hard steel tool with rows of teeth for removing small amounts of metal.",
+"e": "In everyday English: a folder for papers.",
+"x": "Use a file to smooth the edge.",
+"es_ref": "Lima"
+},
+{
+"k": "Practical Metalworking|Filing",
+"term": "Filing",
+"s": "Using a file to shape or smooth metal.",
+"e": "In everyday English: putting papers in a folder.",
+"x": "Filing removes the sharp edge.",
+"es_ref": "Limado"
+},
+{
+"k": "Practical Metalworking|Filler metal",
+"term": "Filler metal",
+"s": "Metal that is added to make a joint, such as solder or brazing rod.",
+"e": "In everyday English: a filler is something that fills a gap.",
+"x": "Brass is the filler metal for brazing.",
+"es_ref": "Metal de aportación"
+},
+{
+"k": "Practical Metalworking|Flux",
+"term": "Flux",
+"s": "A paste or powder that cleans the metal and helps the solder or brazing metal flow.",
+"e": "Not an everyday word.",
+"x": "Apply flux to the joint before heating.",
+"es_ref": "Fundente"
+},
+{
+"k": "Practical Metalworking|Folding",
+"term": "Folding",
+"s": "Bending sheet metal along a straight line.",
+"e": "In everyday English: folding paper or clothes.",
+"x": "Folding makes the sides of the tray.",
+"es_ref": "Plegado"
+},
+{
+"k": "Practical Metalworking|Forging",
+"term": "Forging",
+"s": "Shaping hot metal by hammering or pressing it.",
+"e": "Not an everyday word.",
+"x": "A blacksmith uses forging to shape a hook.",
+"es_ref": "Forja"
+},
+{
+"k": "Practical Metalworking|Four-jaw chuck",
+"term": "Four-jaw chuck",
+"s": "A lathe chuck with four jaws that you move one by one. It holds square or odd shapes.",
+"e": "In everyday English: a jaw is part of your face.",
+"x": "Use a four-jaw chuck to hold square bar.",
+"es_ref": "Plato de cuatro garras"
+},
+{
+"k": "Practical Metalworking|Guillotine",
+"term": "Guillotine",
+"s": "A machine with a long blade that cuts straight lines in sheet metal.",
+"e": "In everyday English: a machine used in the past for executions.",
+"x": "Cut the sheet on the guillotine.",
+"es_ref": "Cizalla de guillotina"
+},
+{
+"k": "Practical Metalworking|Hacksaw",
+"term": "Hacksaw",
+"s": "A saw with a thin replaceable blade for cutting metal.",
+"e": "Not an everyday word.",
+"x": "Use a hacksaw to cut the steel bar.",
+"es_ref": "Sierra de arco"
+}
+]

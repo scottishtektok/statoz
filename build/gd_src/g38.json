@@ -1,0 +1,72 @@
+[
+{
+"k": "Practical Metalworking|Tin snips",
+"term": "Tin snips",
+"simple": "Hand shears for cutting thin sheet metal.",
+"everyday": "Not an everyday word.",
+"example": "Cut the sheet with tin snips."
+},
+{
+"k": "Practical Metalworking|Vee block (V-block)",
+"term": "Vee block (V-block)",
+"simple": "A steel block with a V-shaped groove that holds round bar.",
+"everyday": "In everyday English: a V is the shape of the letter V.",
+"example": "Put the bar in a V-block to mark the centre."
+},
+{
+"k": "Practical Metalworking|Vernier calipers",
+"term": "Vernier calipers",
+"simple": "A tool that measures outside, inside and depth very accurately.",
+"everyday": "Not an everyday word.",
+"example": "Use vernier calipers to measure the diameter."
+},
+{
+"k": "Practical Metalworking|Vernier height gauge",
+"term": "Vernier height gauge",
+"simple": "A tool on a heavy base that scribes accurate lines at a set height.",
+"everyday": "Not an everyday word.",
+"example": "Use a vernier height gauge on the surface plate."
+},
+{
+"k": "Practical Metalworking|Weld bead",
+"term": "Weld bead",
+"simple": "The line of metal made when you weld.",
+"everyday": "In everyday English: a bead is a small round ball.",
+"example": "The weld bead should be smooth and even."
+},
+{
+"k": "Practical Metalworking|Weld distortion",
+"term": "Weld distortion",
+"simple": "When a part changes shape because of the heat from welding.",
+"everyday": "In everyday English: distortion means a change of shape.",
+"example": "Tack welds help to reduce weld distortion."
+},
+{
+"k": "Practical Metalworking|Weld penetration",
+"term": "Weld penetration",
+"simple": "How deep the weld goes into the metal.",
+"everyday": "In everyday English: to penetrate is to go into.",
+"example": "Good weld penetration makes a strong joint."
+},
+{
+"k": "Practical Metalworking|Wet-and-dry paper",
+"term": "Wet-and-dry paper",
+"simple": "A waterproof sandpaper that you can use with water.",
+"everyday": "In everyday English: wet is with water and dry is without.",
+"example": "Use wet-and-dry paper to smooth the metal."
+},
+{
+"k": "Practical Metalworking|Work holding",
+"term": "Work holding",
+"simple": "Holding the work firmly so it cannot move while you work on it.",
+"everyday": "In everyday English: work is a job.",
+"example": "Work holding in a vice is safer."
+},
+{
+"k": "Practical Metalworking|Working drawing",
+"term": "Working drawing",
+"simple": "A technical drawing with sizes that tells you how to make the part.",
+"everyday": "In everyday English: working means doing a job.",
+"example": "The working drawing shows the hole sizes."
+}
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Design & Manufacture|Blow moulding",
+  "it": {
+   "t": "Stampaggio a soffiaggio",
+   "s": "Un metodo per fabbricare oggetti cavi di plastica. Un tubo di plastica caldo viene gonfiato con aria dentro uno stampo.",
+   "e": "In inglese comune: «to blow» significa spingere fuori l'aria dalla bocca.",
+   "x": "Le bottiglie di plastica si fabbricano con lo stampaggio a soffiaggio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Injection moulding",
+  "it": {
+   "t": "Stampaggio a iniezione",
+   "s": "Un metodo per fabbricare pezzi di plastica. La plastica fusa viene spinta ad alta pressione in uno stampo d'acciaio.",
+   "e": "In inglese comune: «an injection» è una puntura con un ago medico.",
+   "x": "I mattoncini LEGO si fabbricano con lo stampaggio a iniezione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Vacuum forming",
+  "it": {
+   "t": "Termoformatura sottovuoto",
+   "s": "Un metodo per dare forma a un foglio di plastica caldo. L'aria viene aspirata così la plastica viene tirata contro uno stampo.",
+   "e": "In inglese comune: «a vacuum cleaner» è un aspirapolvere che aspira lo sporco.",
+   "x": "Un vasetto di yogurt si può fabbricare con la termoformatura sottovuoto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Toughness",
+  "it": {
+   "t": "Tenacità",
+   "s": "Quanto bene un materiale sopporta un colpo forte senza rompersi.",
+   "e": "In inglese comune: «tough» significa forte, o difficile da affrontare.",
+   "x": "La testa di un martello ha bisogno di tenacità."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Hardness",
+  "it": {
+   "t": "Durezza",
+   "s": "Quanto bene un materiale resiste ai graffi e alle ammaccature.",
+   "e": "In inglese comune: «hard» significa difficile.",
+   "x": "L'acciaio ha più durezza dell'alluminio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Malleability",
+  "it": {
+   "t": "Malleabilità",
+   "s": "Quanto facilmente un materiale può essere martellato o laminato per dargli forma senza creparsi.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'oro ha una malleabilità alta."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ductility",
+  "it": {
+   "t": "Duttilità",
+   "s": "Quanto facilmente un materiale può essere stirato fino a ottenere un filo sottile.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il rame ha una buona duttilità, quindi si può trasformare in filo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Planned obsolescence",
+  "it": {
+   "t": "Obsolescenza programmata",
+   "s": "Progettare un prodotto in modo che smetta di funzionare o diventi superato dopo poco tempo, così i clienti ne comprano uno nuovo.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Una batteria del telefono che non si può cambiare è un esempio di obsolescenza programmata."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design for disassembly",
+  "it": {
+   "t": "Progettazione per lo smontaggio",
+   "s": "Progettare un prodotto in modo che sia facile da smontare per la riparazione o il riciclo.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Le viti al posto della colla rendono un prodotto facile da smontare."
+  }
+ },
+ {
+  "k": "Design & Manufacture|5th to 95th percentile",
+  "it": {
+   "t": "Dal 5º al 95º percentile",
+   "s": "L'intervallo di misure del corpo adatto al 90% delle persone. Il 5% più piccolo e il 5% più grande restano esclusi.",
+   "e": "In inglese comune: «percent» significa su 100.",
+   "x": "L'altezza del tavolo è progettata per il percentile dal 5º al 95º."
+  }
+ },
+ {
+  "k": "Graphic Communication|Pre-press colour management",
+  "it": {
+   "t": "Gestione del colore in prestampa",
+   "s": "Impostare e controllare i colori in modo che i colori sullo schermo (RGB) corrispondano il più possibile ai colori stampati (CMYK).",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "La gestione del colore evita che il rosso dello schermo sembri spento quando viene stampato."
+  }
+ },
+ {
+  "k": "Graphic Communication|ICC profile",
+  "it": {
+   "t": "Profilo ICC",
+   "s": "Un file di dati che descrive i colori che un dispositivo può mostrare, come uno schermo o una stampante. Aiuta i colori a restare uguali su dispositivi diversi.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Applicare il profilo ICC della stampante per far corrispondere i colori stampati."
+  }
+ },
+ {
+  "k": "Graphic Communication|Trapping",
+  "it": {
+   "t": "Trapping",
+   "s": "Stampare due colori vicini in modo che si sovrappongano di pochissimo. Questo evita spazi bianchi se le lastre sono leggermente fuori registro.",
+   "e": "In inglese comune: «trapping» significa prendere un animale o una persona in una trappola.",
+   "x": "Il giallo è sovrapposto sotto il rosso per evitare uno spazio bianco."
+  }
+ },
+ {
+  "k": "Graphic Communication|Imposition",
+  "it": {
+   "t": "Imposizione",
+   "s": "Disporre le pagine su un grande foglio di stampa in modo che, quando il foglio è piegato, le pagine siano nell'ordine giusto.",
+   "e": "In inglese comune: «imposition» significa imporre una regola o un peso a qualcuno.",
+   "x": "L'imposizione mette le pagine 1 e 8 sullo stesso lato del foglio."
+  }
+ },
+ {
+  "k": "Graphic Communication|Halftone",
+  "it": {
+   "t": "Mezzatinta",
+   "s": "Un modo di stampare una fotografia con puntini minuscoli di dimensioni diverse. I puntini piccoli sembrano chiari e quelli grandi sembrano scuri.",
+   "e": "Non è una parola di uso comune.",
+   "x": "La fotografia del giornale è una mezzatinta fatta di puntini minuscoli."
+  }
+ },
+ {
+  "k": "Graphic Communication|Typography metrics",
+  "it": {
+   "t": "Metriche tipografiche",
+   "s": "Le misure dei caratteri: linea di base, altezza delle maiuscole, altezza della x, ascendente, discendente e corpo in punti.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Le metriche tipografiche mostrano che la lettera b ha un'ascendente e la lettera p ha una discendente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Print production workflow",
+  "it": {
+   "t": "Flusso di produzione di stampa",
+   "s": "I passaggi dal progetto alla stampa finita: impaginazione, prestampa, bozza, produzione delle lastre, stampa e finitura.",
+   "e": "Non è un'espressione di uso comune. Un «workflow» è l'ordine dei passaggi in un lavoro.",
+   "x": "Il flusso di produzione di stampa finisce con la finitura, come la piegatura."
+  }
+ },
+ {
+  "k": "Graphic Communication|Offset lithography",
+  "it": {
+   "t": "Litografia offset",
+   "s": "Un metodo di stampa per un grande numero di copie. L'inchiostro passa da una lastra di stampa a un caucciù di gomma e poi alla carta.",
+   "e": "In inglese comune: «offset» significa bilanciare una cosa con un'altra.",
+   "x": "Le riviste sono stampate con la litografia offset."
+  }
+ },
+ {
+  "k": "Graphic Communication|Pre-flighting",
+  "it": {
+   "t": "Preflight",
+   "s": "Controllare un file digitale prima che vada in stampa. Si controlla che font, immagini, abbondanza, crocini di taglio e colori siano corretti.",
+   "e": "In inglese comune: «pre-flight» significa prima di un volo in aereo.",
+   "x": "Il preflight ha trovato che un'immagine aveva una bassa risoluzione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Collation",
+  "it": {
+   "t": "Raccolta",
+   "s": "Mettere nell'ordine giusto i fogli o i fascicoli stampati prima della legatura.",
+   "e": "Non è una parola di uso comune.",
+   "x": "La raccolta mette in ordine i fascicoli stampati del libro."
+  }
+ },
+ {
+  "k": "Design & Manufacture|ABS",
+  "it": {
+   "t": "ABS",
+   "s": "Una plastica termoplastica resistente usata per prodotti stampati come i giocattoli e le custodie dei telefoni.",
+   "e": "Non è una parola di uso comune. Si dice pronunciando ogni lettera.",
+   "x": "I mattoncini LEGO sono fatti di ABS."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Acrylic",
+  "it": {
+   "t": "Acrilico",
+   "s": "Una plastica trasparente spesso usata al posto del vetro.",
+   "e": "In inglese comune: «acrylic» può anche essere un tipo di vernice.",
+   "x": "L'insegna di un negozio è fatta di acrilico."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Aesthetics",
+  "it": {
+   "t": "Estetica",
+   "s": "Come un prodotto appare, si sente al tatto e suona. Riguarda lo stile e l'aspetto.",
+   "e": "Non è una parola di uso comune. In inglese si pronuncia «ess-thet-ics».",
+   "x": "La forma curva migliora l'estetica della lampada."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Aluminium",
+  "it": {
+   "t": "Alluminio",
+   "s": "Un metallo argenteo leggero che non arrugginisce.",
+   "e": "Come in inglese comune: il metallo delle lattine delle bibite.",
+   "x": "L'alluminio è usato per i telai delle biciclette."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Anthropometric data",
+  "it": {
+   "t": "Dati antropometrici",
+   "s": "Misure del corpo umano, come altezza e lunghezza del braccio, usate per decidere le dimensioni di un prodotto.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "I dati antropometrici aiutano a decidere l'altezza di una sedia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Anthropometrics",
+  "it": {
+   "t": "Antropometria",
+   "s": "Lo studio delle misure del corpo umano.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'antropometria si usa per progettare i banchi di scuola."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ash",
+  "it": {
+   "t": "Frassino",
+   "s": "Un legno duro resistente che sopporta bene gli urti. Si usa per i manici degli attrezzi.",
+   "e": "In inglese comune: «ash» è la polvere grigia dopo un fuoco.",
+   "x": "Il manico di un martello può essere fatto di frassino."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Assembly feature",
+  "it": {
+   "t": "Elemento di assemblaggio",
+   "s": "Una forma integrata in un pezzo per aiutarlo a incastrarsi o a stare insieme ad altri pezzi.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un piccolo perno è un elemento di assemblaggio che aiuta ad allineare due pezzi."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Batch production",
+  "it": {
+   "t": "Produzione a lotti",
+   "s": "Fabbricare un gruppo dello stesso prodotto in una volta sola, per esempio 100 sedie.",
+   "e": "In inglese comune: «a batch» è un gruppo, come «a batch of cookies» (una infornata di biscotti).",
+   "x": "Una panetteria usa la produzione a lotti per fare 200 pagnotte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Beech",
+  "it": {
+   "t": "Faggio",
+   "s": "Un legno duro con una venatura fine e regolare, usato per mobili e giocattoli.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un tagliere può essere fatto di faggio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Block model",
+  "it": {
+   "t": "Modello volumetrico",
+   "s": "Un modello semplice fatto con forme di base, come la schiuma, per controllare dimensioni e forma.",
+   "e": "In inglese comune: «a block» è un pezzo di legno o un gruppo di edifici.",
+   "x": "Un modello volumetrico in schiuma mostra la forma del telefono."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brainstorming",
+  "it": {
+   "t": "Brainstorming",
+   "s": "Un modo per produrre molte idee in fretta, senza ancora giudicarle.",
+   "e": "In inglese comune: «a storm» è maltempo, ma il «brainstorming» riguarda le idee.",
+   "x": "Il gruppo ha usato il brainstorming per trovare idee per un nuovo cestino."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brand identity",
+  "it": {
+   "t": "Identità del marchio",
+   "s": "L'aspetto e lo stile di un'azienda: il suo nome, il logo e i colori.",
+   "e": "In inglese comune: «identity» significa chi sei.",
+   "x": "Il logo e i colori fanno parte dell'identità del marchio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brass",
+  "it": {
+   "t": "Ottone",
+   "s": "Un metallo giallo fatto di rame e zinco.",
+   "e": "In inglese comune: «brass» sono gli strumenti a fiato di ottone in una banda.",
+   "x": "La maniglia di una porta è fatta di ottone."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Carbon footprint",
+  "it": {
+   "t": "Impronta di carbonio",
+   "s": "La quantità totale di gas serra che un prodotto causa durante tutta la sua vita.",
+   "e": "In inglese comune: «a footprint» è un segno lasciato da un piede.",
+   "x": "Un volo in aereo ha una grande impronta di carbonio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Cast iron",
+  "it": {
+   "t": "Ghisa",
+   "s": "Un ferro duro con molto carbonio. Si modella versando metallo fuso in uno stampo.",
+   "e": "In inglese comune: «a cast» è anche un gesso per un braccio rotto.",
+   "x": "Una padella può essere fatta di ghisa."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Commercial manufacture",
+  "it": {
+   "t": "Produzione commerciale",
+   "s": "Fabbricare prodotti da vendere ai clienti.",
+   "e": "In inglese comune: «commercial» può significare una pubblicità.",
+   "x": "La produzione commerciale dei telefoni avviene nelle fabbriche."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Comparison against specification",
+  "it": {
+   "t": "Confronto con le specifiche",
+   "s": "Controllare un progetto rispetto a ogni punto delle specifiche.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il confronto con le specifiche mostra che il prodotto è più leggero di 500 g."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Composite material",
+  "it": {
+   "t": "Materiale composito",
+   "s": "Un materiale ottenuto unendo due o più materiali diversi per avere proprietà migliori.",
+   "e": "In inglese comune: «composite» significa fatto di parti diverse.",
+   "x": "La fibra di carbonio è un materiale composito."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Compression moulding",
+  "it": {
+   "t": "Stampaggio a compressione",
+   "s": "Un metodo per fabbricare pezzi con plastica termoindurente pressandola in uno stampo riscaldato.",
+   "e": "In inglese comune: «compression» significa schiacciare.",
+   "x": "Le prese elettriche si possono fabbricare con lo stampaggio a compressione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Compressive strength",
+  "it": {
+   "t": "Resistenza a compressione",
+   "s": "La massima forza di spinta che un materiale può sopportare prima di cedere.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il calcestruzzo ha un'alta resistenza a compressione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Computer-aided manufacture",
+  "it": {
+   "t": "Produzione assistita da computer",
+   "s": "Usare macchine controllate da computer per fabbricare prodotti. Spesso si chiama CAM.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Una fresatrice CNC si usa nella produzione assistita da computer."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Computer-generated model",
+  "it": {
+   "t": "Modello digitale",
+   "s": "Un modello 3D fatto con un software per testare e mostrare un progetto.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il modello digitale mostra la bottiglia da ogni lato."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Concept generation",
+  "it": {
+   "t": "Generazione di concetti",
+   "s": "Produrre tante idee diverse prima di sceglierne una.",
+   "e": "In inglese comune: «a concept» è un'idea.",
+   "x": "La generazione di concetti ha prodotto dieci progetti."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Concept screening",
+  "it": {
+   "t": "Selezione dei concetti",
+   "s": "Confrontare le prime idee con dei criteri per trovare le migliori.",
+   "e": "In inglese comune: «a screen» mostra immagini.",
+   "x": "La selezione dei concetti ha eliminato tre idee deboli."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Constraint",
+  "it": {
+   "t": "Vincolo",
+   "s": "Un limite al progetto, come costo, dimensioni, tempo o materiali.",
+   "e": "In inglese comune: qualcosa che ti ferma.",
+   "x": "Un budget di 5 £ è un vincolo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Consumer",
+  "it": {
+   "t": "Consumatore",
+   "s": "Una persona che compra o usa un prodotto.",
+   "e": "Come in inglese comune: la persona che compra o usa qualcosa.",
+   "x": "Il consumatore vuole una borsa economica e resistente."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Continuous production",
+  "it": {
+   "t": "Produzione continua",
+   "s": "Fabbricare un prodotto senza fermarsi, 24 ore su 24, in grandi quantità.",
+   "e": "In inglese comune: «continuous» significa senza sosta.",
+   "x": "La benzina è prodotta con la produzione continua in una raffineria."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Copper",
+  "it": {
+   "t": "Rame",
+   "s": "Un metallo rosso-marrone che conduce molto bene l'elettricità e il calore.",
+   "e": "Come in inglese comune: il metallo rosso-marrone.",
+   "x": "I fili elettrici sono fatti di rame."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Criterion",
+  "it": {
+   "t": "Criterio",
+   "s": "Uno standard usato per giudicare un progetto. Il plurale è «criteri».",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un criterio è che la sedia deve reggere 100 kg."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design brief",
+  "it": {
+   "t": "Brief di progetto",
+   "s": "Una breve descrizione del problema o del bisogno che un progetto deve risolvere.",
+   "e": "In inglese comune: «brief» significa breve.",
+   "x": "Il brief di progetto chiede una lampada per la scrivania di uno studente."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design development",
+  "it": {
+   "t": "Sviluppo del progetto",
+   "s": "Migliorare un'idea scelta definendo i dettagli, le misure, i materiali e il modo di fabbricarla.",
+   "e": "In inglese comune: «development» significa crescita.",
+   "x": "Lo sviluppo del progetto comprende la scelta delle viti."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design factor",
+  "it": {
+   "t": "Fattore di progettazione",
+   "s": "Qualcosa che influenza il progetto, come la funzione, l'aspetto, i materiali o l'ergonomia.",
+   "e": "In inglese comune: «a factor» è qualcosa che ha un effetto.",
+   "x": "Il costo è un fattore di progettazione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design loop",
+  "it": {
+   "t": "Ciclo di progettazione",
+   "s": "Ripetere i passaggi di progettare, costruire, testare e migliorare.",
+   "e": "In inglese comune: «a loop» è una forma a cerchio.",
+   "x": "Il ciclo di progettazione continua finché il prodotto funziona bene."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design specification",
+  "it": {
+   "t": "Specifiche di progetto",
+   "s": "Un elenco di requisiti misurabili che il prodotto deve rispettare.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Le specifiche di progetto dicono che il peso deve essere inferiore a 1 kg."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design validation",
+  "it": {
+   "t": "Validazione del progetto",
+   "s": "Controllare che il prodotto finito faccia ciò di cui l'utente ha bisogno.",
+   "e": "In inglese comune: «to validate» significa confermare.",
+   "x": "La validazione del progetto mostra che gli utenti aprono facilmente la scatola."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design/make/test",
+  "it": {
+   "t": "Progettare/realizzare/testare",
+   "s": "Un ciclo: progettare una soluzione, realizzare un modello, testarlo e migliorarlo.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Gli studenti hanno usato progettare/realizzare/testare per migliorare il ponte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Die casting",
+  "it": {
+   "t": "Pressofusione",
+   "s": "Un metodo per fabbricare pezzi di metallo forzando metallo fuso sotto pressione in uno stampo d'acciaio (una matrice).",
+   "e": "In inglese comune: «to die» significa smettere di vivere.",
+   "x": "Le macchinine giocattolo si fabbricano con la pressofusione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Disassembly",
+  "it": {
+   "t": "Smontaggio",
+   "s": "Separare i pezzi di un prodotto per vedere come è fatto.",
+   "e": "In inglese comune: il contrario di «assembly» (montaggio).",
+   "x": "Lo smontaggio di una torcia mostra i pezzi all'interno."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Elasticity",
+  "it": {
+   "t": "Elasticità",
+   "s": "La capacità di un materiale di tornare alla forma iniziale dopo essere stato allungato o premuto.",
+   "e": "In inglese comune: quanto qualcosa è elastico.",
+   "x": "Una molla ha un'alta elasticità."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ergonomics",
+  "it": {
+   "t": "Ergonomia",
+   "s": "Progettare prodotti adatti al corpo umano in modo che siano comodi e sicuri.",
+   "e": "Non è una parola di uso comune. In inglese si pronuncia «er-go-nom-ics».",
+   "x": "Un'impugnatura che si adatta bene alla mano mostra una buona ergonomia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Evaluation",
+  "it": {
+   "t": "Valutazione",
+   "s": "Giudicare un prodotto finito rispetto al brief di progetto e alle specifiche.",
+   "e": "Come in inglese comune: giudicare quanto è buona una cosa.",
+   "x": "La valutazione dice che il prodotto è troppo pesante."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Extrusion moulding",
+  "it": {
+   "t": "Estrusione",
+   "s": "Un metodo per fabbricare forme lunghe spingendo plastica o metallo morbido attraverso un foro sagomato (una filiera).",
+   "e": "Non è una parola di uso comune.",
+   "x": "I tubi di plastica si fabbricano con l'estrusione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Fitness for purpose",
+  "it": {
+   "t": "Idoneità all'uso",
+   "s": "Quanto bene un prodotto svolge il lavoro per cui è fatto.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un coltello affilato ha una buona idoneità all'uso."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Fixture",
+  "it": {
+   "t": "Attrezzatura di serraggio",
+   "s": "Uno strumento che tiene il pezzo in posizione mentre viene lavorato.",
+   "e": "In inglese comune: qualcosa di fissato in un edificio, come una luce.",
+   "x": "Un'attrezzatura di serraggio tiene la piastra mentre viene forata."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Flexi-ply",
+  "it": {
+   "t": "Compensato flessibile",
+   "s": "Un compensato sottile che può piegarsi attorno alle curve.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il compensato flessibile si usa per fare un sedile curvo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Form",
+  "it": {
+   "t": "Forma",
+   "s": "L'aspetto generale e la struttura di un prodotto.",
+   "e": "In inglese comune: «a form» è un modulo da compilare, o una classe della scuola.",
+   "x": "La forma della sedia è rotonda."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Function",
+  "it": {
+   "t": "Funzione",
+   "s": "A cosa serve un prodotto e cosa fa.",
+   "e": "In inglese comune: uno scopo, o una festa.",
+   "x": "La funzione di un bollitore è far bollire l'acqua."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Gantt chart",
+  "it": {
+   "t": "Diagramma di Gantt",
+   "s": "Un grafico a barre che mostra i compiti e quando avvengono su una linea del tempo.",
+   "e": "Non è una parola di uso comune. In inglese si pronuncia «gant».",
+   "x": "Il diagramma di Gantt mostra quando tagliare, forare e verniciare."
+  }
+ },
+ {
+  "k": "Design & Manufacture|High-carbon steel",
+  "it": {
+   "t": "Acciaio ad alto tenore di carbonio",
+   "s": "Acciaio con più carbonio dell'acciaio dolce. Può diventare molto duro.",
+   "e": "In inglese comune: il «carbon» è nella mina di una matita.",
+   "x": "Gli scalpelli sono fatti di acciaio ad alto tenore di carbonio."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Inclusive design",
+  "it": {
+   "t": "Progettazione inclusiva",
+   "s": "Progettare un prodotto in modo che molte persone possano usarlo, comprese persone con abilità diverse.",
+   "e": "In inglese comune: «inclusive» significa che include tutti.",
+   "x": "Una porta con un'apertura larga è una progettazione inclusiva."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Intellectual property (IP)",
+  "it": {
+   "t": "Proprietà intellettuale (PI)",
+   "s": "Una protezione legale per un'idea o un progetto, come un brevetto, un disegno registrato, un marchio o il diritto d'autore.",
+   "e": "In inglese comune: «property» significa qualcosa che possiedi.",
+   "x": "La PI impedisce ad altre aziende di copiare il progetto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Investment casting",
+  "it": {
+   "t": "Microfusione a cera persa",
+   "s": "Un metodo per fabbricare pezzi di metallo dettagliati. Una forma di cera viene ricoperta di ceramica, la cera viene fusa, poi si versa il metallo.",
+   "e": "In inglese comune: «investment» significa mettere soldi in qualcosa.",
+   "x": "I gioielli si possono fabbricare con la microfusione a cera persa."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Iterative design",
+  "it": {
+   "t": "Progettazione iterativa",
+   "s": "Progettare ripetendo: sviluppare, testare e migliorare ancora e ancora.",
+   "e": "Non è una parola di uso comune.",
+   "x": "La progettazione iterativa ha migliorato il prototipo cinque volte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Jig",
+  "it": {
+   "t": "Dima",
+   "s": "Uno strumento che guida un utensile da taglio o tiene i pezzi in modo che ogni pezzo sia fatto uguale.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Una dima di foratura fa i fori sempre nello stesso punto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Knock-down fitting",
+  "it": {
+   "t": "Ferramenta smontabile",
+   "s": "Un elemento di giunzione che permette di montare e smontare un mobile molte volte, usato nei mobili da montare.",
+   "e": "In inglese comune: «to knock down» significa distruggere.",
+   "x": "Un bullone a camma è una ferramenta smontabile."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Laser cutter",
+  "it": {
+   "t": "Macchina da taglio laser",
+   "s": "Una macchina che usa un raggio laser per tagliare o incidere un materiale a partire da un file digitale.",
+   "e": "In inglese comune: «a laser» è un forte raggio di luce.",
+   "x": "Una macchina da taglio laser taglia l'acrilico a forma di portachiavi."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Life-cycle analysis",
+  "it": {
+   "t": "Analisi del ciclo di vita",
+   "s": "Esaminare l'effetto di un prodotto in tutte le sue fasi: materiali, produzione, uso e smaltimento.",
+   "e": "In inglese comune: «a cycle» è una bicicletta, o uno schema che si ripete.",
+   "x": "L'analisi del ciclo di vita mostra che la maggior parte dell'energia è usata quando il prodotto viene fabbricato."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Life-cycle assessment",
+  "it": {
+   "t": "Valutazione del ciclo di vita",
+   "s": "Uno studio di come un prodotto influisce sull'ambiente, dalla materia prima allo smaltimento.",
+   "e": "In inglese comune: «an assessment» è un test.",
+   "x": "La valutazione del ciclo di vita confronta i sacchetti di carta e di plastica."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mahogany",
+  "it": {
+   "t": "Mogano",
+   "s": "Un legno duro rosso-marrone usato per i mobili.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il mogano si usa per un tavolo di alta qualità."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Maintenance",
+  "it": {
+   "t": "Manutenzione",
+   "s": "Il lavoro fatto per mantenere un prodotto in funzione in sicurezza.",
+   "e": "Come in inglese comune: tenere qualcosa in buone condizioni.",
+   "x": "Oliare la catena fa parte della manutenzione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Market pull",
+  "it": {
+   "t": "Traino del mercato",
+   "s": "Quando la richiesta dei clienti porta a un nuovo prodotto.",
+   "e": "In inglese comune: «pull» significa tirare verso di sé.",
+   "x": "I clienti volevano un portatile più leggero, quindi il traino del mercato ha creato un nuovo progetto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Market research",
+  "it": {
+   "t": "Ricerca di mercato",
+   "s": "Scoprire cosa vogliono i clienti e quali altri prodotti sono disponibili.",
+   "e": "In inglese comune: «a market» è un posto dove comprare cose.",
+   "x": "La ricerca di mercato mostra che le persone vogliono un altoparlante più piccolo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mass production",
+  "it": {
+   "t": "Produzione di massa",
+   "s": "Fabbricare un numero molto grande degli stessi prodotti, spesso su una linea di produzione.",
+   "e": "In inglese comune: «mass» significa tanto.",
+   "x": "Le auto si fabbricano con la produzione di massa."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Melamine formaldehyde",
+  "it": {
+   "t": "Melammina-formaldeide",
+   "s": "Una plastica termoindurente dura usata per i piani da cucina e per i piatti.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Alcuni piatti da picnic sono fatti di melammina-formaldeide."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mild steel",
+  "it": {
+   "t": "Acciaio dolce",
+   "s": "Un acciaio comune con poco carbonio. È facile da piegare, tagliare e saldare.",
+   "e": "In inglese comune: «mild» significa non forte.",
+   "x": "La carrozzeria di un'auto è fatta di acciaio dolce."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mock-up",
+  "it": {
+   "t": "Mock-up",
+   "s": "Un modello a grandezza naturale, spesso di cartone o schiuma, usato per testare dimensioni e forma.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un mock-up di cartone della sedia mostra se è comoda."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Model",
+  "it": {
+   "t": "Modello",
+   "s": "Una copia 3D di un progetto, digitale o fisica, usata per testare e mostrare idee.",
+   "e": "In inglese comune: «a model» è una modella di moda, o una piccola copia giocattolo.",
+   "x": "Un modello di schiuma del telefono ne mostra le dimensioni."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Modular design",
+  "it": {
+   "t": "Progettazione modulare",
+   "s": "Progettare un prodotto con parti standard (moduli) che si possono cambiare o sostituire separatamente.",
+   "e": "In inglese comune: «modular» significa fatto di parti.",
+   "x": "Un telefono modulare permette di sostituire la fotocamera."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Morphological analysis",
+  "it": {
+   "t": "Analisi morfologica",
+   "s": "Un metodo per trovare idee: elencare le caratteristiche principali, poi combinare opzioni diverse per ciascuna.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'analisi morfologica ha combinato tre tipi di maniglia con tre materiali."
+  }
+ },
+ {
+  "k": "Design & Manufacture|One-off production",
+  "it": {
+   "t": "Produzione di pezzo unico",
+   "s": "Fabbricare un solo prodotto, spesso secondo le esigenze del cliente.",
+   "e": "In inglese comune: «one-off» significa una sola volta.",
+   "x": "Un abito da sposa è una produzione di pezzo unico."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Over-moulding",
+  "it": {
+   "t": "Sovrastampaggio",
+   "s": "Stampare una plastica morbida sopra un pezzo di plastica dura, come un'impugnatura di gomma su un manico.",
+   "e": "In inglese comune: «over» significa sopra.",
+   "x": "Uno spazzolino da denti ha un'impugnatura sovrastampata."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Patent",
+  "it": {
+   "t": "Brevetto",
+   "s": "Un diritto legale che impedisce ad altri di fabbricare o vendere la tua nuova invenzione per un certo numero di anni.",
+   "e": "In inglese comune: «patent» può significare evidente, o «patent leather» (pelle lucida).",
+   "x": "L'inventore ha un brevetto sulla nuova serratura."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Physiology",
+  "it": {
+   "t": "Fisiologia",
+   "s": "Come funziona il corpo umano, per esempio la forza dei muscoli e la stanchezza, quando usa un prodotto.",
+   "e": "Non è una parola di uso comune.",
+   "x": "La fisiologia mostra che le persone si stancano quando spingono una leva pesante."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Plasticity",
+  "it": {
+   "t": "Plasticità",
+   "s": "La capacità di un materiale di cambiare forma in modo permanente senza rompersi.",
+   "e": "In inglese comune: «plastic» è un materiale.",
+   "x": "L'argilla ha un'alta plasticità."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Polypropylene",
+  "it": {
+   "t": "Polipropilene",
+   "s": "Una plastica termoplastica leggera e flessibile usata per contenitori e imballaggi.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Le scatole per alimenti sono spesso fatte di polipropilene."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Polystyrene",
+  "it": {
+   "t": "Polistirene",
+   "s": "Una plastica venduta come solido o come schiuma. Si usa negli imballaggi.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il polistirene espanso protegge un televisore nella sua scatola."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Press forming",
+  "it": {
+   "t": "Stampaggio a pressa",
+   "s": "Dare forma a una lamiera tra due parti corrispondenti (punzone e matrice) con una grande forza.",
+   "e": "In inglese comune: «to press» significa spingere.",
+   "x": "Le portiere delle auto si fabbricano con lo stampaggio a pressa."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Primary function",
+  "it": {
+   "t": "Funzione principale",
+   "s": "Il compito principale di un prodotto.",
+   "e": "In inglese comune: «primary» significa primo.",
+   "x": "La funzione principale di una torcia è dare luce."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Product analysis",
+  "it": {
+   "t": "Analisi del prodotto",
+   "s": "Esaminare un prodotto esistente per capire le sue parti, i materiali e quanto funziona bene.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "L'analisi del prodotto di una cucitrice mostra che usa una molla."
+  }
+ }
+]

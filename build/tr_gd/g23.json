@@ -1,0 +1,272 @@
+[
+{
+"k": "Graphic Communication|Publication",
+"gd": {
+"t": "Foillseachadh (publication)",
+"s": "Obair ioma-dhuilleag clò-bhuailte no didseatach, leithid iris, leabhran no leabhar.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Is e foillseachadh a th’ ann an iris."
+}
+},
+{
+"k": "Graphic Communication|Purpose",
+"gd": {
+"t": "Adhbhar (purpose)",
+"s": "An t-adhbhar a thèid grafaig a dhèanamh: ro-làimh (rannsachadh), cinneasachaidh (dèanamh), sanasachd (sanasachadh) no fiosrachaidh (fiosrachadh).",
+"e": "Mar a tha sa Bheurla làitheil: an t-adhbhar airson rudeigin.",
+"x": "Is e adhbhar a’ phostair an cuirm-chiùil a shanasachadh."
+}
+},
+{
+"k": "Graphic Communication|Pyramid",
+"gd": {
+"t": "Pioramaid (pyramid)",
+"s": "Solid 3D le bonn polagan rèidh agus taobhan triantanach a choinnicheas aig puing aig a’ mhullach.",
+"e": "Mar a tha sa Bheurla làitheil: cumadh pioramaidean na h-Èiphit.",
+"x": "Tha ceithir aghaidhean triantanach agus bonn ceàrnagach aig pioramaid le bonn ceàrnagach."
+}
+},
+{
+"k": "Graphic Communication|RGB",
+"gd": {
+"t": "RGB",
+"s": "An solas dearg, uaine is gorm a thathar a’ cleachdadh air sgrìonan. Bidh measgachadh de na trì solais a’ dèanamh geal.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh le bhith ag ràdh gach litir.",
+"x": "Cleachd RGB airson làrach-lìn, agus CMYK airson clò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Radial array",
+"gd": {
+"t": "Pàtran cearcallach (radial array)",
+"s": "Pàtran CAD a nì ath-aithris air feart timcheall puing-mheadhain no axis.",
+"e": "Anns a’ Bheurla làitheil: is e buidheann de rudan a th’ ann an array.",
+"x": "Dèan rèite chearclach de ochd tuill timcheall a’ mheadhain."
+}
+},
+{
+"k": "Graphic Communication|Radial dimension",
+"gd": {
+"t": "Tomhas radius (radial dimension)",
+"s": "Tomhas a sheallas radius bogha no cearcaill.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e R10 an tomhas radius."
+}
+},
+{
+"k": "Graphic Communication|Radius",
+"gd": {
+"t": "Radius",
+"s": "An t-astar o mheadhan cearcaill gu oir. Is e leth an trast-thomhais a th’ ann.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Is e 15 mm radius a’ chearcaill."
+}
+},
+{
+"k": "Graphic Communication|Radius constraint",
+"gd": {
+"t": "Cuingealachadh radius (radius constraint)",
+"s": "Meud sgeidse a shuidhicheas radius bogha no cearcaill.",
+"e": "Anns a’ Bheurla làitheil: is e crìoch a th’ ann an constraint.",
+"x": "Cuir cuingealachadh radius de 10 mm air a’ bhogha."
+}
+},
+{
+"k": "Graphic Communication|Raster graphic",
+"gd": {
+"t": "Grafaig raster (raster graphic)",
+"s": "Dealbh air a dhèanamh à cliath de phioxelan. Faodaidh e coimhead bloigheach ma tha e air a mheudachadh ro mhòr.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e grafaig raster a th’ ann an dealbh-camara."
+}
+},
+{
+"k": "Graphic Communication|Rectangle",
+"gd": {
+"t": "Ceart-cheàrnach (rectangle)",
+"s": "Cumadh ceithir-thaobhach le ceithir ceàrnan ceart. Tha na taobhan mu choinneamh a chèile den aon fhad.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tarraing ceart-cheàrnach 40 mm de leud agus 20 mm de dh’àirde."
+}
+},
+{
+"k": "Graphic Communication|Recycled material",
+"gd": {
+"t": "Stuth ath-chuartaichte (recycled material)",
+"s": "Pàipear, cairt no plastaig a chaidh a dhèanamh à sgudal a chaidh a phròiseasadh a-rithist.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tha a’ phacaid air a dèanamh à cairt ath-chuartaichte."
+}
+},
+{
+"k": "Graphic Communication|Reduction",
+"gd": {
+"t": "Lùghdachadh (reduction)",
+"s": "A’ tarraing nì mòr nas lugha na am fìor mheud, mar eisimpleir aig sgèile 1:50.",
+"e": "Anns a’ Bheurla làitheil: a’ dèanamh rudeigin nas lugha.",
+"x": "Tha an taigh air a tharraing mar lughdachadh aig sgèile 1:100."
+}
+},
+{
+"k": "Graphic Communication|Reduction scale",
+"gd": {
+"t": "Sgèile lùghdachaidh (reduction scale)",
+"s": "Sgèile a sheallas an nì nas lugha na am fìor mheud, leithid 1:50.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e sgèile 1:50 sgèile lughdachaidh."
+}
+},
+{
+"k": "Graphic Communication|Reflection",
+"gd": {
+"t": "Frithchaitheamh (reflection)",
+"s": "Solas a’ leum far uachdar lìomhte gus am faic thu na nithean timcheall air.",
+"e": "Anns a’ Bheurla làitheil: ìomhaigh ann an sgàthan, no smaoineachadh dùrachdach.",
+"x": "Tha frithealladh na h-uinneige air uachdar na meatailt."
+}
+},
+{
+"k": "Graphic Communication|Regular chamfer",
+"gd": {
+"t": "Oir-chlaon cunbhalach (regular chamfer)",
+"s": "Oir chlaonach àbhaisteach 45 ceum aig a bheil an aon mheud air gach taobh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha oir-chlaon àbhaisteach de 2 mm air a chur air an oir."
+}
+},
+{
+"k": "Graphic Communication|Regular fillet",
+"gd": {
+"t": "Oir chruinn le radius cunbhalach (regular fillet)",
+"s": "Oir chruinn leis an aon radius air fad.",
+"e": "Anns a’ Bheurla làitheil: pìos èisg no feòla gun chnàmhan.",
+"x": "Tha radius seasmhach de 4 mm aig an oir-chruinn àbhaisteach."
+}
+},
+{
+"k": "Graphic Communication|Related orthographic views",
+"gd": {
+"t": "Seallaidhean orthografach co-cheangailte (related orthographic views)",
+"s": "Dà sheallaidh no barrachd, leithid àirde-sheallaidh, plana agus àirde-sheallaidh-deiridh, air an co-thaobhadh ri chèile.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e seallaidhean orthografach co-cheangailte an àirde-sheallaidh agus am plana."
+}
+},
+{
+"k": "Graphic Communication|Remote working",
+"gd": {
+"t": "Obair air astar (remote working)",
+"s": "A’ dèanamh obair air pròiseact o àite eile, le stòras-sgòth agus conaltradh air-loidhne.",
+"e": "Anns a’ Bheurla làitheil: faodaidh remote a bhith a’ ciallachadh fada air falbh.",
+"x": "Leigidh obair chian le dithis dhealbhaichean faidhle CAD a cho-roinn."
+}
+},
+{
+"k": "Graphic Communication|Render",
+"gd": {
+"t": "Renderaich (render)",
+"s": "Dealbh fìrinneach a nì an coimpiutair o mhodail 3D. Cuiridh am prògram dath, stuthan, solas agus sgàilean ris gus am bi e coltach ri dealbh-camara.",
+"e": "Anns a’ Bheurla làitheil: toirt air rudeigin a bhith ann an dòigh shònraichte, no balla a chòmhdachadh le saimeant.",
+"x": "Bidh an dealbhaiche a’ renderadh modail na cathrach le stuth fiodha agus solas uinneige gus a shealltainn do chliant."
+}
+},
+{
+"k": "Graphic Communication|Rendering marker",
+"gd": {
+"t": "Comharradair renderaidh (rendering marker)",
+"s": "Peann proifeasanta, gu tric stèidhichte air alcol, a thathar a’ cleachdadh airson shreathan rèidh de dhath is tòna.",
+"e": "Anns a’ Bheurla làitheil: tha render a’ ciallachadh toirt seachad, no balla a chòmhdachadh.",
+"x": "Cleachd comharradair renderaidh gus taobh a’ bhotail a dhathadh."
+}
+},
+{
+"k": "Graphic Communication|Repetitive strain injury (RSI)",
+"gd": {
+"t": "Leòn bho ghluasadan ath-aithriseach (repetitive strain injury, RSI)",
+"s": "Pian no milleadh anns na làmhan, na dùirn no na gàirdeanan air adhbharachadh le bhith a’ dèanamh an aon ghluasad iomadh turas, mar eisimpleir a’ cleachdadh luchaige.",
+"e": "Mar a tha sa Bheurla làitheil: duilgheadas slàinte bho ghluasad ath-aithrisichte.",
+"x": "Gabh fois gu cunbhalach gus leòn le cuideam ath-aithriseach a sheachnadh."
+}
+},
+{
+"k": "Graphic Communication|Research",
+"gd": {
+"t": "Rannsachadh (research)",
+"s": "A’ lorg fiosrachadh mu luchd-cleachdaidh, ergonomachd, stuthan is grafaigean coltach ris gus an dealbhadh a chuideachadh.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Sheall an rannsachadh gum b’ fheàrr le luchd-cleachdaidh clò mòr."
+}
+},
+{
+"k": "Graphic Communication|Resolution",
+"gd": {
+"t": "Rùn ìomhaigh (resolution)",
+"s": "An uiread de mhion-fhiosrachadh ann an dealbh. Thathar ga thomhas ann am pioxelan, no pioxelan gach òirleach.",
+"e": "Anns a’ Bheurla làitheil: co-dhùnadh, no fuasgladh air duilgheadas.",
+"x": "Tha dealbh le rèiteachadh àrd a’ coimhead geur nuair a thèid a chlò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Resolution independence",
+"gd": {
+"t": "Neo-eisimeileachd bho rùn ìomhaigh (resolution independence)",
+"s": "An comas a th’ aig obair-ealain bheactair a bhith air a dhèanamh nas motha no nas lugha gun a bhith a’ coimhead bloigheach.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha neo-eisimeileachd rèiteachaidh aig suaicheantas oir is e grafaig bheactair a th’ ann."
+}
+},
+{
+"k": "Graphic Communication|Reversed type",
+"gd": {
+"t": "Clò geal air cùl dorcha (reversed type)",
+"s": "Clò a tha geal no aotrom air cùl dorcha, an àite dorcha air cùl aotrom. Bidh na gheal is na dhubh ag atharrachadh.",
+"e": "Anns a’ Bheurla làitheil: a dhol air ais.",
+"x": "Tha an tiotal air a chur a-mach às a’ bhanna dhubh, agus mar sin tha na litrichean geal."
+}
+},
+{
+"k": "Graphic Communication|Review",
+"gd": {
+"t": "Ath-sgrùdadh (review)",
+"s": "A’ sgrùdadh dealbh no rèiteachadh fhad ’s a tha thu ag obair gus mearachdan a lorg agus dèanamh cinnteach gu bheil am brath air a choileanadh.",
+"e": "Mar a tha sa Bheurla làitheil: coimhead a-rithist.",
+"x": "Ath-bhreithnich an rèiteachadh agus dèan cinnteach gu bheil a h-uile nì sa bhrath ann."
+}
+},
+{
+"k": "Graphic Communication|Revolution feature",
+"gd": {
+"t": "Feart tionndaidh (revolution feature)",
+"s": "Feart CAD a chaidh a dhèanamh le bhith a’ tionndadh pròifil timcheall axis gus solid no uachdar a dhèanamh.",
+"e": "Chan e abairt làitheil a th’ ann. Anns a’ Bheurla làitheil: faodaidh revolution a bhith na atharrachadh mòr no làn thionndadh.",
+"x": "Cleachd feart tionndaidh gus botal cruinn a dhèanamh o phròifil."
+}
+},
+{
+"k": "Graphic Communication|Revolve",
+"gd": {
+"t": "Tionndadh timcheall ais (tionndaidh timcheall)",
+"s": "Obrachadh CAD a thionndaidheas pròifil timcheall axis gus foirm 3D a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: a dhol timcheall ann an cearcall.",
+"x": "Revolve leth-phròifil 360 ceum gus bobhla a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Revolved section",
+"gd": {
+"t": "Earrann thionndaidhte (revolved section)",
+"s": "Earrann far a bheil cumadh an ghearraidh air a thionndadh 90 ceum a-steach do phlèana an deilbh, agus air a tharraing air an t-sealladh.",
+"e": "Anns a’ Bheurla làitheil: is e dol timcheall a th’ ann an revolve.",
+"x": "Tha earrann thionndaidhte a’ sealltainn cumadh an spòic."
+}
+},
+{
+"k": "Graphic Communication|Revolved surface",
+"gd": {
+"t": "Uachdar tionndaidhte (revolved surface)",
+"s": "Uachdar a chaidh a dhèanamh le bhith a’ tionndadh lùb timcheall axis.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha uachdar tionndaidhte aig vàs."
+}
+}
+]

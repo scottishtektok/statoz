@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Mate",
+"term": "Mate",
+"simple": "In a 3D assembly, a constraint that brings two faces, axes or edges together so they touch.",
+"everyday": "In everyday English: a friend.",
+"example": "Mate the bottom face of the lid to the top face of the box."
+},
+{
+"k": "Graphic Communication|Mediated reality",
+"term": "Mediated reality",
+"simple": "Putting a realistic 3D model into a real photograph, matching the light and the viewpoint.",
+"everyday": "Not an everyday phrase.",
+"example": "Mediated reality shows the sofa in a photograph of the customer's room."
+},
+{
+"k": "Graphic Communication|Modelling history tree",
+"term": "Modelling history tree",
+"simple": "A list on the side of the screen that shows every sketch and feature in the order you made them.",
+"everyday": "In everyday English: a tree is a plant.",
+"example": "Click an item in the modelling history tree to edit it."
+},
+{
+"k": "Graphic Communication|Multi-section lofting",
+"term": "Multi-section lofting",
+"simple": "Making a 3D shape that blends smoothly through three or more profiles.",
+"everyday": "Not an everyday phrase.",
+"example": "Use multi-section lofting to model a bottle from three profiles."
+},
+{
+"k": "Graphic Communication|NURBS curve",
+"term": "NURBS curve",
+"simple": "A smooth mathematical curve controlled by points. It is used to design smooth curved shapes.",
+"everyday": "Not an everyday word. It is said \"nerbs\".",
+"example": "The designer draws a NURBS curve for the shape of the handle."
+},
+{
+"k": "Graphic Communication|Nominal size",
+"term": "Nominal size",
+"simple": "The basic size on a drawing, such as 6 mm, before the tolerance is added.",
+"everyday": "In everyday English: nominal can mean very small.",
+"example": "The nominal size of the hole is 20 mm."
+},
+{
+"k": "Graphic Communication|Nutritional traffic light label",
+"term": "Nutritional traffic light label",
+"simple": "A label on food packaging that uses green, amber and red to show the levels of fat, sugar and salt.",
+"everyday": "Not an everyday phrase.",
+"example": "The red traffic light label shows that the food is high in sugar."
+},
+{
+"k": "Graphic Communication|Off-set lithography",
+"term": "Off-set lithography",
+"simple": "A printing method for large numbers of copies. The ink goes from four printing plates (CMYK) onto rubber blankets and then onto the paper.",
+"everyday": "In everyday English: \"offset\" means to balance one thing against another.",
+"example": "Newspapers and magazines are printed by off-set lithography."
+},
+{
+"k": "Graphic Communication|Offset",
+"term": "Offset",
+"simple": "A CAD command that makes a parallel copy of a line, or a copy of a curve with the same centre, at a set distance.",
+"everyday": "In everyday English: to balance one thing against another.",
+"example": "Offset the outline by 2 mm to show the wall thickness."
+},
+{
+"k": "Graphic Communication|Offset lithography",
+"term": "Offset lithography",
+"simple": "A printing method for large numbers of copies. The ink goes from a printing plate onto a rubber blanket and then onto the paper.",
+"everyday": "In everyday English: \"offset\" means to balance one thing against another.",
+"example": "Magazines are printed by offset lithography."
+},
+{
+"k": "Graphic Communication|Open web joist",
+"term": "Open web joist",
+"simple": "A floor or roof beam made with a frame of wood and diagonal metal struts instead of a solid web.",
+"everyday": "Not an everyday phrase.",
+"example": "An open web joist lets pipes pass through it."
+},
+{
+"k": "Graphic Communication|Ordnance Survey (OS) map",
+"term": "Ordnance Survey (OS) map",
+"simple": "The official map of Great Britain made by the national mapping agency, called Ordnance Survey.",
+"everyday": "Not an everyday phrase.",
+"example": "The site plan is based on an Ordnance Survey map."
+},
+{
+"k": "Graphic Communication|Orphan",
+"term": "Orphan",
+"simple": "The first line of a paragraph left alone at the bottom of a page or column. It should be avoided.",
+"everyday": "In everyday English: a child whose parents have died.",
+"example": "The first line of the paragraph is alone at the bottom of the column. This is an orphan."
+},
+{
+"k": "Graphic Communication|Parametric surface patching",
+"term": "Parametric surface patching",
+"simple": "Making a smooth curved surface from four or more edge curves. You can change the curves to change the shape.",
+"everyday": "Not an everyday phrase.",
+"example": "The designer uses surface patching to make a smooth car bonnet."
+},
+{
+"k": "Graphic Communication|Perpendicularity tolerance",
+"term": "Perpendicularity tolerance",
+"simple": "A tolerance that says how close to 90 degrees a feature must be to a datum.",
+"everyday": "Not an everyday phrase.",
+"example": "The perpendicularity tolerance is 0.05 mm."
+},
+{
+"k": "Graphic Communication|Perspective",
+"term": "Perspective",
+"simple": "A drawing method that shows depth with lines that go back to one or more vanishing points.",
+"everyday": "In everyday English: a point of view, or an opinion.",
+"example": "A perspective drawing makes the street look as if it goes far away."
+},
+{
+"k": "Graphic Communication|Pivot window",
+"term": "Pivot window",
+"simple": "A window that opens by turning around a point in the middle of its sides.",
+"everyday": "In everyday English: to turn around a point.",
+"example": "The pivot window turns on its centre."
+},
+{
+"k": "Graphic Communication|Pixel density (PPI)",
+"term": "Pixel density (PPI)",
+"simple": "The number of pixels in one inch. A higher number of pixels per inch means a sharper image.",
+"everyday": "Not an everyday phrase.",
+"example": "A print image should be 300 pixels per inch."
+},
+{
+"k": "Graphic Communication|Plan",
+"term": "Plan",
+"simple": "A flat view of an object or building from directly above, as if you were looking down from the ceiling. It shows the shape on the ground.",
+"everyday": "In everyday English: an idea of what you will do.",
+"example": "The plan of a classroom shows the walls, the door and the desks from above."
+},
+{
+"k": "Graphic Communication|Plan view",
+"term": "Plan view",
+"simple": "Another name for the Plan: the view looking straight down from above. Use the word Plan in your course.",
+"everyday": "Same as everyday English.",
+"example": "The plan view is called the Plan."
+},
+{
+"k": "Graphic Communication|Planning department",
+"term": "Planning department",
+"simple": "The local council office that decides whether a building can be built.",
+"everyday": "Same as everyday English.",
+"example": "The planning department checks the site plan."
+},
+{
+"k": "Graphic Communication|Planometric drawing",
+"term": "Planometric drawing",
+"simple": "A 3D drawing made from a plan turned at an angle, with vertical lines projected up from it. It is often used for buildings.",
+"everyday": "Not an everyday word.",
+"example": "A planometric drawing shows the rooms of a house from above."
+},
+{
+"k": "Graphic Communication|Pre-flight",
+"term": "Pre-flight",
+"simple": "Checking a digital file before it goes to the printer. You check that the fonts, images, bleed, crop marks and colours are correct.",
+"everyday": "In everyday English: before a flight in an aeroplane.",
+"example": "Pre-flight the file to check that all the fonts are included."
+},
+{
+"k": "Graphic Communication|Pre-flighting",
+"term": "Pre-flighting",
+"simple": "Checking a digital file before it goes to the printer. You check that the fonts, images, bleed, crop marks and colours are correct.",
+"everyday": "In everyday English: before a flight in an aeroplane.",
+"example": "Pre-flighting found that one image had a low resolution."
+},
+{
+"k": "Graphic Communication|Pre-press",
+"term": "Pre-press",
+"simple": "The work done between finishing the design and starting to print, such as separating the colours into CMYK and making the printing plates.",
+"everyday": "Not an everyday word.",
+"example": "Pre-press makes sure the files are ready for the printer."
+},
+{
+"k": "Graphic Communication|Pre-press colour management",
+"term": "Pre-press colour management",
+"simple": "Setting up and checking colours so that the colours on the screen (RGB) match the printed colours (CMYK) as closely as possible.",
+"everyday": "Not an everyday phrase.",
+"example": "Colour management stops the red on the screen looking dull when it is printed."
+},
+{
+"k": "Graphic Communication|Print production workflow",
+"term": "Print production workflow",
+"simple": "The steps from the design to the finished print: layout, pre-press, proof, plate-making, printing and finishing.",
+"everyday": "Not an everyday phrase. A workflow is the order of the steps in a job.",
+"example": "The print production workflow ends with finishing, such as folding."
+},
+{
+"k": "Graphic Communication|Project edge",
+"term": "Project edge",
+"simple": "A CAD command that copies the edges of an existing model onto a sketch plane to use as reference lines.",
+"everyday": "In everyday English: \"project\" is a piece of planned work.",
+"example": "Project the edge of the face onto the new sketch plane."
+},
+{
+"k": "Graphic Communication|Projected geometry",
+"term": "Projected geometry",
+"simple": "Edges or faces of an existing part copied onto the current sketch plane to use as reference.",
+"everyday": "Not an everyday phrase.",
+"example": "The projected geometry shows the edge of the face below."
+},
+{
+"k": "Graphic Communication|Proof",
+"term": "Proof",
+"simple": "A trial print that is checked for mistakes before the final print run.",
+"everyday": "In everyday English: evidence that something is true.",
+"example": "Print a proof and check the spelling before the full print run."
+}
+]

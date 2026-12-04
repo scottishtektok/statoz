@@ -1,0 +1,802 @@
+[
+{
+"k": "Graphic Communication|Mirror",
+"term": "Mirror",
+"s": "A command that makes an exact copy of a shape on the other side of a line or plane, like a reflection.",
+"e": "In everyday English: a piece of glass that shows your reflection.",
+"x": "Mirror the left side of the sketch to make the right side.",
+"es_ref": "Simetría (espejo)"
+},
+{
+"k": "Graphic Communication|Mirror feature",
+"term": "Mirror feature",
+"s": "A CAD operation that makes a copy of a feature reflected across a plane or line.",
+"e": "In everyday English: a mirror is a piece of glass that shows your reflection.",
+"x": "Use the mirror feature to copy the hole to the other side.",
+"es_ref": "Operación de simetría"
+},
+{
+"k": "Graphic Communication|Model",
+"term": "Model",
+"s": "A 3D digital version of an object, or a physical test object. It is used to test and show a design.",
+"e": "In everyday English: a person who shows clothes, or a small copy of something.",
+"x": "Make a model of the chair from card.",
+"es_ref": "Modelo"
+},
+{
+"k": "Graphic Communication|Model space",
+"term": "Model space",
+"s": "The area in CAD where you make the model at its real size.",
+"e": "In everyday English: space for a person or toy model.",
+"x": "Make the part in model space at full size, then place the views on the drawing sheet.",
+"es_ref": "Espacio de modelo"
+},
+{
+"k": "Graphic Communication|Modelling edit",
+"term": "Modelling edit",
+"s": "Changing an existing feature in the model, such as the depth of an extrusion or the radius of a fillet.",
+"e": "Not an everyday phrase.",
+"x": "Make a modelling edit to change the plate from 5 mm to 8 mm thick.",
+"es_ref": "Edición del modelado"
+},
+{
+"k": "Graphic Communication|Modelling feature",
+"term": "Modelling feature",
+"s": "A 3D operation such as extrude, revolve, loft, sweep, hole, shell or fillet that builds a digital part.",
+"e": "Not an everyday phrase.",
+"x": "Extrude is a modelling feature.",
+"es_ref": "Operación de modelado"
+},
+{
+"k": "Graphic Communication|Modelling history tree",
+"term": "Modelling history tree",
+"s": "A list on the side of the screen that shows every sketch and feature in the order you made them.",
+"e": "In everyday English: a tree is a plant.",
+"x": "Click an item in the modelling history tree to edit it.",
+"es_ref": "Árbol de historial de modelado"
+},
+{
+"k": "Graphic Communication|Modelling plan",
+"term": "Modelling plan",
+"s": "A planned list of the sketches and features, in order, that you will use to build a model.",
+"e": "Not an everyday phrase.",
+"x": "The modelling plan starts with a rectangle extruded to 20 mm.",
+"es_ref": "Plan de modelado"
+},
+{
+"k": "Graphic Communication|Modelling tree",
+"term": "Modelling tree",
+"s": "A list of the sketches, features and operations in the order they were made.",
+"e": "In everyday English: a tree is a plant.",
+"x": "Right-click the feature in the modelling tree to edit it.",
+"es_ref": "Árbol de modelado"
+},
+{
+"k": "Graphic Communication|Monitor",
+"term": "Monitor",
+"s": "A screen used to see CAD models, DTP layouts and colour proofs.",
+"e": "In everyday English: to watch something carefully.",
+"x": "Calibrate the monitor so the colours are correct.",
+"es_ref": "Monitor"
+},
+{
+"k": "Graphic Communication|Multi-page format",
+"term": "Multi-page format",
+"s": "A layout with several connected pages, such as a magazine or a brochure. It uses master pages and a grid.",
+"e": "Same as everyday English: more than one page.",
+"x": "A magazine is a multi-page format.",
+"es_ref": "Formato de varias páginas"
+},
+{
+"k": "Graphic Communication|Network",
+"term": "Network",
+"s": "Computers linked together so people can share files, libraries and storage.",
+"e": "In everyday English: a group of people or things that are connected.",
+"x": "Save the file on the school network.",
+"es_ref": "Red"
+},
+{
+"k": "Graphic Communication|Nominal size",
+"term": "Nominal size",
+"s": "The basic size on a drawing, such as 6 mm, before the tolerance is added.",
+"e": "In everyday English: nominal can mean very small.",
+"x": "The nominal size of the hole is 20 mm.",
+"es_ref": "Medida nominal"
+},
+{
+"k": "Graphic Communication|Nutritional traffic light label",
+"term": "Nutritional traffic light label",
+"s": "A label on food packaging that uses green, amber and red to show the levels of fat, sugar and salt.",
+"e": "Not an everyday phrase.",
+"x": "The red traffic light label shows that the food is high in sugar.",
+"es_ref": "Etiqueta nutricional de semáforo"
+},
+{
+"k": "Graphic Communication|Oblique drawing",
+"term": "Oblique drawing",
+"s": "A 3D drawing method that shows the front face in true shape with the depth lines going back at an angle.",
+"e": "In everyday English: oblique means not straight.",
+"x": "An oblique drawing keeps the circles on the front face as circles.",
+"es_ref": "Dibujo oblicuo"
+},
+{
+"k": "Graphic Communication|Oblique projection",
+"term": "Oblique projection",
+"s": "A drawing method where the front face is shown in true shape and the depth goes back at an angle.",
+"e": "In everyday English: oblique means not straight.",
+"x": "An oblique projection shows the front of the cabinet in true shape.",
+"es_ref": "Proyección oblicua"
+},
+{
+"k": "Graphic Communication|Oblique view",
+"term": "Oblique view",
+"s": "A 3D drawing that shows the front face in true shape and the depth lines at 45 degrees.",
+"e": "In everyday English: indirect, not straight.",
+"x": "The oblique view shows the front of the cabinet with no distortion.",
+"es_ref": "Vista oblicua"
+},
+{
+"k": "Graphic Communication|Off-set lithography",
+"term": "Off-set lithography",
+"s": "A printing method for large numbers of copies. The ink goes from four printing plates (CMYK) onto rubber blankets and then onto the paper.",
+"e": "In everyday English: \"offset\" means to balance one thing against another.",
+"x": "Newspapers and magazines are printed by off-set lithography.",
+"es_ref": "Litografía offset"
+},
+{
+"k": "Graphic Communication|Offset",
+"term": "Offset",
+"s": "A CAD command that makes a parallel copy of a line, or a copy of a curve with the same centre, at a set distance.",
+"e": "In everyday English: to balance one thing against another.",
+"x": "Offset the outline by 2 mm to show the wall thickness.",
+"es_ref": "Equidistancia (offset)"
+},
+{
+"k": "Graphic Communication|One-point perspective",
+"term": "One-point perspective",
+"s": "A perspective drawing where all the lines going away meet at one vanishing point.",
+"e": "In everyday English: a perspective is a point of view.",
+"x": "A one-point perspective of a corridor shows one vanishing point.",
+"es_ref": "Perspectiva de un punto"
+},
+{
+"k": "Graphic Communication|Opacity",
+"term": "Opacity",
+"s": "How much an object blocks the light. Low opacity means you can see through it.",
+"e": "Not an everyday word. Opaque means you cannot see through it.",
+"x": "Set the opacity of the shape to 50 percent.",
+"es_ref": "Opacidad"
+},
+{
+"k": "Graphic Communication|Open web joist",
+"term": "Open web joist",
+"s": "A floor or roof beam made with a frame of wood and diagonal metal struts instead of a solid web.",
+"e": "Not an everyday phrase.",
+"x": "An open web joist lets pipes pass through it.",
+"es_ref": "Vigueta de alma abierta"
+},
+{
+"k": "Graphic Communication|Ordnance Survey (OS) map",
+"term": "Ordnance Survey (OS) map",
+"s": "The official map of Great Britain made by the national mapping agency, called Ordnance Survey.",
+"e": "Not an everyday phrase.",
+"x": "The site plan is based on an Ordnance Survey map.",
+"es_ref": "Mapa de Ordnance Survey (OS)"
+},
+{
+"k": "Graphic Communication|Orientate",
+"term": "Orientate",
+"s": "To turn a model or a view so that a chosen face looks towards the viewer.",
+"e": "Same as everyday English: to position yourself.",
+"x": "Orientate the model so the front face is the elevation.",
+"es_ref": "Orientar"
+},
+{
+"k": "Graphic Communication|Orphan",
+"term": "Orphan",
+"s": "The first line of a paragraph left alone at the bottom of a page or column. It should be avoided.",
+"e": "In everyday English: a child whose parents have died.",
+"x": "The first line of the paragraph is alone at the bottom of the column. This is an orphan.",
+"es_ref": "Línea huérfana"
+},
+{
+"k": "Graphic Communication|Orthographic projection",
+"term": "Orthographic projection",
+"s": "A way of showing a 3D object using flat views, drawn at right angles to each other, such as the elevation and the plan.",
+"e": "Not an everyday word.",
+"x": "Orthographic projection shows the exact shape and sizes of the part.",
+"es_ref": "Proyección ortográfica"
+},
+{
+"k": "Graphic Communication|Orthographic sketch",
+"term": "Orthographic sketch",
+"s": "A freehand or instrument drawing that shows an object using aligned views.",
+"e": "Not an everyday word.",
+"x": "Make an orthographic sketch of the plan and the elevation.",
+"es_ref": "Boceto ortográfico"
+},
+{
+"k": "Graphic Communication|Orthographic view",
+"term": "Orthographic view",
+"s": "A flat view of an object in orthographic projection. In your course the views are called elevation, plan and end elevation.",
+"e": "Not an everyday word.",
+"x": "The plan is an orthographic view from above.",
+"es_ref": "Vista ortográfica"
+},
+{
+"k": "Graphic Communication|Output",
+"term": "Output",
+"s": "The finished drawing, render, PDF or 3D print that a computer system produces.",
+"e": "Same as everyday English: what is produced.",
+"x": "The output is a printed A3 drawing.",
+"es_ref": "Salida"
+},
+{
+"k": "Graphic Communication|Output device",
+"term": "Output device",
+"s": "Hardware that shows or makes information from a computer, such as a monitor, printer or plotter.",
+"e": "Not an everyday phrase.",
+"x": "A printer is an output device.",
+"es_ref": "Dispositivo de salida"
+},
+{
+"k": "Graphic Communication|Oversized (OS) paper",
+"term": "Oversized (OS) paper",
+"s": "Paper that is bigger than the final page size. The printer prints the bleed, crop marks and registration marks on it, then trims it down. SRA3 is used for A3.",
+"e": "In everyday English: oversized means too big.",
+"x": "An A3 poster is printed on SRA3 paper so there is room for the bleed and the crop marks.",
+"es_ref": "Papel sobredimensionado (OS)"
+},
+{
+"k": "Graphic Communication|Page orientation",
+"term": "Page orientation",
+"s": "Whether the page is vertical (portrait) or horizontal (landscape).",
+"e": "In everyday English: orientation can mean the direction you are facing.",
+"x": "Change the page orientation to landscape.",
+"es_ref": "Orientación de página"
+},
+{
+"k": "Graphic Communication|Page size",
+"term": "Page size",
+"s": "The size of the page, such as A4, A3 or A5.",
+"e": "Not an everyday phrase.",
+"x": "Set the page size to A4.",
+"es_ref": "Tamaño de página"
+},
+{
+"k": "Graphic Communication|Paper",
+"term": "Paper",
+"s": "Sheets used for drawing or printing, in ISO A sizes and different weights (gsm).",
+"e": "Same as everyday English.",
+"x": "Print the drawing on A3 paper.",
+"es_ref": "Papel"
+},
+{
+"k": "Graphic Communication|Paperless office",
+"term": "Paperless office",
+"s": "A way of working where drawings and documents are shared on computers instead of on paper.",
+"e": "Not an everyday phrase.",
+"x": "A paperless office saves paper and printing.",
+"es_ref": "Oficina sin papel"
+},
+{
+"k": "Graphic Communication|Parabola",
+"term": "Parabola",
+"s": "A curve made when a plane cuts a cone parallel to its sloping side.",
+"e": "Not an everyday word.",
+"x": "The cross-section of a satellite dish is a parabola.",
+"es_ref": "Parábola"
+},
+{
+"k": "Graphic Communication|Parallel",
+"term": "Parallel",
+"s": "Lines or faces that are always the same distance apart and never meet.",
+"e": "Same as everyday English.",
+"x": "The top and bottom edges of the rectangle are parallel.",
+"es_ref": "Paralelo"
+},
+{
+"k": "Graphic Communication|Parallel dimensioning",
+"term": "Parallel dimensioning",
+"s": "Placing several dimensions side by side. All of them start from the same line.",
+"e": "Not an everyday phrase.",
+"x": "Parallel dimensioning measures all the holes from the left edge.",
+"es_ref": "Acotación en paralelo"
+},
+{
+"k": "Graphic Communication|Parametric modelling",
+"term": "Parametric modelling",
+"s": "Making a model whose sizes and links are controlled by values you can edit. When you change a value, the model updates.",
+"e": "Not an everyday phrase. A parameter is a value that can change.",
+"x": "Change the hole diameter from 8 mm to 10 mm and the whole model updates.",
+"es_ref": "Modelado paramétrico"
+},
+{
+"k": "Graphic Communication|Part section",
+"term": "Part section",
+"s": "A section where only a small area is cut away to show a detail inside.",
+"e": "In everyday English: a part is one piece of something.",
+"x": "The part section shows the bolt inside the hole.",
+"es_ref": "Sección parcial (de una zona)"
+},
+{
+"k": "Graphic Communication|Partial cut",
+"term": "Partial cut",
+"s": "Removing only part of a model or view to show detail inside while keeping the outside.",
+"e": "Not an everyday phrase.",
+"x": "A partial cut shows the screw inside the case.",
+"es_ref": "Corte parcial"
+},
+{
+"k": "Graphic Communication|Partial section",
+"term": "Partial section",
+"s": "A section that shows only a selected part as cut away to show detail inside.",
+"e": "In everyday English: partial means not complete.",
+"x": "The partial section shows the screw thread only.",
+"es_ref": "Sección parcial"
+},
+{
+"k": "Graphic Communication|Paste",
+"term": "Paste",
+"s": "To put copied or cut text, pictures or shapes into a layout.",
+"e": "In everyday English: a soft, sticky mixture, like glue.",
+"x": "Copy the logo and paste it onto the next page.",
+"es_ref": "Pegar"
+},
+{
+"k": "Graphic Communication|PCD",
+"term": "PCD",
+"s": "Pitch circle diameter. The diameter of an imaginary circle through the centres of a ring of holes.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "The four bolt holes are on a 50 mm PCD.",
+"es_ref": "PCD"
+},
+{
+"k": "Graphic Communication|PDF",
+"term": "PDF",
+"s": "Portable Document Format. A file type that keeps the layout of a page the same on any device.",
+"e": "Not an everyday word. It is said by saying each letter.",
+"x": "Save the drawing as a PDF to send to the client.",
+"es_ref": "PDF"
+},
+{
+"k": "Graphic Communication|Pencil",
+"term": "Pencil",
+"s": "A drawing tool with a lead of different hardnesses, from hard (H) to soft (B).",
+"e": "Same as everyday English.",
+"x": "Use a hard H pencil for construction lines.",
+"es_ref": "Lápiz"
+},
+{
+"k": "Graphic Communication|Perpendicular",
+"term": "Perpendicular",
+"s": "Meeting or crossing at exactly 90 degrees.",
+"e": "Not an everyday word.",
+"x": "The wall is perpendicular to the base.",
+"es_ref": "Perpendicular"
+},
+{
+"k": "Graphic Communication|Perpendicular constraint",
+"term": "Perpendicular constraint",
+"s": "A sketch rule that keeps two lines at 90 degrees to each other.",
+"e": "In everyday English: a constraint is a limit.",
+"x": "Apply a perpendicular constraint between the two lines.",
+"es_ref": "Restricción de perpendicularidad"
+},
+{
+"k": "Graphic Communication|Perspective",
+"term": "Perspective",
+"s": "A drawing method that shows depth with lines that go back to one or more vanishing points.",
+"e": "In everyday English: a point of view, or an opinion.",
+"x": "A perspective drawing makes the street look as if it goes far away.",
+"es_ref": "Perspectiva"
+},
+{
+"k": "Graphic Communication|Perspective convergence",
+"term": "Perspective convergence",
+"s": "Parallel lines that seem to meet at a vanishing point in a perspective drawing.",
+"e": "Not an everyday phrase.",
+"x": "The railway lines show perspective convergence.",
+"es_ref": "Convergencia en perspectiva"
+},
+{
+"k": "Graphic Communication|Perspective drawing",
+"term": "Perspective drawing",
+"s": "A realistic 3D drawing where parallel lines going away seem to meet at a vanishing point.",
+"e": "In everyday English: a point of view or opinion.",
+"x": "A perspective drawing of the room shows how it looks to a viewer.",
+"es_ref": "Dibujo en perspectiva"
+},
+{
+"k": "Graphic Communication|Pictorial view",
+"term": "Pictorial view",
+"s": "A 3D-style drawing that shows three faces of an object, such as an isometric, oblique, planometric or perspective drawing.",
+"e": "In everyday English: relating to pictures.",
+"x": "An isometric drawing is a pictorial view.",
+"es_ref": "Vista pictórica"
+},
+{
+"k": "Graphic Communication|Pivot window",
+"term": "Pivot window",
+"s": "A window that opens by turning around a point in the middle of its sides.",
+"e": "In everyday English: to turn around a point.",
+"x": "The pivot window turns on its centre.",
+"es_ref": "Ventana pivotante"
+},
+{
+"k": "Graphic Communication|Pixel",
+"term": "Pixel",
+"s": "The smallest square of colour in a raster image.",
+"e": "Not an everyday word.",
+"x": "The image is 800 pixels wide.",
+"es_ref": "Píxel"
+},
+{
+"k": "Graphic Communication|Pixel density (PPI)",
+"term": "Pixel density (PPI)",
+"s": "The number of pixels in one inch. A higher number of pixels per inch means a sharper image.",
+"e": "Not an everyday phrase.",
+"x": "A print image should be 300 pixels per inch.",
+"es_ref": "Densidad de píxeles (PPI)"
+},
+{
+"k": "Graphic Communication|Placeholder text",
+"term": "Placeholder text",
+"s": "Temporary text put in a text frame to show the font, the alignment and the column layout before the real text is ready.",
+"e": "In everyday English: a placeholder is something that holds a place for another thing.",
+"x": "Use placeholder text to test the layout.",
+"es_ref": "Texto de relleno"
+},
+{
+"k": "Graphic Communication|Plan",
+"term": "Plan",
+"s": "A flat view of an object or building from directly above, as if you were looking down from the ceiling. It shows the shape on the ground.",
+"e": "In everyday English: an idea of what you will do.",
+"x": "The plan of a classroom shows the walls, the door and the desks from above.",
+"es_ref": "Planta"
+},
+{
+"k": "Graphic Communication|Plan view",
+"term": "Plan view",
+"s": "Another name for the Plan: the view looking straight down from above. Use the word Plan in your course.",
+"e": "Same as everyday English.",
+"x": "The plan view is also called the plan.",
+"es_ref": "Vista en planta"
+},
+{
+"k": "Graphic Communication|Plane",
+"term": "Plane",
+"s": "A flat surface in a CAD program. You choose a plane first, such as the front plane, and then draw your 2D sketch on it.",
+"e": "In everyday English: an aeroplane, or a tool for smoothing wood.",
+"x": "Select the front plane, draw a circle on it, then extrude the circle to make a cylinder.",
+"es_ref": "Plano (de trabajo)"
+},
+{
+"k": "Graphic Communication|Plane surface",
+"term": "Plane surface",
+"s": "A completely flat surface on a solid.",
+"e": "In everyday English: a plane is an aeroplane.",
+"x": "The top of a cube is a plane surface.",
+"es_ref": "Superficie plana"
+},
+{
+"k": "Graphic Communication|Planning department",
+"term": "Planning department",
+"s": "The local council office that decides whether a building can be built.",
+"e": "Same as everyday English.",
+"x": "The planning department checks the site plan.",
+"es_ref": "Departamento de urbanismo"
+},
+{
+"k": "Graphic Communication|Planometric drawing",
+"term": "Planometric drawing",
+"s": "A 3D drawing made from a plan turned at an angle, with vertical lines projected up from it. It is often used for buildings.",
+"e": "Not an everyday word.",
+"x": "A planometric drawing shows the rooms of a house from above.",
+"es_ref": "Dibujo planométrico"
+},
+{
+"k": "Graphic Communication|Planometric projection",
+"term": "Planometric projection",
+"s": "A drawing method that shows a plan view with vertical lines projected up.",
+"e": "Not an everyday word.",
+"x": "A planometric projection shows the layout of the rooms in 3D.",
+"es_ref": "Proyección planométrica"
+},
+{
+"k": "Graphic Communication|Planometric view",
+"term": "Planometric view",
+"s": "A 3D view made from a plan turned at an angle, with vertical lines projected up from it.",
+"e": "Not an everyday word.",
+"x": "The planometric view shows the shop layout.",
+"es_ref": "Vista planométrica"
+},
+{
+"k": "Graphic Communication|Plotter",
+"term": "Plotter",
+"s": "A large printer that prints big drawings, such as A1 and A0 sheets.",
+"e": "Not an everyday word.",
+"x": "The architect prints the site plan on a plotter.",
+"es_ref": "Trazador (plotter)"
+},
+{
+"k": "Graphic Communication|PNG",
+"term": "PNG",
+"s": "A file type (.png) that keeps all the detail and can have a transparent background. It is good for logos.",
+"e": "Not an everyday word. It is said by saying each letter, or \"ping\".",
+"x": "Save the logo as a PNG so the background is transparent.",
+"es_ref": "PNG"
+},
+{
+"k": "Graphic Communication|Point of sale (POS)",
+"term": "Point of sale (POS)",
+"s": "The place in a shop where people pay. It is used for displays and packaging designed to be seen there.",
+"e": "Not an everyday phrase.",
+"x": "A point of sale display is placed next to the till.",
+"es_ref": "Punto de venta (POS)"
+},
+{
+"k": "Graphic Communication|Portrait",
+"term": "Portrait",
+"s": "A page that is taller than it is wide. It is vertical.",
+"e": "In everyday English: a painting or photograph of a person.",
+"x": "The letter is set in portrait orientation.",
+"es_ref": "Vertical (retrato)"
+},
+{
+"k": "Graphic Communication|Pre-flight",
+"term": "Pre-flight",
+"s": "Checking a digital file before it goes to the printer. You check that the fonts, images, bleed, crop marks and colours are correct.",
+"e": "In everyday English: before a flight in an aeroplane.",
+"x": "Pre-flight the file to check that all the fonts are included.",
+"es_ref": "Revisión previa (pre-flight)"
+},
+{
+"k": "Graphic Communication|Pre-press",
+"term": "Pre-press",
+"s": "The work done between finishing the design and starting to print, such as separating the colours into CMYK and making the printing plates.",
+"e": "Not an everyday word.",
+"x": "Pre-press makes sure the files are ready for the printer.",
+"es_ref": "Preimpresión"
+},
+{
+"k": "Graphic Communication|Pre-press proof",
+"term": "Pre-press proof",
+"s": "A trial print made before the final print run. You check the layout, the text and the colour for mistakes.",
+"e": "Not an everyday phrase.",
+"x": "The client checks the pre-press proof and signs it off.",
+"es_ref": "Prueba de preimpresión"
+},
+{
+"k": "Graphic Communication|Preliminary graphic",
+"term": "Preliminary graphic",
+"s": "An early freehand sketch, thumbnail or mood board used to explore ideas.",
+"e": "In everyday English: preliminary means coming first.",
+"x": "A thumbnail is a preliminary graphic.",
+"es_ref": "Gráfico preliminar"
+},
+{
+"k": "Graphic Communication|Preliminary graphics",
+"term": "Preliminary graphics",
+"s": "Early graphics that explore and develop ideas in response to a brief.",
+"e": "In everyday English: preliminary means coming first.",
+"x": "Thumbnail sketches are preliminary graphics.",
+"es_ref": "Gráficos preliminares"
+},
+{
+"k": "Graphic Communication|Presentation",
+"term": "Presentation",
+"s": "Showing a finished design to a client or audience using drawings, renders or models.",
+"e": "In everyday English: giving a talk.",
+"x": "The presentation shows the render of the product.",
+"es_ref": "Presentación"
+},
+{
+"k": "Graphic Communication|Primitive",
+"term": "Primitive",
+"s": "A basic ready-made 3D shape, such as a cube or a cylinder, used as a starting point.",
+"e": "In everyday English: very simple or very old.",
+"x": "Start with a box primitive and then cut it into shape.",
+"es_ref": "Primitiva"
+},
+{
+"k": "Graphic Communication|Printer",
+"term": "Printer",
+"s": "A machine that prints digital text and graphics onto paper or other material.",
+"e": "Same as everyday English.",
+"x": "A laser printer prints the proof.",
+"es_ref": "Impresora"
+},
+{
+"k": "Graphic Communication|Prism",
+"term": "Prism",
+"s": "A solid with two matching parallel ends and flat sides that join them.",
+"e": "In everyday English: a glass shape that splits light into colours.",
+"x": "A triangular prism has two triangle ends.",
+"es_ref": "Prisma"
+},
+{
+"k": "Graphic Communication|Product",
+"term": "Product",
+"s": "A manufactured item or publication made to meet a need.",
+"e": "Same as everyday English: something that is made and sold.",
+"x": "The product is a new water bottle.",
+"es_ref": "Producto"
+},
+{
+"k": "Graphic Communication|Production graphic",
+"term": "Production graphic",
+"s": "A detailed drawing, such as a dimensioned orthographic view or section, used to make or build the product.",
+"e": "In everyday English: production means making something.",
+"x": "The dimensioned elevation is a production graphic.",
+"es_ref": "Gráfico de producción"
+},
+{
+"k": "Graphic Communication|Production graphics",
+"term": "Production graphics",
+"s": "Graphics that show the information needed to make or produce a design.",
+"e": "In everyday English: production means making something.",
+"x": "An orthographic drawing with dimensions is a production graphic.",
+"es_ref": "Gráficos de producción"
+},
+{
+"k": "Graphic Communication|Profile",
+"term": "Profile",
+"s": "A closed 2D outline sketched in CAD, before it is extruded, revolved or swept.",
+"e": "In everyday English: the side view of a face, or a description of a person.",
+"x": "Draw the profile of the cross-section, then extrude it.",
+"es_ref": "Perfil"
+},
+{
+"k": "Graphic Communication|Project edge",
+"term": "Project edge",
+"s": "A CAD command that copies the edges of an existing model onto a sketch plane to use as reference lines.",
+"e": "In everyday English: \"project\" is a piece of planned work.",
+"x": "Project the edge of the face onto the new sketch plane.",
+"es_ref": "Proyectar arista"
+},
+{
+"k": "Graphic Communication|Projected geometry",
+"term": "Projected geometry",
+"s": "Edges or faces of an existing part copied onto the current sketch plane to use as reference.",
+"e": "Not an everyday phrase.",
+"x": "The projected geometry shows the edge of the face below.",
+"es_ref": "Geometría proyectada"
+},
+{
+"k": "Graphic Communication|Projection",
+"term": "Projection",
+"s": "A method of transferring points and edges from a 3D object onto a flat drawing.",
+"e": "In everyday English: a forecast, or showing a picture on a wall.",
+"x": "Projection lines join the elevation to the plan.",
+"es_ref": "Proyección"
+},
+{
+"k": "Graphic Communication|Projection symbol",
+"term": "Projection symbol",
+"s": "A standard symbol on a drawing that shows whether it is first-angle or third-angle projection.",
+"e": "Not an everyday phrase.",
+"x": "The projection symbol is in the title block.",
+"es_ref": "Símbolo de proyección"
+},
+{
+"k": "Graphic Communication|Promotional activity",
+"term": "Promotional activity",
+"s": "Actions that advertise a product, such as posters, flyers, packaging and vehicle wraps.",
+"e": "Not an everyday phrase. A promotion is advertising or a special offer.",
+"x": "A poster campaign is a promotional activity.",
+"es_ref": "Actividad promocional"
+},
+{
+"k": "Graphic Communication|Promotional display",
+"term": "Promotional display",
+"s": "A visual arrangement that advertises a product or an event.",
+"e": "In everyday English: promotion means advertising.",
+"x": "A shop window is a promotional display.",
+"es_ref": "Expositor promocional"
+},
+{
+"k": "Graphic Communication|Promotional graphic",
+"term": "Promotional graphic",
+"s": "An eye-catching graphic, such as a poster, packaging or an advert, that is made to promote a product.",
+"e": "In everyday English: promotion means advertising.",
+"x": "The poster is a promotional graphic.",
+"es_ref": "Gráfico promocional"
+},
+{
+"k": "Graphic Communication|Promotional graphics",
+"term": "Promotional graphics",
+"s": "Graphics that promote or present a product, service or idea to an audience.",
+"e": "In everyday English: promotion means advertising.",
+"x": "A poster is a promotional graphic.",
+"es_ref": "Gráficos promocionales"
+},
+{
+"k": "Graphic Communication|Proof",
+"term": "Proof",
+"s": "A trial print that is checked for mistakes before the final print run.",
+"e": "In everyday English: evidence that something is true.",
+"x": "Print a proof and check the spelling before the full print run.",
+"es_ref": "Prueba (proof)"
+},
+{
+"k": "Graphic Communication|Proportion",
+"term": "Proportion",
+"s": "The size of one part compared with another part or with the whole.",
+"e": "In everyday English: a part of a whole, such as a percentage.",
+"x": "The logo is in good proportion to the poster.",
+"es_ref": "Proporción"
+},
+{
+"k": "Graphic Communication|Proposal",
+"term": "Proposal",
+"s": "A design idea shown with sketches, CAD models and notes to explain how it solves the brief.",
+"e": "In everyday English: a suggestion, or asking someone to marry you.",
+"x": "The proposal includes a render and a section.",
+"es_ref": "Propuesta"
+},
+{
+"k": "Graphic Communication|Protocol",
+"term": "Protocol",
+"s": "An agreed set of rules for naming, storing and formatting shared design files.",
+"e": "In everyday English: official rules of behaviour.",
+"x": "The protocol says each file name must include the date.",
+"es_ref": "Protocolo"
+},
+{
+"k": "Graphic Communication|Protractor",
+"term": "Protractor",
+"s": "A half-circle tool marked in degrees. It is used to measure and draw angles.",
+"e": "Not an everyday word.",
+"x": "Use a protractor to draw an angle of 60 degrees.",
+"es_ref": "Transportador"
+},
+{
+"k": "Graphic Communication|Proximity",
+"term": "Proximity",
+"s": "Placing items close together to show that they belong together.",
+"e": "In everyday English: being near something.",
+"x": "The photograph and its caption are close together, using proximity.",
+"es_ref": "Proximidad"
+},
+{
+"k": "Graphic Communication|Publication",
+"term": "Publication",
+"s": "A printed or digital multi-page work, such as a magazine, brochure or book.",
+"e": "Same as everyday English.",
+"x": "A magazine is a publication.",
+"es_ref": "Publicación"
+},
+{
+"k": "Graphic Communication|Pull quote",
+"term": "Pull quote",
+"s": "A short, important sentence taken from the article and printed in large type to catch the reader's attention.",
+"e": "Not an everyday phrase.",
+"x": "A pull quote in large italic type sits between the two columns.",
+"es_ref": "Cita destacada"
+},
+{
+"k": "Graphic Communication|Purpose",
+"term": "Purpose",
+"s": "The reason a graphic is made: preliminary (explore), production (make), promotional (advertise) or informational (inform).",
+"e": "Same as everyday English: the reason for something.",
+"x": "The purpose of the poster is to advertise the concert.",
+"es_ref": "Propósito"
+},
+{
+"k": "Graphic Communication|Pyramid",
+"term": "Pyramid",
+"s": "A 3D solid with a flat polygon base and triangle sides that meet at a point at the top.",
+"e": "Same as everyday English: the shape of the Egyptian pyramids.",
+"x": "A square-based pyramid has four triangle faces and a square base.",
+"es_ref": "Pirámide"
+},
+{
+"k": "Graphic Communication|Radial array",
+"term": "Radial array",
+"s": "A CAD pattern that repeats a feature around a centre point or axis.",
+"e": "In everyday English: an array is a group of things.",
+"x": "Make a radial array of eight holes around the centre.",
+"es_ref": "Matriz polar"
+}
+]

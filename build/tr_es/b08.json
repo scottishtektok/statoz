@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Symbol",
+"es": {
+"t": "Símbolo",
+"s": "Una imagen o señal sencilla con un significado acordado, como el símbolo de proyección de un dibujo.",
+"e": "En inglés cotidiano: una señal que representa algo.",
+"x": "El símbolo de proyección muestra la proyección en tercer diedro."
+}
+},
+{
+"k": "Graphic Communication|Tangency",
+"es": {
+"t": "Tangencia",
+"s": "Un encuentro suave de dos curvas, o de una curva y una línea, en un punto, sin esquina.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La tangencia hace que la línea pase con suavidad al arco."
+}
+},
+{
+"k": "Graphic Communication|Tangent",
+"es": {
+"t": "Tangente",
+"s": "Una línea recta que toca una curva en un punto y tiene la misma dirección que la curva en ese punto.",
+"e": "En inglés cotidiano: salirse del tema principal al hablar.",
+"x": "Dibuja una tangente al círculo en el punto A."
+}
+},
+{
+"k": "Graphic Communication|Tangent constraint",
+"es": {
+"t": "Restricción de tangencia",
+"s": "Una regla de croquis que hace que una curva y una línea, o dos curvas, se toquen con suavidad en un punto.",
+"e": "En inglés cotidiano: una «tangent» también es un tema secundario en una conversación.",
+"x": "Aplica una restricción de tangencia entre la línea y el arco."
+}
+},
+{
+"k": "Graphic Communication|Taper",
+"es": {
+"t": "Conicidad (taper)",
+"s": "Un cambio gradual del ancho o del diámetro a lo largo de una forma, con un lado inclinado.",
+"e": "En inglés cotidiano: estrecharse en un extremo, o una vela fina.",
+"x": "Aplica conicidad a la extrusión para que la parte superior sea más estrecha que la base."
+}
+},
+{
+"k": "Graphic Communication|Technical pen",
+"es": {
+"t": "Bolígrafo técnico",
+"s": "Un bolígrafo de dibujo que traza líneas exactamente del mismo grosor, como 0,25 mm o 0,5 mm.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Usa un bolígrafo técnico de 0,5 mm para dibujar el contorno."
+}
+},
+{
+"k": "Graphic Communication|Text box",
+"es": {
+"t": "Cuadro de texto",
+"s": "Un marco de una página de autoedición que contiene texto. Se puede mover y cambiar de tamaño.",
+"e": "Igual que en inglés cotidiano: una caja para texto.",
+"x": "Dibuja un cuadro de texto y escribe el título dentro."
+}
+},
+{
+"k": "Graphic Communication|Text wrap",
+"es": {
+"t": "Ajuste de texto",
+"s": "Texto que fluye alrededor del borde de una imagen o forma en lugar de ir encima.",
+"e": "En inglés cotidiano: envolver un regalo con papel.",
+"x": "Activa el ajuste de texto para que el párrafo fluya alrededor de la fotografía."
+}
+},
+{
+"k": "Graphic Communication|Texture",
+"es": {
+"t": "Textura",
+"s": "La rugosidad, el veteado o el dibujo de una superficie, como madera, metal, tela u hormigón.",
+"e": "Igual que en inglés cotidiano: cómo se siente algo al tacto.",
+"x": "Aplica una textura de madera a la mesa."
+}
+},
+{
+"k": "Graphic Communication|Texture map",
+"es": {
+"t": "Mapa de textura",
+"s": "Una imagen que se envuelve alrededor de un modelo 3D para que parezca un material.",
+"e": "En inglés cotidiano: un «map» muestra lugares.",
+"x": "Aplica un mapa de textura de ladrillo a la pared."
+}
+},
+{
+"k": "Graphic Communication|Texture tessellation",
+"es": {
+"t": "Teselado de textura",
+"s": "Hacer una imagen de textura de modo que su borde superior coincida con el inferior y el izquierdo con el derecho. Se repite sin que se vea la unión.",
+"e": "No es una expresión de uso cotidiano. Una «tessellation» es un patrón de teselas que se repite.",
+"x": "Una textura de ladrillo teselada cubre toda la pared sin uniones."
+}
+},
+{
+"k": "Graphic Communication|Textured fill",
+"es": {
+"t": "Relleno con textura",
+"s": "Un patrón de superficie o una textura que se repite dentro de una forma, en lugar de un color liso.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un relleno con textura de veta de madera en el rectángulo."
+}
+},
+{
+"k": "Graphic Communication|Third-angle projection",
+"es": {
+"t": "Proyección en tercer diedro",
+"s": "La forma estándar del Reino Unido de colocar las vistas ortográficas. La planta se dibuja encima del alzado y el alzado lateral se dibuja a su derecha.",
+"e": "En inglés cotidiano: un «angle» es el espacio entre dos líneas.",
+"x": "El dibujo usa la proyección en tercer diedro, así que la planta está encima del alzado."
+}
+},
+{
+"k": "Graphic Communication|Thumbnail",
+"es": {
+"t": "Boceto en miniatura (thumbnail)",
+"s": "Un boceto muy pequeño, rápido y esquemático que se usa para probar muchas ideas de maquetación con rapidez.",
+"e": "En inglés cotidiano: un «thumbnail» también es la imagen pequeña que se muestra de un vídeo, o la uña del pulgar.",
+"x": "Dibuja seis bocetos en miniatura de la maquetación del cartel en cinco minutos."
+}
+},
+{
+"k": "Graphic Communication|TIFF",
+"es": {
+"t": "TIFF",
+"s": "Un tipo de archivo de alta calidad (.tiff) que conserva todo el detalle. Se usa para imprimir.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Guarda la imagen como TIFF para la imprenta."
+}
+},
+{
+"k": "Graphic Communication|Title",
+"es": {
+"t": "Título",
+"s": "El nombre principal de una publicación, un cartel o un dibujo técnico.",
+"e": "En inglés cotidiano: el nombre de un libro, o una palabra como Mr o Dr.",
+"x": "El título está en el cajetín del dibujo."
+}
+},
+{
+"k": "Graphic Communication|Title block",
+"es": {
+"t": "Cajetín",
+"s": "Un recuadro de un dibujo con el título, la escala, la fecha, el nombre de quien dibuja y otra información.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El cajetín muestra que el dibujo está a escala 1:2."
+}
+},
+{
+"k": "Graphic Communication|Tolerance",
+"es": {
+"t": "Tolerancia",
+"s": "La cantidad en que una medida puede ser mayor o menor que la medida del dibujo. Las piezas fuera de este intervalo no se aceptan.",
+"e": "En inglés cotidiano: ser paciente con cosas o personas que no te gustan.",
+"x": "Un agujero mide 20 mm con una tolerancia de más o menos 0,5 mm. Cualquier agujero de 19,5 mm a 20,5 mm es correcto."
+}
+},
+{
+"k": "Graphic Communication|Tolerance dimension",
+"es": {
+"t": "Cota con tolerancia",
+"s": "Una cota que incluye la variación permitida, como 20 ± 0,5 mm.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La cota con tolerancia es 20 ± 0,5 mm."
+}
+},
+{
+"k": "Graphic Communication|Tone",
+"es": {
+"t": "Tono (color con gris)",
+"s": "Un color al que se ha añadido gris. El color se ve más suave, más apagado y menos vivo que el color puro.",
+"e": "En inglés cotidiano: el sonido de una voz, o el ánimo de un mensaje.",
+"x": "Mezcla rojo puro con pintura gris para hacer un rojo suave y apagado. Esto es un tono de rojo."
+}
+},
+{
+"k": "Graphic Communication|Tongue and groove (T&G)",
+"es": {
+"t": "Machihembrado",
+"s": "Una unión en la que una tira saliente (lengüeta) encaja en una ranura. Se usa para tarimas y paneles de pared.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Las tablas del suelo usan una unión machihembrada."
+}
+},
+{
+"k": "Graphic Communication|Top-down modelling",
+"es": {
+"t": "Modelado de arriba abajo",
+"s": "Hacer las piezas dentro del ensamblaje, de modo que la forma de una pieza se basa en las otras.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "En el modelado de arriba abajo, la tapa se dimensiona para encajar en la caja dentro del ensamblaje."
+}
+},
+{
+"k": "Graphic Communication|Tracing paper",
+"es": {
+"t": "Papel de calco",
+"s": "Papel fino y transparente que se coloca sobre un dibujo para calcarlo o desarrollarlo.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Coloca papel de calco sobre el boceto y dibuja una versión nueva."
+}
+},
+{
+"k": "Graphic Communication|Tracking",
+"es": {
+"t": "Tracking (espaciado entre letras)",
+"s": "Cambiar el espacio entre todas las letras de una palabra, una línea o un párrafo a la vez. Más tracking hace que el texto se vea ancho y abierto.",
+"e": "En inglés cotidiano: seguir a alguien, o comprobar dónde está un paquete.",
+"x": "El diseñador añade más tracking al título para que cada letra quede más separada."
+}
+},
+{
+"k": "Graphic Communication|Transparency",
+"es": {
+"t": "Transparencia",
+"s": "Hacer que una forma, una capa o un material sea en parte transparente, para que se vean los objetos de detrás.",
+"e": "En inglés cotidiano: ser honesto y abierto.",
+"x": "Aumenta la transparencia de la forma para que se vea la fotografía a través de ella."
+}
+},
+{
+"k": "Graphic Communication|Trapped white space",
+"es": {
+"t": "Espacio en blanco atrapado",
+"s": "Un hueco vacío no planificado rodeado de texto e imágenes. Parece un agujero en la maquetación.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El hueco entre la imagen y la cita destacada es un espacio en blanco atrapado. Mueve la imagen para solucionarlo."
+}
+},
+{
+"k": "Graphic Communication|Trim",
+"es": {
+"t": "Recortar (trim)",
+"s": "Un comando de CAD que quita parte de una línea o curva hasta donde cruza otra línea.",
+"e": "En inglés cotidiano: cortar una pequeña cantidad de algo.",
+"x": "Recorta la parte sobrante de la línea dentro del círculo."
+}
+},
+{
+"k": "Graphic Communication|Trim size",
+"es": {
+"t": "Tamaño final (trim size)",
+"s": "El tamaño final de la página impresa después de recortar el papel.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El tamaño final del folleto es A5."
+}
+},
+{
+"k": "Graphic Communication|True length",
+"es": {
+"t": "Longitud real",
+"s": "La longitud verdadera de una arista inclinada, que se obtiene con una proyección que la muestra a tamaño completo.",
+"e": "En inglés cotidiano: «true» significa correcto.",
+"x": "Una vista auxiliar muestra la longitud real de la arista inclinada."
+}
+},
+{
+"k": "Graphic Communication|True shape",
+"es": {
+"t": "Forma real",
+"s": "La forma y el tamaño verdaderos de una cara, mostrados sin acortamiento.",
+"e": "En inglés cotidiano: la forma verdadera.",
+"x": "Una vista auxiliar muestra la forma real de la cara inclinada."
+}
+},
+{
+"k": "Graphic Communication|Two-point perspective",
+"es": {
+"t": "Perspectiva de dos puntos de fuga",
+"s": "Un dibujo en perspectiva en el que dos conjuntos de líneas que se alejan se encuentran en dos puntos de fuga.",
+"e": "En inglés cotidiano: una «perspective» es un punto de vista.",
+"x": "Una perspectiva de dos puntos de fuga muestra un edificio desde una esquina."
+}
+},
+{
+"k": "Graphic Communication|Type hierarchy",
+"es": {
+"t": "Jerarquía tipográfica",
+"s": "Usar distintos tamaños y grosores de letra para mostrar qué texto es más importante. El lector ve primero el titular, luego el subtítulo y después el texto del cuerpo.",
+"e": "No es una expresión de uso cotidiano. Una «hierarchy» es una lista de lo más importante a lo menos importante.",
+"x": "El titular es de 36 pt en negrita, el subtítulo es de 18 pt y el texto del cuerpo es de 10 pt. Esto crea una jerarquía tipográfica clara."
+}
+},
+{
+"k": "Graphic Communication|Typeface",
+"es": {
+"t": "Tipografía (familia de letra)",
+"s": "Un conjunto de letras, números y símbolos con un mismo diseño y un mismo nombre, como Arial o Helvetica. Existe en muchos tamaños.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa una tipografía sin serifa para el texto del cuerpo."
+}
+},
+{
+"k": "Graphic Communication|Typography",
+"es": {
+"t": "Tipografía (arte de componer)",
+"s": "Elegir y organizar las letras para que el texto sea fácil de leer y se vea bien.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una buena tipografía usa pocas familias de letra y una jerarquía tipográfica clara."
+}
+},
+{
+"k": "Graphic Communication|Unity",
+"es": {
+"t": "Unidad",
+"s": "Todas las partes de un diseño funcionan juntas y se ven como un todo.",
+"e": "En inglés cotidiano: estar juntos como un solo grupo.",
+"x": "Repetir los mismos colores y fuentes da unidad a la maquetación."
+}
+},
+{
+"k": "Graphic Communication|Value",
+"es": {
+"t": "Valor (luminosidad)",
+"s": "Lo claro o lo oscuro que es un color. Los colores claros tienen un valor alto y los colores oscuros tienen un valor bajo. Puedes ver el valor si conviertes la imagen a blanco y negro.",
+"e": "En inglés cotidiano: lo que cuesta algo, o lo importante que es.",
+"x": "En una copia en blanco y negro, el amarillo claro parece casi blanco (valor alto) y el azul marino oscuro parece casi negro (valor bajo)."
+}
+},
+{
+"k": "Graphic Communication|Vanishing point",
+"es": {
+"t": "Punto de fuga",
+"s": "Un punto de la línea del horizonte donde se encuentran las líneas que se alejan hacia el fondo de la imagen. Hace que un dibujo parezca 3D.",
+"e": "En inglés cotidiano: un lugar donde algo desaparece.",
+"x": "En un dibujo en perspectiva de una carretera, los dos lados de la carretera se encuentran en el punto de fuga, a lo lejos."
+}
+},
+{
+"k": "Graphic Communication|Vector graphic",
+"es": {
+"t": "Gráfico vectorial",
+"s": "Una imagen construida con trazados y formas matemáticas, no con píxeles.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El logotipo es un gráfico vectorial y se mantiene nítido al ampliarlo."
+}
+},
+{
+"k": "Graphic Communication|Vector image",
+"es": {
+"t": "Imagen vectorial",
+"s": "Una imagen hecha con líneas y formas matemáticas, no con píxeles. Se mantiene nítida a cualquier tamaño.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un logotipo se guarda como imagen vectorial para poder ampliarlo para un cartel."
+}
+},
+{
+"k": "Graphic Communication|Vehicle wrap",
+"es": {
+"t": "Rotulación de vehículo",
+"s": "Un gráfico grande impreso en vinilo y pegado a un vehículo para anunciar algo.",
+"e": "En inglés cotidiano: cubrir algo con papel o tela.",
+"x": "La furgoneta lleva una rotulación con el logotipo de la empresa."
+}
+},
+{
+"k": "Graphic Communication|Vertex",
+"es": {
+"t": "Vértice",
+"s": "Un punto donde se encuentran las aristas de un modelo, como la esquina de un cubo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Cada esquina de un cubo es un vértice."
+}
+},
+{
+"k": "Graphic Communication|Vertices",
+"es": {
+"t": "Vértices",
+"s": "Los puntos de esquina donde se encuentran las aristas. Es el plural de vértice.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un cubo tiene ocho vértices."
+}
+},
+{
+"k": "Graphic Communication|Viewing direction",
+"es": {
+"t": "Dirección de observación",
+"s": "La dirección desde la que miras un objeto para obtener una vista determinada.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La flecha muestra la dirección de observación del alzado lateral."
+}
+},
+{
+"k": "Graphic Communication|Visible outline",
+"es": {
+"t": "Contorno visible",
+"s": "Una línea gruesa continua que muestra las aristas que se ven en una vista.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Dibuja el contorno visible con una línea gruesa."
+}
+},
+{
+"k": "Graphic Communication|Visual",
+"es": {
+"t": "Visual (boceto de maquetación)",
+"s": "En el diseño de maquetación, un dibujo más detallado que una miniatura. Muestra cómo será la maquetación final.",
+"e": "En inglés cotidiano: relacionado con la vista.",
+"x": "El cliente mira el visual antes de que se haga la maquetación final."
+}
+},
+{
+"k": "Graphic Communication|Visual enhancement",
+"es": {
+"t": "Mejora visual",
+"s": "Añadir contornos gruesos y finos, sombreado, brillos o sombras paralelas para que un boceto parezca más 3D.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Añade una mejora visual al boceto con un contorno grueso y una sombra."
+}
+},
+{
+"k": "Graphic Communication|Visual hierarchy",
+"es": {
+"t": "Jerarquía visual",
+"s": "Organizar los elementos para que el observador mire primero el más importante y luego el siguiente. Se usan el tamaño, el color y la posición.",
+"e": "No es una expresión de uso cotidiano. Una «hierarchy» es una lista de lo más importante a lo menos importante.",
+"x": "El titular rojo grande se ve primero, así que está en lo más alto de la jerarquía visual."
+}
+},
+{
+"k": "Graphic Communication|Visual impact",
+"es": {
+"t": "Impacto visual",
+"s": "Con qué fuerza y rapidez un gráfico atrae la atención del observador, usando el contraste, la escala o el color.",
+"e": "Igual que en inglés cotidiano: «impact» significa un efecto fuerte.",
+"x": "El título rojo grande da al cartel un fuerte impacto visual."
+}
+},
+{
+"k": "Graphic Communication|Visual literacy",
+"es": {
+"t": "Alfabetización visual",
+"s": "La capacidad de leer, entender y crear mensajes visuales claros.",
+"e": "En inglés cotidiano: «literacy» es saber leer y escribir.",
+"x": "La alfabetización visual te ayuda a entender un diagrama."
+}
+},
+{
+"k": "Graphic Communication|Volumetric lighting",
+"es": {
+"t": "Iluminación volumétrica",
+"s": "Un efecto de renderizado que muestra haces de luz en el aire, por ejemplo la luz del sol a través de una ventana.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La iluminación volumétrica muestra haces de luz a través del aire con polvo."
+}
+},
+{
+"k": "Graphic Communication|Wall tie",
+"es": {
+"t": "Tirante de muro",
+"s": "Una tira o alambre de metal que une las dos hojas de un muro con cámara de aire.",
+"e": "En inglés cotidiano: una «tie» es una corbata, o atar algo.",
+"x": "Los tirantes de muro mantienen unidos el muro interior y el exterior."
+}
+},
+{
+"k": "Graphic Communication|Warm colour",
+"es": {
+"t": "Color cálido",
+"s": "Un color del lado rojo, naranja y amarillo del círculo cromático. Transmite energía y parece acercarse.",
+"e": "Igual que en inglés cotidiano: «warm» significa algo caliente.",
+"x": "Usa colores cálidos en un cartel de un festival de verano."
+}
+},
+{
+"k": "Graphic Communication|Web (Rib)",
+"es": {
+"t": "Nervio (costilla)",
+"s": "Una pared fina de refuerzo en una pieza moldeada o fundida.",
+"e": "En inglés cotidiano: una telaraña, o internet.",
+"x": "Un nervio evita que la carcasa de plástico se doble."
+}
+},
+{
+"k": "Graphic Communication|Weight",
+"es": {
+"t": "Peso (visual)",
+"s": "Con qué fuerza un elemento atrae la mirada en una página. En tipografía, el peso también es lo gruesos que son los trazos, como la negrita.",
+"e": "En inglés cotidiano: lo que pesa algo.",
+"x": "El titular en negrita tiene más peso visual que el texto del cuerpo."
+}
+},
+{
+"k": "Graphic Communication|White space",
+"es": {
+"t": "Espacio en blanco",
+"s": "Espacio vacío de una página sin texto ni imágenes. Aclara la maquetación y ayuda al lector a fijarse en lo importante.",
+"e": "Igual que en inglés cotidiano, pero aquí el espacio no tiene que ser blanco.",
+"x": "El amplio espacio en blanco alrededor del logotipo lo hace destacar."
+}
+},
+{
+"k": "Graphic Communication|Widow",
+"es": {
+"t": "Viuda (línea viuda)",
+"s": "La última línea de un párrafo que queda sola en la parte superior de una página o columna. Hay que evitarla.",
+"e": "En inglés cotidiano: una mujer cuyo marido ha muerto.",
+"x": "Mueve el texto para que no haya una viuda al principio de la columna siguiente."
+}
+},
+{
+"k": "Graphic Communication|Window sill",
+"es": {
+"t": "Alféizar",
+"s": "La repisa en la parte inferior del marco de una ventana que sobresale de la pared.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El alféizar es de hormigón."
+}
+},
+{
+"k": "Graphic Communication|Work environment",
+"es": {
+"t": "Entorno de trabajo",
+"s": "Las condiciones de un estudio o taller, como la luz, el aire, el ruido y la temperatura.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Una buena luz forma parte de un entorno de trabajo seguro."
+}
+},
+{
+"k": "Graphic Communication|Work plane",
+"es": {
+"t": "Plano de trabajo",
+"s": "Una superficie plana de referencia que se usa para colocar croquis y operaciones en un modelo CAD.",
+"e": "En inglés cotidiano: un «plane» es un avión.",
+"x": "Crea un plano de trabajo 20 mm por encima de la base."
+}
+},
+{
+"k": "Graphic Communication|Workplace",
+"es": {
+"t": "Lugar de trabajo",
+"s": "Cualquier estudio, aula, taller u oficina donde se hacen tareas de diseño y fabricación.",
+"e": "Igual que en inglés cotidiano: el lugar donde se trabaja.",
+"x": "El taller es un lugar de trabajo con peligros."
+}
+},
+{
+"k": "Practical Metalworking|Allowance",
+"es": {
+"t": "Margen (sobrante)",
+"s": "Material extra que se añade a un patrón plano para poder doblarlo o unirlo.",
+"e": "En inglés cotidiano: dinero que recibes con regularidad, o algo permitido.",
+"x": "Añade un margen para la costura de la chapa."
+}
+},
+{
+"k": "Practical Metalworking|Annealing",
+"es": {
+"t": "Recocido",
+"s": "Calentar el metal y enfriarlo despacio para que se ablande.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Recuece el cobre para que esté lo bastante blando para doblarlo."
+}
+},
+{
+"k": "Practical Metalworking|Ball-pein hammer",
+"es": {
+"t": "Martillo de bola",
+"s": "Un martillo con una cara plana por un lado y un extremo redondo por el otro.",
+"e": "En inglés cotidiano: una «ball» es una bola, algo redondo.",
+"x": "Usa un martillo de bola para golpear el cincel."
+}
+},
+{
+"k": "Practical Metalworking|Bending allowance",
+"es": {
+"t": "Margen de plegado",
+"s": "Longitud extra de metal que se necesita para el doblez al calcular el tamaño plano.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Añade el margen de plegado a la longitud de la pieza en bruto."
+}
+},
+{
+"k": "Practical Metalworking|Bending bars",
+"es": {
+"t": "Barras de plegar",
+"s": "Barras resistentes que sujetan la chapa para poder doblarla en línea recta.",
+"e": "En inglés cotidiano: un «bar» es un bar o una barra larga de metal.",
+"x": "Sujeta la chapa en las barras de plegar y golpéala para hacer un doblez nítido."
+}
+},
+{
+"k": "Practical Metalworking|Blanking",
+"es": {
+"t": "Troquelado (corte de pieza en bruto)",
+"s": "Cortar una forma plana de una chapa de metal. La pieza que se corta es la pieza que quieres.",
+"e": "En inglés cotidiano: dejar algo en blanco.",
+"x": "El troquelado corta la forma de la arandela de la chapa."
+}
+},
+{
+"k": "Practical Metalworking|Blind rivet",
+"es": {
+"t": "Remache ciego",
+"s": "Un remache que se puede colocar desde un solo lado. A menudo se llama remache pop.",
+"e": "En inglés cotidiano: «blind» significa que no se puede ver.",
+"x": "Usa un remache ciego cuando solo puedes llegar a un lado."
+}
+},
+{
+"k": "Practical Metalworking|Brazing",
+"es": {
+"t": "Soldadura fuerte",
+"s": "Unir metales con un metal de aportación de latón fundido. El metal base no se funde.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «brey-zing».",
+"x": "La soldadura fuerte une piezas de acero con aleación de latón."
+}
+},
+{
+"k": "Practical Metalworking|Case hardening",
+"es": {
+"t": "Cementación",
+"s": "Endurecer solo el exterior de una pieza de acero para que el interior siga siendo tenaz.",
+"e": "En inglés cotidiano: «case» es una caja y «hardening» es endurecer.",
+"x": "Un engranaje se cementa para resistir el desgaste."
+}
+},
+{
+"k": "Practical Metalworking|Centre punch",
+"es": {
+"t": "Granete",
+"s": "Una herramienta puntiaguda que hace una pequeña marca para guiar una broca.",
+"e": "En inglés cotidiano: «punch» es dar un puñetazo.",
+"x": "Usa un granete antes de taladrar."
+}
+},
+{
+"k": "Practical Metalworking|Clearance hole",
+"es": {
+"t": "Agujero de paso",
+"s": "Un agujero más grande que el perno para que el perno pase con holgura.",
+"e": "En inglés cotidiano: «clearance» es un espacio libre.",
+"x": "Taladra un agujero de paso de 6,5 mm para un perno M6."
+}
+},
+{
+"k": "Practical Metalworking|Cold chisel",
+"es": {
+"t": "Cincel en frío",
+"s": "Un cincel de acero duro que se golpea con un martillo para cortar metal en frío.",
+"e": "En inglés cotidiano: «cold» significa frío.",
+"x": "Usa un cincel en frío para cortar la cabeza del remache."
+}
+},
+{
+"k": "Practical Metalworking|Countersink",
+"es": {
+"t": "Avellanado (rebaje cónico)",
+"s": "Un rebaje en forma de cono alrededor de un agujero para que la cabeza del tornillo quede a ras.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Haz un avellanado para el tornillo de cabeza plana."
+}
+},
+{
+"k": "Practical Metalworking|Countersinking",
+"es": {
+"t": "Avellanar",
+"s": "Cortar una forma cónica alrededor de un agujero para que la cabeza del tornillo quede a ras.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Avellanar evita que la cabeza del tornillo sobresalga."
+}
+},
+{
+"k": "Practical Metalworking|Cross filing",
+"es": {
+"t": "Limado cruzado",
+"s": "Limar empujando la lima en diagonal sobre el metal para quitar material rápido y mantener la superficie plana.",
+"e": "En inglés cotidiano: «cross» puede significar enfadado o una forma de X.",
+"x": "Usa el limado cruzado para aplanar el borde."
+}
+},
+{
+"k": "Practical Metalworking|Cross-pein hammer",
+"es": {
+"t": "Martillo de peña",
+"s": "Un martillo con un extremo en forma de cuña atravesado al mango.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa un martillo de peña para dar forma al metal."
+}
+},
+{
+"k": "Practical Metalworking|Datum",
+"es": {
+"t": "Referencia (datum)",
+"s": "Un borde o punto fijo de partida desde el cual se mide.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Mide todos los agujeros desde el borde de referencia."
+}
+},
+{
+"k": "Practical Metalworking|Datum edge",
+"es": {
+"t": "Borde de referencia",
+"s": "Un borde plano y recto que es el punto de partida para medir y marcar.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Lima primero el borde de referencia."
+}
+},
+{
+"k": "Practical Metalworking|Deburring",
+"es": {
+"t": "Desbarbado",
+"s": "Quitar los bordes afilados y las partes ásperas que quedan después de cortar.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El desbarbado hace que el borde sea seguro al tocarlo."
+}
+},
+{
+"k": "Practical Metalworking|Depth stop",
+"es": {
+"t": "Tope de profundidad",
+"s": "Un ajuste del taladro que evita que baje más de lo que quieres.",
+"e": "En inglés cotidiano: «depth» es lo profundo que es algo.",
+"x": "Ajusta el tope de profundidad a 10 mm."
+}
+},
+{
+"k": "Practical Metalworking|Die",
+"es": {
+"t": "Terraja (matriz de roscar)",
+"s": "Una herramienta para cortar una rosca exterior en una varilla.",
+"e": "En inglés cotidiano: «die» significa morir.",
+"x": "Usa una terraja para cortar una rosca en el perno."
+}
+},
+{
+"k": "Practical Metalworking|Die stock",
+"es": {
+"t": "Portaterrajas",
+"s": "Un soporte con dos mangos que sujeta y hace girar la terraja.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Pon la terraja en el portaterrajas y gíralo."
+}
+},
+{
+"k": "Practical Metalworking|Dip coating",
+"es": {
+"t": "Recubrimiento por inmersión",
+"s": "Calentar una pieza de metal y sumergirla en polvo de plástico para que quede con una capa lisa de plástico.",
+"e": "En inglés cotidiano: «dip» es meter algo en un líquido.",
+"x": "El mango de una herramienta se recubre de plástico por inmersión."
+}
+},
+{
+"k": "Practical Metalworking|Dividers",
+"es": {
+"t": "Compás de puntas",
+"s": "Una herramienta con dos puntas afiladas para marcar círculos y copiar medidas.",
+"e": "En inglés cotidiano: «dividers» son cosas que separan.",
+"x": "Usa un compás de puntas para marcar un círculo."
+}
+},
+{
+"k": "Practical Metalworking|Dot punch",
+"es": {
+"t": "Punzón de puntos",
+"s": "Una herramienta puntiaguda que hace pequeños puntos sobre una línea trazada para que siga visible.",
+"e": "En inglés cotidiano: un «dot» es una marca pequeña y redonda.",
+"x": "Usa un punzón de puntos a lo largo de la línea marcada."
+}
+},
+{
+"k": "Practical Metalworking|Draw filing",
+"es": {
+"t": "Limado de acabado (draw filing)",
+"s": "Limar sujetando la lima de través sobre la pieza y tirando de ella para lograr un acabado liso.",
+"e": "En inglés cotidiano: «draw» es hacer un dibujo.",
+"x": "El limado de acabado deja una superficie lisa."
+}
+},
+{
+"k": "Practical Metalworking|Drilling",
+"es": {
+"t": "Taladrado",
+"s": "Hacer un agujero redondo con una broca que gira.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El taladrado hace un agujero de 5 mm."
+}
+},
+{
+"k": "Practical Metalworking|Emery cloth",
+"es": {
+"t": "Tela de esmeril",
+"s": "Una tela con grano áspero que se usa para alisar metal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Quita el óxido frotando con tela de esmeril."
+}
+},
+{
+"k": "Practical Metalworking|Engineer's square",
+"es": {
+"t": "Escuadra de ajustador",
+"s": "Una escuadra de precisión para marcar y comprobar 90 grados en metal.",
+"e": "En inglés cotidiano: un «square» es un cuadrado.",
+"x": "Comprueba el borde con la escuadra de ajustador."
+}
+},
+{
+"k": "Practical Metalworking|Facing",
+"es": {
+"t": "Refrentado",
+"s": "Cortar el extremo de una pieza que gira en un torno para dejarlo plano.",
+"e": "En inglés cotidiano: «facing» es la parte delantera de algo.",
+"x": "El refrentado deja plano el extremo de la barra."
+}
+},
+{
+"k": "Practical Metalworking|Ferrous metal",
+"es": {
+"t": "Metal ferroso",
+"s": "Un metal que contiene hierro, como el acero.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El acero dulce es un metal ferroso."
+}
+},
+{
+"k": "Practical Metalworking|File",
+"es": {
+"t": "Lima",
+"s": "Una herramienta de acero duro con filas de dientes para quitar pequeñas cantidades de metal.",
+"e": "En inglés cotidiano: «file» es una carpeta para papeles.",
+"x": "Usa una lima para alisar el borde."
+}
+},
+{
+"k": "Practical Metalworking|Filing",
+"es": {
+"t": "Limado",
+"s": "Usar una lima para dar forma o alisar metal.",
+"e": "En inglés cotidiano: archivar papeles en una carpeta.",
+"x": "El limado quita el borde afilado."
+}
+},
+{
+"k": "Practical Metalworking|Filler metal",
+"es": {
+"t": "Metal de aportación",
+"s": "Metal que se añade para hacer una unión, como el estaño o la varilla de soldadura fuerte.",
+"e": "En inglés cotidiano: un «filler» es algo que rellena un hueco.",
+"x": "El latón es el metal de aportación de la soldadura fuerte."
+}
+},
+{
+"k": "Practical Metalworking|Flux",
+"es": {
+"t": "Fundente",
+"s": "Una pasta o polvo que limpia el metal y ayuda a que fluya el estaño o el metal de soldadura fuerte.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Aplica fundente a la unión antes de calentar."
+}
+},
+{
+"k": "Practical Metalworking|Folding",
+"es": {
+"t": "Plegado",
+"s": "Doblar chapa de metal a lo largo de una línea recta.",
+"e": "En inglés cotidiano: doblar papel o ropa.",
+"x": "El plegado forma los lados de la bandeja."
+}
+},
+{
+"k": "Practical Metalworking|Forging",
+"es": {
+"t": "Forja",
+"s": "Dar forma al metal caliente golpeándolo o prensándolo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un herrero usa la forja para dar forma a un gancho."
+}
+},
+{
+"k": "Practical Metalworking|Four-jaw chuck",
+"es": {
+"t": "Plato de cuatro garras",
+"s": "Un plato de torno con cuatro garras que se mueven una a una. Sujeta piezas cuadradas o de forma irregular.",
+"e": "En inglés cotidiano: «jaw» es la mandíbula.",
+"x": "Usa un plato de cuatro garras para sujetar una barra cuadrada."
+}
+},
+{
+"k": "Practical Metalworking|Guillotine",
+"es": {
+"t": "Cizalla de guillotina",
+"s": "Una máquina con una cuchilla larga que corta líneas rectas en chapa de metal.",
+"e": "En inglés cotidiano: una máquina usada en el pasado para ejecuciones.",
+"x": "Corta la chapa en la guillotina."
+}
+},
+{
+"k": "Practical Metalworking|Hacksaw",
+"es": {
+"t": "Sierra de arco",
+"s": "Una sierra con una hoja fina y recambiable para cortar metal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa una sierra de arco para cortar la barra de acero."
+}
+}
+]

@@ -1,0 +1,272 @@
+[
+{
+"k": "Engineering Science|Two-state feedback",
+"gd": {
+"t": "Fios-air-ais dà-staid (two-state feedback)",
+"s": "Fios-air-ais far a bheil an toradh dìreach air no dheth.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh teirmeastat a’ cleachdadh fios-air-ais dà-staid."
+}
+},
+{
+"k": "Engineering Science|Uniformly distributed load",
+"gd": {
+"t": "Luchd sgaoilte co-ionann (uniformly distributed load)",
+"s": "Luchd a tha air a sgaoileadh gu cothromach air fad no thairis air raon.",
+"e": "Anns a’ Bheurla làitheil: tha uniform a’ ciallachadh gu lèir an aon rud.",
+"x": "Is e luchd sgaoilte co-ionann a th’ ann an gainmheach air a sgaoileadh gu cothromach air beam."
+}
+},
+{
+"k": "Engineering Science|Useful energy output",
+"gd": {
+"t": "Toradh lùtha feumail (useful energy output)",
+"s": "A’ phàirt de lùth an toraidh a nì an obair a tha thu ag iarraidh.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Is e solas toradh lùtha feumail lampa."
+}
+},
+{
+"k": "Engineering Science|Variable resistor",
+"gd": {
+"t": "Strì-fhrithealaiche caochlaideach (variable resistor)",
+"s": "Strì-fhrithealaiche aig an urrainn dhut an strì atharrachadh.",
+"e": "Anns a’ Bheurla làitheil: tha variable a’ ciallachadh gu bheil e ag atharrachadh.",
+"x": "Is e strì-fhrithealaiche caochlaideach a th’ ann an smachd àirde fuaime."
+}
+},
+{
+"k": "Engineering Science|Voltage divider",
+"gd": {
+"t": "Roinneadair bholtachd (voltage divider)",
+"s": "Dà strì-fhrithealaiche ann an sreath a bheir bholtachd toraidh nas lugha bho sholarachadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bheir roinneadair bholtachd 3 V bho sholarachadh 9 V."
+}
+},
+{
+"k": "Engineering Science|Voltage follower",
+"gd": {
+"t": "Neach-leantainn bholtachd (voltage follower)",
+"s": "Cuairt op-amp le buannachd 1. Bidh e a’ lethbhreacadh na bholtachd agus chan eil e a’ cur luchd air an t-seansar.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh neach-leantainn bholtachd mar bhufair."
+}
+},
+{
+"k": "Engineering Science|Work done",
+"gd": {
+"t": "Obair air a dhèanamh (work done)",
+"s": "An lùth a thathar a’ cleachdadh nuair a ghluaiseas feachd nì. Obair air a dhèanamh = feachd x astar.",
+"e": "Anns a’ Bheurla làitheil: obair a chaidh a chrìochnachadh.",
+"x": "Tha togail 10 N air 2 m na 20 J de dh’obair air a dhèanamh."
+}
+},
+{
+"k": "Engineering Science|Worm and nut",
+"gd": {
+"t": "Cnuimh is cnò (worm and nut)",
+"s": "Bidh sgriubha tionndaidh (cnuimh) a’ gluasad cnò air a fhad.",
+"e": "Anns a’ Bheurla làitheil: is e beathach a th’ ann an worm.",
+"x": "Bidh sgriubha-stiùiridh a’ gluasad a’ bhùird le cnuimh is cnò."
+}
+},
+{
+"k": "Engineering Science|Worm and wheel",
+"gd": {
+"t": "Cnuimh is cuibhle (worm and wheel)",
+"s": "Bidh sgriubha (cnuimh) a’ tionndadh cuibhle fhiaclach. Bheir e lùghdachadh mòr luaths.",
+"e": "Anns a’ Bheurla làitheil: is e beathach a th’ ann an worm.",
+"x": "Faodaidh cnuimh is cuibhle prìne gleusaidh giotàr a thionndadh."
+}
+},
+{
+"k": "Engineering Science|Young's modulus",
+"gd": {
+"t": "Modulus Young (Young’s modulus)",
+"s": "Àireamh a sheallas cho rag ’s a tha stuth: cuideam air a roinn le sìneadh.",
+"e": "Chan e facal làitheil a th’ ann. Tha e air ainmeachadh air Thomas Young.",
+"x": "Tha modulus Young àrd aig stàilinn."
+}
+},
+{
+"k": "Design & Manufacture|ABS",
+"gd": {
+"t": "ABS",
+"s": "Termoplastaig chruaidh a thathar a’ cleachdadh airson thoraidhean molaidh, leithid dèideagan agus cèisean fòn.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh le bhith ag ràdh gach litir.",
+"x": "Tha bricean LEGO air an dèanamh à ABS."
+}
+},
+{
+"k": "Design & Manufacture|Acrylic",
+"gd": {
+"t": "Acrylic",
+"s": "Plastaig shoilleir a thathar gu tric a’ cleachdadh an àite glainne.",
+"e": "Anns a’ Bheurla làitheil: faodaidh acrylic a bhith na sheòrsa peant cuideachd.",
+"x": "Tha soidhne bùtha air a dhèanamh à acrylic."
+}
+},
+{
+"k": "Design & Manufacture|Aesthetics",
+"gd": {
+"t": "Bòidhchead (aesthetics)",
+"s": "Mar a tha toradh a’ coimhead, a’ faireachdainn agus a’ fuaimneachadh. Tha e mu dheidhinn stoidhle agus coltas.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “ess-thet-ics”.",
+"x": "Tha an cumadh lùbte a’ leasachadh bòidhchead an lampa."
+}
+},
+{
+"k": "Design & Manufacture|Aluminium",
+"gd": {
+"t": "Alùmanum (aluminium)",
+"s": "Meatailt shilbhir aotrom nach meirgich.",
+"e": "Mar a tha sa Bheurla làitheil: a’ mheatailt ann an canaichean dibhe.",
+"x": "Thathar a’ cleachdadh alùmanum airson frèaman baidhsagail."
+}
+},
+{
+"k": "Design & Manufacture|Anthropometric data",
+"gd": {
+"t": "Dàta antropometrach (anthropometric data)",
+"s": "Tomhasan de chuirp dhaoine, leithid àirde agus fad gàirdein, a thathar a’ cleachdadh gus meud toraidh a cho-dhùnadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh dàta antropometrach a’ cuideachadh le bhith a’ co-dhùnadh àirde cathrach."
+}
+},
+{
+"k": "Design & Manufacture|Ash",
+"gd": {
+"t": "Uinnseann (ash)",
+"s": "Fiodh cruaidh làidir a ghabhas smachd air gnogadh. Thathar ga chleachdadh airson làmhan innealan.",
+"e": "Anns a’ Bheurla làitheil: an duslach glas às dèidh teine.",
+"x": "Faodar làmh òrd a dhèanamh à uinnseann."
+}
+},
+{
+"k": "Design & Manufacture|Assembly feature",
+"gd": {
+"t": "Feart co-chruinneachaidh (assembly feature)",
+"s": "Cumadh a thogadh a-steach do phàirt gus cuideachadh leis a bhith a’ freagairt no a’ cumail ri chèile le pàirtean eile.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e prìne beag feart co-chruinneachaidh a chuidicheas le bhith a’ co-thaobhadh dà phàirt."
+}
+},
+{
+"k": "Design & Manufacture|Batch production",
+"gd": {
+"t": "Cinneasachadh baidse (batch production)",
+"s": "A’ dèanamh buidheann den aon toradh aig an aon àm, leithid 100 cathair.",
+"e": "Anns a’ Bheurla làitheil: is e buidheann a th’ ann am batch, leithid batch de bhriosgaidean.",
+"x": "Bidh taigh-fuine a’ cleachdadh cinneasachadh baidse gus 200 buileann a dhèanamh."
+}
+},
+{
+"k": "Design & Manufacture|Beech",
+"gd": {
+"t": "Faidhbhile (beech)",
+"s": "Fiodh cruaidh le gràinne mìn cunbhalach, air a chleachdadh airson àirneis agus dèideagan.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Faodar bòrd-gearraidh a dhèanamh à faidhbhile."
+}
+},
+{
+"k": "Design & Manufacture|Block model",
+"gd": {
+"t": "Modail bloc (block model)",
+"s": "Modail sìmplidh air a dhèanamh à cumaidhean bunaiteach leithid cobhar gus meud is foirm a sgrùdadh.",
+"e": "Anns a’ Bheurla làitheil: pìos fiodha no buidheann de thogalaichean.",
+"x": "Tha modail bloc cobhair a’ sealltainn cumadh an fhòn."
+}
+},
+{
+"k": "Design & Manufacture|Brainstorming",
+"gd": {
+"t": "Stoirm-inntinn (brainstorming)",
+"s": "Dòigh air mòran ideachan a dhèanamh gu luath, gun a bhith gan breithneachadh fhathast.",
+"e": "Anns a’ Bheurla làitheil: is e droch shìde a th’ ann an stoirm, ach tha brainstorming mu dheidhinn ideachan.",
+"x": "Chleachd a’ bhuidheann stoirm-inntinn gus ideachan fhaighinn airson bin ùr."
+}
+},
+{
+"k": "Design & Manufacture|Brand identity",
+"gd": {
+"t": "Dearbh-aithne branda (brand identity)",
+"s": "Coltas is stoidhle companaidh: an t-ainm, an suaicheantas agus na dathan.",
+"e": "Anns a’ Bheurla làitheil: tha identity a’ ciallachadh cò th’ annad.",
+"x": "Tha an suaicheantas is na dathan nam pàirt de dhearbh-aithne a’ bhranda."
+}
+},
+{
+"k": "Design & Manufacture|Brass",
+"gd": {
+"t": "Umha-bhuidhe (brass)",
+"s": "Meatailt bhuidhe air a dhèanamh à copar is sinc.",
+"e": "Anns a’ Bheurla làitheil: ionnstramaidean umha ann am còmhlan.",
+"x": "Tha làmh dorais air a dhèanamh à umha-bhuidhe."
+}
+},
+{
+"k": "Design & Manufacture|Carbon footprint",
+"gd": {
+"t": "Lorg carboin (carbon footprint)",
+"s": "An uiread iomlan de ghas taigh-glainne a bhios toradh ag adhbharachadh rè a bheatha gu lèir.",
+"e": "Anns a’ Bheurla làitheil: is e comharra a dh’fhàgas cas a th’ ann an lorg-coise.",
+"x": "Tha lorg-coise carbon mòr aig turas-adhair."
+}
+},
+{
+"k": "Design & Manufacture|Cast iron",
+"gd": {
+"t": "Iarann-teilgte (cast iron)",
+"s": "Iarann cruaidh le mòran carbon. Thèid a chumadh le bhith a’ dòrtadh meatailt leaghte ann am mùld.",
+"e": "Anns a’ Bheurla làitheil: is e plàstair airson gàirdean briste a th’ ann an cast cuideachd.",
+"x": "Faodar friogais a dhèanamh à iarann-teilgte."
+}
+},
+{
+"k": "Design & Manufacture|Commercial manufacture",
+"gd": {
+"t": "Saothrachadh malairteach (commercial manufacture)",
+"s": "A’ dèanamh thoraidhean airson an reic ri luchd-ceannach.",
+"e": "Anns a’ Bheurla làitheil: faodaidh commercial a bhith a’ ciallachadh sanas.",
+"x": "Bidh saothrachadh malairteach fònaichean a’ tachairt ann am factaraidhean."
+}
+},
+{
+"k": "Design & Manufacture|Comparison against specification",
+"gd": {
+"t": "Coimeas an aghaidh an specification (comparison against specification)",
+"s": "A’ sgrùdadh dealbhaidh an aghaidh gach puing anns an specification.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an coimeas an aghaidh an specification a’ sealltainn gu bheil an toradh nas aotroime na 500 g."
+}
+},
+{
+"k": "Design & Manufacture|Composite material",
+"gd": {
+"t": "Stuth co-dhèanta (composite material)",
+"s": "Stuth a chaidh a dhèanamh le bhith a’ measgachadh dà stuth eadar-dhealaichte no barrachd gus feartan nas fheàrr fhaighinn.",
+"e": "Anns a’ Bheurla làitheil: air a dhèanamh de dhiofar phàirtean.",
+"x": "Is e stuth coimeasgaichte a th’ ann am snàithleach-carbon (carbon fibre)."
+}
+},
+{
+"k": "Design & Manufacture|Computer-aided manufacture",
+"gd": {
+"t": "Saothrachadh le cuideachadh coimpiutair (computer-aided manufacture)",
+"s": "A’ cleachdadh innealan air an smachdachadh le coimpiutair gus toraidhean a dhèanamh. Canar CAM ris gu tric.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh router CNC ann an saothrachadh le cuideachadh coimpiutair."
+}
+},
+{
+"k": "Design & Manufacture|Computer-generated model",
+"gd": {
+"t": "Modail air a chruthachadh le coimpiutair (computer-generated model)",
+"s": "Modail 3D a chaidh a dhèanamh ann am bathar-bog coimpiutair gus dealbhadh a dheuchainn is a shealltainn.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha am modail a chaidh a chruthachadh le coimpiutair a’ sealltainn a’ bhotail o gach taobh."
+}
+}
+]

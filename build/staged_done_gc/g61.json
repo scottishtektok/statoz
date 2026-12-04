@@ -1,0 +1,137 @@
+[
+ {
+  "k": "Graphic Communication|Parallel constraint",
+  "gd": {
+   "t": "Cuingealachadh co-shìnte (parallel constraint)",
+   "s": "Riaghailt ann an sgeidse CAD a chumas dà loidhne taobh ri taobh, an-còmhnaidh an aon astar bho chèile.",
+   "e": "",
+   "x": "Tha dà thaobh fhada na ceart-cheàrnaig air an cumail co-shìnte leis a’ chuingealachadh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rendered model",
+  "gd": {
+   "t": "Modail air a reandaradh (rendered model)",
+   "s": "Modail 3D le dathan, stuthan, solas is sgàilean fìor-choltach.",
+   "e": "",
+   "x": "Tha modail reandaraichte na cathrach a’ sealltainn casan miotail dealrach agus suidheachan fiodha."
+  }
+ },
+ {
+  "k": "Graphic Communication|Wireframe",
+  "gd": {
+   "t": "Frèam uèir (wireframe)",
+   "s": "Modail 3D air a shealltainn le loidhnichean oirean a-mhàin, às aonais uachdar cruaidh.",
+   "e": "",
+   "x": "Tha frèam uèir a’ chubaid a’ sealltainn na dusan oir gu lèir, air thoiseach is air cùl."
+  }
+ },
+ {
+  "k": "Graphic Communication|Intersecting features",
+  "gd": {
+   "t": "Feartan a tha a’ trasnadh (intersecting features)",
+   "s": "Cumaidhean ann am modail 3D a tha a’ dol tro chèile agus a’ coinneachadh air loidhne.",
+   "e": "",
+   "x": "Tha pìob a tha a’ dol tro bhloc a’ dèanamh fheartan a tha a’ trasnadh."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD animation",
+  "gd": {
+   "t": "Beòthachadh CAD (CAD animation)",
+   "s": "Film goirid a’ gluasad a chaidh a dhèanamh bho mhodal 3D CAD, can toradh ag tionndadh no pàirtean a’ tighinn còmhla.",
+   "e": "",
+   "x": "Tha am beòthachadh a’ sealltainn an lampa ag tionndadh gu slaodach gus am faicear gach taobh."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD simulation",
+  "gd": {
+   "t": "Samhlachadh CAD (CAD simulation)",
+   "s": "A’ dèanamh deuchainn air modail 3D CAD air an sgrion gus faicinn mar a ghiùlaineas an toradh fìor.",
+   "e": "",
+   "x": "Tha an samhlachadh a’ sealltainn gu bheil am brac a’ lùbadh nuair a thèid eallach trom a chur air."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD illustration",
+  "gd": {
+   "t": "Dealbh CAD (CAD illustration)",
+   "s": "Dealbh de thoradh a chaidh a dhèanamh bhon mhodail 3D CAD aige, airson dealbhadh a thaisbeanadh.",
+   "e": "",
+   "x": "Tha dealbh CAD de na cluasagan-cinn air a chleachdadh air a’ phostair."
+  }
+ },
+ {
+  "k": "Graphic Communication|Half section",
+  "gd": {
+   "t": "Leth-earrann (half section)",
+   "s": "Sealladh de nì co-chothromach: tha aon leth air a ghearradh fosgailte airson an taobh a-staigh a shealltainn, agus an leth eile a’ sealltainn an taobh a-muigh.",
+   "e": "",
+   "x": "Tha leth-earrann a’ phuilidh a’ sealltainn an taobh a-staigh air aon taobh agus an taobh a-muigh air an taobh eile."
+  }
+ },
+ {
+  "k": "Graphic Communication|Removed section",
+  "gd": {
+   "t": "Earrann air a gluasad (removed section)",
+   "s": "Earrann air a tharraing ri taobh na prìomh shealladh, chan ann air, a’ sealltainn cumadh aig aon ghearradh.",
+   "e": "",
+   "x": "Tha earrann air a gluasad a’ sealltainn cumadh an crann aig loidhne ghearraidh A-A."
+  }
+ },
+ {
+  "k": "Graphic Communication|Screw threads",
+  "gd": {
+   "t": "Snàithlean scrùibhe (screw threads)",
+   "s": "Iomall dualach air bolt (snàithlean a-muigh) no am broinn toll (snàithlean a-staigh) a leigeas le pàirtean a bhith air an sgrùthadh ri chèile.",
+   "e": "",
+   "x": "Tha an dealbh a’ sealltainn snàithlean a-muigh air a’ bholt agus snàithlean a-staigh anns an dearcag."
+  }
+ },
+ {
+  "k": "Graphic Communication|Construction drawings",
+  "gd": {
+   "t": "Dealbhan togail (construction drawings)",
+   "s": "Dealbhan a thathar a’ cleachdadh gus togalach a dhealbhadh is a thogail, leithid planaichean làraich is làrach-ùrlair.",
+   "e": "",
+   "x": "Tha am plana-làr a’ sealltainn meud is suidheachadh nam ballachan, nan dorsan is nam uinneagan."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing scales",
+  "gd": {
+   "t": "Sgèilean tarraing (drawing scales)",
+   "s": "Co-mheasan àbhaisteach a dhèanas dealbh nas lugha no nas motha na an nì fìor, leithid 1:2, 1:50 no 2:1.",
+   "e": "",
+   "x": "Tha plana taighe air a tharraing aig 1:50, mar sin tha 1 mm air pàipear a’ ciallachadh 50 mm ann an da-rìribh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Pictorial sketching",
+  "gd": {
+   "t": "Sgeidseadh dhealbhach (pictorial sketching)",
+   "s": "A’ tarraing nì gun inneal ann an sealladh 3D, leithid isometric no sealladh-tòisich.",
+   "e": "",
+   "x": "Rinn i sgeidse dhealbhach luath dhen chathair gus a beachd a shealltainn."
+  }
+ },
+ {
+  "k": "Graphic Communication|Cut and paste",
+  "gd": {
+   "t": "Gearr is cuir ann (cut and paste)",
+   "s": "A’ toirt rud à aon àite agus ga chur ann an àite eile ann an sgrìobhainn.",
+   "e": "",
+   "x": "Ghearr i an suaicheantas bho dhuilleag 1 agus chuir i ann e air duilleag 2."
+  }
+ },
+ {
+  "k": "Graphic Communication|GIF",
+  "gd": {
+   "t": "GIF",
+   "s": "Faidhle dealbh beag le suas ri 256 dath a ghabhas ri beòthachadh goirid a tha a’ ruith a-rithist is a-rithist.",
+   "e": "",
+   "x": "Bidh GIF de shuaicheantas ag tionndadh a’ ruith a-rithist is a-rithist air an làrach-lìn."
+  }
+ }
+]

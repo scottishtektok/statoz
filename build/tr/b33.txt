@@ -1,0 +1,240 @@
+## Practical Woodworking|Dowel joint
+zh: 木销接合 ¦ 圆木销插入两块木料上的孔中的接合。 ¦ 日常英语中：不是常用短语。 ¦ 木销接合把横档和腿连在一起。
+pl: Złącze na kołki (dowel joint) ¦ Połączenie, w którym okrągłe kołki drewniane wchodzą w otwory w obu elementach. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Złącze na kołki łączy poprzeczkę z nogą.
+ur: ڈاول جوڑ (Dowel joint) ¦ ایسا جوڑ جس میں گول لکڑی کی کیلیں دونوں ٹکڑوں کے سوراخوں میں بیٹھتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ڈاول جوڑ ریل کو ٹانگ سے جوڑتا ہے۔
+ar: وصلة الأوتاد (Dowel joint) ¦ وصلة تدخل فيها أوتاد خشبية دائرية في ثقوب في القطعتين. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تصل وصلة الأوتاد العارضة بالرجل.
+uk: З'єднання на шкантах (dowel joint) ¦ З'єднання, де круглі дерев'яні штифти входять в отвори в обох деталях. ¦ У звичайній англійській: це не поширена фраза. ¦ З'єднання на шкантах з'єднує перекладину з ніжкою.
+## Practical Woodworking|Dowel rod
+zh: 圆木棒 ¦ 一根长的圆木棒，可以切成木销。 ¦ 日常英语中：不是常用短语。 ¦ 把圆木棒切成 30 毫米长的段。
+pl: Pręt kołkowy (dowel rod) ¦ Długi, okrągły drewniany pręt, który tnie się na kołki. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Potnij pręt kołkowy na kawałki po 30 mm.
+ur: ڈاول راڈ (Dowel rod) ¦ لمبی گول لکڑی کی چھڑی جسے کاٹ کر ڈاول بنائے جاتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ڈاول راڈ کو 30 ملی میٹر کے ٹکڑوں میں کاٹیں۔
+ar: قضيب الأوتاد (Dowel rod) ¦ عصا خشبية دائرية طويلة تُقطع إلى أوتاد. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ اقطع قضيب الأوتاد إلى أطوال 30 ملم.
+uk: Шкантовий пруток (dowel rod) ¦ Довгий круглий дерев'яний пруток, який розрізають на шканти. ¦ У звичайній англійській: це не поширена фраза. ¦ Розріжте шкантовий пруток на відрізки по 30 мм.
+## Practical Woodworking|Dry cramping
+zh: 干夹试装 ¦ 不涂胶，用夹具把接合处装在一起，检查是否合适。 ¦ 日常英语中：dry 的意思是不湿。 ¦ 涂胶前先做干夹试装。
+pl: Próbne zaciskanie na sucho (dry cramping) ¦ Złożenie połączenia za pomocą ścisków bez kleju, aby sprawdzić, czy pasuje. ¦ W zwykłym angielskim: „dry” znaczy suchy, niemokry. ¦ Zrób próbne zaciskanie na sucho przed klejeniem.
+ur: بغیر گوند کے کسنا (Dry cramping) ¦ جوڑ کو گوند کے بغیر کلیمپ سے جوڑ کر دیکھنا کہ وہ ٹھیک بیٹھتا ہے۔ ¦ عام انگریزی میں: dry کا مطلب گیلا نہیں۔ ¦ گوند لگانے سے پہلے بغیر گوند کے کس کر دیکھیں۔
+ar: التثبيت الجاف بالمشابك (Dry cramping) ¦ تركيب الوصلة بالمشابك دون غراء للتحقق من أنها تنطبق. ¦ في الإنجليزية اليومية: «dry» تعني غير مبلل. ¦ قم بتثبيت جاف بالمشابك قبل اللصق بالغراء.
+uk: Суха примірка струбцинами (dry cramping) ¦ Складання з'єднання струбцинами без клею, щоб перевірити, чи воно підходить. ¦ У звичайній англійській: dry означає не мокрий. ¦ Зробіть суху примірку струбцинами перед склеюванням.
+## Practical Woodworking|Epoxy resin
+zh: 环氧树脂 ¦ 一种强力的双组分胶水。把两种液体混合后会变硬。 ¦ 日常英语中：不是常用词。 ¦ 把环氧树脂混合后涂在接合处。
+pl: Żywica epoksydowa (epoxy resin) ¦ Mocny klej dwuskładnikowy. Mieszasz dwa płyny i twardnieje. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wymieszaj żywicę epoksydową i rozprowadź na złączu.
+ur: ایپوکسی ریزن (Epoxy resin) ¦ مضبوط دو حصوں والی گوند۔ آپ دو مائع ملاتے ہیں اور یہ سخت ہو جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ایپوکسی ریزن کو ملا کر جوڑ پر لگائیں۔
+ar: راتنج الإيبوكسي (Epoxy resin) ¦ غراء قوي من مكوّنين. تمزج سائلين فيتصلّب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اخلط راتنج الإيبوكسي وافرده على الوصلة.
+uk: Епоксидна смола (epoxy resin) ¦ Міцний двокомпонентний клей. Змішуєте дві рідини, і він твердне. ¦ У звичайній англійській: це не повсякденне слово. ¦ Змішайте епоксидну смолу й нанесіть на з'єднання.
+## Practical Woodworking|Faceplate turning
+zh: 花盘车削 ¦ 在车床上车削木头，木头用螺钉固定在一块平板上。用于做碗。 ¦ 日常英语中：face 是头的前面（脸）。 ¦ 碗是用花盘车削做的。
+pl: Toczenie na tarczy czołowej (faceplate turning) ¦ Toczenie drewna na tokarce, gdy drewno jest przykręcone do płaskiej tarczy. Stosowane do mis. ¦ W zwykłym angielskim: „face” to przód głowy (twarz). ¦ Miskę wykonuje się toczeniem na tarczy czołowej.
+ur: فیس پلیٹ خراد (Faceplate turning) ¦ لیتھ پر لکڑی کو چپٹی پلیٹ سے پیچ کر کے تراشنا۔ یہ پیالوں کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: face سر کا اگلا حصہ (چہرہ) ہے۔ ¦ پیالہ فیس پلیٹ خراد سے بنتا ہے۔
+ar: الخراطة على اللوح الأمامي (Faceplate turning) ¦ خراطة الخشب على المخرطة مع تثبيته بالبراغي على لوح مسطح. تُستخدم للأوعية. ¦ في الإنجليزية اليومية: «face» مقدمة الرأس (وجه). ¦ يُصنع الوعاء بالخراطة على اللوح الأمامي.
+uk: Точіння на планшайбі (faceplate turning) ¦ Точіння деревини на токарному верстаті, коли заготовка прикручена до плоскої планшайби. Використовується для мисок. ¦ У звичайній англійській: face — передня частина голови (обличчя). ¦ Миску виготовляють точінням на планшайбі.
+## Practical Woodworking|Firmer chisel
+zh: 平凿 ¦ 横截面为方形、通用的结实凿子。 ¦ 日常英语中：firm 的意思是硬，firmer 是更硬。 ¦ 用平凿去除多余的木料。
+pl: Dłuto płaskie (firmer chisel) ¦ Mocne dłuto o kwadratowym przekroju, do ogólnego użytku. ¦ W zwykłym angielskim: „firm” znaczy twardy, a „firmer” twardszy. ¦ Użyj dłuta płaskiego, aby usunąć nadmiar.
+ur: فرمر چھینی (Firmer chisel) ¦ مضبوط چھینی جس کا چوکور کراس سیکشن ہو، عام استعمال کے لیے۔ ¦ عام انگریزی میں: firm کا مطلب سخت، اور firmer کا مطلب زیادہ سخت۔ ¦ فالتو لکڑی ہٹانے کے لیے فرمر چھینی استعمال کریں۔
+ar: الإزميل المتين (Firmer chisel) ¦ إزميل قوي بمقطع مربع للاستخدام العام. ¦ في الإنجليزية اليومية: «firm» تعني صلبًا، و«firmer» أكثر صلابة. ¦ استخدم إزميلًا متينًا لإزالة الخشب الزائد.
+uk: Плоска стамеска «фірмер» (firmer chisel) ¦ Міцна стамеска з квадратним перерізом для загального використання. ¦ У звичайній англійській: firm означає твердий, а firmer — твердіший. ¦ Використайте стамеску «фірмер», щоб зняти зайве.
+## Practical Woodworking|Flat-frame construction
+zh: 平框结构 ¦ 用两端相接的窄木条做框架，例如门。 ¦ 日常英语中：不是常用短语。 ¦ 相框是平框结构。
+pl: Konstrukcja ramowa płaska (flat-frame construction) ¦ Wykonywanie ramy z wąskich elementów połączonych na końcach, na przykład drzwi. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Rama obrazu jest konstrukcją ramową płaską.
+ur: چپٹے فریم کی ساخت (Flat-frame construction) ¦ تنگ ٹکڑوں کو سروں پر جوڑ کر فریم بنانا، جیسے دروازہ۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ تصویر کا فریم چپٹے فریم کی ساخت ہے۔
+ar: بناء الإطار المسطح (Flat-frame construction) ¦ صنع إطار من قطع ضيقة موصولة عند الأطراف، مثل الباب. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ إطار الصورة بناء إطار مسطح.
+uk: Плоска рамна конструкція (flat-frame construction) ¦ Виготовлення рами з вузьких деталей, з'єднаних на кінцях, наприклад дверей. ¦ У звичайній англійській: це не поширена фраза. ¦ Рамка для картини — плоска рамна конструкція.
+## Practical Woodworking|Fluidiser
+zh: 流化床（流化器） ¦ 把空气向上吹过粉末，使粉末像液体一样的机器。用于粉末涂装。 ¦ 日常英语中：不是常用词。 ¦ 流化床装着塑料粉末。
+pl: Fluidyzator (fluidiser) ¦ Maszyna, która dmucha powietrzem przez proszek od dołu, aby zachowywał się jak ciecz. Używana do malowania proszkowego. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Fluidyzator zawiera plastikowy proszek.
+ur: فلوئڈائزر (Fluidiser) ¦ مشین جو پاؤڈر میں نیچے سے ہوا پھونکتی ہے تاکہ وہ مائع جیسا برتاؤ کرے۔ یہ پاؤڈر کوٹنگ کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ فلوئڈائزر پلاسٹک کا پاؤڈر رکھتا ہے۔
+ar: المميّع (Fluidiser) ¦ آلة تنفخ الهواء من الأسفل عبر مسحوق ليسلك سلوك السائل. تُستخدم في الطلاء بالمسحوق. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يحمل المميّع المسحوق البلاستيكي.
+uk: Псевдозріджувач (fluidiser) ¦ Пристрій, що продуває повітря знизу крізь порошок, щоб він поводився як рідина. Використовується для порошкового фарбування. ¦ У звичайній англійській: це не повсякденне слово. ¦ Псевдозріджувач містить пластиковий порошок.
+## Practical Woodworking|Forstner bit
+zh: 福斯纳钻头（平底钻） ¦ 钻出平底孔、孔边干净圆整的钻头。 ¦ 日常英语中：不是常用词。读作 “forst-ner”。 ¦ 用福斯纳钻头钻合页孔。
+pl: Wiertło Forstnera (Forstner bit) ¦ Wiertło robiące otwór z płaskim dnem i czystą okrągłą krawędzią. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „forst-ner”. ¦ Użyj wiertła Forstnera do otworu na zawias.
+ur: فورسٹنر بٹ (Forstner bit) ¦ ڈرل بٹ جو چپٹی تہ اور صاف گول کنارے والا سوراخ بناتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "فورسٹ-نر" پڑھتے ہیں۔ ¦ قبضے کے سوراخ کے لیے فورسٹنر بٹ استعمال کریں۔
+ar: لقمة فورستنر (Forstner bit) ¦ لقمة حفر تصنع ثقبًا بقاع مسطح وحافة دائرية نظيفة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «فورست-نر». ¦ استخدم لقمة فورستنر لثقب المفصلة.
+uk: Свердло Форстнера (Forstner bit) ¦ Свердло, що робить отвір із пласким дном і чистим круглим краєм. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «форст-нер». ¦ Використайте свердло Форстнера для отвору під завісу.
+## Practical Woodworking|Grain raising
+zh: 木纹起毛 ¦ 木纤维被弄湿后竖起来，使表面摸起来粗糙。 ¦ 日常英语中：不是常用短语。 ¦ 水性着色剂可能引起木纹起毛。
+pl: Podnoszenie włókien (grain raising) ¦ Gdy włókna drewna po zmoczeniu stają dęba i powierzchnia robi się szorstka. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Bejca wodna może powodować podnoszenie włókien.
+ur: ریشوں کا ابھرنا (Grain raising) ¦ جب گیلا ہونے کے بعد لکڑی کے ریشے کھڑے ہو جائیں اور سطح کھردری لگے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ پانی پر مبنی رنگ سے ریشے ابھر سکتے ہیں۔
+ar: انتفاش الألياف (Grain raising) ¦ عندما تنتصب ألياف الخشب بعد أن تبتل فيصبح السطح خشنًا. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ قد تسبب الصبغة المائية انتفاش الألياف.
+uk: Піднімання волокон (grain raising) ¦ Коли волокна деревини стають дибки після намокання, і поверхня стає шорсткою. ¦ У звичайній англійській: це не поширена фраза. ¦ Водна морилка може спричинити піднімання волокон.
+## Practical Woodworking|Haunched mortise and tenon
+zh: 带肩榫卯 ¦ 榫头上有一小台阶（肩，haunch）以防止扭转的榫卯接合。 ¦ 日常英语中：不是常用短语。 ¦ 门框使用带肩榫卯。
+pl: Czop z ostrogą (haunched mortise and tenon) ¦ Złącze czopowe z małym stopniem (ostrogą) na czopie, który zapobiega skręcaniu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Rama drzwi używa czopa z ostrogą.
+ur: ہانچڈ مورٹائز اینڈ ٹینن (Haunched mortise and tenon) ¦ مورٹائز اور ٹینن جوڑ جس کے ٹینن پر چھوٹا زینہ (haunch) ہوتا ہے تاکہ وہ مڑ نہ سکے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ دروازے کا فریم ہانچڈ مورٹائز اینڈ ٹینن استعمال کرتا ہے۔
+ar: النقر واللسان ذو الكتف (Haunched mortise and tenon) ¦ وصلة نقر ولسان فيها درج صغير (haunch) على اللسان يمنع الالتواء. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يستخدم إطار الباب النقر واللسان ذا الكتف.
+uk: Шип із заплечиком (haunched mortise and tenon) ¦ Шипове з'єднання з невеликою сходинкою (заплечиком) на шипі, що не дає йому прокручуватися. ¦ У звичайній англійській: це не поширена фраза. ¦ Дверна рама використовує шип із заплечиком.
+## Practical Woodworking|Hidden detail
+zh: 隐藏细节（虚线） ¦ 图纸上用虚线表示看不到的边。 ¦ 日常英语中：不是常用短语。 ¦ 虚线表示隐藏细节。
+pl: Kontur niewidoczny (hidden detail) ¦ Linie przerywane na rysunku, które pokazują krawędź, której nie widać. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Linia przerywana to kontur niewidoczny.
+ur: چھپی ہوئی تفصیل (Hidden detail) ¦ ڈرائنگ پر ٹوٹی ہوئی لکیریں جو ایسا کنارہ دکھاتی ہیں جو نظر نہیں آتا۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ٹوٹی ہوئی لکیر چھپی ہوئی تفصیل ہے۔
+ar: التفصيل المخفي (Hidden detail) ¦ خطوط متقطعة على الرسم تُظهر حافة لا يمكن رؤيتها. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ الخط المتقطع هو تفصيل مخفي.
+uk: Прихована деталь (hidden detail) ¦ Штрихові лінії на кресленні, що показують ребро, якого не видно. ¦ У звичайній англійській: це не поширена фраза. ¦ Штрихова лінія — прихована деталь.
+## Practical Woodworking|Housing joint
+zh: 嵌槽接合 ¦ 一块木料嵌入另一块木料上横向槽中的接合，像侧板里的搁板。 ¦ 日常英语中：housing 的意思是住房。 ¦ 搁板放在嵌槽接合里。
+pl: Złącze wpustowe (housing joint) ¦ Połączenie, w którym jeden element wchodzi w rowek w poprzek drugiego, jak półka w boku. ¦ W zwykłym angielskim: „housing” znaczy mieszkalnictwo, dom. ¦ Półka siedzi w złączu wpustowym.
+ur: ہاؤسنگ جوڑ (Housing joint) ¦ ایسا جوڑ جس میں ایک ٹکڑا دوسرے کے آر پار نالی میں بیٹھتا ہے، جیسے پہلو میں شیلف۔ ¦ عام انگریزی میں: housing کا مطلب گھر (رہائش)۔ ¦ شیلف ہاؤسنگ جوڑ میں بیٹھی ہے۔
+ar: وصلة التجويف (Housing joint) ¦ وصلة تدخل فيها قطعة في أخدود عبر قطعة أخرى، مثل رف في جانب. ¦ في الإنجليزية اليومية: «housing» تعني سكنًا. ¦ يستقر الرف في وصلة تجويف.
+uk: Врізне з'єднання в паз (housing joint) ¦ З'єднання, де одна деталь входить у паз упоперек іншої, як полиця в боковині. ¦ У звичайній англійській: housing означає житло. ¦ Полиця сидить у врізному з'єднанні.
+## Practical Woodworking|Kerf
+zh: 锯缝 ¦ 锯条锯掉的木料宽度。 ¦ 日常英语中：不是常用词。 ¦ 划线时要考虑锯缝。
+pl: Rzaz (kerf) ¦ Szerokość drewna usuniętego przez brzeszczot piły. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Uwzględnij rzaz, gdy zaznaczasz linię.
+ur: آری کا شگاف (Kerf) ¦ لکڑی کی وہ چوڑائی جو آری کا پھل ہٹا دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ لکیر لگاتے وقت آری کے شگاف کا خیال رکھیں۔
+ar: فاصل المنشار (Kerf) ¦ عرض الخشب الذي تزيله شفرة المنشار. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ احسب حساب فاصل المنشار عند رسم الخط.
+uk: Пропил (kerf) ¦ Ширина деревини, яку знімає полотно пилки. ¦ У звичайній англійській: це не повсякденне слово. ¦ Врахуйте пропил, коли наносите лінію.
+## Practical Woodworking|Lacquer
+zh: 漆（清漆） ¦ 干后形成坚硬光亮薄膜的涂层。 ¦ 日常英语中：不是常用词。 ¦ 在吉他上喷漆。
+pl: Lakier (lacquer) ¦ Powłoka, która schnie do twardej, błyszczącej warstwy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Natryskaj lakier na gitarę.
+ur: لاکھ / لیکر (Lacquer) ¦ ایسی تہہ جو سوکھ کر سخت چمکدار پردہ بن جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ گٹار پر لیکر کا اسپرے کریں۔
+ar: اللاكيه (Lacquer) ¦ طلاء يجف ليكوّن غشاءً صلبًا لامعًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ رشّ اللاكيه على الغيتار.
+uk: Лак (lacquer) ¦ Покриття, що висихає до твердої глянцевої плівки. ¦ У звичайній англійській: це не повсякденне слово. ¦ Нанесіть лак на гітару розпилювачем.
+## Practical Woodworking|Lap joint
+zh: 搭接 ¦ 一块木料叠在另一块木料上的接合。 ¦ 日常英语中：lap 是你坐下时的大腿上面。 ¦ 搭接用于框架。
+pl: Złącze na zakładkę (lap joint) ¦ Połączenie, w którym jeden element zachodzi na drugi. ¦ W zwykłym angielskim: „lap” to uda, na których siedzi się z dzieckiem (kolana). ¦ Złącze na zakładkę stosuje się w ramie.
+ur: لیپ جوڑ (Lap joint) ¦ ایسا جوڑ جس میں ایک ٹکڑا دوسرے پر چڑھتا ہے۔ ¦ عام انگریزی میں: lap بیٹھنے پر ٹانگوں کا اوپری حصہ (گود) ہے۔ ¦ فریم کے لیے لیپ جوڑ استعمال ہوتا ہے۔
+ar: وصلة التراكب (Lap joint) ¦ وصلة تتراكب فيها قطعة فوق أخرى. ¦ في الإنجليزية اليومية: «lap» أعلى الساقين عند الجلوس (حضن). ¦ تُستخدم وصلة التراكب للإطار.
+uk: З'єднання внапуск (lap joint) ¦ З'єднання, де одна деталь накладається на іншу. ¦ У звичайній англійській: lap — верх стегон, коли сидиш (коліна). ¦ З'єднання внапуск використовують для рами.
+## Practical Woodworking|Lapped dovetail
+zh: 半隐燕尾榫 ¦ 榫头不穿透正面的燕尾榫，因此端面纹理被隐藏。 ¦ 日常英语中：不是常用短语。 ¦ 抽屉前板用半隐燕尾榫。
+pl: Jaskółczy ogon półukryty (lapped dovetail) ¦ Jaskółczy ogon, w którym czopy nie przechodzą na przód, więc czoło drewna jest ukryte. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Front szuflady ma jaskółczy ogon półukryty.
+ur: لیپڈ ڈووٹیل (Lapped dovetail) ¦ ڈووٹیل جس کی دُمیں سامنے تک نہیں جاتیں، اس لیے سرے کے ریشے چھپ جاتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ دراز کے سامنے والے حصے میں لیپڈ ڈووٹیل ہے۔
+ar: ذيل الحمامة المغطّى (Lapped dovetail) ¦ ذيل حمامة لا تخترق فيه الذيول الواجهة الأمامية، فتبقى نهاية الألياف مخفية. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ واجهة الدرج فيها ذيل حمامة مغطّى.
+uk: Напівприхований «ластівчин хвіст» (lapped dovetail) ¦ «Ластівчин хвіст», де шипи не виходять на лицьову сторону, тож торець деревини прихований. ¦ У звичайній англійській: це не поширена фраза. ¦ Фасад шухляди має напівприхований «ластівчин хвіст».
+## Practical Woodworking|Larch
+zh: 落叶松 ¦ 一种结实、在户外耐用的软木。 ¦ 日常英语中：不是常用词。 ¦ 落叶松用来做围栏。
+pl: Modrzew (larch) ¦ Drewno iglaste, które jest mocne i dobrze trwa na zewnątrz. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Modrzew jest używany do ogrodzeń.
+ur: لارچ (Larch) ¦ مضبوط نرم لکڑی جو باہر کھلے میں خوب چلتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ باڑ کے لیے لارچ استعمال ہوتی ہے۔
+ar: خشب الصنوبر الأوروبي (Larch) ¦ خشب لين قوي يدوم طويلًا في الخارج. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم خشب اللارش للأسوار.
+uk: Модрина (larch) ¦ Хвойна деревина, міцна й довговічна просто неба. ¦ У звичайній англійській: це не повсякденне слово. ¦ Модрину використовують для огорож.
+## Practical Woodworking|Mallet
+zh: 木槌 ¦ 木头锤头的锤子，用来敲击凿子。 ¦ 日常英语中：一种锤子。 ¦ 用木槌敲凿子。
+pl: Młotek drewniany (mallet) ¦ Młotek z drewnianą główką. Używa się go do uderzania w dłuta. ¦ W zwykłym angielskim: młotek. ¦ Uderz w dłuto drewnianym młotkiem.
+ur: لکڑی کا ہتھوڑا (Mallet) ¦ لکڑی کے سر والا ہتھوڑا۔ یہ چھینیوں کو مارنے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: ایک ہتھوڑا۔ ¦ چھینی کو لکڑی کے ہتھوڑے سے ماریں۔
+ar: المطرقة الخشبية (Mallet) ¦ مطرقة برأس خشبي. تُستخدم لضرب الأزاميل. ¦ في الإنجليزية اليومية: مطرقة. ¦ اضرب الإزميل بالمطرقة الخشبية.
+uk: Киянка (mallet) ¦ Молоток із дерев'яною головкою. Використовується для ударів по стамесках. ¦ У звичайній англійській: молоток. ¦ Вдарте по стамесці киянкою.
+## Practical Woodworking|Manufactured board
+zh: 人造板 ¦ 用木纤维、木屑或木层粘在一起制成的平板。 ¦ 日常英语中：manufactured 的意思是在工厂制造的。 ¦ 中密度板和胶合板都是人造板。
+pl: Płyta drewnopochodna (manufactured board) ¦ Płaska płyta zrobiona z włókien, wiórów lub warstw drewna sklejonych razem. ¦ W zwykłym angielskim: „manufactured” znaczy wyprodukowany w fabryce. ¦ MDF i sklejka są płytami drewnopochodnymi.
+ur: مصنوعی تختہ (Manufactured board) ¦ لکڑی کے ریشوں، چپس یا تہوں کو جوڑ کر بنایا گیا چپٹا تختہ۔ ¦ عام انگریزی میں: manufactured کا مطلب کارخانے میں بنا۔ ¦ MDF اور پلائی ووڈ مصنوعی تختے ہیں۔
+ar: اللوح المصنَّع (Manufactured board) ¦ لوح مسطح مصنوع من ألياف أو رقائق أو طبقات خشبية ملصوقة معًا. ¦ في الإنجليزية اليومية: «manufactured» تعني مصنوعًا في مصنع. ¦ MDF والخشب الرقائقي ألواح مصنَّعة.
+uk: Плитний матеріал (manufactured board) ¦ Плоска плита з деревних волокон, стружки чи шарів, склеєних разом. ¦ У звичайній англійській: manufactured означає виготовлений на фабриці. ¦ МДФ і фанера — плитні матеріали.
+## Practical Woodworking|Marking gauge
+zh: 划线规 ¦ 在距边缘固定距离处划一条平行线的工具。 ¦ 日常英语中：gauge 是测量东西的工具。 ¦ 用划线规划出厚度线。
+pl: Znacznik (marking gauge) ¦ Narzędzie rysujące linię równoległą do krawędzi w ustalonej odległości. ¦ W zwykłym angielskim: „gauge” coś mierzy. ¦ Użyj znacznika, aby zaznaczyć grubość.
+ur: مارکنگ گیج (Marking gauge) ¦ اوزار جو کنارے کے متوازی مقررہ فاصلے پر لکیر کھرچتا ہے۔ ¦ عام انگریزی میں: gauge کسی چیز کو ناپتا ہے۔ ¦ موٹائی کا نشان لگانے کے لیے مارکنگ گیج استعمال کریں۔
+ar: مخطاط التعليم (Marking gauge) ¦ أداة تخدش خطًّا موازيًا للحافة على مسافة محددة. ¦ في الإنجليزية اليومية: «gauge» يقيس شيئًا. ¦ استخدم مخطاط التعليم لتعليم السُّمك.
+uk: Рейсмус розмітний (marking gauge) ¦ Інструмент, що проводить лінію, паралельну краю, на заданій відстані. ¦ У звичайній англійській: gauge щось вимірює. ¦ Використайте рейсмус, щоб розмітити товщину.
+## Practical Woodworking|Marking knife
+zh: 划线刀 ¦ 在木头上划出细线、为锯或凿定位的锋利小刀。 ¦ 日常英语中：不是常用短语。 ¦ 用划线刀划出肩线。
+pl: Nożyk traserski (marking knife) ¦ Ostry nóż, który wycina cienką linię na drewnie jako prowadnicę dla piły lub dłuta. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Użyj nożyka traserskiego, aby zaznaczyć linię ramienia.
+ur: مارکنگ نائف (Marking knife) ¦ تیز چاقو جو لکڑی پر باریک لکیر کاٹتا ہے تاکہ آری یا چھینی کی رہنمائی ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کندھے کی لکیر لگانے کے لیے مارکنگ نائف استعمال کریں۔
+ar: سكين التعليم (Marking knife) ¦ سكين حادة تقطع خطًّا دقيقًا على الخشب لتوجيه المنشار أو الإزميل. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ استخدم سكين التعليم لتعليم خط الكتف.
+uk: Розмічальний ніж (marking knife) ¦ Гострий ніж, що прорізає тонку лінію на деревині для напрямку пилки чи стамески. ¦ У звичайній англійській: це не поширена фраза. ¦ Використайте розмічальний ніж, щоб нанести лінію заплечика.
+## Practical Woodworking|Meranti
+zh: 美兰蒂木 ¦ 一种红棕色硬木，用于做窗户和家具。 ¦ 日常英语中：不是常用词。 ¦ 美兰蒂木用来做窗框。
+pl: Meranti (meranti) ¦ Czerwonobrązowe drewno liściaste używane do okien i mebli. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Meranti jest używane do ram okiennych.
+ur: میرانٹی (Meranti) ¦ سرخی مائل بھوری سخت لکڑی جو کھڑکیوں اور فرنیچر کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کھڑکی کے فریم کے لیے میرانٹی استعمال ہوتی ہے۔
+ar: خشب الميرانتي (Meranti) ¦ خشب صلب أحمر بني يُستخدم للنوافذ والأثاث. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم الميرانتي لأطر النوافذ.
+uk: Меранті (meranti) ¦ Червонувато-коричнева листяна деревина, що використовується для вікон і меблів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Меранті використовують для віконних рам.
+## Practical Woodworking|Mitre joint
+zh: 斜接（45 度对接） ¦ 两块木料都切成 45 度的角接合。 ¦ 日常英语中：不是常用词。 ¦ 相框有斜接。
+pl: Złącze na ucios (mitre joint) ¦ Połączenie narożne, w którym oba elementy są ścięte pod kątem 45 stopni. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rama obrazu ma złącza na ucios.
+ur: مائٹر جوڑ (Mitre joint) ¦ کونے کا جوڑ جس میں دونوں ٹکڑے 45 ڈگری پر کٹے ہوں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تصویر کے فریم میں مائٹر جوڑ ہوتے ہیں۔
+ar: وصلة التقاطع المائل (Mitre joint) ¦ وصلة زاوية تُقطع فيها القطعتان بزاوية 45 درجة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ إطار الصورة فيه وصلات مائلة.
+uk: З'єднання на вус (mitre joint) ¦ Кутове з'єднання, де обидві деталі зрізані під кутом 45 градусів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Рамка для картини має з'єднання на вус.
+## Practical Woodworking|Mortise and tenon joint
+zh: 榫卯接合 ¦ 一种牢固的接合，榫舌（榫头）嵌入槽（卯眼）中。 ¦ 日常英语中：不是常用词。 ¦ 椅子使用榫卯接合。
+pl: Złącze czopowe (mortise and tenon joint) ¦ Mocne połączenie, w którym język (czop) wchodzi w gniazdo (rozpór). ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Krzesło używa złączy czopowych.
+ur: مورٹائز اینڈ ٹینن جوڑ (Mortise and tenon joint) ¦ مضبوط جوڑ جس میں زبان (ٹینن) کھانچے (مورٹائز) میں بیٹھتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کرسی مورٹائز اینڈ ٹینن جوڑ استعمال کرتی ہے۔
+ar: وصلة النقر واللسان (Mortise and tenon joint) ¦ وصلة قوية يدخل فيها لسان (tenon) في شق (mortise). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يستخدم الكرسي وصلات النقر واللسان.
+uk: Шипове з'єднання «шип-проушина» (mortise and tenon joint) ¦ Міцне з'єднання, де шип (tenon) входить у гніздо (mortise). ¦ У звичайній англійській: це не повсякденне слово. ¦ Стілець використовує шипові з'єднання.
+## Practical Woodworking|Mortise chisel
+zh: 榫眼凿 ¦ 用来凿榫眼的厚实结实的凿子。 ¦ 日常英语中：不是常用词。 ¦ 用榫眼凿和木槌凿出槽。
+pl: Dłuto do gniazd (mortise chisel) ¦ Grube, mocne dłuto do wycinania gniazd pod czopy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj dłuta do gniazd i młotka drewnianego, aby wyciąć gniazdo.
+ur: مورٹائز چھینی (Mortise chisel) ¦ موٹی مضبوط چھینی جو مورٹائز کاٹنے کے لیے ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کھانچہ کاٹنے کے لیے مورٹائز چھینی اور لکڑی کا ہتھوڑا استعمال کریں۔
+ar: إزميل النقر (Mortise chisel) ¦ إزميل سميك قوي لقطع النُّقَر (mortises). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم إزميل النقر والمطرقة الخشبية لقطع الشق.
+uk: Стамеска для гнізд (mortise chisel) ¦ Товста міцна стамеска для вирізання гнізд (проушин). ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте стамеску для гнізд і киянку, щоб вирізати паз.
+## Practical Woodworking|Mortise gauge
+zh: 榫眼划线规 ¦ 带有两根针的划线规，一次划出榫眼的两边。 ¦ 日常英语中：不是常用词。 ¦ 用榫眼划线规划出 10 毫米的榫眼。
+pl: Znacznik do gniazd (mortise gauge) ¦ Znacznik z dwoma kolcami, który zaznacza obie strony gniazda jednocześnie. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj znacznika do gniazd, aby zaznaczyć gniazdo 10 mm.
+ur: مورٹائز گیج (Mortise gauge) ¦ مارکنگ گیج جس میں دو کیلیں ہوتی ہیں اور وہ مورٹائز کی دونوں طرفیں ایک ساتھ نشان زد کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ 10 ملی میٹر کا مورٹائز نشان زد کرنے کے لیے مورٹائز گیج استعمال کریں۔
+ar: مخطاط النقر (Mortise gauge) ¦ مخطاط تعليم بدبوسين يعلّم جانبي النقر معًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم مخطاط النقر لتعليم نقر بعرض 10 ملم.
+uk: Рейсмус для гнізд (mortise gauge) ¦ Розмітний рейсмус із двома голками, що розмічає обидва боки гнізда одразу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте рейсмус для гнізд, щоб розмітити гніздо 10 мм.
+## Practical Woodworking|Mortise machine
+zh: 榫眼机 ¦ 在木头上切出方形槽的机器。 ¦ 日常英语中：不是常用词。 ¦ 榫眼机很快就切出了槽。
+pl: Wiertarka do gniazd (mortise machine) ¦ Maszyna wycinająca w drewnie kwadratowe gniazdo. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Maszyna do gniazd szybko wycina gniazdo.
+ur: مورٹائز مشین (Mortise machine) ¦ مشین جو لکڑی میں چوکور کھانچہ کاٹتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مورٹائز مشین کھانچہ جلدی کاٹ دیتی ہے۔
+ar: آلة النقر (Mortise machine) ¦ آلة تقطع شقًّا مربعًا في الخشب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ تقطع آلة النقر الشق بسرعة.
+uk: Довбальний верстат (mortise machine) ¦ Верстат, що вирізає в деревині квадратний паз. ¦ У звичайній англійській: це не повсякденне слово. ¦ Довбальний верстат швидко вирізає паз.
+## Practical Woodworking|Nail punch
+zh: 冲钉器（打钉冲） ¦ 把钉头打到表面以下的小工具。 ¦ 日常英语中：punch 是用拳头打。 ¦ 用冲钉器把钉子打进去。
+pl: Wybijak do gwoździ (nail punch) ¦ Małe narzędzie wbijające łeb gwoździa poniżej powierzchni. ¦ W zwykłym angielskim: „punch” to uderzyć pięścią. ¦ Użyj wybijaka, aby zatopić gwoździe.
+ur: نیل پنچ (Nail punch) ¦ چھوٹا اوزار جو کیل کا سر سطح سے نیچے دھکیل دیتا ہے۔ ¦ عام انگریزی میں: punch کا مطلب مکا مارنا۔ ¦ کیلوں کو اندر دبانے کے لیے نیل پنچ استعمال کریں۔
+ar: مثقب المسامير (Nail punch) ¦ أداة صغيرة تدفع رأس المسمار تحت السطح. ¦ في الإنجليزية اليومية: «punch» تعني يلكم. ¦ استخدم مثقب المسامير لتغوير المسامير.
+uk: Добійник (nail punch) ¦ Маленький інструмент, що утоплює шапку цвяха нижче поверхні. ¦ У звичайній англійській: punch означає бити кулаком. ¦ Використайте добійник, щоб утопити цвяхи.
+## Practical Woodworking|Outside calipers
+zh: 外卡钳 ¦ 用来测量圆形或扁平工件外部宽度的工具。 ¦ 日常英语中：不是常用词。 ¦ 用外卡钳测量心轴的直径。
+pl: Średnicówka zewnętrzna (outside calipers) ¦ Narzędzie do pomiaru zewnętrznej szerokości okrągłych lub płaskich elementów. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj średnicówki zewnętrznej, aby zmierzyć średnicę wrzeciona.
+ur: آؤٹ سائیڈ کیلیپرز (Outside calipers) ¦ گول یا چپٹے ٹکڑوں کی بیرونی چوڑائی ناپنے کا اوزار۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اسپنڈل کا قطر ناپنے کے لیے آؤٹ سائیڈ کیلیپرز استعمال کریں۔
+ar: الفرجار الخارجي (Outside calipers) ¦ أداة لقياس العرض الخارجي للقطع الدائرية أو المسطحة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم الفرجار الخارجي لقياس قطر المغزل.
+uk: Зовнішній кронциркуль (outside calipers) ¦ Інструмент для вимірювання зовнішньої ширини круглих чи плоских деталей. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте зовнішній кронциркуль, щоб виміряти діаметр веретена.
+## Practical Woodworking|PVA adhesive
+zh: PVA 胶（白乳胶） ¦ 一种白色、水基的木工胶。 ¦ 日常英语中：adhesive 的意思是胶水。 ¦ 用白乳胶把接合处粘起来。
+pl: Klej PVA (PVA adhesive) ¦ Biały klej do drewna na bazie wody. ¦ W zwykłym angielskim: „adhesive” znaczy klej. ¦ Użyj kleju PVA do sklejenia złącza.
+ur: PVA گوند (PVA adhesive) ¦ سفید لکڑی کی گوند جو پانی پر مبنی ہوتی ہے۔ ¦ عام انگریزی میں: adhesive کا مطلب گوند۔ ¦ جوڑ چپکانے کے لیے PVA گوند استعمال کریں۔
+ar: غراء PVA (PVA adhesive) ¦ غراء أبيض للخشب أساسه الماء. ¦ في الإنجليزية اليومية: «adhesive» تعني غراء. ¦ استخدم غراء PVA للصق الوصلة.
+uk: Клей ПВА (PVA adhesive) ¦ Білий столярний клей на водній основі. ¦ У звичайній англійській: adhesive означає клей. ¦ Використайте клей ПВА, щоб склеїти з'єднання.
+## Practical Woodworking|Panel saw
+zh: 板锯 ¦ 用来锯木板和大块板材的手锯。 ¦ 日常英语中：panel 是一块平板。 ¦ 用板锯锯胶合板。
+pl: Piła do płyt (panel saw) ¦ Piła ręczna do cięcia desek i dużych arkuszy. ¦ W zwykłym angielskim: „panel” to płaski kawałek. ¦ Użyj piły do płyt, aby ciąć sklejkę.
+ur: پینل آری (Panel saw) ¦ ہاتھ کی آری جو تختے اور بڑی چادریں کاٹنے کے لیے ہے۔ ¦ عام انگریزی میں: panel چپٹا ٹکڑا ہے۔ ¦ پلائی ووڈ کاٹنے کے لیے پینل آری استعمال کریں۔
+ar: منشار الألواح (Panel saw) ¦ منشار يدوي لقطع الألواح والصفائح الكبيرة. ¦ في الإنجليزية اليومية: «panel» قطعة مسطحة. ¦ استخدم منشار الألواح لقطع الخشب الرقائقي.
+uk: Ножівка для плит (panel saw) ¦ Ручна пилка для різання дощок і великих листів. ¦ У звичайній англійській: panel — плоский шматок. ¦ Використайте ножівку для плит, щоб різати фанеру.
+## Practical Woodworking|Personal protective equipment
+zh: 个人防护装备 ¦ 安全服装和装备，例如护目镜和耳罩。 ¦ 日常英语中：不是常用短语。 ¦ 使用锯子时要穿戴个人防护装备。
+pl: Środki ochrony indywidualnej (personal protective equipment) ¦ Odzież i sprzęt ochronny, takie jak gogle i nauszniki. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Noś środki ochrony indywidualnej, gdy używasz piły.
+ur: ذاتی حفاظتی سامان (Personal protective equipment) ¦ حفاظتی لباس اور سامان، جیسے چشمے اور کان کی حفاظت کے ڈھکن۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ آری استعمال کرتے وقت ذاتی حفاظتی سامان پہنیں۔
+ar: معدات الوقاية الشخصية (Personal protective equipment) ¦ ملابس ومعدات للسلامة، مثل النظارات الواقية وواقيات الأذن. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ ارتدِ معدات الوقاية الشخصية عند استخدام المنشار.
+uk: Засоби індивідуального захисту (personal protective equipment) ¦ Захисний одяг і спорядження, як-от окуляри й навушники. ¦ У звичайній англійській: це не поширена фраза. ¦ Одягайте засоби індивідуального захисту, коли користуєтеся пилкою.
+## Practical Woodworking|Pictorial drawing
+zh: 立体图（轴测/透视图） ¦ 以三维形式显示物体、让你看到它外观的图。 ¦ 日常英语中：pictorial 的意思是用图画的。 ¦ 等轴测图是立体图。
+pl: Rysunek poglądowy (pictorial drawing) ¦ Rysunek przedstawiający przedmiot w 3D, tak że widać, jak wygląda. ¦ W zwykłym angielskim: „pictorial” znaczy obrazkowy. ¦ Rysunek izometryczny jest rysunkiem poglądowym.
+ur: تصویری ڈرائنگ (Pictorial drawing) ¦ ایسی ڈرائنگ جو چیز کو 3D میں دکھاتی ہے تاکہ آپ دیکھ سکیں وہ کیسی لگتی ہے۔ ¦ عام انگریزی میں: pictorial کا مطلب تصویروں والا۔ ¦ آئسومیٹرک ڈرائنگ تصویری ڈرائنگ ہے۔
+ar: الرسم التصويري (Pictorial drawing) ¦ رسم يُظهر جسمًا ثلاثي الأبعاد لترى كيف يبدو. ¦ في الإنجليزية اليومية: «pictorial» تعني مصوَّرًا. ¦ الرسم الأيزومتري رسم تصويري.
+uk: Наочне зображення (pictorial drawing) ¦ Креслення, що показує предмет у 3D, щоб було видно, як він виглядає. ¦ У звичайній англійській: pictorial означає із зображеннями. ¦ Ізометричний рисунок — наочне зображення.
+## Practical Woodworking|Pincers
+zh: 拔钉钳 ¦ 带钳口、用来夹住并拔出钉子的工具。 ¦ 日常英语中：不是常用词。 ¦ 用拔钉钳把钉子拔出来。
+pl: Szczypce do wyciągania gwoździ (pincers) ¦ Narzędzie ze szczękami do chwytania i wyciągania gwoździ. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj szczypiec, aby wyciągnąć gwóźdź.
+ur: پنسرز / چمٹا (Pincers) ¦ جبڑوں والا اوزار جو کیلیں پکڑ کر نکالنے کے لیے ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کیل نکالنے کے لیے چمٹا استعمال کریں۔
+ar: الكماشة (Pincers) ¦ أداة بفكّين لإمساك المسامير وسحبها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم الكماشة لسحب المسمار.
+uk: Кусачки-обценьки (pincers) ¦ Інструмент зі щелепами для захоплення та висмикування цвяхів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте обценьки, щоб витягти цвях.
+## Practical Woodworking|Plough plane
+zh: 槽刨 ¦ 沿木板边缘刨出凹槽的刨子。 ¦ 日常英语中：plough 是农具（犁）。 ¦ 用槽刨为背板刨出槽。
+pl: Strug do rowków (plough plane) ¦ Strug, który wycina rowek wzdłuż krawędzi deski. ¦ W zwykłym angielskim: „plough” to narzędzie rolnicze (pług). ¦ Użyj strugu do rowków, aby wyciąć rowek na tylny panel.
+ur: پلاؤ پلین (Plough plane) ¦ رندہ جو تختے کے کنارے کے ساتھ نالی کاٹتا ہے۔ ¦ عام انگریزی میں: plough کھیتی کا اوزار (ہل) ہے۔ ¦ پچھلے پینل کے لیے نالی کاٹنے کے لیے پلاؤ پلین استعمال کریں۔
+ar: مسحاج الأخاديد (Plough plane) ¦ مسحاج يقطع أخدودًا على طول حافة لوح. ¦ في الإنجليزية اليومية: «plough» أداة زراعية (محراث). ¦ استخدم مسحاج الأخاديد لقطع أخدود للوح الخلفي.
+uk: Грунтубель (plough plane) ¦ Рубанок, що вирізає паз уздовж краю дошки. ¦ У звичайній англійській: plough — сільськогосподарське знаряддя (плуг). ¦ Використайте грунтубель, щоб вирізати паз під задню панель.
+## Practical Woodworking|Radial dimension
+zh: 半径尺寸 ¦ 图纸上表示曲线半径的尺寸。 ¦ 日常英语中：不是常用短语。 ¦ 半径尺寸是 R20。
+pl: Wymiar promienia (radial dimension) ¦ Wymiar na rysunku pokazujący promień łuku. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wymiar promienia to R20.
+ur: رداس کی پیمائش (Radial dimension) ¦ ڈرائنگ پر وہ پیمائش جو خم کا رداس (radius) دکھاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ رداس کی پیمائش R20 ہے۔
+ar: القياس نصف القطري (Radial dimension) ¦ قياس على الرسم يُظهر نصف قطر منحنى. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ القياس نصف القطري هو R20.
+uk: Радіальний розмір (radial dimension) ¦ Розмір на кресленні, що показує радіус кривої. ¦ У звичайній англійській: це не поширена фраза. ¦ Радіальний розмір — R20.
+## Practical Woodworking|Ratio dimension
+zh: 比例尺寸 ¦ 以另一尺寸的几分之几表示的尺寸，例如厚度的一半。 ¦ 日常英语中：不是常用短语。 ¦ 榫头是厚度的三分之一，所以比例是 1:3。
+pl: Wymiar proporcjonalny (ratio dimension) ¦ Wymiar podany jako ułamek innego, na przykład połowa grubości. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Czop to jedna trzecia grubości, więc proporcja wynosi 1:3.
+ur: تناسبی پیمائش (Ratio dimension) ¦ ایسی پیمائش جو کسی دوسری پیمائش کے حصے کے طور پر دی جائے، جیسے موٹائی کا آدھا۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ٹینن موٹائی کا ایک تہائی ہے، اس لیے تناسب 1:3 ہے۔
+ar: القياس النسبي (Ratio dimension) ¦ قياس يُعطى كجزء من قياس آخر، مثل نصف السُّمك. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ اللسان ثلث السُّمك، فالنسبة 1:3.
+uk: Пропорційний розмір (ratio dimension) ¦ Розмір, поданий як частка іншого, наприклад половина товщини. ¦ У звичайній англійській: це не поширена фраза. ¦ Шип — одна третина товщини, тож співвідношення 1:3.
+## Practical Woodworking|Rebate joint
+zh: 企口接合 ¦ 沿边缘切出台阶来容纳另一块木料的接合。 ¦ 日常英语中：rebate 也指退款。 ¦ 柜子的背板装在企口接合里。
+pl: Złącze na wręg (rebate joint) ¦ Połączenie, w którym wzdłuż krawędzi wycięty jest stopień na przyjęcie drugiego elementu. ¦ W zwykłym angielskim: „rebate” to zwrot pieniędzy. ¦ Tył szafki wchodzi w złącze na wręg.
+ur: ریبیٹ جوڑ (Rebate joint) ¦ ایسا جوڑ جس میں کنارے کے ساتھ زینہ کاٹا جاتا ہے تاکہ دوسرا ٹکڑا اس میں بیٹھے۔ ¦ عام انگریزی میں: rebate پیسوں کی واپسی بھی ہے۔ ¦ الماری کا پچھلا حصہ ریبیٹ جوڑ میں بیٹھتا ہے۔
+ar: وصلة الفالة (Rebate joint) ¦ وصلة يُقطع فيها درج على طول حافة لتستقبل قطعة أخرى. ¦ في الإنجليزية اليومية: «rebate» استرداد مبلغ مالي. ¦ يستقر ظهر الخزانة في وصلة فالة.
+uk: З'єднання у чверть (rebate joint) ¦ З'єднання, де вздовж краю вирізано сходинку, щоб прийняти іншу деталь. ¦ У звичайній англійській: rebate — повернення грошей. ¦ Задня стінка шафи сидить у з'єднанні у чверть.
+## Practical Woodworking|Rebate plane
+zh: 边刨（企口刨） ¦ 沿木料边缘刨出台阶的刨子。 ¦ 日常英语中：不是常用词。 ¦ 用企口刨刨出台阶。
+pl: Strug do wręgów (rebate plane) ¦ Strug, który wycina stopień wzdłuż krawędzi kawałka drewna. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj strugu do wręgów, aby wyciąć stopień.
+ur: ریبیٹ پلین (Rebate plane) ¦ رندہ جو لکڑی کے ٹکڑے کے کنارے کے ساتھ زینہ کاٹتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ زینہ کاٹنے کے لیے ریبیٹ پلین استعمال کریں۔
+ar: مسحاج الفالة (Rebate plane) ¦ مسحاج يقطع درجًا على طول حافة قطعة خشب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم مسحاج الفالة لقطع الدرج.
+uk: Фальцгебель (rebate plane) ¦ Рубанок, що вирізає сходинку вздовж краю шматка деревини. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте фальцгебель, щоб вирізати сходинку.

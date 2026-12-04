@@ -1,0 +1,802 @@
+[
+{
+"k": "Design & Manufacture|Product life expectancy",
+"term": "Product life expectancy",
+"s": "How long a product is expected to last.",
+"e": "Not an everyday phrase.",
+"x": "A mobile phone has a product life expectancy of three years.",
+"es_ref": "Vida útil del producto"
+},
+{
+"k": "Design & Manufacture|Prototype",
+"term": "Prototype",
+"s": "An early version of a product made to test the design.",
+"e": "Not an everyday word.",
+"x": "The prototype of the chair broke, so we made it stronger.",
+"es_ref": "Prototipo"
+},
+{
+"k": "Design & Manufacture|Psychology (Design)",
+"term": "Psychology (Design)",
+"s": "How users think and feel when they use a product, such as how colours and sounds make them feel.",
+"e": "In everyday English: the study of the mind.",
+"x": "Red buttons mean stop. This uses psychology.",
+"es_ref": "Psicología (diseño)"
+},
+{
+"k": "Design & Manufacture|Quality assurance",
+"term": "Quality assurance",
+"s": "Planned steps during making that stop faults before they happen.",
+"e": "In everyday English: assurance means a promise.",
+"x": "Quality assurance includes training workers.",
+"es_ref": "Garantía de calidad"
+},
+{
+"k": "Design & Manufacture|Quality control",
+"term": "Quality control",
+"s": "Checking products to find faults or products that are out of tolerance.",
+"e": "In everyday English: control means being in charge.",
+"x": "Quality control measures each part with a gauge.",
+"es_ref": "Control de calidad"
+},
+{
+"k": "Design & Manufacture|Questionnaire",
+"term": "Questionnaire",
+"s": "A set of questions used to find out what people think.",
+"e": "Same as everyday English.",
+"x": "Give a questionnaire to 20 users.",
+"es_ref": "Cuestionario"
+},
+{
+"k": "Design & Manufacture|Red pine",
+"term": "Red pine",
+"s": "A softwood used for building and joinery.",
+"e": "In everyday English: a pine is a tree.",
+"x": "Red pine is used for door frames.",
+"es_ref": "Pino rojo"
+},
+{
+"k": "Design & Manufacture|Registered design",
+"term": "Registered design",
+"s": "Legal protection for the look of a product, such as its shape or pattern.",
+"e": "Not an everyday phrase.",
+"x": "A registered design stops others copying the shape of the bottle.",
+"es_ref": "Diseño registrado"
+},
+{
+"k": "Design & Manufacture|Retailer",
+"term": "Retailer",
+"s": "A business that sells products to customers in shops or online.",
+"e": "Not an everyday word.",
+"x": "A shop is a retailer.",
+"es_ref": "Minorista"
+},
+{
+"k": "Design & Manufacture|Rotational moulding",
+"term": "Rotational moulding",
+"s": "Making hollow plastic products by heating plastic inside a mould that turns in all directions.",
+"e": "In everyday English: rotational means turning.",
+"x": "A plastic water tank is made by rotational moulding.",
+"es_ref": "Moldeo rotacional"
+},
+{
+"k": "Design & Manufacture|Sand casting",
+"term": "Sand casting",
+"s": "A way to make metal parts by pouring melted metal into a mould made of sand.",
+"e": "In everyday English: sand is on a beach.",
+"x": "Large engine parts can be made by sand casting.",
+"es_ref": "Fundición en arena"
+},
+{
+"k": "Design & Manufacture|Secondary function",
+"term": "Secondary function",
+"s": "An extra job that a product does, as well as the main job.",
+"e": "In everyday English: secondary means second.",
+"x": "A phone has a torch as a secondary function.",
+"es_ref": "Función secundaria"
+},
+{
+"k": "Design & Manufacture|Sketch model",
+"term": "Sketch model",
+"s": "A quick, simple model to test shape and ideas early in the design.",
+"e": "In everyday English: a sketch is a quick drawing.",
+"x": "A card sketch model shows the shape of the stand.",
+"es_ref": "Maqueta rápida (sketch model)"
+},
+{
+"k": "Design & Manufacture|Smart material",
+"term": "Smart material",
+"s": "A material that changes a property when something around it changes, such as heat or light.",
+"e": "In everyday English: smart means clever.",
+"x": "Thermochromic ink is a smart material that changes colour with heat.",
+"es_ref": "Material inteligente"
+},
+{
+"k": "Design & Manufacture|Specification",
+"term": "Specification",
+"s": "A list of measurable requirements that the product must meet.",
+"e": "In everyday English: a detailed description.",
+"x": "The specification says the size must be 200 mm.",
+"es_ref": "Especificación"
+},
+{
+"k": "Design & Manufacture|Spruce",
+"term": "Spruce",
+"s": "A softwood used for building and joinery. It is strong for its weight.",
+"e": "In everyday English: smart and tidy, or a tree.",
+"x": "Spruce is used for roof frames.",
+"es_ref": "Abeto rojo"
+},
+{
+"k": "Design & Manufacture|Stainless steel",
+"term": "Stainless steel",
+"s": "A steel with chromium that does not rust easily.",
+"e": "In everyday English: stain is a mark that is hard to remove.",
+"x": "Kitchen sinks are made from stainless steel.",
+"es_ref": "Acero inoxidable"
+},
+{
+"k": "Design & Manufacture|Standard component",
+"term": "Standard component",
+"s": "A ready-made part that is made to a common size, such as a screw or a bolt.",
+"e": "In everyday English: standard means normal.",
+"x": "M6 bolts are standard components.",
+"es_ref": "Componente estándar"
+},
+{
+"k": "Design & Manufacture|Target market",
+"term": "Target market",
+"s": "The group of people a product is made for.",
+"e": "In everyday English: a target is something you aim at.",
+"x": "The target market for the game is teenagers.",
+"es_ref": "Mercado objetivo"
+},
+{
+"k": "Design & Manufacture|Technology push",
+"term": "Technology push",
+"s": "When a new technology creates a new product, even though customers have not asked for it yet.",
+"e": "In everyday English: to push is to move something away from you.",
+"x": "The invention of the touchscreen led to technology push.",
+"es_ref": "Impulso tecnológico (technology push)"
+},
+{
+"k": "Design & Manufacture|Tensile strength",
+"term": "Tensile strength",
+"s": "The most pulling force a material can take before it breaks.",
+"e": "Not an everyday phrase.",
+"x": "Steel has high tensile strength.",
+"es_ref": "Resistencia a la tracción"
+},
+{
+"k": "Design & Manufacture|Thermoplastic",
+"term": "Thermoplastic",
+"s": "A plastic that softens when heated and can be reshaped again.",
+"e": "Not an everyday word.",
+"x": "Acrylic is a thermoplastic. It can be heated and bent.",
+"es_ref": "Termoplástico"
+},
+{
+"k": "Design & Manufacture|Thermosetting plastic",
+"term": "Thermosetting plastic",
+"s": "A plastic that sets hard when heated. It cannot be softened again.",
+"e": "Not an everyday word.",
+"x": "A plug is made from thermosetting plastic.",
+"es_ref": "Plástico termoestable"
+},
+{
+"k": "Design & Manufacture|Tolerance",
+"term": "Tolerance",
+"s": "The allowed difference from the exact size.",
+"e": "In everyday English: patience, or the ability to accept something.",
+"x": "The hole is 10 mm with a tolerance of plus or minus 0.1 mm.",
+"es_ref": "Tolerancia"
+},
+{
+"k": "Design & Manufacture|Ultrasonic welding",
+"term": "Ultrasonic welding",
+"s": "Joining plastic parts using fast vibrations that make heat at the joint.",
+"e": "In everyday English: ultrasonic means a sound too high to hear.",
+"x": "Ultrasonic welding joins two halves of a plastic case.",
+"es_ref": "Soldadura por ultrasonidos"
+},
+{
+"k": "Design & Manufacture|Urea formaldehyde",
+"term": "Urea formaldehyde",
+"s": "A thermosetting plastic used as glue and in boards such as chipboard.",
+"e": "Not an everyday word.",
+"x": "Chipboard uses urea formaldehyde as glue.",
+"es_ref": "Urea-formaldehído"
+},
+{
+"k": "Design & Manufacture|User profile",
+"term": "User profile",
+"s": "A description of the person who will use the product: age, needs and situation.",
+"e": "In everyday English: a social media profile.",
+"x": "The user profile says the user is an eight year old child.",
+"es_ref": "Perfil de usuario"
+},
+{
+"k": "Design & Manufacture|User trial",
+"term": "User trial",
+"s": "A test where real users try a product and give feedback.",
+"e": "In everyday English: a trial can be a court case.",
+"x": "In the user trial, children opened the bottle.",
+"es_ref": "Prueba con usuarios"
+},
+{
+"k": "Design & Manufacture|User trip",
+"term": "User trip",
+"s": "A record of the steps a user takes when they use a product.",
+"e": "In everyday English: a trip is a journey.",
+"x": "The user trip shows where the user struggles.",
+"es_ref": "Recorrido del usuario"
+},
+{
+"k": "Design & Manufacture|User-centred design",
+"term": "User-centred design",
+"s": "Designing a product by thinking about the needs of the user first.",
+"e": "Not an everyday phrase.",
+"x": "User-centred design asks users what they want.",
+"es_ref": "Diseño centrado en el usuario"
+},
+{
+"k": "Design & Manufacture|Value for money",
+"term": "Value for money",
+"s": "How good the product is for its price.",
+"e": "Same as everyday English.",
+"x": "The cheap pen is good value for money.",
+"es_ref": "Relación calidad-precio"
+},
+{
+"k": "Engineering Science|3/2 valve",
+"term": "3/2 valve",
+"s": "An air valve with 3 ports and 2 positions. It controls a single-acting cylinder.",
+"e": "Not an everyday phrase. The numbers mean 3 ports and 2 positions.",
+"x": "A 3/2 valve lets air into the cylinder or lets it out.",
+"es_ref": "Válvula 3/2"
+},
+{
+"k": "Engineering Science|5/2 valve",
+"term": "5/2 valve",
+"s": "An air valve with 5 ports and 2 positions. It controls a double-acting cylinder.",
+"e": "Not an everyday phrase. The numbers mean 5 ports and 2 positions.",
+"x": "A 5/2 valve sends air to one side of the piston, then the other.",
+"es_ref": "Válvula 5/2"
+},
+{
+"k": "Engineering Science|Actuator",
+"term": "Actuator",
+"s": "A part that turns a signal or energy into movement, such as a motor or a cylinder.",
+"e": "Not an everyday word.",
+"x": "A motor is an actuator that makes the fan turn.",
+"es_ref": "Actuador"
+},
+{
+"k": "Engineering Science|Analogue signal",
+"term": "Analogue signal",
+"s": "An electrical signal that changes smoothly and can have any value in a range.",
+"e": "In everyday English: analogue means not digital, such as an old clock with hands.",
+"x": "A temperature sensor gives an analogue signal.",
+"es_ref": "Señal analógica"
+},
+{
+"k": "Engineering Science|Back-EMF",
+"term": "Back-EMF",
+"s": "A voltage made in a motor or relay coil that pushes against the current. A spinning motor makes it all the time. When the coil is switched off it makes a sudden voltage spike, so a diode protects the circuit.",
+"e": "Not an everyday phrase.",
+"x": "A diode across the relay coil stops damage from back-EMF.",
+"es_ref": "Fuerza contraelectromotriz (Back-EMF)"
+},
+{
+"k": "Engineering Science|Bearing",
+"term": "Bearing",
+"s": "A part that holds a turning shaft and reduces friction.",
+"e": "In everyday English: the direction you are moving in, or the way you behave.",
+"x": "A bearing lets the wheel turn smoothly on the axle.",
+"es_ref": "Rodamiento"
+},
+{
+"k": "Engineering Science|Belt drive",
+"term": "Belt drive",
+"s": "A mechanism where a belt passes round two pulleys and carries turning movement from one to the other.",
+"e": "In everyday English: a belt holds up trousers.",
+"x": "A belt drive joins the motor to the fan.",
+"es_ref": "Transmisión por correa"
+},
+{
+"k": "Engineering Science|Bending moment",
+"term": "Bending moment",
+"s": "The turning effect inside a beam that makes it bend.",
+"e": "In everyday English: a moment is a very short time.",
+"x": "The bending moment is greatest in the middle of the beam.",
+"es_ref": "Momento flector"
+},
+{
+"k": "Engineering Science|Bending stress",
+"term": "Bending stress",
+"s": "The stress inside a beam when it bends. One side is pulled and the other side is squeezed.",
+"e": "In everyday English: stress means feeling worried.",
+"x": "The bottom of the beam has tensile bending stress.",
+"es_ref": "Tensión de flexión"
+},
+{
+"k": "Engineering Science|Bipolar junction transistor (BJT)",
+"term": "Bipolar junction transistor (BJT)",
+"s": "A transistor with three legs. A small current in the base controls a larger current. It is used as a switch or an amplifier.",
+"e": "Not an everyday phrase.",
+"x": "A small base current turns the BJT on and the lamp lights.",
+"es_ref": "Transistor de unión bipolar (BJT)"
+},
+{
+"k": "Engineering Science|Boolean expression",
+"term": "Boolean expression",
+"s": "A short sum using logic symbols, such as A AND B, that shows how inputs give an output.",
+"e": "Not an everyday word.",
+"x": "The Boolean expression Q = A AND B means both inputs must be on.",
+"es_ref": "Expresión booleana"
+},
+{
+"k": "Engineering Science|Brake",
+"term": "Brake",
+"s": "A part that uses friction to slow down or stop movement.",
+"e": "Same as everyday English: the part that stops a bicycle or car.",
+"x": "A disc brake stops the wheel.",
+"es_ref": "Freno"
+},
+{
+"k": "Engineering Science|Cam and follower",
+"term": "Cam and follower",
+"s": "A mechanism where a shaped turning wheel (cam) pushes a rod (follower) up and down.",
+"e": "In everyday English: a cam is also a camera.",
+"x": "The cam turns and the follower moves up and down.",
+"es_ref": "Leva y seguidor"
+},
+{
+"k": "Engineering Science|Capacitor",
+"term": "Capacitor",
+"s": "A part that stores electrical charge. It is used in timing circuits and to smooth voltage.",
+"e": "Not an everyday word.",
+"x": "A capacitor and a resistor make a time delay.",
+"es_ref": "Condensador"
+},
+{
+"k": "Engineering Science|Chain drive",
+"term": "Chain drive",
+"s": "A mechanism where a chain passes round two toothed wheels (sprockets) and carries turning movement.",
+"e": "In everyday English: a chain can be a jewellery necklace, or a line of shops.",
+"x": "A bicycle has a chain drive.",
+"es_ref": "Transmisión por cadena"
+},
+{
+"k": "Engineering Science|Closed-loop control",
+"term": "Closed-loop control",
+"s": "A control system that measures the output and uses it to correct itself.",
+"e": "In everyday English: a loop is a circle shape.",
+"x": "A heating system with a thermostat is closed-loop control.",
+"es_ref": "Control en lazo cerrado"
+},
+{
+"k": "Engineering Science|Clutch",
+"term": "Clutch",
+"s": "A part that joins or separates two shafts, so turning force is passed on or not.",
+"e": "Same as everyday English: the pedal in a manual car.",
+"x": "The clutch disconnects the motor from the wheels.",
+"es_ref": "Embrague"
+},
+{
+"k": "Engineering Science|Combinational logic",
+"term": "Combinational logic",
+"s": "A circuit of logic gates where the output depends only on the inputs now.",
+"e": "Not an everyday word.",
+"x": "An AND gate and a NOT gate together make combinational logic.",
+"es_ref": "Lógica combinacional"
+},
+{
+"k": "Engineering Science|Comparator",
+"term": "Comparator",
+"s": "A circuit that compares two voltages and switches its output on or off depending on which is bigger.",
+"e": "Not an everyday word.",
+"x": "A comparator turns the lamp on when the light level is low.",
+"es_ref": "Comparador"
+},
+{
+"k": "Engineering Science|Compound gear train",
+"term": "Compound gear train",
+"s": "A set of gears where one shaft has two gears on it. It gives a large speed change.",
+"e": "In everyday English: a compound is a mixture, or a fenced area.",
+"x": "A compound gear train reduces the speed a lot.",
+"es_ref": "Tren de engranajes compuesto"
+},
+{
+"k": "Engineering Science|Compression",
+"term": "Compression",
+"s": "A pushing force that squeezes a part and makes it shorter.",
+"e": "In everyday English: making something smaller, such as a zip file.",
+"x": "The column is in compression.",
+"es_ref": "Compresión"
+},
+{
+"k": "Engineering Science|Compressive member",
+"term": "Compressive member",
+"s": "A part of a structure that carries a pushing force.",
+"e": "Not an everyday phrase.",
+"x": "The top bar of the frame is a compressive member.",
+"es_ref": "Elemento comprimido"
+},
+{
+"k": "Engineering Science|Control diagram",
+"term": "Control diagram",
+"s": "A diagram of boxes and arrows that shows the parts of a control system and the signals between them.",
+"e": "Not an everyday phrase.",
+"x": "The control diagram shows the sensor, the processor and the output.",
+"es_ref": "Diagrama de control"
+},
+{
+"k": "Engineering Science|Control routine",
+"term": "Control routine",
+"s": "A set of program instructions that reads inputs, makes decisions and switches outputs.",
+"e": "In everyday English: a routine is what you do every day.",
+"x": "The control routine switches on the heater if it is cold.",
+"es_ref": "Rutina de control"
+},
+{
+"k": "Engineering Science|Crank and slider",
+"term": "Crank and slider",
+"s": "A mechanism that turns round and round movement into back and forth movement.",
+"e": "In everyday English: a crank is a strange person, or a handle you turn.",
+"x": "A car engine has a crank and slider.",
+"es_ref": "Mecanismo biela-manivela (crank and slider)"
+},
+{
+"k": "Engineering Science|Current",
+"term": "Current",
+"s": "The flow of electric charge round a circuit. It is measured in amperes (amps).",
+"e": "In everyday English: happening now, or water moving in a river.",
+"x": "The current in the circuit is 2 A.",
+"es_ref": "Corriente"
+},
+{
+"k": "Engineering Science|Current gain",
+"term": "Current gain",
+"s": "How many times larger the output current is than the input current.",
+"e": "Not an everyday phrase.",
+"x": "A current gain of 100 means 1 mA input gives 100 mA output.",
+"es_ref": "Ganancia de corriente"
+},
+{
+"k": "Engineering Science|Difference amplifier",
+"term": "Difference amplifier",
+"s": "An op-amp circuit that gives an output based on the difference between two input voltages.",
+"e": "Not an everyday phrase.",
+"x": "A difference amplifier compares two sensors.",
+"es_ref": "Amplificador diferencial"
+},
+{
+"k": "Engineering Science|Digital signal",
+"term": "Digital signal",
+"s": "A signal that has only two states: high (1) or low (0).",
+"e": "In everyday English: digital means using computers.",
+"x": "A switch gives a digital signal.",
+"es_ref": "Señal digital"
+},
+{
+"k": "Engineering Science|Diode",
+"term": "Diode",
+"s": "A part that lets current flow one way only.",
+"e": "Not an everyday word.",
+"x": "A diode protects the circuit if the battery is put in backwards.",
+"es_ref": "Diodo"
+},
+{
+"k": "Engineering Science|Distributed load",
+"term": "Distributed load",
+"s": "A load spread along a length or over an area instead of one point.",
+"e": "In everyday English: to distribute means to give out.",
+"x": "Snow on a roof is a distributed load.",
+"es_ref": "Carga distribuida"
+},
+{
+"k": "Engineering Science|Double-acting cylinder",
+"term": "Double-acting cylinder",
+"s": "A cylinder where air pushes the piston out and then pushes it back in.",
+"e": "In everyday English: a cylinder is a tube shape.",
+"x": "A double-acting cylinder uses air for both movements.",
+"es_ref": "Cilindro de doble efecto"
+},
+{
+"k": "Engineering Science|Efficiency",
+"term": "Efficiency",
+"s": "How much of the energy put in gives useful output. It is often shown as a percentage.",
+"e": "Same as everyday English: working well without waste.",
+"x": "The motor has an efficiency of 80%.",
+"es_ref": "Rendimiento"
+},
+{
+"k": "Engineering Science|Electrical energy",
+"term": "Electrical energy",
+"s": "Energy carried by an electric current.",
+"e": "Same as everyday English.",
+"x": "The lamp changes electrical energy into light and heat.",
+"es_ref": "Energía eléctrica"
+},
+{
+"k": "Engineering Science|Energy audit",
+"term": "Energy audit",
+"s": "A check of where energy goes in a system: how much is used, how much is useful and how much is lost.",
+"e": "In everyday English: an audit is an official check of money.",
+"x": "The energy audit shows most energy is lost as heat.",
+"es_ref": "Auditoría energética"
+},
+{
+"k": "Engineering Science|Energy input",
+"term": "Energy input",
+"s": "The total energy put into a system.",
+"e": "Same as everyday English.",
+"x": "The energy input to the motor is 100 J.",
+"es_ref": "Energía de entrada"
+},
+{
+"k": "Engineering Science|Energy loss",
+"term": "Energy loss",
+"s": "Energy that goes to the surroundings and is not useful, such as heat from friction.",
+"e": "Same as everyday English.",
+"x": "The energy loss in the gearbox is heat.",
+"es_ref": "Pérdida de energía"
+},
+{
+"k": "Engineering Science|EOR gate",
+"term": "EOR gate",
+"s": "A logic gate that gives output 1 only when its two inputs are different. It is the same as XOR.",
+"e": "Not an everyday phrase.",
+"x": "With inputs 1 and 0 the EOR gate output is 1.",
+"es_ref": "Puerta EOR"
+},
+{
+"k": "Engineering Science|Equilibrant",
+"term": "Equilibrant",
+"s": "A force the same size as the resultant but in the opposite direction. It balances the other forces.",
+"e": "Not an everyday word.",
+"x": "The equilibrant stops the object from moving.",
+"es_ref": "Equilibrante"
+},
+{
+"k": "Engineering Science|Equilibrium",
+"term": "Equilibrium",
+"s": "A state where forces and moments are balanced. The object does not move or turn.",
+"e": "In everyday English: a balance.",
+"x": "The beam is in equilibrium.",
+"es_ref": "Equilibrio"
+},
+{
+"k": "Engineering Science|Error detection",
+"term": "Error detection",
+"s": "Finding the difference between the wanted value and the real measured value.",
+"e": "In everyday English: to find a mistake.",
+"x": "The comparator does error detection by comparing temperatures.",
+"es_ref": "Detección de errores"
+},
+{
+"k": "Engineering Science|Error signal",
+"term": "Error signal",
+"s": "The difference between the wanted value and the measured value.",
+"e": "In everyday English: an error is a mistake.",
+"x": "The error signal is 5 degrees.",
+"es_ref": "Señal de error"
+},
+{
+"k": "Engineering Science|Exclusive OR (XOR)",
+"term": "Exclusive OR (XOR)",
+"s": "A logic function that gives 1 only when its two inputs are different.",
+"e": "Not an everyday phrase.",
+"x": "XOR gives 0 when both inputs are 1.",
+"es_ref": "O exclusivo (XOR)"
+},
+{
+"k": "Engineering Science|Factor of safety",
+"term": "Factor of safety",
+"s": "How many times stronger a part is made than the load it carries, for safety.",
+"e": "Same as everyday English: being safe.",
+"x": "A factor of safety of 3 means the part could take 3 times the load.",
+"es_ref": "Factor de seguridad"
+},
+{
+"k": "Engineering Science|Feedback",
+"term": "Feedback",
+"s": "Information about the output that is sent back to the input to change what happens next.",
+"e": "In everyday English: comments on your work.",
+"x": "The sensor gives feedback to the controller.",
+"es_ref": "Realimentación"
+},
+{
+"k": "Engineering Science|Finite loop",
+"term": "Finite loop",
+"s": "A program loop that repeats a set number of times and then stops.",
+"e": "In everyday English: finite means with an end.",
+"x": "The finite loop flashes the LED five times.",
+"es_ref": "Bucle finito"
+},
+{
+"k": "Engineering Science|Flexible coupling",
+"term": "Flexible coupling",
+"s": "A part that joins two shafts and allows a small misalignment.",
+"e": "In everyday English: flexible means able to bend.",
+"x": "A flexible coupling joins the motor and the pump.",
+"es_ref": "Acoplamiento flexible"
+},
+{
+"k": "Engineering Science|Flowchart",
+"term": "Flowchart",
+"s": "A diagram of a program using standard shapes joined by arrows.",
+"e": "Not an everyday word.",
+"x": "The flowchart has a diamond for a decision.",
+"es_ref": "Diagrama de flujo"
+},
+{
+"k": "Engineering Science|Free-body diagram",
+"term": "Free-body diagram",
+"s": "A simple sketch of one part showing all the forces on it, including support reactions.",
+"e": "Not an everyday phrase.",
+"x": "The free-body diagram of the beam shows two reactions and a point load.",
+"es_ref": "Diagrama de cuerpo libre"
+},
+{
+"k": "Engineering Science|Gear ratio",
+"term": "Gear ratio",
+"s": "The relationship between the number of teeth, or the speeds, of two gears.",
+"e": "In everyday English: a ratio compares two numbers.",
+"x": "The gear ratio is 3:1.",
+"es_ref": "Relación de transmisión"
+},
+{
+"k": "Engineering Science|Gravitational potential energy",
+"term": "Gravitational potential energy",
+"s": "Energy stored in an object because of its height.",
+"e": "In everyday English: potential means possible.",
+"x": "A book on a shelf has gravitational potential energy.",
+"es_ref": "Energía potencial gravitatoria"
+},
+{
+"k": "Engineering Science|Hydraulic system",
+"term": "Hydraulic system",
+"s": "A system that uses pressurised liquid, usually oil, to carry power.",
+"e": "Not an everyday word.",
+"x": "A car jack is a hydraulic system.",
+"es_ref": "Sistema hidráulico"
+},
+{
+"k": "Engineering Science|Idler gear",
+"term": "Idler gear",
+"s": "A gear between two gears that changes the direction of turning but not the gear ratio.",
+"e": "In everyday English: an idler is a lazy person.",
+"x": "An idler gear makes both gears turn the same way.",
+"es_ref": "Engranaje intermedio"
+},
+{
+"k": "Engineering Science|Infinite loop",
+"term": "Infinite loop",
+"s": "A program loop that never stops.",
+"e": "In everyday English: infinite means with no end.",
+"x": "The program keeps checking the sensor in an infinite loop.",
+"es_ref": "Bucle infinito"
+},
+{
+"k": "Engineering Science|Input",
+"term": "Input",
+"s": "In your course, a signal or energy that goes into a system, such as a switch or a sensor signal.",
+"e": "Same as everyday English: what you put in.",
+"x": "The light sensor is the input.",
+"es_ref": "Entrada"
+},
+{
+"k": "Engineering Science|Input-process-output",
+"term": "Input-process-output",
+"s": "A way of describing a system: what goes in, what happens, and what comes out.",
+"e": "Not an everyday phrase.",
+"x": "Input: switch. Process: microcontroller. Output: lamp.",
+"es_ref": "Entrada-proceso-salida"
+},
+{
+"k": "Engineering Science|Inverting amplifier",
+"term": "Inverting amplifier",
+"s": "An op-amp circuit that makes the signal bigger and turns it upside down.",
+"e": "Not an everyday phrase.",
+"x": "The output of an inverting amplifier has the opposite sign to the input.",
+"es_ref": "Amplificador inversor"
+},
+{
+"k": "Engineering Science|Journal bearing",
+"term": "Journal bearing",
+"s": "A simple bearing where a shaft turns in a smooth, oiled hole.",
+"e": "Not an everyday phrase.",
+"x": "The crankshaft turns in a journal bearing.",
+"es_ref": "Cojinete de fricción"
+},
+{
+"k": "Engineering Science|Kinetic energy",
+"term": "Kinetic energy",
+"s": "Energy that an object has because it is moving.",
+"e": "Not an everyday word.",
+"x": "A moving car has kinetic energy.",
+"es_ref": "Energía cinética"
+},
+{
+"k": "Engineering Science|Light-dependent resistor (LDR)",
+"term": "Light-dependent resistor (LDR)",
+"s": "A resistor whose resistance goes down when more light falls on it.",
+"e": "Not an everyday phrase.",
+"x": "An LDR can switch a street light on at night.",
+"es_ref": "Resistencia dependiente de la luz (LDR)"
+},
+{
+"k": "Engineering Science|Light-emitting diode (LED)",
+"term": "Light-emitting diode (LED)",
+"s": "A diode that gives off light. It needs a resistor in series to protect it.",
+"e": "Not an everyday phrase.",
+"x": "The LED needs a 330 ohm resistor.",
+"es_ref": "Diodo emisor de luz (LED)"
+},
+{
+"k": "Engineering Science|Logic gate",
+"term": "Logic gate",
+"s": "A circuit that follows a logic rule such as AND, OR or NOT.",
+"e": "In everyday English: a gate is a door in a fence.",
+"x": "An AND gate gives 1 only if both inputs are 1.",
+"es_ref": "Puerta lógica"
+},
+{
+"k": "Engineering Science|Mechanical advantage",
+"term": "Mechanical advantage",
+"s": "How many times a mechanism multiplies the force you put in.",
+"e": "In everyday English: advantage means a good point.",
+"x": "A mechanical advantage of 4 means you push 1 N to lift 4 N.",
+"es_ref": "Ventaja mecánica"
+},
+{
+"k": "Engineering Science|Member force",
+"term": "Member force",
+"s": "The pulling or pushing force in one bar of a frame.",
+"e": "In everyday English: a member is a person in a group.",
+"x": "The member force in the top bar is 10 kN compression.",
+"es_ref": "Fuerza en una barra"
+},
+{
+"k": "Engineering Science|Microcontroller",
+"term": "Microcontroller",
+"s": "A small computer on one chip that reads inputs and controls outputs.",
+"e": "Not an everyday word.",
+"x": "The microcontroller turns the motor on.",
+"es_ref": "Microcontrolador"
+},
+{
+"k": "Engineering Science|Moment",
+"term": "Moment",
+"s": "The turning effect of a force. Moment = force x perpendicular distance.",
+"e": "In everyday English: a very short time.",
+"x": "A spanner gives a moment of 20 Nm.",
+"es_ref": "Momento"
+},
+{
+"k": "Engineering Science|MOSFET",
+"term": "MOSFET",
+"s": "A transistor used as a switch. A voltage on the gate turns it on.",
+"e": "Not an everyday word. It is said \"moss-fet\".",
+"x": "The MOSFET switches the motor.",
+"es_ref": "MOSFET"
+},
+{
+"k": "Engineering Science|N-channel enhancement MOSFET",
+"term": "N-channel enhancement MOSFET",
+"s": "A MOSFET that turns on when the gate voltage is higher than the source voltage.",
+"e": "Not an everyday phrase.",
+"x": "The N-channel MOSFET turns on when the gate is high.",
+"es_ref": "MOSFET de canal N de enriquecimiento"
+},
+{
+"k": "Engineering Science|NAND equivalent",
+"term": "NAND equivalent",
+"s": "The same logic circuit made only from NAND gates.",
+"e": "Not an everyday phrase.",
+"x": "An AND gate can be built as a NAND equivalent.",
+"es_ref": "Equivalente NAND"
+}
+]

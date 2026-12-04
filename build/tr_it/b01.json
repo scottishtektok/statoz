@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Design & Manufacture|Product life expectancy",
+  "it": {
+   "t": "Vita utile prevista del prodotto",
+   "s": "Per quanto tempo si prevede che un prodotto duri.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un telefono cellulare ha una vita utile prevista di tre anni."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Prototype",
+  "it": {
+   "t": "Prototipo",
+   "s": "Una prima versione di un prodotto, realizzata per provare il progetto.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il prototipo della sedia si è rotto, quindi lo abbiamo reso più robusto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Psychology (Design)",
+  "it": {
+   "t": "Psicologia (progettazione)",
+   "s": "Come gli utenti pensano e si sentono quando usano un prodotto, per esempio come i colori e i suoni li fanno sentire.",
+   "e": "In inglese comune: lo studio della mente.",
+   "x": "I pulsanti rossi significano stop. Questo usa la psicologia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Quality assurance",
+  "it": {
+   "t": "Assicurazione della qualità",
+   "s": "Fasi pianificate durante la produzione che evitano i difetti prima che si verifichino.",
+   "e": "In inglese comune: «assurance» vuol dire una promessa.",
+   "x": "L'assicurazione della qualità comprende la formazione dei lavoratori."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Quality control",
+  "it": {
+   "t": "Controllo qualità",
+   "s": "Controllo dei prodotti per trovare difetti o prodotti fuori tolleranza.",
+   "e": "In inglese comune: «control» vuol dire essere al comando.",
+   "x": "Il controllo qualità misura ogni pezzo con un calibro."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Questionnaire",
+  "it": {
+   "t": "Questionario",
+   "s": "Una serie di domande per scoprire cosa pensano le persone.",
+   "e": "Stesso significato dell'inglese comune.",
+   "x": "Si dà un questionario a 20 utenti."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Red pine",
+  "it": {
+   "t": "Pino rosso",
+   "s": "Un legno tenero usato per costruzioni e falegnameria.",
+   "e": "In inglese comune: «pine» è un albero (il pino).",
+   "x": "Il pino rosso si usa per i telai delle porte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Registered design",
+  "it": {
+   "t": "Disegno o modello registrato",
+   "s": "Protezione legale dell'aspetto di un prodotto, come la forma o il motivo.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un disegno o modello registrato impedisce ad altri di copiare la forma della bottiglia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Retailer",
+  "it": {
+   "t": "Dettagliante",
+   "s": "Un'azienda che vende prodotti ai clienti nei negozi o online.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un negozio è un dettagliante."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Rotational moulding",
+  "it": {
+   "t": "Stampaggio rotazionale",
+   "s": "Fabbricazione di prodotti di plastica cavi, riscaldando la plastica dentro uno stampo che ruota in tutte le direzioni.",
+   "e": "In inglese comune: «rotational» vuol dire che gira.",
+   "x": "Un serbatoio d'acqua di plastica si fa con lo stampaggio rotazionale."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Sand casting",
+  "it": {
+   "t": "Fusione in sabbia",
+   "s": "Un modo per fare pezzi di metallo versando metallo fuso in uno stampo fatto di sabbia.",
+   "e": "In inglese comune: «sand» si trova su una spiaggia.",
+   "x": "Grandi parti di motore si possono fare con la fusione in sabbia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Secondary function",
+  "it": {
+   "t": "Funzione secondaria",
+   "s": "Un compito in più che un prodotto svolge, oltre al compito principale.",
+   "e": "In inglese comune: «secondary» vuol dire secondo.",
+   "x": "Un telefono ha una torcia come funzione secondaria."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Sketch model",
+  "it": {
+   "t": "Modello di studio",
+   "s": "Un modello rapido e semplice per provare forma e idee all'inizio del progetto.",
+   "e": "In inglese comune: «sketch» è un disegno veloce.",
+   "x": "Un modello di studio in cartoncino mostra la forma del supporto."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Smart material",
+  "it": {
+   "t": "Materiale intelligente",
+   "s": "Un materiale che cambia una proprietà quando cambia qualcosa intorno a lui, come il calore o la luce.",
+   "e": "In inglese comune: «smart» vuol dire intelligente, sveglio.",
+   "x": "L'inchiostro termocromico è un materiale intelligente che cambia colore con il calore."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Specification",
+  "it": {
+   "t": "Specifiche tecniche",
+   "s": "Un elenco di requisiti misurabili che il prodotto deve rispettare.",
+   "e": "In inglese comune: una descrizione dettagliata.",
+   "x": "Le specifiche tecniche dicono che la dimensione deve essere 200 mm."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Spruce",
+  "it": {
+   "t": "Abete rosso",
+   "s": "Un legno tenero usato per costruzioni e falegnameria. È resistente rispetto al suo peso.",
+   "e": "In inglese comune: «spruce» vuol dire elegante e curato, oppure è un albero.",
+   "x": "L'abete rosso si usa per i telai dei tetti."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Stainless steel",
+  "it": {
+   "t": "Acciaio inossidabile",
+   "s": "Un acciaio con cromo che non arrugginisce facilmente.",
+   "e": "In inglese comune: «stain» è una macchia difficile da togliere.",
+   "x": "I lavelli da cucina sono di acciaio inossidabile."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Standard component",
+  "it": {
+   "t": "Componente standard",
+   "s": "Un pezzo già pronto, fatto in una misura comune, come una vite o un bullone.",
+   "e": "In inglese comune: «standard» vuol dire normale.",
+   "x": "I bulloni M6 sono componenti standard."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Target market",
+  "it": {
+   "t": "Mercato target",
+   "s": "Il gruppo di persone per cui è fatto un prodotto.",
+   "e": "In inglese comune: «target» è qualcosa che si cerca di colpire.",
+   "x": "Il mercato target del gioco sono gli adolescenti."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Technology push",
+  "it": {
+   "t": "Spinta tecnologica",
+   "s": "Quando una nuova tecnologia crea un nuovo prodotto, anche se i clienti non l'hanno ancora chiesto.",
+   "e": "In inglese comune: «to push» vuol dire spingere qualcosa lontano da sé.",
+   "x": "L'invenzione del touchscreen ha portato a una spinta tecnologica."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Tensile strength",
+  "it": {
+   "t": "Resistenza a trazione",
+   "s": "La massima forza di trazione che un materiale può sopportare prima di rompersi.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "L'acciaio ha un'alta resistenza a trazione."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Thermoplastic",
+  "it": {
+   "t": "Termoplastica",
+   "s": "Una plastica che si ammorbidisce con il calore e può essere rimodellata di nuovo.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'acrilico è una termoplastica. Può essere scaldato e piegato."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Thermosetting plastic",
+  "it": {
+   "t": "Plastica termoindurente",
+   "s": "Una plastica che si indurisce con il calore. Non può essere ammorbidita di nuovo.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Una spina elettrica è fatta di plastica termoindurente."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Tolerance",
+  "it": {
+   "t": "Tolleranza",
+   "s": "La differenza ammessa rispetto alla misura esatta.",
+   "e": "In inglese comune: la pazienza, o la capacità di accettare qualcosa.",
+   "x": "Il foro è di 10 mm con una tolleranza di più o meno 0,1 mm."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ultrasonic welding",
+  "it": {
+   "t": "Saldatura a ultrasuoni",
+   "s": "Unione di pezzi di plastica con vibrazioni veloci che producono calore nel punto di giunzione.",
+   "e": "In inglese comune: «ultrasonic» vuol dire un suono troppo acuto per essere sentito.",
+   "x": "La saldatura a ultrasuoni unisce le due metà di un contenitore di plastica."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Urea formaldehyde",
+  "it": {
+   "t": "Urea-formaldeide",
+   "s": "Una plastica termoindurente usata come colla e nei pannelli come il truciolare.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il truciolare usa urea-formaldeide come colla."
+  }
+ },
+ {
+  "k": "Design & Manufacture|User profile",
+  "it": {
+   "t": "Profilo utente",
+   "s": "Una descrizione della persona che userà il prodotto: età, bisogni e situazione.",
+   "e": "In inglese comune: un profilo sui social.",
+   "x": "Il profilo utente dice che l'utente è un bambino di otto anni."
+  }
+ },
+ {
+  "k": "Design & Manufacture|User trial",
+  "it": {
+   "t": "Prova con gli utenti",
+   "s": "Un test in cui utenti reali provano un prodotto e danno un parere.",
+   "e": "In inglese comune: «trial» può essere un processo in tribunale.",
+   "x": "Nella prova con gli utenti, i bambini hanno aperto la bottiglia."
+  }
+ },
+ {
+  "k": "Design & Manufacture|User trip",
+  "it": {
+   "t": "Percorso dell'utente",
+   "s": "Una registrazione dei passi che un utente compie quando usa un prodotto.",
+   "e": "In inglese comune: «trip» è un viaggio.",
+   "x": "Il percorso dell'utente mostra dove l'utente ha difficoltà."
+  }
+ },
+ {
+  "k": "Design & Manufacture|User-centred design",
+  "it": {
+   "t": "Progettazione centrata sull'utente",
+   "s": "Progettare un prodotto pensando prima di tutto ai bisogni dell'utente.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "La progettazione centrata sull'utente chiede agli utenti cosa vogliono."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Value for money",
+  "it": {
+   "t": "Rapporto qualità-prezzo",
+   "s": "Quanto è buono il prodotto rispetto al suo prezzo.",
+   "e": "Stesso significato dell'inglese comune.",
+   "x": "La penna economica ha un buon rapporto qualità-prezzo."
+  }
+ },
+ {
+  "k": "Engineering Science|3/2 valve",
+  "it": {
+   "t": "Valvola 3/2",
+   "s": "Una valvola pneumatica con 3 vie e 2 posizioni. Comanda un cilindro a semplice effetto.",
+   "e": "Non è un'espressione di uso comune. I numeri indicano 3 vie e 2 posizioni.",
+   "x": "Una valvola 3/2 fa entrare l'aria nel cilindro o la fa uscire."
+  }
+ },
+ {
+  "k": "Engineering Science|5/2 valve",
+  "it": {
+   "t": "Valvola 5/2",
+   "s": "Una valvola pneumatica con 5 vie e 2 posizioni. Comanda un cilindro a doppio effetto.",
+   "e": "Non è un'espressione di uso comune. I numeri indicano 5 vie e 2 posizioni.",
+   "x": "Una valvola 5/2 manda l'aria da un lato del pistone, poi dall'altro."
+  }
+ },
+ {
+  "k": "Engineering Science|Actuator",
+  "it": {
+   "t": "Attuatore",
+   "s": "Un componente che trasforma un segnale o energia in movimento, come un motore o un cilindro.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un motore è un attuatore che fa girare la ventola."
+  }
+ },
+ {
+  "k": "Engineering Science|Analogue signal",
+  "it": {
+   "t": "Segnale analogico",
+   "s": "Un segnale elettrico che cambia in modo continuo e può avere qualsiasi valore in un intervallo.",
+   "e": "In inglese comune: «analogue» vuol dire non digitale, come un vecchio orologio con le lancette.",
+   "x": "Un sensore di temperatura dà un segnale analogico."
+  }
+ },
+ {
+  "k": "Engineering Science|Back-EMF",
+  "it": {
+   "t": "Forza controelettromotrice (FCEM)",
+   "s": "Una tensione creata in un motore o nella bobina di un relè, che si oppone alla corrente. Un motore che gira la produce sempre. Quando la bobina viene spenta, produce un picco improvviso di tensione, quindi un diodo protegge il circuito.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un diodo ai capi della bobina del relè evita i danni dovuti alla FCEM."
+  }
+ },
+ {
+  "k": "Engineering Science|Bearing",
+  "it": {
+   "t": "Cuscinetto",
+   "s": "Un componente che sostiene un albero che gira e riduce l'attrito.",
+   "e": "In inglese comune: «bearing» è la direzione in cui ci si muove, o il modo di comportarsi.",
+   "x": "Un cuscinetto permette alla ruota di girare bene sull'asse."
+  }
+ },
+ {
+  "k": "Engineering Science|Belt drive",
+  "it": {
+   "t": "Trasmissione a cinghia",
+   "s": "Un meccanismo in cui una cinghia passa attorno a due pulegge e trasmette il moto rotatorio dall'una all'altra.",
+   "e": "In inglese comune: «belt» è una cintura che regge i pantaloni.",
+   "x": "Una trasmissione a cinghia collega il motore alla ventola."
+  }
+ },
+ {
+  "k": "Engineering Science|Bending moment",
+  "it": {
+   "t": "Momento flettente",
+   "s": "L'effetto di rotazione dentro una trave che la fa piegare.",
+   "e": "In inglese comune: «moment» è un tempo molto breve.",
+   "x": "Il momento flettente è massimo al centro della trave."
+  }
+ },
+ {
+  "k": "Engineering Science|Bending stress",
+  "it": {
+   "t": "Sollecitazione di flessione",
+   "s": "La sollecitazione dentro una trave quando si piega. Un lato è tirato e l'altro lato è compresso.",
+   "e": "In inglese comune: «stress» vuol dire sentirsi in ansia.",
+   "x": "Il lato inferiore della trave ha una sollecitazione di flessione di trazione."
+  }
+ },
+ {
+  "k": "Engineering Science|Bipolar junction transistor (BJT)",
+  "it": {
+   "t": "Transistor a giunzione bipolare (BJT)",
+   "s": "Un transistor con tre terminali. Una piccola corrente nella base ne comanda una più grande. Si usa come interruttore o come amplificatore.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Una piccola corrente di base attiva il BJT e la lampada si accende."
+  }
+ },
+ {
+  "k": "Engineering Science|Boolean expression",
+  "it": {
+   "t": "Espressione booleana",
+   "s": "Una breve formula con simboli logici, come A AND B, che mostra come gli ingressi danno un'uscita.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'espressione booleana Q = A AND B significa che entrambi gli ingressi devono essere attivi."
+  }
+ },
+ {
+  "k": "Engineering Science|Brake",
+  "it": {
+   "t": "Freno",
+   "s": "Un componente che usa l'attrito per rallentare o fermare un movimento.",
+   "e": "Stesso significato dell'inglese comune: la parte che ferma una bicicletta o un'auto.",
+   "x": "Un freno a disco ferma la ruota."
+  }
+ },
+ {
+  "k": "Engineering Science|Cam and follower",
+  "it": {
+   "t": "Camma e punteria",
+   "s": "Un meccanismo in cui una ruota sagomata che gira (camma) spinge un'asta (punteria) su e giù.",
+   "e": "In inglese comune: «cam» è anche una videocamera.",
+   "x": "La camma gira e la punteria sale e scende."
+  }
+ },
+ {
+  "k": "Engineering Science|Capacitor",
+  "it": {
+   "t": "Condensatore",
+   "s": "Un componente che immagazzina carica elettrica. Si usa nei circuiti di temporizzazione e per rendere uniforme la tensione.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un condensatore e una resistenza creano un ritardo."
+  }
+ },
+ {
+  "k": "Engineering Science|Chain drive",
+  "it": {
+   "t": "Trasmissione a catena",
+   "s": "Un meccanismo in cui una catena passa attorno a due ruote dentate (pignoni) e trasmette il moto rotatorio.",
+   "e": "In inglese comune: «chain» può essere una collana di gioielleria, o una serie di negozi.",
+   "x": "Una bicicletta ha una trasmissione a catena."
+  }
+ },
+ {
+  "k": "Engineering Science|Closed-loop control",
+  "it": {
+   "t": "Controllo ad anello chiuso",
+   "s": "Un sistema di controllo che misura l'uscita e la usa per correggersi.",
+   "e": "In inglese comune: «loop» è una forma circolare.",
+   "x": "Un impianto di riscaldamento con termostato è un controllo ad anello chiuso."
+  }
+ },
+ {
+  "k": "Engineering Science|Clutch",
+  "it": {
+   "t": "Frizione",
+   "s": "Un componente che collega o separa due alberi, così la forza di rotazione viene trasmessa oppure no.",
+   "e": "Stesso significato dell'inglese comune: il pedale di un'auto con il cambio manuale.",
+   "x": "La frizione scollega il motore dalle ruote."
+  }
+ },
+ {
+  "k": "Engineering Science|Combinational logic",
+  "it": {
+   "t": "Logica combinatoria",
+   "s": "Un circuito di porte logiche in cui l'uscita dipende solo dagli ingressi del momento.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Una porta AND e una porta NOT insieme formano una logica combinatoria."
+  }
+ },
+ {
+  "k": "Engineering Science|Comparator",
+  "it": {
+   "t": "Comparatore",
+   "s": "Un circuito che confronta due tensioni e attiva o disattiva la sua uscita a seconda di quale è più grande.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un comparatore accende la lampada quando il livello di luce è basso."
+  }
+ },
+ {
+  "k": "Engineering Science|Compound gear train",
+  "it": {
+   "t": "Treno di ingranaggi composto",
+   "s": "Un insieme di ruote dentate in cui un albero ha due ruote dentate. Dà un grande cambio di velocità.",
+   "e": "In inglese comune: «compound» è una miscela, oppure un'area recintata.",
+   "x": "Un treno di ingranaggi composto riduce molto la velocità."
+  }
+ },
+ {
+  "k": "Engineering Science|Compression",
+  "it": {
+   "t": "Compressione",
+   "s": "Una forza di spinta che schiaccia un pezzo e lo accorcia.",
+   "e": "In inglese comune: rendere qualcosa più piccolo, come un file zip.",
+   "x": "La colonna è in compressione."
+  }
+ },
+ {
+  "k": "Engineering Science|Compressive member",
+  "it": {
+   "t": "Elemento compresso",
+   "s": "Una parte di una struttura che sopporta una forza di spinta.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "L'asta superiore del telaio è un elemento compresso."
+  }
+ },
+ {
+  "k": "Engineering Science|Control diagram",
+  "it": {
+   "t": "Schema di controllo",
+   "s": "Uno schema di riquadri e frecce che mostra le parti di un sistema di controllo e i segnali tra di esse.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Lo schema di controllo mostra il sensore, il processore e l'uscita."
+  }
+ },
+ {
+  "k": "Engineering Science|Control routine",
+  "it": {
+   "t": "Routine di controllo",
+   "s": "Un insieme di istruzioni di programma che legge gli ingressi, prende decisioni e attiva le uscite.",
+   "e": "In inglese comune: «routine» è ciò che si fa ogni giorno.",
+   "x": "La routine di controllo accende il riscaldamento se fa freddo."
+  }
+ },
+ {
+  "k": "Engineering Science|Crank and slider",
+  "it": {
+   "t": "Biella e manovella",
+   "s": "Un meccanismo che trasforma un movimento rotatorio continuo in un movimento avanti e indietro.",
+   "e": "In inglese comune: «crank» è una persona strana, oppure una manovella che si gira.",
+   "x": "Un motore d'auto ha una biella e manovella."
+  }
+ },
+ {
+  "k": "Engineering Science|Current",
+  "it": {
+   "t": "Corrente",
+   "s": "Il flusso di carica elettrica in un circuito. Si misura in ampere (A).",
+   "e": "In inglese comune: «current» vuol dire che succede adesso, oppure l'acqua che scorre in un fiume.",
+   "x": "La corrente nel circuito è 2 A."
+  }
+ },
+ {
+  "k": "Engineering Science|Current gain",
+  "it": {
+   "t": "Guadagno di corrente",
+   "s": "Quante volte la corrente di uscita è più grande della corrente di ingresso.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un guadagno di corrente di 100 significa che 1 mA in ingresso dà 100 mA in uscita."
+  }
+ },
+ {
+  "k": "Engineering Science|Difference amplifier",
+  "it": {
+   "t": "Amplificatore differenziale",
+   "s": "Un circuito con amplificatore operazionale che dà un'uscita basata sulla differenza tra due tensioni di ingresso.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Un amplificatore differenziale confronta due sensori."
+  }
+ },
+ {
+  "k": "Engineering Science|Digital signal",
+  "it": {
+   "t": "Segnale digitale",
+   "s": "Un segnale che ha solo due stati: alto (1) o basso (0).",
+   "e": "In inglese comune: «digital» vuol dire che usa i computer.",
+   "x": "Un interruttore dà un segnale digitale."
+  }
+ },
+ {
+  "k": "Engineering Science|Diode",
+  "it": {
+   "t": "Diodo",
+   "s": "Un componente che lascia passare la corrente in una sola direzione.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un diodo protegge il circuito se la batteria è inserita al contrario."
+  }
+ },
+ {
+  "k": "Engineering Science|Distributed load",
+  "it": {
+   "t": "Carico distribuito",
+   "s": "Un carico sparso su una lunghezza o su una superficie invece che in un solo punto.",
+   "e": "In inglese comune: «to distribute» vuol dire distribuire.",
+   "x": "La neve su un tetto è un carico distribuito."
+  }
+ },
+ {
+  "k": "Engineering Science|Double-acting cylinder",
+  "it": {
+   "t": "Cilindro a doppio effetto",
+   "s": "Un cilindro in cui l'aria spinge il pistone fuori e poi lo spinge di nuovo dentro.",
+   "e": "In inglese comune: «cylinder» è una forma a tubo.",
+   "x": "Un cilindro a doppio effetto usa l'aria per entrambi i movimenti."
+  }
+ },
+ {
+  "k": "Engineering Science|Efficiency",
+  "it": {
+   "t": "Rendimento",
+   "s": "La parte di energia fornita che dà un'uscita utile. Spesso si indica in percentuale.",
+   "e": "In inglese comune: funzionare bene senza sprechi.",
+   "x": "Il motore ha un rendimento dell'80%."
+  }
+ },
+ {
+  "k": "Engineering Science|Electrical energy",
+  "it": {
+   "t": "Energia elettrica",
+   "s": "Energia trasportata da una corrente elettrica.",
+   "e": "Stesso significato dell'inglese comune.",
+   "x": "La lampada trasforma l'energia elettrica in luce e calore."
+  }
+ },
+ {
+  "k": "Engineering Science|Energy audit",
+  "it": {
+   "t": "Bilancio energetico",
+   "s": "Un controllo di dove va l'energia in un sistema: quanta se ne usa, quanta è utile e quanta si perde.",
+   "e": "In inglese comune: «audit» è un controllo ufficiale dei soldi.",
+   "x": "Il bilancio energetico mostra che la maggior parte dell'energia si perde come calore."
+  }
+ },
+ {
+  "k": "Engineering Science|Energy input",
+  "it": {
+   "t": "Energia in ingresso",
+   "s": "L'energia totale fornita a un sistema.",
+   "e": "Stesso significato dell'inglese comune.",
+   "x": "L'energia in ingresso al motore è 100 J."
+  }
+ },
+ {
+  "k": "Engineering Science|Energy loss",
+  "it": {
+   "t": "Perdita di energia",
+   "s": "Energia che va nell'ambiente e non è utile, come il calore dovuto all'attrito.",
+   "e": "Stesso significato dell'inglese comune.",
+   "x": "La perdita di energia nel cambio è calore."
+  }
+ },
+ {
+  "k": "Engineering Science|EOR gate",
+  "it": {
+   "t": "Porta EOR",
+   "s": "Una porta logica che dà uscita 1 solo quando i suoi due ingressi sono diversi. È uguale alla XOR.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Con ingressi 1 e 0 l'uscita della porta EOR è 1."
+  }
+ },
+ {
+  "k": "Engineering Science|Equilibrant",
+  "it": {
+   "t": "Equilibrante",
+   "s": "Una forza della stessa intensità della risultante ma in direzione opposta. Bilancia le altre forze.",
+   "e": "Non è una parola di uso comune.",
+   "x": "L'equilibrante impedisce all'oggetto di muoversi."
+  }
+ },
+ {
+  "k": "Engineering Science|Equilibrium",
+  "it": {
+   "t": "Equilibrio",
+   "s": "Uno stato in cui forze e momenti sono bilanciati. L'oggetto non si muove e non gira.",
+   "e": "In inglese comune: un bilanciamento.",
+   "x": "La trave è in equilibrio."
+  }
+ },
+ {
+  "k": "Engineering Science|Error detection",
+  "it": {
+   "t": "Rilevamento dell'errore",
+   "s": "Trovare la differenza tra il valore voluto e il valore reale misurato.",
+   "e": "In inglese comune: trovare uno sbaglio.",
+   "x": "Il comparatore rileva l'errore confrontando le temperature."
+  }
+ },
+ {
+  "k": "Engineering Science|Error signal",
+  "it": {
+   "t": "Segnale di errore",
+   "s": "La differenza tra il valore voluto e il valore misurato.",
+   "e": "In inglese comune: «error» è uno sbaglio.",
+   "x": "Il segnale di errore è 5 gradi."
+  }
+ },
+ {
+  "k": "Engineering Science|Exclusive OR (XOR)",
+  "it": {
+   "t": "OR esclusivo (XOR)",
+   "s": "Una funzione logica che dà 1 solo quando i suoi due ingressi sono diversi.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "XOR dà 0 quando entrambi gli ingressi sono 1."
+  }
+ },
+ {
+  "k": "Engineering Science|Factor of safety",
+  "it": {
+   "t": "Coefficiente di sicurezza",
+   "s": "Quante volte un pezzo è fatto più resistente del carico che sopporta, per sicurezza.",
+   "e": "Stesso significato dell'inglese comune: essere al sicuro.",
+   "x": "Con un coefficiente di sicurezza di 3, il pezzo potrebbe sopportare 3 volte il carico."
+  }
+ },
+ {
+  "k": "Engineering Science|Feedback",
+  "it": {
+   "t": "Retroazione",
+   "s": "Informazione sull'uscita che viene rimandata all'ingresso per cambiare ciò che accade dopo.",
+   "e": "In inglese comune: i commenti sul proprio lavoro.",
+   "x": "Il sensore dà una retroazione al controllore."
+  }
+ },
+ {
+  "k": "Engineering Science|Finite loop",
+  "it": {
+   "t": "Ciclo finito",
+   "s": "Un ciclo di programma che si ripete un numero fissato di volte e poi si ferma.",
+   "e": "In inglese comune: «finite» vuol dire con una fine.",
+   "x": "Il ciclo finito fa lampeggiare il LED cinque volte."
+  }
+ },
+ {
+  "k": "Engineering Science|Flexible coupling",
+  "it": {
+   "t": "Giunto flessibile",
+   "s": "Un componente che collega due alberi e permette un piccolo disallineamento.",
+   "e": "In inglese comune: «flexible» vuol dire capace di piegarsi.",
+   "x": "Un giunto flessibile collega il motore e la pompa."
+  }
+ },
+ {
+  "k": "Engineering Science|Flowchart",
+  "it": {
+   "t": "Diagramma di flusso",
+   "s": "Uno schema di un programma con forme standard unite da frecce.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il diagramma di flusso ha un rombo per una decisione."
+  }
+ },
+ {
+  "k": "Engineering Science|Free-body diagram",
+  "it": {
+   "t": "Diagramma di corpo libero",
+   "s": "Uno schizzo semplice di un pezzo che mostra tutte le forze su di esso, comprese le reazioni vincolari.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il diagramma di corpo libero della trave mostra due reazioni e un carico puntiforme."
+  }
+ },
+ {
+  "k": "Engineering Science|Gear ratio",
+  "it": {
+   "t": "Rapporto di trasmissione",
+   "s": "La relazione tra il numero di denti, o tra le velocità, di due ruote dentate.",
+   "e": "In inglese comune: «ratio» confronta due numeri.",
+   "x": "Il rapporto di trasmissione è 3:1."
+  }
+ },
+ {
+  "k": "Engineering Science|Gravitational potential energy",
+  "it": {
+   "t": "Energia potenziale gravitazionale",
+   "s": "Energia immagazzinata in un oggetto a causa della sua altezza.",
+   "e": "In inglese comune: «potential» vuol dire possibile.",
+   "x": "Un libro su uno scaffale ha energia potenziale gravitazionale."
+  }
+ },
+ {
+  "k": "Engineering Science|Hydraulic system",
+  "it": {
+   "t": "Sistema idraulico",
+   "s": "Un sistema che usa un liquido in pressione, di solito olio, per trasmettere potenza.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un cric per auto è un sistema idraulico."
+  }
+ },
+ {
+  "k": "Engineering Science|Idler gear",
+  "it": {
+   "t": "Ruota intermedia",
+   "s": "Una ruota dentata tra due ruote dentate che cambia il verso di rotazione ma non il rapporto di trasmissione.",
+   "e": "In inglese comune: «idler» è una persona pigra.",
+   "x": "Una ruota intermedia fa girare le due ruote nello stesso verso."
+  }
+ },
+ {
+  "k": "Engineering Science|Infinite loop",
+  "it": {
+   "t": "Ciclo infinito",
+   "s": "Un ciclo di programma che non si ferma mai.",
+   "e": "In inglese comune: «infinite» vuol dire senza fine.",
+   "x": "Il programma controlla sempre il sensore in un ciclo infinito."
+  }
+ },
+ {
+  "k": "Engineering Science|Input",
+  "it": {
+   "t": "Ingresso",
+   "s": "Nel corso, un segnale o energia che entra in un sistema, come un interruttore o un segnale di un sensore.",
+   "e": "Stesso significato dell'inglese comune: ciò che si mette dentro.",
+   "x": "Il sensore di luce è l'ingresso."
+  }
+ },
+ {
+  "k": "Engineering Science|Input-process-output",
+  "it": {
+   "t": "Ingresso-elaborazione-uscita",
+   "s": "Un modo di descrivere un sistema: cosa entra, cosa succede e cosa esce.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Ingresso: interruttore. Elaborazione: microcontrollore. Uscita: lampada."
+  }
+ },
+ {
+  "k": "Engineering Science|Inverting amplifier",
+  "it": {
+   "t": "Amplificatore invertente",
+   "s": "Un circuito con amplificatore operazionale che ingrandisce il segnale e lo capovolge.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "L'uscita di un amplificatore invertente ha il segno opposto a quello dell'ingresso."
+  }
+ },
+ {
+  "k": "Engineering Science|Journal bearing",
+  "it": {
+   "t": "Cuscinetto radente",
+   "s": "Un cuscinetto semplice in cui un albero gira in un foro liscio e oliato.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "L'albero a gomiti gira in un cuscinetto radente."
+  }
+ },
+ {
+  "k": "Engineering Science|Kinetic energy",
+  "it": {
+   "t": "Energia cinetica",
+   "s": "Energia che un oggetto possiede perché si muove.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Un'auto in movimento ha energia cinetica."
+  }
+ },
+ {
+  "k": "Engineering Science|Light-dependent resistor (LDR)",
+  "it": {
+   "t": "Fotoresistenza (LDR)",
+   "s": "Una resistenza il cui valore diminuisce quando riceve più luce.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Una LDR può accendere un lampione di notte."
+  }
+ },
+ {
+  "k": "Engineering Science|Light-emitting diode (LED)",
+  "it": {
+   "t": "Diodo emettitore di luce (LED)",
+   "s": "Un diodo che emette luce. Ha bisogno di una resistenza in serie per proteggerlo.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il LED ha bisogno di una resistenza da 330 ohm."
+  }
+ },
+ {
+  "k": "Engineering Science|Logic gate",
+  "it": {
+   "t": "Porta logica",
+   "s": "Un circuito che segue una regola logica come AND, OR o NOT.",
+   "e": "In inglese comune: «gate» è un cancello in una recinzione.",
+   "x": "Una porta AND dà 1 solo se entrambi gli ingressi sono 1."
+  }
+ },
+ {
+  "k": "Engineering Science|Mechanical advantage",
+  "it": {
+   "t": "Vantaggio meccanico",
+   "s": "Quante volte un meccanismo moltiplica la forza fornita.",
+   "e": "In inglese comune: «advantage» vuol dire un punto a favore.",
+   "x": "Un vantaggio meccanico di 4 significa che si spinge con 1 N per sollevare 4 N."
+  }
+ },
+ {
+  "k": "Engineering Science|Member force",
+  "it": {
+   "t": "Sforzo nell'asta",
+   "s": "La forza di trazione o di spinta in una barra di un telaio.",
+   "e": "In inglese comune: «member» è una persona in un gruppo.",
+   "x": "Lo sforzo nell'asta superiore è 10 kN di compressione."
+  }
+ },
+ {
+  "k": "Engineering Science|Microcontroller",
+  "it": {
+   "t": "Microcontrollore",
+   "s": "Un piccolo computer su un solo chip che legge gli ingressi e comanda le uscite.",
+   "e": "Non è una parola di uso comune.",
+   "x": "Il microcontrollore accende il motore."
+  }
+ },
+ {
+  "k": "Engineering Science|Moment",
+  "it": {
+   "t": "Momento",
+   "s": "L'effetto di rotazione di una forza. Momento = forza x distanza perpendicolare.",
+   "e": "In inglese comune: un tempo molto breve.",
+   "x": "Una chiave inglese dà un momento di 20 Nm."
+  }
+ },
+ {
+  "k": "Engineering Science|MOSFET",
+  "it": {
+   "t": "MOSFET",
+   "s": "Un transistor usato come interruttore. Una tensione sul gate lo attiva.",
+   "e": "Non è una parola di uso comune. Si pronuncia «moss-fet».",
+   "x": "Il MOSFET comanda il motore."
+  }
+ },
+ {
+  "k": "Engineering Science|N-channel enhancement MOSFET",
+  "it": {
+   "t": "MOSFET a canale N ad arricchimento",
+   "s": "Un MOSFET che si attiva quando la tensione di gate è più alta della tensione di source.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Il MOSFET a canale N si attiva quando il gate è alto."
+  }
+ },
+ {
+  "k": "Engineering Science|NAND equivalent",
+  "it": {
+   "t": "Equivalente NAND",
+   "s": "Lo stesso circuito logico fatto solo con porte NAND.",
+   "e": "Non è un'espressione di uso comune.",
+   "x": "Una porta AND si può costruire come equivalente NAND."
+  }
+ }
+]

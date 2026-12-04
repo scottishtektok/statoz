@@ -1,0 +1,272 @@
+[
+{
+"k": "Engineering Science|Double-acting cylinder",
+"gd": {
+"t": "Siolandair dà-ghnìomhach (double-acting cylinder)",
+"s": "Siolandair far a bheil èadhar a’ putadh a’ phiostain a-mach agus an uair sin ga phutadh air ais a-steach.",
+"e": "Anns a’ Bheurla làitheil: is e cumadh tiùb a th’ ann an cylinder.",
+"x": "Bidh siolandair dà-ghnìomhach a’ cleachdadh èadhair airson an dà ghluasad."
+}
+},
+{
+"k": "Engineering Science|Efficiency",
+"gd": {
+"t": "Èifeachdas (efficiency)",
+"s": "Dè an uiread den lùth a chuirear a-steach a bheir toradh feumail. Gu tric thèid a shealltainn mar cheudad.",
+"e": "Mar a tha sa Bheurla làitheil: ag obair gu math gun sgudal.",
+"x": "Tha èifeachdas 80% aig a’ mhotair."
+}
+},
+{
+"k": "Engineering Science|Equilibrant",
+"gd": {
+"t": "Equilibrant (feachd cothromachaidh)",
+"s": "Feachd den aon mheud ris an toradh (resultant) ach san taobh eile. Bidh e a’ cothromachadh nam feachdan eile.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh an equilibrant a’ stad an nì bho bhith a’ gluasad."
+}
+},
+{
+"k": "Engineering Science|Feedback",
+"gd": {
+"t": "Fios air ais (feedback)",
+"s": "Fiosrachadh mun toradh a thèid a chur air ais chun na cuir-a-steach gus atharrachadh dè thachras an ath rud.",
+"e": "Anns a’ Bheurla làitheil: beachdan air an obair agad.",
+"x": "Bidh am mothachair a’ toirt fios air ais chun an riaghladair."
+}
+},
+{
+"k": "Engineering Science|Free-body diagram",
+"gd": {
+"t": "Diagram bodhaig shaor (free-body diagram)",
+"s": "Sgeidse sìmplidh de aon phàirt a tha a’ sealltainn a h-uile feachd oirre, a’ gabhail a-steach freagairtean taice.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha diagram buidheann shaor an t-sail a’ sealltainn dà fhreagairt agus aon uallach puing."
+}
+},
+{
+"k": "Engineering Science|Idler gear",
+"gd": {
+"t": "Gèar-dìomhain (idler gear)",
+"s": "Gèar eadar dà ghèar a tha ag atharrachadh stiùireadh an tionndaidh ach chan e co-mheas nan gèaraichean.",
+"e": "Anns a’ Bheurla làitheil: is e neach leisg a th’ ann an idler.",
+"x": "Bidh gèar-dìomhain a’ toirt air an dà ghèar tionndadh an aon rathad."
+}
+},
+{
+"k": "Engineering Science|Input",
+"gd": {
+"t": "Cur-a-steach (input)",
+"s": "Sa chùrsa agad, comharra no lùth a bhios a’ dol a-steach do shiostam, leithid suidse no comharra mothachair.",
+"e": "Mar a tha sa Bheurla làitheil: na chuireas tu a-steach.",
+"x": "Is e am mothachair solais an cuir-a-steach."
+}
+},
+{
+"k": "Engineering Science|Microcontroller",
+"gd": {
+"t": "Microcontroller (meanbh-riaghladair)",
+"s": "Coimpiutair beag air aon chip a bhios a’ leughadh chuir-a-steach agus a’ smachdachadh thoraidhean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh am microcontroller a’ cur a’ mhotair air."
+}
+},
+{
+"k": "Engineering Science|Moment",
+"gd": {
+"t": "Mòmaid (moment)",
+"s": "Buaidh tionndaidh feachd. Moment = feachd x astar ceart-cheàrnach.",
+"e": "Anns a’ Bheurla làitheil: ùine glè ghoirid.",
+"x": "Bheir spanair moment de 20 Nm."
+}
+},
+{
+"k": "Engineering Science|Output",
+"gd": {
+"t": "Toradh (output)",
+"s": "Sa chùrsa agad, an comharra no an gnìomh a thig a-mach à siostam, leithid lampa no motair.",
+"e": "Mar a tha sa Bheurla làitheil: na thig a-mach.",
+"x": "Is e am motair an toradh."
+}
+},
+{
+"k": "Engineering Science|Pawl and ratchet",
+"gd": {
+"t": "Pawl is ratchet (pawl and ratchet)",
+"s": "Cuibhle fiaclach agus glas a leigeas leis a’ chuibhle tionndadh aon rathad a-mhàin.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh spanair ratchet ag obair le pawl."
+}
+},
+{
+"k": "Engineering Science|Power",
+"gd": {
+"t": "Cumhachd (power)",
+"s": "Dè cho luath ’s a thathar a’ cleachdadh lùth no a’ dèanamh obrach. Tha e air a thomhas ann an wataichean.",
+"e": "Anns a’ Bheurla làitheil: neart no smachd.",
+"x": "Bidh lampa 60 W a’ cleachdadh 60 joule gach diog."
+}
+},
+{
+"k": "Engineering Science|Process",
+"gd": {
+"t": "Pròiseas (process)",
+"s": "An gnìomh ann an siostam a bhios ag atharrachadh a’ chuir-a-steach gu toradh.",
+"e": "Anns a’ Bheurla làitheil: sreath cheumannan.",
+"x": "Is e am microcontroller am pròiseas."
+}
+},
+{
+"k": "Engineering Science|Reaction force",
+"gd": {
+"t": "Feachd freagairt (reaction force)",
+"s": "An fheachd bho thaic a bhios a’ cothromachadh nan uallaichean.",
+"e": "Anns a’ Bheurla làitheil: is e reaction mar a fhreagras tu.",
+"x": "Tha feachd freagairt aig gach ceann den t-sail."
+}
+},
+{
+"k": "Engineering Science|Relay",
+"gd": {
+"t": "Relay",
+"s": "Suidse dealain a bhios a’ cleachdadh sruth beag gus sruth nas motha a thionndadh air.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Leigidh relay le cuairt bheag motair a thionndadh air."
+}
+},
+{
+"k": "Engineering Science|Sankey diagram",
+"gd": {
+"t": "Diagram Sankey (Sankey diagram)",
+"s": "Diagram le saighdean. Tha leud gach saighde a’ sealltainn dè an uiread de lùth a tha feumail no air chall.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha an diagram Sankey a’ sealltainn 80% de lùth feumail agus 20% de chall teas."
+}
+},
+{
+"k": "Engineering Science|Saturation (Transistor / Op-amp)",
+"gd": {
+"t": "Sàthachadh (saturation, transistor / op-amp)",
+"s": "Nuair a tha transistor làn air, no nuair a tha toradh op-amp aig a’ bholtachd as àirde.",
+"e": "Anns a’ Bheurla làitheil: làn uisge gu tur.",
+"x": "Tha an transistor ann an sàthachadh nuair a tha an lampa aig làn shoilleireachd."
+}
+},
+{
+"k": "Engineering Science|Shuttle valve (OR gate)",
+"gd": {
+"t": "Bhalbh-gluasaid (OR) (shuttle valve, OR gate)",
+"s": "Bhalbh èadhair le dà ionad-a-steach agus aon ionad-a-mach. Ruigidh èadhar o gach fear dhiubh an ionad-a-mach. Is e gnìomh OR a th’ ann.",
+"e": "Anns a’ Bheurla làitheil: is e bus no soitheach-fànais a th’ ann an shuttle.",
+"x": "Leigidh bhalbh-gluasaid le gach putan an siolandair a thòiseachadh."
+}
+},
+{
+"k": "Engineering Science|Single-acting cylinder",
+"gd": {
+"t": "Siolandair aon-ghnìomhach (single-acting cylinder)",
+"s": "Siolandair far a bheil èadhar a’ putadh a’ phiostain a-mach agus fuaran ga phutadh air ais.",
+"e": "Anns a’ Bheurla làitheil: is e cumadh tiùb a th’ ann an cylinder.",
+"x": "Tha aon phort èadhair air siolandair aon-ghnìomhach."
+}
+},
+{
+"k": "Engineering Science|Strain",
+"gd": {
+"t": "Strain (atharrachadh cumaidh coimeasach)",
+"s": "Dè cho mòr ’s a shìneas stuth an coimeas ri fhaid thùsail.",
+"e": "Anns a’ Bheurla làitheil: a bhith a’ feuchainn gu cruaidh.",
+"x": "Tha strain de 0.01 a’ ciallachadh sìneadh 1%."
+}
+},
+{
+"k": "Engineering Science|Stress",
+"gd": {
+"t": "Stress (feachd gach raon)",
+"s": "An fheachd air stuth air a roinn le a farsaingeachd.",
+"e": "Anns a’ Bheurla làitheil: a bhith draghail.",
+"x": "Stress = feachd air a roinn le farsaingeachd."
+}
+},
+{
+"k": "Engineering Science|Subroutine",
+"gd": {
+"t": "Fo-phrògram (subroutine)",
+"s": "Prògram beag a tha air a stòradh air leth agus air a ghairm nuair a tha feum air leis a’ phrìomh phrògram.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh am fo-ghnàth a’ priobadh an LED."
+}
+},
+{
+"k": "Engineering Science|Subsystem",
+"gd": {
+"t": "Fo-shiostam (subsystem)",
+"s": "Siostam nas lugha a tha na phàirt de shiostam nas motha.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e fo-shiostam den caismeachd (alarm) a th’ ann am mothachair."
+}
+},
+{
+"k": "Engineering Science|System",
+"gd": {
+"t": "Siostam (system)",
+"s": "Pàirtean a tha ag obair còmhla gus obair a dhèanamh.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tha mothachair, riaghladair agus goileadair aig siostam teasachaidh."
+}
+},
+{
+"k": "Engineering Science|Torque",
+"gd": {
+"t": "Torque (feachd-thionndaidh)",
+"s": "An fheachd tionndaidh air seafta. Tha e air a thomhas ann an newton-meatairean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bheir am motair torque de 5 Nm."
+}
+},
+{
+"k": "Engineering Science|Transducer",
+"gd": {
+"t": "Transducer (inneal-tionndaidh)",
+"s": "Inneal a bhios ag atharrachadh aon sheòrsa lùtha no comharra gu fear eile.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e transducer a th’ ann am micreafon."
+}
+},
+{
+"k": "Engineering Science|Ultimate tensile strength (UTS)",
+"gd": {
+"t": "Neart tarraingeach as àirde (ultimate tensile strength, UTS)",
+"s": "An cuideam tarraing as àirde as urrainn do stuth a ghiùlan mus bris e.",
+"e": "Anns a’ Bheurla làitheil: tha ultimate a’ ciallachadh an rud as motha.",
+"x": "Tha UTS àrd aig stàilinn."
+}
+},
+{
+"k": "Engineering Science|Unidirectional restrictor",
+"gd": {
+"t": "Cuingeadair aon-stiùiridh (unidirectional restrictor)",
+"s": "Bhalbh èadhair a bhios a’ cur maille air an èadhar aon rathad agus ga leigeil a-null gu saor an rathad eile.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh an cuingeadair a’ cur maille air gluasad a-mach an t-siolandair."
+}
+},
+{
+"k": "Engineering Science|Velocity ratio",
+"gd": {
+"t": "Co-mheas astair (velocity ratio)",
+"s": "An t-astar a ghluaiseas an oidhirp air a roinn leis an astar a ghluaiseas an t-uallach.",
+"e": "Anns a’ Bheurla làitheil: tha velocity a’ ciallachadh astar-ruith.",
+"x": "Tha co-mheas astair de 4 a’ ciallachadh gu bheil an oidhirp a’ gluasad 4 tursan cho fada."
+}
+},
+{
+"k": "Engineering Science|Voltage",
+"gd": {
+"t": "Bholtachd (voltage)",
+"s": "An putadh a tha a’ putadh sruth timcheall cuairt. Tha e air a thomhas ann am bholtaichean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e 9 V bholtachd a’ bhataraidh."
+}
+}
+]

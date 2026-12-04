@@ -1,0 +1,173 @@
+[
+ {
+  "k": "Graphic Communication|Colour wheel",
+  "gd": {
+   "t": "Cuibhle dhathan (colour wheel)",
+   "s": "Cearcall le dathan nan òrdugh. Sealladh dè na dathan a tha freagarrach airson a chèile agus dè a tha a’ strì.",
+   "e": "",
+   "x": "Tha dearg is uaine mu choinneamh a chèile air a’ chuibhle dhathan, mar sin tha iad gu math eadar-dhealaichte."
+  }
+ },
+ {
+  "k": "Graphic Communication|Primary colour",
+  "gd": {
+   "t": "Prìomh dhath (primary colour)",
+   "s": "Dath bunaiteach nach gabh a dhèanamh le bhith a’ measgachadh dathan eile, can dearg, buidhe no gorm.",
+   "e": "",
+   "x": "Ma mheasgas tu na prìomh dhathan gorm is buidhe, gheibh thu uaine."
+  }
+ },
+ {
+  "k": "Graphic Communication|Secondary colour",
+  "gd": {
+   "t": "Dath dàrnach (secondary colour)",
+   "s": "Dath a thèid a dhèanamh le bhith a’ measgachadh dà phrìomh dhath, can uaine, orains no purpaidh.",
+   "e": "",
+   "x": "Ma mheasgas tu dearg is buidhe, gheibh thu orains, a tha na dhath dàrnach."
+  }
+ },
+ {
+  "k": "Graphic Communication|Tertiary colour",
+  "gd": {
+   "t": "Dath treas-ìre (tertiary colour)",
+   "s": "Dath a thèid a dhèanamh le bhith a’ measgachadh prìomh dhath leis an dath dàrnach ri thaobh, can gorm-uaine.",
+   "e": "",
+   "x": "Ma mheasgas tu gorm is uaine, gheibh thu gorm-uaine, a tha na dhath treas-ìre."
+  }
+ },
+ {
+  "k": "Graphic Communication|Colour mood",
+  "gd": {
+   "t": "Faireachdainn dhathan (colour mood)",
+   "s": "An fhaireachdainn a bheir dathan dhan neach a tha a’ coimhead orra, can sàmhach no air bhioran.",
+   "e": "",
+   "x": "Bheir gorm is uaine faireachdainn shàmhach dathan do phostair spa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Focal point",
+  "gd": {
+   "t": "Puing fòcais (focal point)",
+   "s": "A’ phàirt dhen dealbhadh a tha an t-sùil a’ faicinn an toiseach air sgàth ’s gu bheil i a’ seasamh a-mach.",
+   "e": "",
+   "x": "Is e am putan mòr dearg puing fòcais na sanasachd."
+  }
+ },
+ {
+  "k": "Graphic Communication|Silhouette",
+  "gd": {
+   "t": "Sgàil-dhealbh (silhouette)",
+   "s": "Cumadh dorcha cruaidh de nì gun mion-fhiosrachadh a-staigh.",
+   "e": "",
+   "x": "Tha an suaicheantas a’ cleachdadh sgàil-dhealbh de bheinn."
+  }
+ },
+ {
+  "k": "Graphic Communication|Golden ratio",
+  "gd": {
+   "t": "Co-mheas òir (golden ratio)",
+   "s": "Co-mheas timcheall air 1 gu 1.6 a thathas a’ cleachdadh ann an dealbhadh oir tha e a’ coimhead cothromach is tlachdmhor.",
+   "e": "",
+   "x": "Tha am postair 16 cm de leud agus 10 cm de dh’àirde, faisg air a’ cho-mheas òir."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dynamic effects",
+  "gd": {
+   "t": "Buaidhean dynamach (dynamic effects)",
+   "s": "Dòighean dealbhaidh a tha a’ toirt coltas gluasaid air rèiteachadh, can loidhnichean claon no cumaidhean claonta.",
+   "e": "",
+   "x": "Bheir loidhnichean claon buaidhean dynamach dhan phostair spòrs."
+  }
+ },
+ {
+  "k": "Graphic Communication|Radial balance",
+  "gd": {
+   "t": "Cothrom rèidh (radial balance)",
+   "s": "Cothrom ann an dealbhadh far a bheil na pàirtean air an cur ann an cearcall timcheall air meadhan.",
+   "e": "",
+   "x": "Tha bileagan suaicheantas flùir a’ sealltainn cothrom rèidh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Negative space",
+  "gd": {
+   "t": "Àite àicheil (negative space)",
+   "s": "An raon falamh timcheall air agus eadar na prìomh chumaidhean ann an dealbhadh. Faodaidh e cumadh fhèin a dhèanamh.",
+   "e": "",
+   "x": "Tha an àite geal eadar an dà aodann cuideachd a’ dèanamh cumadh vàs."
+  }
+ },
+ {
+  "k": "Graphic Communication|Manual illustration",
+  "gd": {
+   "t": "Dealbh-làimhe (manual illustration)",
+   "s": "Dealbh a chaidh a dhèanamh le làimh le pheansailean, markers no peanasan, chan ann air coimpiutair.",
+   "e": "",
+   "x": "Chleachd i markers gus dealbh-làimhe de bhròg-spòrs a dhèanamh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing sets",
+  "gd": {
+   "t": "Seataichean dhealbhan (drawing sets)",
+   "s": "Buidheann dhealbhan a tha còmhla a’ sealltainn aon toradh no togalach gu h-iomlan.",
+   "e": "",
+   "x": "Anns an t-seata dhealbhan airson an lampa tha dealbh co-chruinneachaidh agus dealbh de gach pàirt."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing flat surfaces",
+  "gd": {
+   "t": "A’ sealltainn uachdar rèidh (showing flat surfaces)",
+   "s": "Gnàthas tarraing: loidhnichean tana a’ crois a chèile air aodann rèidh de phàirt chruinn.",
+   "e": "",
+   "x": "Tha loidhnichean a’ crois a chèile air an crànn a’ sealltainn uachdar rèidh far a bheil an spanair a’ gabhail grèim."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing a web",
+  "gd": {
+   "t": "A’ sealltainn leth-bhalla (showing a web)",
+   "s": "Gnàthas tarraing: nuair a ghearras earrann air fad tro bhalla tana taic, chan eil e air a thàthadh.",
+   "e": "",
+   "x": "Chan eil an t-ìrean sa bhrac air a thàthadh anns an t-sealladh earrainn."
+  }
+ },
+ {
+  "k": "Graphic Communication|Partial views",
+  "gd": {
+   "t": "Seallaidhean pàirteach (partial views)",
+   "s": "Sealladh a sheallas dìreach pàirt dhen nì, chan e uile gu lèir, gus ùine is àite a shàbhaladh.",
+   "e": "",
+   "x": "Chan eil ann an sealladh pàirteach ach an aghaidh chlaon dhen phàirt."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital advertising",
+  "gd": {
+   "t": "Sanasachd didseatach (digital advertising)",
+   "s": "Sanasan a tha a’ nochdadh air sgrìonaichean, leithid làraichean-lìn, aplacaidean is meadhanan sòisealta.",
+   "e": "",
+   "x": "Tha bratach-sanais air làrach naidheachd na sanasachd didseatach."
+  }
+ },
+ {
+  "k": "Graphic Communication|Internet advertising",
+  "gd": {
+   "t": "Sanasachd eadar-lìn (internet advertising)",
+   "s": "Sanasan a tha air an sealltainn air-loidhne, leithid brataichean, pop-ups agus sanasan bhidio.",
+   "e": "",
+   "x": "Bidh sanas bhidio a’ cluich ro chlip air làrach bhidio."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphics in society",
+  "gd": {
+   "t": "Grafaigean sa chomann-shòisealta (graphics in society)",
+   "s": "Mar a tha conaltradh grafaigeach a’ toirt buaidh air daoine agus air an t-saoghal, can mar a tha sanasan is soidhnichean a’ toirt buaidh air dè a tha daoine a’ smaoineachadh, a’ ceannachd is a’ dèanamh.",
+   "e": "",
+   "x": "Bidh soidhnichean rathaid a’ cumail dhaoine sàbhailte, a tha na eisimpleir de ghrafaigean sa chomann-shòisealta."
+  }
+ }
+]

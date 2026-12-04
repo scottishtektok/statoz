@@ -1,0 +1,240 @@
+## Engineering Science|Uniformly distributed load
+zh: 均布载荷 ¦ 沿一段长度或一块面积均匀分布的载荷。 ¦ 日常英语中：uniform 的意思是全都一样。 ¦ 均匀撒在梁上的沙子是均布载荷。
+pl: Obciążenie równomiernie rozłożone (UDL) ¦ Obciążenie rozłożone równo na długości lub powierzchni. ¦ W zwykłym angielskim: „uniform” znaczy jednakowy. ¦ Piasek rozsypany równomiernie na belce jest obciążeniem równomiernie rozłożonym.
+ur: یکساں پھیلا ہوا بوجھ (Uniformly distributed load) ¦ ایسا بوجھ جو لمبائی یا رقبے پر برابر پھیلا ہو۔ ¦ عام انگریزی میں: uniform کا مطلب سب ایک جیسا۔ ¦ شہتیر پر برابر بچھی ریت یکساں پھیلا ہوا بوجھ ہے۔
+ar: حمل موزَّع بانتظام (Uniformly distributed load) ¦ حمل منتشر بالتساوي على طول أو مساحة. ¦ في الإنجليزية اليومية: «uniform» تعني متماثل. ¦ رمل موزَّع بالتساوي على عارضة حمل موزَّع بانتظام.
+uk: Рівномірно розподілене навантаження (uniformly distributed load) ¦ Навантаження, розподілене рівно вздовж довжини чи по площі. ¦ У звичайній англійській: uniform означає однаковий. ¦ Пісок, рівномірно насипаний на балку, — рівномірно розподілене навантаження.
+## Engineering Science|Useful energy output
+zh: 有用输出能量 ¦ 输出能量中完成你想要的工作的那一部分。 ¦ 日常英语中：与日常含义相同。 ¦ 灯的有用输出能量是光。
+pl: Użyteczna energia wyjściowa (useful energy output) ¦ Część energii wyjściowej, która wykonuje pożądaną pracę. ¦ Tak samo jak w zwykłym angielskim. ¦ Użyteczną energią wyjściową lampy jest światło.
+ur: کارآمد آؤٹ پٹ توانائی (Useful energy output) ¦ آؤٹ پٹ توانائی کا وہ حصہ جو آپ کا مطلوبہ کام کرتا ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ لیمپ کی کارآمد آؤٹ پٹ توانائی روشنی ہے۔
+ar: طاقة الخرج المفيدة (Useful energy output) ¦ جزء طاقة الخرج الذي يؤدي العمل الذي تريده. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ طاقة الخرج المفيدة للمصباح هي الضوء.
+uk: Корисна вихідна енергія (useful energy output) ¦ Частина вихідної енергії, що виконує потрібну роботу. ¦ У звичайній англійській: те саме. ¦ Корисна вихідна енергія лампи — світло.
+## Engineering Science|Variable resistor
+zh: 可变电阻器 ¦ 阻值可以改变的电阻器。 ¦ 日常英语中：variable 的意思是会变的。 ¦ 音量旋钮是一个可变电阻器。
+pl: Rezystor zmienny (variable resistor) ¦ Rezystor, którego rezystancję można zmieniać. ¦ W zwykłym angielskim: „variable” znaczy zmienny. ¦ Regulator głośności jest rezystorem zmiennym.
+ur: متغیر ریزسٹر (Variable resistor) ¦ ریزسٹر جس کی مزاحمت آپ بدل سکتے ہیں۔ ¦ عام انگریزی میں: variable کا مطلب جو بدلتا رہے۔ ¦ آواز کا کنٹرول متغیر ریزسٹر ہے۔
+ar: المقاوِم المتغيّر (Variable resistor) ¦ مقاوِم يمكنك تغيير مقاومته. ¦ في الإنجليزية اليومية: «variable» تعني متغيّرًا. ¦ مفتاح التحكم بالصوت مقاوِم متغيّر.
+uk: Змінний резистор (variable resistor) ¦ Резистор, опір якого можна змінювати. ¦ У звичайній англійській: variable означає змінний. ¦ Регулятор гучності — змінний резистор.
+## Engineering Science|Voltage divider
+zh: 分压器 ¦ 由两个串联电阻组成，能从电源得到较小输出电压的电路。 ¦ 日常英语中：不是常用短语。 ¦ 分压器能从 9 伏电源得到 3 伏。
+pl: Dzielnik napięcia (voltage divider) ¦ Dwa rezystory połączone szeregowo, które dają z zasilania mniejsze napięcie wyjściowe. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Dzielnik napięcia daje 3 V z zasilania 9 V.
+ur: وولٹیج ڈیوائیڈر (Voltage divider) ¦ سیریز میں دو ریزسٹر جو سپلائی سے چھوٹی آؤٹ پٹ وولٹیج دیتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ وولٹیج ڈیوائیڈر 9 وولٹ سپلائی سے 3 وولٹ دیتا ہے۔
+ar: مقسّم الجهد (Voltage divider) ¦ مقاومتان على التسلسل تعطيان جهد خرج أصغر من مصدر التغذية. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يعطي مقسّم الجهد 3 فولت من مصدر 9 فولت.
+uk: Дільник напруги (voltage divider) ¦ Два послідовні резистори, що дають меншу вихідну напругу від джерела живлення. ¦ У звичайній англійській: це не поширена фраза. ¦ Дільник напруги дає 3 В від джерела 9 В.
+## Engineering Science|Voltage follower
+zh: 电压跟随器 ¦ 增益为 1 的运放电路。它复制电压，并且不给传感器增加负载。 ¦ 日常英语中：不是常用短语。 ¦ 电压跟随器用作缓冲器。
+pl: Wtórnik napięciowy (voltage follower) ¦ Układ ze wzmacniaczem operacyjnym o wzmocnieniu 1. Kopiuje napięcie i nie obciąża czujnika. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wtórnik napięciowy jest używany jako bufor.
+ur: وولٹیج فالوور (Voltage follower) ¦ op-amp سرکٹ جس کا گین 1 ہو۔ یہ وولٹیج کی نقل کرتا ہے اور سینسر پر بوجھ نہیں ڈالتا۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ وولٹیج فالوور بفر کے طور پر استعمال ہوتا ہے۔
+ar: تابع الجهد (Voltage follower) ¦ دارة مضخّم عمليات كسبها 1. تنسخ الجهد ولا تحمّل المستشعر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُستخدم تابع الجهد كمخزن مؤقت (buffer).
+uk: Повторювач напруги (voltage follower) ¦ Схема на операційному підсилювачі з коефіцієнтом підсилення 1. Копіює напругу й не навантажує датчик. ¦ У звичайній англійській: це не поширена фраза. ¦ Повторювач напруги використовується як буфер.
+## Engineering Science|Work done
+zh: 做功 ¦ 力使物体移动时所用的能量。做功 = 力 × 距离。 ¦ 日常英语中：已经完成的工作。 ¦ 把 10 牛的物体提高 2 米，做功 20 焦。
+pl: Praca (work done) ¦ Energia zużyta, gdy siła przesuwa przedmiot. Praca = siła × droga. ¦ W zwykłym angielskim: wykonane zadanie. ¦ Podniesienie 10 N na wysokość 2 m to praca 20 J.
+ur: کیا گیا کام (Work done) ¦ وہ توانائی جو اس وقت صرف ہوتی ہے جب قوت کسی چیز کو حرکت دے۔ کیا گیا کام = قوت × فاصلہ۔ ¦ عام انگریزی میں: مکمل کیا ہوا کام۔ ¦ 10 نیوٹن کو 2 میٹر اٹھانا 20 جول کا کام ہے۔
+ar: الشغل المبذول (Work done) ¦ الطاقة المستخدمة عندما تحرّك قوة جسمًا. الشغل = القوة × المسافة. ¦ في الإنجليزية اليومية: عمل تم إنجازه. ¦ رفع 10 نيوتن مسافة 2 متر شغل مقداره 20 جول.
+uk: Виконана робота (work done) ¦ Енергія, витрачена, коли сила переміщує предмет. Робота = сила × відстань. ¦ У звичайній англійській: завершена справа. ¦ Підняти 10 Н на 2 м — це робота 20 Дж.
+## Engineering Science|Worm and nut
+zh: 蜗杆与螺母 ¦ 转动的螺杆（蜗杆）使螺母沿着它的长度移动。 ¦ 日常英语中：worm 是蠕虫（一种动物）。 ¦ 丝杠用蜗杆与螺母使工作台移动。
+pl: Śruba i nakrętka (worm and nut) ¦ Obracająca się śruba (ślimak) przesuwa nakrętkę wzdłuż swojej długości. ¦ W zwykłym angielskim: „worm” to robak (zwierzę). ¦ Śruba pociągowa przesuwa stół za pomocą śruby i nakrętki.
+ur: ورم اینڈ نٹ (Worm and nut) ¦ گھومتا ہوا پیچ (ورم) نٹ کو اپنی لمبائی کے ساتھ حرکت دیتا ہے۔ ¦ عام انگریزی میں: worm کیڑا (جانور) ہے۔ ¦ لیڈ اسکرو ورم اینڈ نٹ کے ذریعے میز کو حرکت دیتا ہے۔
+ar: الحلزون والصامولة (Worm and nut) ¦ برغي دوّار (worm) يحرّك صامولة على طوله. ¦ في الإنجليزية اليومية: «worm» دودة (حيوان). ¦ يحرّك البرغي القائد الطاولة بالحلزون والصامولة.
+uk: Черв'як і гайка (worm and nut) ¦ Гвинт, що обертається (черв'як), переміщує гайку вздовж своєї довжини. ¦ У звичайній англійській: worm — тварина (черв'як). ¦ Ходовий гвинт переміщує стіл за допомогою черв'яка й гайки.
+## Engineering Science|Worm and wheel
+zh: 蜗杆与蜗轮 ¦ 螺杆（蜗杆）带动带齿的轮子转动。能大幅减速。 ¦ 日常英语中：worm 是蠕虫（一种动物）。 ¦ 蜗杆与蜗轮可以转动吉他的调音旋钮。
+pl: Przekładnia ślimakowa (worm and wheel) ¦ Śruba (ślimak) obraca koło zębate. Daje duże zmniejszenie prędkości. ¦ W zwykłym angielskim: „worm” to robak (zwierzę). ¦ Przekładnia ślimakowa może obracać kołek strojenia gitary.
+ur: ورم اینڈ وہیل (Worm and wheel) ¦ پیچ (ورم) دندانے دار پہیے کو گھماتا ہے۔ اس سے رفتار بہت کم ہو جاتی ہے۔ ¦ عام انگریزی میں: worm کیڑا (جانور) ہے۔ ¦ ورم اینڈ وہیل گٹار کی ٹیوننگ کھونٹی گھما سکتا ہے۔
+ar: الحلزون والعجلة المسنّنة (Worm and wheel) ¦ برغي (worm) يدير عجلة مسنّنة. يعطي تخفيضًا كبيرًا للسرعة. ¦ في الإنجليزية اليومية: «worm» دودة (حيوان). ¦ يمكن للحلزون والعجلة تدوير وتد ضبط الغيتار.
+uk: Черв'ячна передача (worm and wheel) ¦ Гвинт (черв'як) обертає зубчасте колесо. Дає велике зменшення швидкості. ¦ У звичайній англійській: worm — тварина (черв'як). ¦ Черв'ячна передача може повертати колок гітари.
+## Engineering Science|Young's modulus
+zh: 杨氏模量 ¦ 表示材料有多硬的数：应力除以应变。 ¦ 日常英语中：不是常用词。它以托马斯·杨（Thomas Young）命名。 ¦ 钢的杨氏模量很大。
+pl: Moduł Younga (Young's modulus) ¦ Liczba opisująca sztywność materiału: naprężenie podzielone przez odkształcenie. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Nazwano go od Thomasa Younga. ¦ Stal ma duży moduł Younga.
+ur: ینگ کا ماڈیولس (Young's modulus) ¦ عدد جو بتاتا ہے کہ مادّہ کتنا سخت ہے: تناؤ (stress) تقسیم کھنچاؤ کی شرح (strain)۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اس کا نام تھامس ینگ کے نام پر ہے۔ ¦ اسٹیل کا ینگ ماڈیولس زیادہ ہے۔
+ar: معامل يونغ (Young's modulus) ¦ رقم يبيّن مدى صلابة مادة: الإجهاد مقسومًا على الانفعال. ¦ في الإنجليزية اليومية: ليست كلمة يومية. سُمّي على اسم توماس يونغ. ¦ للفولاذ معامل يونغ مرتفع.
+uk: Модуль Юнга (Young's modulus) ¦ Число, що показує, наскільки матеріал жорсткий: напруження, поділене на деформацію. ¦ У звичайній англійській: це не повсякденне слово. Названо на честь Томаса Юнга. ¦ Сталь має високий модуль Юнга.
+## Design & Manufacture|ABS
+zh: ABS（工程塑料） ¦ 一种坚韧的热塑性塑料，用于模塑产品，例如玩具和手机壳。 ¦ 日常英语中：不是常用词。读作逐个字母念出来。 ¦ 乐高积木是用 ABS 做的。
+pl: ABS (tworzywo termoplastyczne) ¦ Wytrzymałe tworzywo termoplastyczne używane do wyrobów formowanych, takich jak zabawki i etui na telefony. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się je literami: A-B-S. ¦ Klocki LEGO są zrobione z ABS.
+ur: ABS (مضبوط پلاسٹک) ¦ مضبوط تھرموپلاسٹک جو ڈھالے جانے والے مصنوعات جیسے کھلونوں اور فون کیسوں میں استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ پڑھ کر بولتے ہیں۔ ¦ لیگو کی اینٹیں ABS سے بنتی ہیں۔
+ar: ABS (بلاستيك متين) ¦ بلاستيك حراري متين يُستخدم للمنتجات المقولبة مثل الألعاب وأغلفة الهواتف. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ مكعبات LEGO مصنوعة من ABS.
+uk: ABS (міцний пластик) ¦ Міцний термопластик, що використовується для литих виробів, як-от іграшки й чохли для телефонів. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється по літерах. ¦ Кубики LEGO зроблені з ABS.
+## Design & Manufacture|Acrylic
+zh: 亚克力（有机玻璃） ¦ 一种透明塑料，常用来代替玻璃。 ¦ 日常英语中：acrylic 也可以指一种颜料。 ¦ 商店招牌是用亚克力做的。
+pl: Akryl (acrylic) ¦ Przezroczyste tworzywo często używane zamiast szkła. ¦ W zwykłym angielskim: „acrylic” to też rodzaj farby. ¦ Szyld sklepu jest zrobiony z akrylu.
+ur: ایکریلک (Acrylic) ¦ شفاف پلاسٹک جو اکثر شیشے کی جگہ استعمال ہوتا ہے۔ ¦ عام انگریزی میں: acrylic ایک قسم کا رنگ (پینٹ) بھی ہو سکتا ہے۔ ¦ دکان کا بورڈ ایکریلک سے بنا ہے۔
+ar: الأكريليك (Acrylic) ¦ بلاستيك شفاف يُستخدم كثيرًا بدل الزجاج. ¦ في الإنجليزية اليومية: «acrylic» قد يكون نوعًا من الطلاء. ¦ لافتة المتجر مصنوعة من الأكريليك.
+uk: Акрил (acrylic) ¦ Прозорий пластик, який часто використовують замість скла. ¦ У звичайній англійській: acrylic — також вид фарби. ¦ Вивіска магазину зроблена з акрилу.
+## Design & Manufacture|Aesthetics
+zh: 美学（外观） ¦ 产品看起来、摸起来和听起来怎么样。涉及风格和外观。 ¦ 日常英语中：不是常用词。读作 “ess-thet-ics”。 ¦ 弯曲的形状改善了这盏灯的美观。
+pl: Estetyka (aesthetics) ¦ Jak produkt wygląda, jak go czujemy i jak brzmi. Chodzi o styl i wygląd. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „es-te-tyks”. ¦ Zakrzywiony kształt poprawia estetykę lampy.
+ur: جمالیات (Aesthetics) ¦ مصنوعہ کیسا دکھتا، محسوس ہوتا اور سنائی دیتا ہے۔ یہ انداز اور ظاہری شکل کے بارے میں ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "ایس-تھیٹ-کس" پڑھتے ہیں۔ ¦ خمدار شکل لیمپ کی جمالیات بہتر بناتی ہے۔
+ar: الجماليات (Aesthetics) ¦ كيف يبدو المنتج ويُحَسّ ويُسمَع. تتعلق بالأسلوب والمظهر. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «إس-ثِت-إكس». ¦ الشكل المنحني يحسّن جمالية المصباح.
+uk: Естетика (aesthetics) ¦ Як виріб виглядає, відчувається й звучить. Йдеться про стиль і зовнішній вигляд. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «ес-тет-ікс». ¦ Вигнута форма покращує естетику лампи.
+## Design & Manufacture|Aluminium
+zh: 铝 ¦ 一种不生锈的轻质银色金属。 ¦ 日常英语中：与日常含义相同：饮料罐用的金属。 ¦ 铝用于做自行车车架。
+pl: Aluminium (aluminium) ¦ Lekki, srebrny metal, który nie rdzewieje. ¦ Tak samo jak w zwykłym angielskim: metal z puszek po napojach. ¦ Aluminium jest używane do ram rowerowych.
+ur: ایلومینیم (Aluminium) ¦ ہلکی چاندی جیسی دھات جسے زنگ نہیں لگتا۔ ¦ عام انگریزی میں: وہی مطلب: مشروب کے ڈبوں کی دھات۔ ¦ سائیکل کے فریم کے لیے ایلومینیم استعمال ہوتا ہے۔
+ar: الألمنيوم (Aluminium) ¦ معدن فضي خفيف لا يصدأ. ¦ في الإنجليزية اليومية: المعنى نفسه: معدن علب المشروبات. ¦ يُستخدم الألمنيوم لهياكل الدراجات.
+uk: Алюміній (aluminium) ¦ Легкий сріблястий метал, що не іржавіє. ¦ У звичайній англійській: те саме: метал банок для напоїв. ¦ Алюміній використовують для рам велосипедів.
+## Design & Manufacture|Anthropometric data
+zh: 人体测量数据 ¦ 人体的尺寸，例如身高和臂长，用来决定产品的大小。 ¦ 日常英语中：不是常用短语。 ¦ 人体测量数据帮助决定椅子的高度。
+pl: Dane antropometryczne (anthropometric data) ¦ Wymiary ludzkiego ciała, takie jak wzrost i długość ręki, używane do ustalenia rozmiaru produktu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Dane antropometryczne pomagają ustalić wysokość krzesła.
+ur: انسانی جسم کی پیمائش کا ڈیٹا (Anthropometric data) ¦ انسانی جسموں کی پیمائشیں، جیسے قد اور بازو کی لمبائی، جو مصنوعہ کا سائز طے کرنے کے لیے استعمال ہوتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ انسانی جسم کی پیمائش کا ڈیٹا کرسی کی اونچائی طے کرنے میں مدد دیتا ہے۔
+ar: البيانات الأنثروبومترية (Anthropometric data) ¦ قياسات أجسام البشر، مثل الطول وطول الذراع، تُستخدم لتحديد حجم المنتج. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تساعد البيانات الأنثروبومترية في تحديد ارتفاع الكرسي.
+uk: Антропометричні дані (anthropometric data) ¦ Виміри людського тіла, як-от зріст і довжина руки, що використовуються для визначення розміру виробу. ¦ У звичайній англійській: це не поширена фраза. ¦ Антропометричні дані допомагають визначити висоту стільця.
+## Design & Manufacture|Ash
+zh: 白蜡木 ¦ 一种坚固的硬木，能承受冲击，用于做工具手柄。 ¦ 日常英语中：火烧后的灰色粉末（灰烬）。 ¦ 锤子的手柄可以用白蜡木做。
+pl: Jesion (ash) ¦ Mocne drewno liściaste, odporne na uderzenia. Używane do trzonków narzędzi. ¦ W zwykłym angielskim: szary pył po ogniu (popiół). ¦ Trzonek młotka można zrobić z jesionu.
+ur: ایش / ایش کی لکڑی (Ash) ¦ مضبوط سخت لکڑی جو جھٹکے برداشت کر لیتی ہے۔ یہ اوزاروں کے دستوں کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: آگ کے بعد کی راکھ۔ ¦ ہتھوڑے کا دستہ ایش کی لکڑی سے بن سکتا ہے۔
+ar: خشب الدردار (Ash) ¦ خشب صلب قوي يتحمل الصدمات. يُستخدم لمقابض الأدوات. ¦ في الإنجليزية اليومية: الغبار الرمادي بعد الحريق (رماد). ¦ يمكن صنع مقبض المطرقة من خشب الدردار (ash).
+uk: Ясен (ash) ¦ Міцна листяна деревина, що витримує удари. Використовується для держаків інструментів. ¦ У звичайній англійській: сірий пил після вогню (попіл). ¦ Держак молотка можна зробити з ясена.
+## Design & Manufacture|Assembly feature
+zh: 装配特征 ¦ 做在零件上的形状，帮助它与其他零件配合或固定在一起。 ¦ 日常英语中：不是常用短语。 ¦ 小销钉是一个装配特征，帮助两个零件对齐。
+pl: Element montażowy (assembly feature) ¦ Kształt wykonany w części, aby pomagał jej pasować lub trzymać się z innymi częściami. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Mały kołek jest elementem montażowym, który pomaga ustawić dwie części.
+ur: اسمبلی فیچر (Assembly feature) ¦ پرزے میں بنی شکل جو اسے دوسرے پرزوں کے ساتھ فٹ ہونے یا جڑے رہنے میں مدد دے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ چھوٹی کیل اسمبلی فیچر ہے جو دو پرزوں کو سیدھ میں لانے میں مدد دیتی ہے۔
+ar: ميزة التجميع (Assembly feature) ¦ شكل مدمج في جزء يساعده على الانطباق أو الثبات مع أجزاء أخرى. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ الوتد الصغير ميزة تجميع تساعد في محاذاة جزأين.
+uk: Елемент складання (assembly feature) ¦ Форма, зроблена в деталі, щоб допомогти їй підходити чи триматися разом з іншими деталями. ¦ У звичайній англійській: це не поширена фраза. ¦ Маленький штифт — елемент складання, що допомагає сумістити дві деталі.
+## Design & Manufacture|Batch production
+zh: 批量生产 ¦ 一次制造一批相同的产品，例如 100 把椅子。 ¦ 日常英语中：batch 是一组，例如一炉饼干。 ¦ 面包店用批量生产做 200 个面包。
+pl: Produkcja partiami (batch production) ¦ Wytwarzanie grupy takich samych produktów naraz, na przykład 100 krzeseł. ¦ W zwykłym angielskim: „batch” to grupa, na przykład partia ciastek. ¦ Piekarnia używa produkcji partiami, aby zrobić 200 bochenków.
+ur: بیچ پروڈکشن (Batch production) ¦ ایک ہی مصنوعہ کا گروپ ایک وقت میں بنانا، جیسے 100 کرسیاں۔ ¦ عام انگریزی میں: batch ایک گروپ ہے، جیسے بسکٹوں کا ایک بیچ۔ ¦ بیکری 200 ڈبل روٹیاں بنانے کے لیے بیچ پروڈکشن استعمال کرتی ہے۔
+ar: الإنتاج الدفعي (Batch production) ¦ صنع مجموعة من المنتج نفسه دفعة واحدة، مثل 100 كرسي. ¦ في الإنجليزية اليومية: «batch» مجموعة، مثل دفعة كعك. ¦ يستخدم المخبز الإنتاج الدفعي لصنع 200 رغيف.
+uk: Партійне виробництво (batch production) ¦ Виготовлення групи однакових виробів за один раз, наприклад 100 стільців. ¦ У звичайній англійській: batch — група, наприклад партія печива. ¦ Пекарня використовує партійне виробництво, щоб випекти 200 буханок.
+## Design & Manufacture|Beech
+zh: 山毛榉 ¦ 一种质地硬、纹理细而均匀的木材，用于做家具和玩具。 ¦ 日常英语中：不是常用词。 ¦ 砧板可以用山毛榉做。
+pl: Buk (beech) ¦ Twarde drewno o drobnym, równym usłojeniu, używane do mebli i zabawek. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Deskę do krojenia można zrobić z buka.
+ur: بیچ کی لکڑی (Beech) ¦ سخت لکڑی جس کے ریشے باریک اور یکساں ہوتے ہیں، فرنیچر اور کھلونوں کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کاٹنے کا تختہ بیچ کی لکڑی سے بن سکتا ہے۔
+ar: خشب الزان (Beech) ¦ خشب صلب بعروق ناعمة منتظمة، يُستخدم للأثاث والألعاب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يمكن صنع لوح التقطيع من خشب الزان.
+uk: Бук (beech) ¦ Тверда деревина з дрібною рівною текстурою, використовується для меблів та іграшок. ¦ У звичайній англійській: це не повсякденне слово. ¦ Deskę do krojenia дошку можна зробити з бука.
+## Design & Manufacture|Block model
+zh: 块状模型（体块模型） ¦ 用泡沫等基本形状做的简单模型，用来检查大小和形状。 ¦ 日常英语中：block 是一块木头或一片楼群。 ¦ 泡沫块状模型显示手机的形状。
+pl: Model bryłowy (block model) ¦ Prosty model z podstawowych kształtów, na przykład z pianki, do sprawdzenia rozmiaru i formy. ¦ W zwykłym angielskim: „block” to kawałek drewna albo grupa budynków (kwartał). ¦ Piankowy model bryłowy pokazuje kształt telefonu.
+ur: بلاک ماڈل (Block model) ¦ بنیادی شکلوں، جیسے فوم، سے بنا سادہ ماڈل جو سائز اور شکل جانچنے کے لیے ہو۔ ¦ عام انگریزی میں: block لکڑی کا ٹکڑا یا عمارتوں کا مجموعہ ہے۔ ¦ فوم بلاک ماڈل فون کی شکل دکھاتا ہے۔
+ar: النموذج الكتلي (Block model) ¦ نموذج بسيط من أشكال أساسية مثل الفوم لفحص الحجم والشكل. ¦ في الإنجليزية اليومية: «block» قطعة خشب أو مجموعة مبانٍ. ¦ يُظهر النموذج الكتلي من الفوم شكل الهاتف.
+uk: Макет-болванка (block model) ¦ Проста модель із базових форм, наприклад з піни, щоб перевірити розмір і форму. ¦ У звичайній англійській: block — шматок дерева або квартал будинків. ¦ Піна-болванка показує форму телефону.
+## Design & Manufacture|Brainstorming
+zh: 头脑风暴 ¦ 先不评判、快速想出很多点子的方法。 ¦ 日常英语中：storm 是坏天气，但 brainstorming 说的是想法。 ¦ 小组用头脑风暴为新垃圾桶想点子。
+pl: Burza mózgów (brainstorming) ¦ Sposób szybkiego tworzenia wielu pomysłów bez ich oceniania. ¦ W zwykłym angielskim: „storm” to zła pogoda, ale „brainstorming” dotyczy pomysłów. ¦ Grupa użyła burzy mózgów, aby wymyślić pomysły na nowy kosz.
+ur: برین اسٹارمنگ (Brainstorming) ¦ بہت سے خیالات جلدی پیدا کرنے کا طریقہ، بغیر ابھی ان پر فیصلہ کیے۔ ¦ عام انگریزی میں: storm خراب موسم ہے، لیکن brainstorming خیالات کے بارے میں ہے۔ ¦ گروپ نے نئے کوڑے دان کے خیالات کے لیے برین اسٹارمنگ کی۔
+ar: العصف الذهني (Brainstorming) ¦ طريقة لتوليد أفكار كثيرة بسرعة دون الحكم عليها بعد. ¦ في الإنجليزية اليومية: «storm» طقس سيئ، لكن brainstorming تتعلق بالأفكار. ¦ استخدمت المجموعة العصف الذهني لإيجاد أفكار لسلة مهملات جديدة.
+uk: Мозковий штурм (brainstorming) ¦ Спосіб швидко створити багато ідей, поки що не оцінюючи їх. ¦ У звичайній англійській: storm — погана погода, але brainstorming стосується ідей. ¦ Група використала мозковий штурм, щоб знайти ідеї для нового смітника.
+## Design & Manufacture|Brand identity
+zh: 品牌形象 ¦ 一家公司的外观和风格：它的名称、标志和颜色。 ¦ 日常英语中：identity 的意思是你是谁（身份）。 ¦ 标志和颜色是品牌形象的一部分。
+pl: Tożsamość marki (brand identity) ¦ Wygląd i styl firmy: jej nazwa, logo i kolory. ¦ W zwykłym angielskim: „identity” znaczy to, kim jesteś (tożsamość). ¦ Logo i kolory są częścią tożsamości marki.
+ur: برانڈ کی شناخت (Brand identity) ¦ کمپنی کی شکل و انداز: اس کا نام، لوگو اور رنگ۔ ¦ عام انگریزی میں: identity کا مطلب آپ کون ہیں (شناخت)۔ ¦ لوگو اور رنگ برانڈ کی شناخت کا حصہ ہیں۔
+ar: هوية العلامة التجارية (Brand identity) ¦ مظهر الشركة وأسلوبها: اسمها وشعارها وألوانها. ¦ في الإنجليزية اليومية: «identity» تعني من أنت (هوية). ¦ الشعار والألوان جزء من هوية العلامة التجارية.
+uk: Айдентика бренду (brand identity) ¦ Вигляд і стиль компанії: її назва, логотип і кольори. ¦ У звичайній англійській: identity означає, хто ви (ідентичність). ¦ Логотип і кольори — частина айдентики бренду.
+## Design & Manufacture|Brass
+zh: 黄铜 ¦ 由铜和锌制成的黄色金属。 ¦ 日常英语中：乐队里的铜管乐器。 ¦ 门把手是用黄铜做的。
+pl: Mosiądz (brass) ¦ Żółty metal ze stopu miedzi i cynku. ¦ W zwykłym angielskim: instrumenty dęte blaszane w orkiestrze. ¦ Klamka jest zrobiona z mosiądzu.
+ur: پیتل (Brass) ¦ تانبے اور جست سے بنی پیلی دھات۔ ¦ عام انگریزی میں: بینڈ میں پیتل کے باجے۔ ¦ دروازے کا ہینڈل پیتل کا بنا ہے۔
+ar: النحاس الأصفر (Brass) ¦ معدن أصفر مصنوع من النحاس والزنك. ¦ في الإنجليزية اليومية: آلات النفخ النحاسية في الفرقة. ¦ مقبض الباب مصنوع من النحاس الأصفر.
+uk: Латунь (brass) ¦ Жовтий метал із міді та цинку. ¦ У звичайній англійській: мідні духові інструменти в оркестрі. ¦ Дверна ручка зроблена з латуні.
+## Design & Manufacture|Carbon footprint
+zh: 碳足迹 ¦ 一件产品在整个生命周期中造成的温室气体总量。 ¦ 日常英语中：footprint 是脚留下的印记。 ¦ 一次飞机飞行的碳足迹很大。
+pl: Ślad węglowy (carbon footprint) ¦ Całkowita ilość gazów cieplarnianych, które produkt powoduje w całym swoim życiu. ¦ W zwykłym angielskim: „footprint” to ślad zostawiony przez stopę. ¦ Lot samolotem ma duży ślad węglowy.
+ur: کاربن فٹ پرنٹ (Carbon footprint) ¦ گرین ہاؤس گیسوں کی کل مقدار جو کوئی مصنوعہ اپنی پوری زندگی میں پیدا کرتا ہے۔ ¦ عام انگریزی میں: footprint پاؤں کا چھوڑا ہوا نشان ہے۔ ¦ ہوائی جہاز کی پرواز کا کاربن فٹ پرنٹ بڑا ہوتا ہے۔
+ar: البصمة الكربونية (Carbon footprint) ¦ إجمالي كمية غازات الدفيئة التي يتسبب بها منتج طوال حياته. ¦ في الإنجليزية اليومية: «footprint» أثر تتركه القدم. ¦ لرحلة الطائرة بصمة كربونية كبيرة.
+uk: Вуглецевий слід (carbon footprint) ¦ Загальна кількість парникових газів, яку виріб спричиняє протягом усього свого життя. ¦ У звичайній англійській: footprint — слід від ступні. ¦ Авіаперельоту властивий великий вуглецевий слід.
+## Design & Manufacture|Cast iron
+zh: 铸铁 ¦ 含碳很多的硬铁。把熔化的金属倒入铸型中成形。 ¦ 日常英语中：cast 也指给骨折手臂打的石膏。 ¦ 煎锅可以用铸铁做。
+pl: Żeliwo (cast iron) ¦ Twarde żelazo z dużą ilością węgla. Kształtuje się je, wlewając stopiony metal do formy. ¦ W zwykłym angielskim: „cast” to też gips na złamaną rękę. ¦ Patelnię można zrobić z żeliwa.
+ur: ڈھلواں لوہا (Cast iron) ¦ زیادہ کاربن والا سخت لوہا۔ پگھلی دھات کو سانچے میں ڈال کر شکل دی جاتی ہے۔ ¦ عام انگریزی میں: cast ٹوٹے بازو پر لگنے والا پلستر بھی ہے۔ ¦ فرائنگ پین ڈھلواں لوہے سے بن سکتا ہے۔
+ar: حديد الزهر (Cast iron) ¦ حديد صلب يحوي كثيرًا من الكربون. يُشكَّل بصبّ المعدن المنصهر في قالب. ¦ في الإنجليزية اليومية: «cast» أيضًا جبس لذراع مكسورة. ¦ يمكن صنع المقلاة من حديد الزهر.
+uk: Чавун (cast iron) ¦ Твердe залізо з великою кількістю вуглецю. Формується заливанням розплавленого металу у форму. ¦ У звичайній англійській: cast — також гіпс на зламаній руці. ¦ Сковороду можна зробити з чавуну.
+## Design & Manufacture|Commercial manufacture
+zh: 商业制造 ¦ 制造产品卖给顾客。 ¦ 日常英语中：commercial 也可以指广告。 ¦ 手机的商业制造在工厂里进行。
+pl: Produkcja komercyjna (commercial manufacture) ¦ Wytwarzanie produktów na sprzedaż klientom. ¦ W zwykłym angielskim: „commercial” może też znaczyć reklamę. ¦ Komercyjna produkcja telefonów odbywa się w fabrykach.
+ur: تجارتی تیاری (Commercial manufacture) ¦ گاہکوں کو بیچنے کے لیے مصنوعات بنانا۔ ¦ عام انگریزی میں: commercial کا مطلب اشتہار بھی ہو سکتا ہے۔ ¦ فونوں کی تجارتی تیاری کارخانوں میں ہوتی ہے۔
+ar: التصنيع التجاري (Commercial manufacture) ¦ صنع منتجات لبيعها للزبائن. ¦ في الإنجليزية اليومية: «commercial» قد تعني إعلانًا. ¦ يتم التصنيع التجاري للهواتف في المصانع.
+uk: Комерційне виробництво (commercial manufacture) ¦ Виготовлення виробів для продажу покупцям. ¦ У звичайній англійській: commercial може означати рекламу. ¦ Комерційне виробництво телефонів відбувається на заводах.
+## Design & Manufacture|Comparison against specification
+zh: 对照规格书比较 ¦ 把设计与规格书中的每一条逐一对照检查。 ¦ 日常英语中：不是常用短语。 ¦ 对照规格书的比较显示这个产品比 500 克轻。
+pl: Porównanie ze specyfikacją (comparison against specification) ¦ Sprawdzenie projektu pod kątem każdego punktu specyfikacji. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Porównanie ze specyfikacją pokazuje, że produkt jest lżejszy niż 500 g.
+ur: تصریح (specification) سے موازنہ (Comparison against specification) ¦ ڈیزائن کو تصریح کے ہر نکتے کے مقابل جانچنا۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ تصریح سے موازنہ دکھاتا ہے کہ مصنوعہ 500 گرام سے ہلکا ہے۔
+ar: المقارنة بالمواصفات (Comparison against specification) ¦ فحص التصميم مقابل كل نقطة في المواصفات. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تُظهر المقارنة بالمواصفات أن المنتج أخف من 500 غ.
+uk: Порівняння зі специфікацією (comparison against specification) ¦ Перевірка проєкту за кожним пунктом специфікації. ¦ У звичайній англійській: це не поширена фраза. ¦ Порівняння зі специфікацією показує, що виріб легший за 500 г.
+## Design & Manufacture|Composite material
+zh: 复合材料 ¦ 把两种或更多不同材料组合起来得到更好性能的材料。 ¦ 日常英语中：由不同部分组成的。 ¦ 碳纤维是复合材料。
+pl: Materiał kompozytowy (composite material) ¦ Materiał powstały przez połączenie dwóch lub więcej różnych materiałów, aby uzyskać lepsze właściwości. ¦ W zwykłym angielskim: zrobiony z różnych części. ¦ Włókno węglowe jest materiałem kompozytowym.
+ur: مرکب مواد (Composite material) ¦ ایسا مادّہ جو دو یا زیادہ مختلف مواد ملا کر بہتر خصوصیات پانے کے لیے بنایا جائے۔ ¦ عام انگریزی میں: مختلف حصوں سے بنا۔ ¦ کاربن فائبر مرکب مادّہ ہے۔
+ar: المادة المركّبة (Composite material) ¦ مادة تُصنع بدمج مادتين مختلفتين أو أكثر للحصول على خصائص أفضل. ¦ في الإنجليزية اليومية: مصنوع من أجزاء مختلفة. ¦ ألياف الكربون مادة مركّبة.
+uk: Композитний матеріал (composite material) ¦ Матеріал, створений поєднанням двох чи більше різних матеріалів для кращих властивостей. ¦ У звичайній англійській: складений з різних частин. ¦ Вуглецеве волокно — композитний матеріал.
+## Design & Manufacture|Computer-aided manufacture
+zh: 计算机辅助制造 ¦ 使用计算机控制的机器来制造产品。常简称 CAM。 ¦ 日常英语中：不是常用短语。 ¦ 数控雕刻机用于计算机辅助制造。
+pl: Wytwarzanie wspomagane komputerowo (computer-aided manufacture) ¦ Używanie maszyn sterowanych komputerowo do wytwarzania produktów. Często nazywane CAM. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Frezarka CNC jest używana w wytwarzaniu wspomaganym komputerowo.
+ur: کمپیوٹر کی مدد سے تیاری (Computer-aided manufacture) ¦ کمپیوٹر سے کنٹرول ہونے والی مشینوں سے مصنوعات بنانا۔ اسے اکثر CAM کہتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ CNC راؤٹر کمپیوٹر کی مدد سے تیاری میں استعمال ہوتا ہے۔
+ar: التصنيع بمساعدة الحاسوب (Computer-aided manufacture) ¦ استخدام آلات يتحكم بها الحاسوب لصنع المنتجات. كثيرًا ما تُسمى CAM. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُستخدم الراوتر CNC في التصنيع بمساعدة الحاسوب.
+uk: Комп'ютеризоване виробництво (computer-aided manufacture) ¦ Використання машин із комп'ютерним керуванням для виготовлення виробів. Часто називається CAM. ¦ У звичайній англійській: це не поширена фраза. ¦ Фрезер CNC використовується в комп'ютеризованому виробництві.
+## Design & Manufacture|Computer-generated model
+zh: 计算机生成模型 ¦ 用计算机软件做的三维模型，用来测试和展示设计。 ¦ 日常英语中：不是常用短语。 ¦ 计算机生成模型从各个角度显示这个瓶子。
+pl: Model generowany komputerowo (computer-generated model) ¦ Model 3D wykonany w oprogramowaniu komputerowym do testowania i prezentowania projektu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Model generowany komputerowo pokazuje butelkę z każdej strony.
+ur: کمپیوٹر سے بنا ماڈل (Computer-generated model) ¦ کمپیوٹر سافٹ ویئر میں بنایا گیا 3D ماڈل جو ڈیزائن کو جانچنے اور دکھانے کے لیے ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کمپیوٹر سے بنا ماڈل بوتل کو ہر طرف سے دکھاتا ہے۔
+ar: النموذج المولَّد بالحاسوب (Computer-generated model) ¦ نموذج ثلاثي الأبعاد صُنع ببرنامج حاسوب لاختبار تصميم وعرضه. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُظهر النموذج المولَّد بالحاسوب الزجاجة من كل الجهات.
+uk: Комп'ютерно згенерована модель (computer-generated model) ¦ 3D-модель, створена в комп'ютерній програмі для перевірки й показу проєкту. ¦ У звичайній англійській: це не поширена фраза. ¦ Комп'ютерно згенерована модель показує пляшку з усіх боків.
+## Design & Manufacture|Concept generation
+zh: 概念生成（构思） ¦ 在选定一个方案之前，先想出许多不同的点子。 ¦ 日常英语中：concept 是想法。 ¦ 构思产生了十个设计。
+pl: Generowanie koncepcji (concept generation) ¦ Tworzenie wielu różnych pomysłów przed wybraniem jednego. ¦ W zwykłym angielskim: „concept” to pomysł. ¦ Generowanie koncepcji dało dziesięć projektów.
+ur: تصورات پیدا کرنا (Concept generation) ¦ ایک کو چننے سے پہلے بہت سے مختلف خیالات بنانا۔ ¦ عام انگریزی میں: concept کا مطلب خیال۔ ¦ تصورات پیدا کرنے سے دس ڈیزائن بنے۔
+ar: توليد المفاهيم (Concept generation) ¦ ابتكار أفكار كثيرة مختلفة قبل اختيار واحدة. ¦ في الإنجليزية اليومية: «concept» تعني فكرة. ¦ أنتج توليد المفاهيم عشرة تصاميم.
+uk: Генерація концепцій (concept generation) ¦ Створення багатьох різних ідей перед вибором однієї. ¦ У звичайній англійській: concept — ідея. ¦ Генерація концепцій дала десять проєктів.
+## Design & Manufacture|Concept screening
+zh: 概念筛选 ¦ 把早期的想法与标准对照，找出最好的。 ¦ 日常英语中：screen 是显示图像的屏幕。 ¦ 概念筛选淘汰了三个较弱的想法。
+pl: Selekcja koncepcji (concept screening) ¦ Porównanie wczesnych pomysłów z kryteriami, aby znaleźć najlepsze. ¦ W zwykłym angielskim: „screen” to ekran pokazujący obrazy. ¦ Selekcja koncepcji odrzuciła trzy słabe pomysły.
+ur: تصورات کی چھانٹی (Concept screening) ¦ ابتدائی خیالات کو معیارات سے ملا کر بہترین خیالات تلاش کرنا۔ ¦ عام انگریزی میں: screen تصویریں دکھانے والی اسکرین ہے۔ ¦ تصورات کی چھانٹی نے تین کمزور خیالات نکال دیے۔
+ar: غربلة المفاهيم (Concept screening) ¦ مقارنة الأفكار الأولية بمعايير لإيجاد أفضلها. ¦ في الإنجليزية اليومية: «screen» شاشة تعرض صورًا. ¦ استبعدت غربلة المفاهيم ثلاث أفكار ضعيفة.
+uk: Відбір концепцій (concept screening) ¦ Порівняння ранніх ідей із критеріями, щоб знайти найкращі. ¦ У звичайній англійській: screen — екран, що показує зображення. ¦ Відбір концепцій відсіяв три слабкі ідеї.
+## Design & Manufacture|Consumer
+zh: 消费者 ¦ 购买或使用产品的人。 ¦ 日常英语中：与日常含义相同。 ¦ 消费者想要便宜又结实的包。
+pl: Konsument (consumer) ¦ Osoba, która kupuje lub używa produktu. ¦ Tak samo jak w zwykłym angielskim. ¦ Konsument chce taniej i mocnej torby.
+ur: صارف (Consumer) ¦ وہ شخص جو مصنوعہ خریدے یا استعمال کرے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ صارف سستا اور مضبوط تھیلا چاہتا ہے۔
+ar: المستهلك (Consumer) ¦ شخص يشتري منتجًا أو يستخدمه. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يريد المستهلك حقيبة رخيصة ومتينة.
+uk: Споживач (consumer) ¦ Людина, що купує чи використовує виріб. ¦ У звичайній англійській: те саме. ¦ Споживач хоче дешеву й міцну сумку.
+## Design & Manufacture|Continuous production
+zh: 连续生产 ¦ 一天 24 小时不停地大量生产一种产品。 ¦ 日常英语中：continuous 的意思是不间断。 ¦ 石油是用连续生产的方式生产的。
+pl: Produkcja ciągła (continuous production) ¦ Wytwarzanie produktu bez przerwy, 24 godziny na dobę, w dużych ilościach. ¦ W zwykłym angielskim: „continuous” znaczy bez przerwy. ¦ Olej jest produkowany w produkcji ciągłej.
+ur: مسلسل پیداوار (Continuous production) ¦ مصنوعہ کو بغیر رکے، دن کے 24 گھنٹے، بڑی مقدار میں بنانا۔ ¦ عام انگریزی میں: continuous کا مطلب بغیر رکے۔ ¦ تیل مسلسل پیداوار سے بنتا ہے۔
+ar: الإنتاج المستمر (Continuous production) ¦ صنع منتج دون توقف، 24 ساعة في اليوم، بكميات كبيرة. ¦ في الإنجليزية اليومية: «continuous» تعني بلا توقف. ¦ يُنتَج الزيت بالإنتاج المستمر.
+uk: Безперервне виробництво (continuous production) ¦ Виготовлення виробу без зупинки, 24 години на добу, у великих обсягах. ¦ У звичайній англійській: continuous означає безперервний. ¦ Нафтопродукти виробляють безперервним виробництвом.
+## Design & Manufacture|Copper
+zh: 铜 ¦ 一种红棕色金属，导电和导热都很好。 ¦ 日常英语中：与日常含义相同。 ¦ 电线是用铜做的。
+pl: Miedź (copper) ¦ Czerwonobrązowy metal, który bardzo dobrze przewodzi prąd i ciepło. ¦ Tak samo jak w zwykłym angielskim. ¦ Przewody elektryczne są zrobione z miedzi.
+ur: تانبا (Copper) ¦ سرخی مائل بھوری دھات جو بجلی اور حرارت بہت اچھی طرح گزارتی ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ بجلی کی تاریں تانبے کی بنی ہوتی ہیں۔
+ar: النحاس (Copper) ¦ معدن أحمر بني يوصّل الكهرباء والحرارة جيدًا جدًا. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ الأسلاك الكهربائية مصنوعة من النحاس.
+uk: Мідь (copper) ¦ Червонувато-коричневий метал, що дуже добре проводить електрику й тепло. ¦ У звичайній англійській: те саме. ¦ Електричні дроти зроблені з міді.
+## Design & Manufacture|Design brief
+zh: 设计任务书 ¦ 简短说明设计必须解决的问题或需求的文字。 ¦ 日常英语中：brief 的意思是简短。 ¦ 设计任务书要求为学生书桌设计一盏灯。
+pl: Zadanie projektowe (design brief) ¦ Krótkie sformułowanie opisujące problem lub potrzebę, które projekt musi rozwiązać. ¦ W zwykłym angielskim: „brief” znaczy krótki. ¦ Zadanie projektowe wymaga lampy na biurko ucznia.
+ur: ڈیزائن بریف (Design brief) ¦ مختصر بیان جو اس مسئلے یا ضرورت کو بیان کرے جسے ڈیزائن نے حل کرنا ہے۔ ¦ عام انگریزی میں: brief کا مطلب مختصر۔ ¦ ڈیزائن بریف طالب علم کی میز کے لیے لیمپ مانگتا ہے۔
+ar: موجز التصميم (Design brief) ¦ بيان قصير يصف المشكلة أو الحاجة التي يجب أن يحلّها التصميم. ¦ في الإنجليزية اليومية: «brief» تعني قصيرًا. ¦ يطلب موجز التصميم مصباحًا لمكتب طالب.
+uk: Технічне завдання на проєкт (design brief) ¦ Коротке формулювання проблеми чи потреби, які має розв'язати проєкт. ¦ У звичайній англійській: brief означає короткий. ¦ Завдання на проєкт вимагає лампу для столу студента.
+## Design & Manufacture|Design development
+zh: 设计深化（设计发展） ¦ 通过细化细节、尺寸、材料和制作方法来改进选定的想法。 ¦ 日常英语中：development 的意思是成长。 ¦ 设计深化包括选择螺钉。
+pl: Rozwój projektu (design development) ¦ Ulepszanie wybranego pomysłu przez dopracowanie szczegółów, rozmiarów, materiałów i sposobu wykonania. ¦ W zwykłym angielskim: „development” znaczy rozwój, wzrost. ¦ Rozwój projektu obejmuje wybór śrub.
+ur: ڈیزائن کی ترقی (Design development) ¦ منتخب خیال کو تفصیلات، سائز، مواد اور بنانے کا طریقہ طے کر کے بہتر بنانا۔ ¦ عام انگریزی میں: development کا مطلب بڑھنا۔ ¦ ڈیزائن کی ترقی میں پیچوں کا انتخاب شامل ہے۔
+ar: تطوير التصميم (Design development) ¦ تحسين فكرة مختارة بتحديد التفاصيل والأحجام والمواد وطريقة صنعها. ¦ في الإنجليزية اليومية: «development» تعني نموًّا. ¦ يشمل تطوير التصميم اختيار البراغي.
+uk: Розроблення проєкту (design development) ¦ Покращення обраної ідеї через опрацювання деталей, розмірів, матеріалів і способу виготовлення. ¦ У звичайній англійській: development означає зростання. ¦ Розроблення проєкту включає вибір гвинтів.
+## Design & Manufacture|Design factor
+zh: 设计因素 ¦ 影响设计的因素，例如功能、外观、材料或人机工程。 ¦ 日常英语中：factor 是有影响的事物。 ¦ 成本是一个设计因素。
+pl: Czynnik projektowy (design factor) ¦ Coś, co wpływa na projekt, na przykład funkcja, wygląd, materiały lub ergonomia. ¦ W zwykłym angielskim: „factor” to coś, co ma wpływ. ¦ Koszt jest czynnikiem projektowym.
+ur: ڈیزائن کا عنصر (Design factor) ¦ کوئی چیز جو ڈیزائن پر اثر ڈالے، جیسے کام، شکل، مواد یا ایرگونومکس۔ ¦ عام انگریزی میں: factor وہ چیز ہے جو اثر رکھتی ہو۔ ¦ لاگت ایک ڈیزائن عنصر ہے۔
+ar: عامل التصميم (Design factor) ¦ شيء يؤثر في التصميم، مثل الوظيفة أو المظهر أو المواد أو بيئة العمل (ergonomics). ¦ في الإنجليزية اليومية: «factor» شيء له تأثير. ¦ التكلفة عامل تصميم.
+uk: Чинник проєктування (design factor) ¦ Те, що впливає на проєкт, наприклад функція, вигляд, матеріали чи ергономіка. ¦ У звичайній англійській: factor — те, що має вплив. ¦ Вартість — чинник проєктування.
+## Design & Manufacture|Design loop
+zh: 设计循环 ¦ 重复设计、制作、测试和改进的步骤。 ¦ 日常英语中：loop 是圆圈形状。 ¦ 设计循环一直持续到产品运行良好为止。
+pl: Pętla projektowa (design loop) ¦ Powtarzanie kroków: projektowanie, wykonanie, testowanie i ulepszanie. ¦ W zwykłym angielskim: „loop” to kształt pętli lub koła. ¦ Pętla projektowa trwa, aż produkt działa dobrze.
+ur: ڈیزائن لوپ (Design loop) ¦ ڈیزائن کرنے، بنانے، جانچنے اور بہتر کرنے کے مراحل کو دہراتے رہنا۔ ¦ عام انگریزی میں: loop دائرے کی شکل ہے۔ ¦ ڈیزائن لوپ تب تک چلتا ہے جب تک مصنوعہ اچھی طرح کام نہ کرے۔
+ar: حلقة التصميم (Design loop) ¦ تكرار خطوات التصميم والصنع والاختبار والتحسين. ¦ في الإنجليزية اليومية: «loop» شكل دائرة. ¦ تستمر حلقة التصميم حتى يعمل المنتج جيدًا.
+uk: Цикл проєктування (design loop) ¦ Повторення кроків проєктування, виготовлення, тестування й покращення. ¦ У звичайній англійській: loop — форма петлі чи кола. ¦ Цикл проєктування триває, поки виріб не працюватиме добре.
+## Design & Manufacture|Design specification
+zh: 设计规格书 ¦ 产品必须满足的、可以衡量的要求清单。 ¦ 日常英语中：不是常用短语。 ¦ 设计规格书规定重量必须低于 1 千克。
+pl: Specyfikacja projektowa (design specification) ¦ Lista mierzalnych wymagań, które produkt musi spełnić. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Specyfikacja projektowa mówi, że masa musi być poniżej 1 kg.
+ur: ڈیزائن اسپیسیفیکیشن (Design specification) ¦ قابلِ پیمائش تقاضوں کی فہرست جو مصنوعہ کو پورے کرنے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ڈیزائن اسپیسیفیکیشن کہتی ہے کہ وزن 1 کلو سے کم ہونا چاہیے۔
+ar: مواصفات التصميم (Design specification) ¦ قائمة متطلبات قابلة للقياس يجب أن يستوفيها المنتج. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تنص مواصفات التصميم على أن الوزن يجب أن يقل عن 1 كغ.
+uk: Специфікація проєкту (design specification) ¦ Перелік вимірних вимог, яким має відповідати виріб. ¦ У звичайній англійській: це не поширена фраза. ¦ Специфікація проєкту вимагає, щоб вага була меншою за 1 кг.
+## Design & Manufacture|Design validation
+zh: 设计验证（确认） ¦ 检查成品是否做到了用户所需要的。 ¦ 日常英语中：validate 的意思是确认。 ¦ 设计验证显示用户能轻松打开盒子。
+pl: Walidacja projektu (design validation) ¦ Sprawdzenie, czy gotowy produkt robi to, czego potrzebuje użytkownik. ¦ W zwykłym angielskim: „validate” znaczy potwierdzić. ¦ Walidacja projektu pokazuje, że użytkownicy łatwo otworzą pudełko.
+ur: ڈیزائن کی توثیق (Design validation) ¦ جانچنا کہ تیار مصنوعہ وہ کرتا ہے جو صارف کو چاہیے۔ ¦ عام انگریزی میں: validate کا مطلب تصدیق کرنا۔ ¦ ڈیزائن کی توثیق دکھاتی ہے کہ صارف ڈبہ آسانی سے کھول سکتے ہیں۔
+ar: التحقق من صحة التصميم (Design validation) ¦ التأكد من أن المنتج النهائي يفعل ما يحتاجه المستخدم. ¦ في الإنجليزية اليومية: «validate» تعني يؤكّد. ¦ يُظهر التحقق من صحة التصميم أن المستخدمين يفتحون الصندوق بسهولة.
+uk: Валідація проєкту (design validation) ¦ Перевірка того, що готовий виріб робить те, що потрібно користувачеві. ¦ У звичайній англійській: validate означає підтвердити. ¦ Валідація проєкту показує, що користувачі легко відкривають коробку.

@@ -1,0 +1,144 @@
+## Graphic Communication|NURBS curve
+zh: NURBS 曲线 ¦ 一种由控制点控制的光滑数学曲线，用来设计光滑的曲面造型。 ¦ 日常英语中：不是常用词，读作“nerbs（纳布斯）”。 ¦ 设计师为手柄的形状画了一条 NURBS 曲线。
+pl: Krzywa NURBS ¦ Gładka krzywa matematyczna sterowana punktami. Służy do projektowania gładkich, zakrzywionych kształtów. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „nerbs”. ¦ Projektant rysuje krzywą NURBS dla kształtu uchwytu.
+ur: NURBS منحنی (NURBS curve) ¦ پوائنٹس سے کنٹرول ہونے والی ایک ہموار ریاضیاتی منحنی۔ اسے ہموار خمدار شکلیں ڈیزائن کرنے کے لیے استعمال کیا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "نربز" پڑھا جاتا ہے۔ ¦ ڈیزائنر دستے کی شکل کے لیے NURBS منحنی بناتا ہے۔
+ar: منحنى NURBS ¦ منحنى رياضي ناعم تتحكم فيه نقاط. يُستخدم لتصميم أشكال منحنية ناعمة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «نيربز». ¦ يرسم المصمم منحنى NURBS لشكل المقبض.
+uk: Крива NURBS ¦ Гладка математична крива, якою керують точки. Її використовують для проєктування плавних вигнутих форм. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «нербс». ¦ Дизайнер малює криву NURBS для форми ручки.
+## Graphic Communication|Nominal size
+zh: 公称尺寸 ¦ 图纸上的基本尺寸，例如 6 毫米，是加上公差之前的尺寸。 ¦ 日常英语中：nominal 也可以表示“很小的、象征性的”。 ¦ 孔的公称尺寸是 20 毫米。
+pl: Wymiar nominalny ¦ Podstawowy wymiar na rysunku, na przykład 6 mm, zanim doda się tolerancję. ¦ W zwykłym angielskim: „nominal” może znaczyć bardzo mały, symboliczny. ¦ Wymiar nominalny otworu to 20 mm.
+ur: برائے نام سائز (Nominal size) ¦ ڈرائنگ پر بنیادی سائز، جیسے 6 ملی میٹر، ٹالرنس شامل کرنے سے پہلے۔ ¦ عام انگریزی میں: nominal کا مطلب بہت چھوٹا یا برائے نام بھی ہو سکتا ہے۔ ¦ سوراخ کا برائے نام سائز 20 ملی میٹر ہے۔
+ar: المقاس الاسمي (Nominal size) ¦ المقاس الأساسي على الرسم، مثل 6 ملم، قبل إضافة التفاوت. ¦ في الإنجليزية اليومية: قد تعني «nominal» صغيرًا جدًا أو رمزيًا. ¦ المقاس الاسمي للثقب 20 ملم.
+uk: Номінальний розмір ¦ Основний розмір на кресленні, наприклад 6 мм, до додавання допуску. ¦ У звичайній англійській: nominal може означати дуже малий, символічний. ¦ Номінальний розмір отвору — 20 мм.
+## Graphic Communication|Nutritional traffic light label
+zh: 营养红绿灯标签 ¦ 食品包装上的标签，用绿色、橙色和红色表示脂肪、糖和盐的含量高低。 ¦  ¦ 红色的红绿灯标签表示这种食品含糖量高。
+pl: Etykieta żywieniowa „światła drogowe” ¦ Etykieta na opakowaniu żywności, która używa zielonego, bursztynowego i czerwonego koloru, aby pokazać poziom tłuszczu, cukru i soli. ¦  ¦ Czerwona etykieta pokazuje, że produkt zawiera dużo cukru.
+ur: غذائی ٹریفک لائٹ لیبل (Nutritional traffic light label) ¦ کھانے کی پیکنگ پر لگا لیبل جو سبز، نارنجی اور سرخ رنگوں سے چکنائی، چینی اور نمک کی مقدار دکھاتا ہے۔ ¦  ¦ سرخ ٹریفک لائٹ لیبل دکھاتا ہے کہ اس کھانے میں چینی زیادہ ہے۔
+ar: ملصق إشارة المرور الغذائية ¦ ملصق على عبوة الطعام يستخدم الأخضر والعنبري والأحمر ليُظهر مستويات الدهون والسكر والملح. ¦  ¦ ملصق الإشارة الأحمر يُظهر أن الطعام غني بالسكر.
+uk: Харчове маркування «світлофор» ¦ Етикетка на упаковці їжі, що використовує зелений, бурштиновий і червоний кольори, щоб показати рівні жиру, цукру й солі. ¦  ¦ Червона етикетка «світлофор» показує, що в продукті багато цукру.
+## Graphic Communication|Off-set lithography
+zh: 胶印（平版印刷） ¦ 一种用于大批量印刷的方法。油墨从四块印版（CMYK）转移到橡皮布上，再转移到纸上。 ¦ 日常英语中：offset 的意思是用一样东西抵消另一样东西。 ¦ 报纸和杂志用胶印来印刷。
+pl: Druk offsetowy ¦ Metoda drukowania dużych nakładów. Farba przechodzi z czterech form drukowych (CMYK) na gumowe obrazy, a potem na papier. ¦ W zwykłym angielskim: „offset” oznacza zrównoważyć jedno drugim. ¦ Gazety i czasopisma drukuje się offsetem.
+ur: آف سیٹ لیتھوگرافی (Off-set lithography) ¦ بہت زیادہ کاپیاں چھاپنے کا طریقہ۔ سیاہی چار پرنٹنگ پلیٹوں (CMYK) سے ربڑ کے کمبل پر اور پھر کاغذ پر جاتی ہے۔ ¦ عام انگریزی میں: offset کا مطلب ایک چیز کو دوسری سے متوازن کرنا ہے۔ ¦ اخبار اور رسالے آف سیٹ لیتھوگرافی سے چھپتے ہیں۔
+ar: الطباعة الأوفست ¦ طريقة طباعة للأعداد الكبيرة من النسخ. يمر الحبر من أربع صفائح طباعة (CMYK) إلى بطانيات مطاطية ثم إلى الورق. ¦ في الإنجليزية اليومية: «offset» تعني موازنة شيء بآخر. ¦ تُطبع الصحف والمجلات بالطباعة الأوفست.
+uk: Офсетний друк ¦ Спосіб друку великих накладів. Фарба переходить із чотирьох друкарських форм (CMYK) на гумові полотна, а потім на папір. ¦ У звичайній англійській: offset означає врівноважити одне іншим. ¦ Газети й журнали друкують офсетним друком.
+## Graphic Communication|Offset
+zh: 偏移（CAD 命令） ¦ 一个 CAD 命令，按设定的距离复制一条平行的线，或复制一条同心的曲线。 ¦ 日常英语中：用一样东西抵消另一样东西。 ¦ 把轮廓偏移 2 毫米，以显示壁厚。
+pl: Odsunięcie równoległe (Offset) ¦ Polecenie CAD, które tworzy równoległą kopię linii albo kopię krzywej o tym samym środku w ustalonej odległości. ¦ W zwykłym angielskim: zrównoważyć jedno drugim. ¦ Zrób offset konturu o 2 mm, aby pokazać grubość ściany.
+ur: آف سیٹ (Offset) — متوازی نقل ¦ CAD کا ایک کمانڈ جو مقررہ فاصلے پر لکیر کی متوازی نقل، یا اسی مرکز والی منحنی کی نقل بناتا ہے۔ ¦ عام انگریزی میں: ایک چیز کو دوسری سے متوازن کرنا۔ ¦ دیوار کی موٹائی دکھانے کے لیے خاکے کو 2 ملی میٹر آف سیٹ کریں۔
+ar: الإزاحة (Offset) ¦ أمر في CAD ينشئ نسخة موازية من خط، أو نسخة من منحنى له المركز نفسه، على مسافة محددة. ¦ في الإنجليزية اليومية: موازنة شيء بشيء آخر. ¦ أزِح الخط الخارجي بمقدار 2 ملم لإظهار سماكة الجدار.
+uk: Зміщення (Offset) ¦ Команда CAD, що створює паралельну копію лінії або копію кривої з тим самим центром на заданій відстані. ¦ У звичайній англійській: врівноважити одне іншим. ¦ Зробіть зміщення контуру на 2 мм, щоб показати товщину стінки.
+## Graphic Communication|Offset lithography
+zh: 胶印（平版印刷） ¦ 一种用于大批量印刷的方法。油墨从印版转移到橡皮布上，再转移到纸上。 ¦ 日常英语中：offset 的意思是用一样东西抵消另一样东西。 ¦ 杂志用胶印来印刷。
+pl: Druk offsetowy ¦ Metoda drukowania dużych nakładów. Farba przechodzi z formy drukowej na gumowe płótno, a potem na papier. ¦ W zwykłym angielskim: „offset” oznacza zrównoważyć jedno drugim. ¦ Czasopisma drukuje się offsetem.
+ur: آف سیٹ لیتھوگرافی (Offset lithography) ¦ بہت زیادہ کاپیاں چھاپنے کا طریقہ۔ سیاہی پرنٹنگ پلیٹ سے ربڑ کے کمبل پر اور پھر کاغذ پر جاتی ہے۔ ¦ عام انگریزی میں: offset کا مطلب ایک چیز کو دوسری سے متوازن کرنا ہے۔ ¦ رسالے آف سیٹ لیتھوگرافی سے چھپتے ہیں۔
+ar: الطباعة الأوفست ¦ طريقة طباعة للأعداد الكبيرة من النسخ. يمر الحبر من صفيحة الطباعة إلى بطانية مطاطية ثم إلى الورق. ¦ في الإنجليزية اليومية: «offset» تعني موازنة شيء بآخر. ¦ تُطبع المجلات بالطباعة الأوفست.
+uk: Офсетний друк ¦ Спосіб друку великих накладів. Фарба переходить із друкарської форми на гумове полотно, а потім на папір. ¦ У звичайній англійській: offset означає врівноважити одне іншим. ¦ Журнали друкують офсетним друком.
+## Graphic Communication|Open web joist
+zh: 开腹桁架（空腹格栅） ¦ 一种楼板或屋顶的梁，由木框架和斜向金属撑杆组成，而不是实心腹板。 ¦  ¦ 开腹桁架可以让管道从中穿过。
+pl: Belka kratowa otwarta (open web joist) ¦ Belka stropowa lub dachowa wykonana z drewnianej ramy i ukośnych metalowych rozpórek zamiast pełnego środnika. ¦  ¦ Belka kratowa pozwala przeprowadzić rury przez swoje wnętrze.
+ur: اوپن ویب جوئسٹ (Open web joist) ¦ فرش یا چھت کی کڑی جو ٹھوس درمیانی حصے کی بجائے لکڑی کے ڈھانچے اور ترچھی دھاتی ٹیکوں سے بنی ہوتی ہے۔ ¦  ¦ اوپن ویب جوئسٹ سے پائپ گزارے جا سکتے ہیں۔
+ar: عارضة شبكية مفتوحة (Open web joist) ¦ عارضة أرضية أو سقف مصنوعة من إطار خشبي وسنادات معدنية مائلة بدلًا من جذع مصمت. ¦  ¦ تسمح العارضة الشبكية المفتوحة بمرور الأنابيب عبرها.
+uk: Відкрита ферма-балка (open web joist) ¦ Балка перекриття чи даху з дерев'яної рами й похилих металевих розкосів замість суцільної стінки. ¦  ¦ Відкрита ферма-балка дозволяє пропускати труби крізь себе.
+## Graphic Communication|Ordnance Survey (OS) map
+zh: 英国地形测量局（OS）地图 ¦ 英国的官方地图，由国家测绘机构 Ordnance Survey（英国地形测量局）制作。 ¦  ¦ 场地平面图是根据 Ordnance Survey 地图绘制的。
+pl: Mapa Ordnance Survey (OS) ¦ Oficjalna mapa Wielkiej Brytanii wykonana przez krajową agencję map, zwaną Ordnance Survey. ¦  ¦ Plan sytuacyjny opiera się na mapie Ordnance Survey.
+ur: آرڈیننس سروے (OS) نقشہ ¦ برطانیہ کا سرکاری نقشہ جو قومی نقشہ سازی کے ادارے آرڈیننس سروے نے بنایا ہے۔ ¦  ¦ سائٹ پلان آرڈیننس سروے کے نقشے پر مبنی ہے۔
+ar: خريطة هيئة المساحة البريطانية (OS) ¦ الخريطة الرسمية لبريطانيا العظمى التي أعدّتها وكالة الخرائط الوطنية، المسماة Ordnance Survey. ¦  ¦ مخطط الموقع مبني على خريطة Ordnance Survey.
+uk: Карта Ordnance Survey (OS) ¦ Офіційна карта Великої Британії, створена національною картографічною службою Ordnance Survey. ¦  ¦ План ділянки базується на карті Ordnance Survey.
+## Graphic Communication|Orphan
+zh: 孤行（段首孤行） ¦ 段落的第一行单独留在页面或栏的底部。应该避免。 ¦ 日常英语中：父母都去世的孩子（孤儿）。 ¦ 段落的第一行单独出现在栏的底部。这就是孤行（orphan）。
+pl: Sierota (orphan) ¦ Pierwszy wiersz akapitu pozostawiony samotnie na dole strony lub szpalty. Należy tego unikać. ¦ W zwykłym angielskim: dziecko, którego rodzice nie żyją. ¦ Pierwszy wiersz akapitu jest sam na dole szpalty. To jest sierota (orphan).
+ur: آرفن (Orphan) — اکیلی پہلی سطر ¦ پیراگراف کی پہلی سطر جو صفحے یا کالم کے نیچے اکیلی رہ جائے۔ اس سے بچنا چاہیے۔ ¦ عام انگریزی میں: ایسا بچہ جس کے والدین فوت ہو چکے ہوں (یتیم)۔ ¦ پیراگراف کی پہلی سطر کالم کے نیچے اکیلی ہے۔ یہ آرفن (orphan) ہے۔
+ar: السطر اليتيم (Orphan) ¦ السطر الأول من فقرة يُترك وحده أسفل الصفحة أو العمود. يجب تجنبه. ¦ في الإنجليزية اليومية: طفل توفي والداه (يتيم). ¦ السطر الأول من الفقرة وحده في أسفل العمود. هذا هو السطر اليتيم (orphan).
+uk: Висяча перша лінія (orphan, «сирота») ¦ Перший рядок абзацу, залишений самотнім унизу сторінки чи колонки. Цього слід уникати. ¦ У звичайній англійській: дитина, чиї батьки померли (сирота). ¦ Перший рядок абзацу самотній унизу колонки. Це orphan.
+## Graphic Communication|Parametric surface patching
+zh: 参数化曲面拼接 ¦ 用四条或更多条边缘曲线做出一个光滑的曲面。改变曲线就能改变形状。 ¦  ¦ 设计师用曲面拼接做出一个光滑的汽车引擎盖。
+pl: Parametryczne łatanie powierzchni ¦ Tworzenie gładkiej, zakrzywionej powierzchni z czterech lub więcej krzywych brzegowych. Zmieniając krzywe, zmienia się kształt. ¦  ¦ Projektant używa łatania powierzchni, aby zrobić gładką maskę samochodu.
+ur: پیرامیٹرک سرفیس پیچنگ (Parametric surface patching) ¦ چار یا زیادہ کنارے کی منحنیوں سے ہموار خمدار سطح بنانا۔ منحنیاں بدل کر شکل بدلی جا سکتی ہے۔ ¦  ¦ ڈیزائنر گاڑی کا ہموار بونٹ بنانے کے لیے سرفیس پیچنگ استعمال کرتا ہے۔
+ar: ترقيع السطح البارامتري ¦ إنشاء سطح منحنٍ ناعم من أربعة منحنيات حدّية أو أكثر. يمكنك تغيير المنحنيات لتغيير الشكل. ¦  ¦ يستخدم المصمم ترقيع السطح لصنع غطاء محرك سيارة ناعم.
+uk: Параметричне латання поверхні ¦ Створення гладкої вигнутої поверхні з чотирьох чи більше крайових кривих. Змінюючи криві, можна змінити форму. ¦  ¦ Дизайнер використовує латання поверхні, щоб зробити плавний капот автомобіля.
+## Graphic Communication|Perpendicularity tolerance
+zh: 垂直度公差 ¦ 规定一个特征相对于基准必须多接近 90 度的公差。 ¦  ¦ 垂直度公差是 0.05 毫米。
+pl: Tolerancja prostopadłości ¦ Tolerancja, która określa, jak blisko 90 stopni względem bazy odniesienia musi być dany element. ¦  ¦ Tolerancja prostopadłości wynosi 0,05 mm.
+ur: عمودیت کی رواداری (Perpendicularity tolerance) ¦ ایک ٹالرنس جو بتاتی ہے کہ کوئی خصوصیت ڈیٹم سے 90 ڈگری کے کتنا قریب ہونی چاہیے۔ ¦  ¦ عمودیت کی ٹالرنس 0.05 ملی میٹر ہے۔
+ar: تفاوت التعامد ¦ تفاوت يحدد مدى قرب عنصر ما من 90 درجة بالنسبة إلى المرجع. ¦  ¦ تفاوت التعامد هو 0.05 ملم.
+uk: Допуск перпендикулярності ¦ Допуск, що показує, наскільки близько до 90 градусів відносно бази має бути елемент. ¦  ¦ Допуск перпендикулярності становить 0,05 мм.
+## Graphic Communication|Perspective
+zh: 透视（透视图） ¦ 一种绘图方法，用汇聚到一个或多个灭点的线条来表现深度。 ¦ 日常英语中：一种观点，或者看法。 ¦ 透视图让街道看起来向远方延伸。
+pl: Perspektywa ¦ Metoda rysowania, która pokazuje głębię za pomocą linii zbiegających się w jednym lub kilku punktach zbiegu. ¦ W zwykłym angielskim: punkt widzenia albo opinia. ¦ Rysunek w perspektywie sprawia, że ulica wygląda, jakby biegła daleko.
+ur: پرسپیکٹو (Perspective) — منظر کشی ¦ ڈرائنگ کا ایک طریقہ جو ایسی لکیروں سے گہرائی دکھاتا ہے جو ایک یا زیادہ غائب ہونے والے نقطوں (vanishing points) کی طرف جاتی ہیں۔ ¦ عام انگریزی میں: نقطۂ نظر، یا رائے۔ ¦ پرسپیکٹو ڈرائنگ میں سڑک دور تک جاتی ہوئی لگتی ہے۔
+ar: المنظور (Perspective) ¦ طريقة رسم تُظهر العمق بخطوط تتجه نحو نقطة تلاشٍ واحدة أو أكثر. ¦ في الإنجليزية اليومية: وجهة نظر أو رأي. ¦ يجعل رسم المنظور الشارع يبدو وكأنه يمتد بعيدًا.
+uk: Перспектива ¦ Спосіб малювання, що показує глибину за допомогою ліній, які йдуть до однієї чи кількох точок сходу. ¦ У звичайній англійській: точка зору або думка. ¦ Малюнок у перспективі робить вулицю схожою на таку, що йде далеко.
+## Graphic Communication|Pivot window
+zh: 中轴旋转窗 ¦ 一种围绕两侧中间的一个点转动来开启的窗户。 ¦ 日常英语中：绕着一个点转动。 ¦ 中轴旋转窗围绕窗中心转动。
+pl: Okno obrotowe ¦ Okno otwierane przez obrót wokół punktu w środku jego boków. ¦ W zwykłym angielskim: obracać się wokół punktu. ¦ Okno obrotowe obraca się wokół swojego środka.
+ur: پیوٹ ونڈو (Pivot window) ¦ ایسی کھڑکی جو اپنے اطراف کے بیچ کے ایک نقطے کے گرد گھوم کر کھلتی ہے۔ ¦ عام انگریزی میں: کسی نقطے کے گرد گھومنا۔ ¦ پیوٹ ونڈو اپنے مرکز پر گھومتی ہے۔
+ar: النافذة المحورية (Pivot window) ¦ نافذة تُفتح بالدوران حول نقطة في منتصف جانبيها. ¦ في الإنجليزية اليومية: الدوران حول نقطة. ¦ تدور النافذة المحورية حول مركزها.
+uk: Поворотне вікно (pivot window) ¦ Вікно, що відчиняється обертанням навколо точки посередині його боків. ¦ У звичайній англійській: обертатися навколо точки. ¦ Поворотне вікно обертається навколо свого центру.
+## Graphic Communication|Pixel density (PPI)
+zh: 像素密度（PPI） ¦ 每英寸内的像素数量。每英寸像素越多，图像越清晰。 ¦  ¦ 用于打印的图像应该是每英寸 300 像素。
+pl: Gęstość pikseli (PPI) ¦ Liczba pikseli na jednym calu. Więcej pikseli na cal oznacza ostrzejszy obraz. ¦  ¦ Obraz do druku powinien mieć 300 pikseli na cal.
+ur: پکسل کثافت (PPI) ¦ ایک انچ میں پکسلز کی تعداد۔ فی انچ زیادہ پکسل کا مطلب زیادہ تیز (صاف) تصویر ہے۔ ¦  ¦ چھپائی کی تصویر 300 پکسل فی انچ ہونی چاہیے۔
+ar: كثافة البكسلات (PPI) ¦ عدد البكسلات في البوصة الواحدة. كلما زاد عدد البكسلات في البوصة كانت الصورة أوضح. ¦  ¦ ينبغي أن تكون صورة الطباعة 300 بكسل في البوصة.
+uk: Щільність пікселів (PPI) ¦ Кількість пікселів в одному дюймі. Більше пікселів на дюйм означає чіткіше зображення. ¦  ¦ Зображення для друку має бути 300 пікселів на дюйм.
+## Graphic Communication|Plan
+zh: 平面图（俯视图） ¦ 从正上方看物体或建筑得到的平面视图，就像从天花板往下看。它显示在地面上的形状。 ¦ 日常英语中：你打算做什么的想法或计划。 ¦ 教室的平面图从上方显示墙、门和课桌。
+pl: Rzut z góry (Plan) ¦ Płaski widok przedmiotu lub budynku dokładnie z góry, jakbyś patrzył z sufitu. Pokazuje kształt na ziemi. ¦ W zwykłym angielskim: pomysł na to, co zrobisz. ¦ Rzut z góry sali lekcyjnej pokazuje ściany, drzwi i ławki z góry.
+ur: پلان (Plan) — اوپر سے منظر ¦ کسی چیز یا عمارت کا عین اوپر سے چپٹا منظر، جیسے آپ چھت سے نیچے دیکھ رہے ہوں۔ یہ زمین پر شکل دکھاتا ہے۔ ¦ عام انگریزی میں: اس بارے میں خیال کہ آپ کیا کریں گے (منصوبہ)۔ ¦ کلاس روم کا پلان دیواریں، دروازہ اور میزیں اوپر سے دکھاتا ہے۔
+ar: المسقط الأفقي (Plan) ¦ منظر مسطّح لجسم أو مبنى من أعلى مباشرةً، كأنك تنظر من السقف إلى الأسفل. يُظهر الشكل على الأرض. ¦ في الإنجليزية اليومية: فكرة عمّا ستفعله (خطة). ¦ يُظهر المسقط الأفقي للفصل الجدران والباب والمقاعد من الأعلى.
+uk: План (вигляд зверху) ¦ Плаский вигляд предмета чи будівлі точно згори, ніби ви дивитеся зі стелі. Він показує форму на землі. ¦ У звичайній англійській: задум того, що ви зробите. ¦ План класу показує стіни, двері та парти згори.
+## Graphic Communication|Plan view
+zh: 平面视图（即 Plan） ¦ Plan 的另一个名称：从正上方往下看的视图。在你的课程里请使用“Plan”这个词。 ¦ 日常英语中：与日常英语相同。 ¦ 平面视图在课程中叫作 Plan。
+pl: Widok z góry (plan view) ¦ Inna nazwa Plan: widok prosto z góry. W kursie używaj słowa Plan. ¦ W zwykłym angielskim: tak samo jak w codziennym angielskim. ¦ Widok z góry w kursie nazywa się Plan.
+ur: پلان ویو (Plan view) ¦ Plan کا دوسرا نام: اوپر سے سیدھا نیچے دیکھنے کا منظر۔ اپنے کورس میں لفظ Plan استعمال کریں۔ ¦ عام انگریزی میں: وہی جو روزمرہ انگریزی میں ہے۔ ¦ پلان ویو کو کورس میں Plan کہا جاتا ہے۔
+ar: منظر المسقط الأفقي (Plan view) ¦ اسم آخر للمسقط الأفقي (Plan): المنظر من الأعلى مباشرةً. استخدم كلمة Plan في المقرر. ¦ في الإنجليزية اليومية: مثل الإنجليزية اليومية. ¦ يُسمّى منظر المسقط الأفقي في المقرر Plan.
+uk: Вигляд зверху (plan view) ¦ Інша назва Plan: вигляд прямо згори. У курсі використовуйте слово Plan. ¦ У звичайній англійській: так само, як у повсякденній англійській. ¦ Вигляд зверху в курсі називається Plan.
+## Graphic Communication|Planning department
+zh: 规划部门 ¦ 当地议会的办公室，决定能不能建造某栋建筑。 ¦ 日常英语中：与日常英语相同。 ¦ 规划部门检查场地平面图。
+pl: Wydział planowania (Planning department) ¦ Lokalny urząd rady, który decyduje, czy można wybudować dany budynek. ¦ W zwykłym angielskim: tak samo jak w codziennym angielskim. ¦ Wydział planowania sprawdza plan sytuacyjny.
+ur: پلاننگ ڈیپارٹمنٹ (Planning department) ¦ مقامی کونسل کا دفتر جو فیصلہ کرتا ہے کہ کوئی عمارت بن سکتی ہے یا نہیں۔ ¦ عام انگریزی میں: وہی جو روزمرہ انگریزی میں ہے۔ ¦ پلاننگ ڈیپارٹمنٹ سائٹ پلان کو جانچتا ہے۔
+ar: قسم التخطيط (Planning department) ¦ مكتب المجلس المحلي الذي يقرر ما إذا كان يمكن بناء مبنى. ¦ في الإنجليزية اليومية: مثل الإنجليزية اليومية. ¦ يفحص قسم التخطيط مخطط الموقع.
+uk: Відділ планування (planning department) ¦ Місцевий офіс ради, який вирішує, чи можна будувати будівлю. ¦ У звичайній англійській: так само, як у повсякденній англійській. ¦ Відділ планування перевіряє план ділянки.
+## Graphic Communication|Planometric drawing
+zh: 平面轴测图（平投影图） ¦ 一种三维图：把平面图转一个角度，再从它向上画出垂直线。常用于建筑。 ¦ 日常英语中：不是常用词。 ¦ 平面轴测图从上方显示房子的各个房间。
+pl: Rysunek planometryczny ¦ Rysunek 3D wykonany z rzutu z góry obróconego pod kątem, z pionowymi liniami poprowadzonymi w górę. Często używany dla budynków. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rysunek planometryczny pokazuje pomieszczenia domu z góry.
+ur: پلانومیٹرک ڈرائنگ (Planometric drawing) ¦ تین ابعادی ڈرائنگ جو زاویے پر گھمائے ہوئے پلان سے بنتی ہے، جس سے عمودی لکیریں اوپر کی طرف کھینچی جاتی ہیں۔ یہ اکثر عمارتوں کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلانومیٹرک ڈرائنگ گھر کے کمرے اوپر سے دکھاتی ہے۔
+ar: الرسم البلانومتري (Planometric drawing) ¦ رسم ثلاثي الأبعاد يُنشأ من مسقط أفقي مُدار بزاوية، مع خطوط رأسية مرفوعة منه. يُستخدم كثيرًا للمباني. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر الرسم البلانومتري غرف المنزل من الأعلى.
+uk: Планометричне креслення ¦ 3D-креслення, створене з плану, повернутого під кутом, з вертикальними лініями, проведеними вгору. Часто використовується для будівель. ¦ У звичайній англійській: це не повсякденне слово. ¦ Планометричне креслення показує кімнати будинку згори.
+## Graphic Communication|Pre-flight
+zh: 输出前检查（pre-flight） ¦ 数字文件送到印刷厂之前的检查。要检查字体、图片、出血、裁切标记和颜色是否正确。 ¦ 日常英语中：乘飞机之前。 ¦ 对文件做输出前检查，确认所有字体都已包含。
+pl: Kontrola przed drukiem (pre-flight) ¦ Sprawdzenie pliku cyfrowego przed wysłaniem do drukarni. Sprawdza się, czy czcionki, obrazy, spady, znaczniki cięcia i kolory są poprawne. ¦ W zwykłym angielskim: przed lotem samolotem. ¦ Zrób kontrolę przed drukiem, aby sprawdzić, czy wszystkie czcionki są dołączone.
+ur: پری فلائٹ (Pre-flight) — چھپائی سے پہلے جانچ ¦ ڈیجیٹل فائل کو پرنٹر کو بھیجنے سے پہلے جانچنا۔ آپ دیکھتے ہیں کہ فونٹس، تصاویر، بلیڈ، کراپ مارکس اور رنگ درست ہیں۔ ¦ عام انگریزی میں: ہوائی جہاز کی پرواز سے پہلے۔ ¦ فائل کی پری فلائٹ کریں تاکہ دیکھیں کہ تمام فونٹس شامل ہیں۔
+ar: الفحص قبل الطباعة (Pre-flight) ¦ فحص ملف رقمي قبل إرساله إلى المطبعة. تتحقق من صحة الخطوط والصور والنزف وعلامات القص والألوان. ¦ في الإنجليزية اليومية: قبل رحلة بالطائرة. ¦ أجرِ الفحص قبل الطباعة للتأكد من تضمين جميع الخطوط.
+uk: Передфлайт-перевірка (pre-flight) ¦ Перевірка цифрового файлу перед відправленням у друкарню. Ви перевіряєте, чи правильні шрифти, зображення, випуск під обрізання (bleed), мітки обрізання та кольори. ¦ У звичайній англійській: перед польотом на літаку. ¦ Зробіть передфлайт-перевірку, щоб переконатися, що всі шрифти включені.
+## Graphic Communication|Pre-flighting
+zh: 输出前检查（pre-flighting） ¦ 数字文件送到印刷厂之前的检查。要检查字体、图片、出血、裁切标记和颜色是否正确。 ¦ 日常英语中：乘飞机之前。 ¦ 输出前检查发现有一张图片分辨率太低。
+pl: Kontrola przed drukiem (pre-flighting) ¦ Sprawdzenie pliku cyfrowego przed wysłaniem do drukarni. Sprawdza się, czy czcionki, obrazy, spady, znaczniki cięcia i kolory są poprawne. ¦ W zwykłym angielskim: przed lotem samolotem. ¦ Kontrola przed drukiem wykryła, że jeden obraz ma niską rozdzielczość.
+ur: پری فلائٹنگ (Pre-flighting) — چھپائی سے پہلے جانچ ¦ ڈیجیٹل فائل کو پرنٹر کو بھیجنے سے پہلے جانچنا۔ آپ دیکھتے ہیں کہ فونٹس، تصاویر، بلیڈ، کراپ مارکس اور رنگ درست ہیں۔ ¦ عام انگریزی میں: ہوائی جہاز کی پرواز سے پہلے۔ ¦ پری فلائٹنگ میں پتا چلا کہ ایک تصویر کی ریزولوشن کم ہے۔
+ar: الفحص قبل الطباعة (Pre-flighting) ¦ فحص ملف رقمي قبل إرساله إلى المطبعة. تتحقق من صحة الخطوط والصور والنزف وعلامات القص والألوان. ¦ في الإنجليزية اليومية: قبل رحلة بالطائرة. ¦ كشف الفحص قبل الطباعة أن إحدى الصور منخفضة الدقة.
+uk: Передфлайт-перевірка (pre-flighting) ¦ Перевірка цифрового файлу перед відправленням у друкарню. Ви перевіряєте, чи правильні шрифти, зображення, випуск під обрізання (bleed), мітки обрізання та кольори. ¦ У звичайній англійській: перед польотом на літаку. ¦ Передфлайт-перевірка виявила, що одне зображення має низьку роздільність.
+## Graphic Communication|Pre-press
+zh: 印前 ¦ 设计完成后到开始印刷之间所做的工作，例如把颜色分成 CMYK、制作印版。 ¦  ¦ 印前工作确保文件为印刷厂做好准备。
+pl: Przygotowalnia (pre-press) ¦ Prace wykonywane między zakończeniem projektu a rozpoczęciem druku, na przykład rozbarwienie na CMYK i wykonanie form drukowych. ¦  ¦ Przygotowalnia dba o to, aby pliki były gotowe dla drukarni.
+ur: پری پریس (Pre-press) ¦ ڈیزائن مکمل ہونے اور چھپائی شروع ہونے کے درمیان کا کام، جیسے رنگوں کو CMYK میں الگ کرنا اور پرنٹنگ پلیٹیں بنانا۔ ¦  ¦ پری پریس یقینی بناتا ہے کہ فائلیں پرنٹر کے لیے تیار ہیں۔
+ar: ما قبل الطباعة (Pre-press) ¦ العمل المنجز بين انتهاء التصميم وبدء الطباعة، مثل فصل الألوان إلى CMYK وصنع صفائح الطباعة. ¦  ¦ تتأكد مرحلة ما قبل الطباعة من أن الملفات جاهزة للمطبعة.
+uk: Додрукарська підготовка (pre-press) ¦ Робота між завершенням дизайну й початком друку, наприклад поділ кольорів на CMYK і виготовлення друкарських форм. ¦  ¦ Додрукарська підготовка забезпечує, щоб файли були готові для друкарні.
+## Graphic Communication|Pre-press colour management
+zh: 印前色彩管理 ¦ 设置并检查颜色，使屏幕上的颜色（RGB）与印刷出来的颜色（CMYK）尽可能接近。 ¦  ¦ 色彩管理避免屏幕上的红色印出来变得暗淡。
+pl: Zarządzanie kolorem w przygotowalni ¦ Ustawianie i sprawdzanie kolorów tak, aby kolory na ekranie (RGB) jak najbardziej zgadzały się z kolorami wydruku (CMYK). ¦  ¦ Zarządzanie kolorem sprawia, że czerwień z ekranu nie wygląda po wydrukowaniu na matową.
+ur: پری پریس کلر مینجمنٹ (Pre-press colour management) ¦ رنگوں کو ترتیب دینا اور جانچنا تاکہ اسکرین کے رنگ (RGB) چھپے ہوئے رنگوں (CMYK) سے جتنا ممکن ہو ملتے جلتے ہوں۔ ¦  ¦ کلر مینجمنٹ سکرین کے سرخ رنگ کو چھپنے پر پھیکا لگنے سے بچاتی ہے۔
+ar: إدارة الألوان قبل الطباعة ¦ ضبط الألوان وفحصها بحيث تتطابق ألوان الشاشة (RGB) مع ألوان الطباعة (CMYK) قدر الإمكان. ¦  ¦ تمنع إدارة الألوان ظهور الأحمر على الشاشة باهتًا عند الطباعة.
+uk: Управління кольором у додрукарській підготовці ¦ Налаштування й перевірка кольорів так, щоб кольори на екрані (RGB) якомога точніше збігалися з надрукованими (CMYK). ¦  ¦ Управління кольором не дає червоному з екрана виглядати тьмяним після друку.
+## Graphic Communication|Print production workflow
+zh: 印刷生产流程 ¦ 从设计到成品印刷品的步骤：版面设计、印前、打样、制版、印刷和后期加工。 ¦ 日常英语中：不是常用短语。workflow（工作流程）就是一项工作中各个步骤的顺序。 ¦ 印刷生产流程以后期加工（如折叠）结束。
+pl: Przebieg produkcji poligraficznej ¦ Kroki od projektu do gotowego wydruku: skład, przygotowalnia, próba, wykonanie form, druk i wykończenie. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Workflow” to kolejność kroków w pracy. ¦ Produkcja poligraficzna kończy się wykończeniem, na przykład składaniem.
+ur: پرنٹ پروڈکشن ورک فلو (Print production workflow) ¦ ڈیزائن سے تیار شدہ چھپائی تک کے مراحل: ترتیب، پری پریس، پروف، پلیٹ بنانا، چھپائی اور فنشنگ۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ workflow کام کے مراحل کی ترتیب کو کہتے ہیں۔ ¦ پرنٹ پروڈکشن ورک فلو فنشنگ پر ختم ہوتا ہے، جیسے تہہ کرنا۔
+ar: سير عمل إنتاج الطباعة ¦ الخطوات من التصميم إلى المطبوع النهائي: التخطيط، ما قبل الطباعة، البروفة، صنع الصفائح، الطباعة، والتشطيب. ¦ في الإنجليزية اليومية: ليست عبارة يومية. سير العمل (workflow) هو ترتيب خطوات مهمة ما. ¦ ينتهي سير عمل إنتاج الطباعة بالتشطيب، مثل الطي.
+uk: Робочий процес друкарського виробництва ¦ Кроки від дизайну до готового відбитка: верстка, додрукарська підготовка, пробний відбиток, виготовлення форм, друк і оздоблення. ¦ У звичайній англійській: це не повсякденна фраза. Workflow — це порядок кроків у роботі. ¦ Друкарський робочий процес закінчується оздобленням, наприклад фальцюванням.
+## Graphic Communication|Project edge
+zh: 投影边（引用边） ¦ 一个 CAD 命令，把现有模型的边复制到草图平面上，作为参考线。 ¦ 日常英语中：project 是一项有计划的工作（项目）。 ¦ 把这个面的边投影到新的草图平面上。
+pl: Rzutowanie krawędzi (Project edge) ¦ Polecenie CAD, które kopiuje krawędzie istniejącego modelu na płaszczyznę szkicu, aby użyć ich jako linii odniesienia. ¦ W zwykłym angielskim: „project” to zaplanowana praca, projekt. ¦ Zrzutuj krawędź ściany na nową płaszczyznę szkicu.
+ur: پروجیکٹ ایج (Project edge) ¦ CAD کا ایک کمانڈ جو موجودہ ماڈل کے کنارے خاکے کی سطح پر نقل کر دیتا ہے تاکہ حوالہ جاتی لکیروں کے طور پر استعمال ہوں۔ ¦ عام انگریزی میں: project کا مطلب منصوبہ بند کام ہے۔ ¦ چہرے کے کنارے کو نئی اسکیچ پلین پر پروجیکٹ کریں۔
+ar: إسقاط الحافة (Project edge) ¦ أمر في CAD ينسخ حواف نموذج موجود إلى مستوى مخطط لاستخدامها كخطوط مرجعية. ¦ في الإنجليزية اليومية: «project» عمل مخطط له (مشروع). ¦ أسقِط حافة الوجه على مستوى المخطط الجديد.
+uk: Проєкція ребра (project edge) ¦ Команда CAD, що копіює ребра наявної моделі на площину ескіза для використання як опорних ліній. ¦ У звичайній англійській: project — це запланована робота (проєкт). ¦ Спроєктуйте ребро грані на нову площину ескіза.

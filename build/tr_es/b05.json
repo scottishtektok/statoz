@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Gutter",
+"es": {
+"t": "Calle (medianil)",
+"s": "El espacio vacío entre dos columnas de texto en una página. También puede ser el espacio central entre dos páginas enfrentadas de un libro.",
+"e": "En inglés cotidiano: el canal en el borde de una carretera o de un tejado que lleva el agua de lluvia.",
+"x": "Una página de periódico tiene tres columnas. El hueco entre cada par de columnas es la calle."
+}
+},
+{
+"k": "Graphic Communication|Handle",
+"es": {
+"t": "Tirador (handle)",
+"s": "Un pequeño cuadrado en el borde de un marco o una forma seleccionados. Lo arrastras para cambiar el tamaño.",
+"e": "En inglés cotidiano: la parte de una puerta o de una taza por la que se agarra.",
+"x": "Arrastra un tirador de esquina para hacer más grande la imagen."
+}
+},
+{
+"k": "Graphic Communication|Hanging indent",
+"es": {
+"t": "Sangría francesa",
+"s": "La primera línea de un párrafo empieza en el margen izquierdo. Todas las demás líneas del párrafo tienen sangría.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "En una lista de referencias, cada entrada tiene una sangría francesa."
+}
+},
+{
+"k": "Graphic Communication|Hardware",
+"es": {
+"t": "Hardware (equipo físico)",
+"s": "Las partes físicas de un sistema informático, como el monitor, el ratón y el escáner.",
+"e": "En inglés cotidiano: herramientas y objetos de metal que se venden en una tienda.",
+"x": "El ratón y el monitor son hardware."
+}
+},
+{
+"k": "Graphic Communication|Hatching",
+"es": {
+"t": "Rayado",
+"s": "Líneas finas muy juntas, normalmente a 45 grados, en un dibujo en sección. Muestran el material que ha cortado el plano de corte.",
+"e": "En inglés cotidiano: un pajarito que sale de un huevo.",
+"x": "En la sección de un bloque de metal, el material cortado por el plano de corte se rellena con líneas a 45 grados. Esas líneas son el rayado."
+}
+},
+{
+"k": "Graphic Communication|Hazard",
+"es": {
+"t": "Peligro",
+"s": "Algo que podría hacerte daño, como un cable suelto, un reflejo deslumbrante o un cúter afilado.",
+"e": "Igual que en inglés cotidiano: un riesgo.",
+"x": "Un cable suelto es un peligro."
+}
+},
+{
+"k": "Graphic Communication|Header",
+"es": {
+"t": "Encabezado",
+"s": "Una línea de texto o un número de página en la parte superior de una página. Se repite en todas las páginas.",
+"e": "En inglés cotidiano: golpear un balón con la cabeza.",
+"x": "El encabezado muestra el título de la revista en todas las páginas."
+}
+},
+{
+"k": "Graphic Communication|Heading",
+"es": {
+"t": "Título (heading)",
+"s": "Una línea de texto sobre una sección, con letra más grande o más gruesa. Dice al lector de qué trata la sección.",
+"e": "Igual que en inglés cotidiano: un título sobre un texto.",
+"x": "El título es de 24 pt en negrita."
+}
+},
+{
+"k": "Graphic Communication|Helix",
+"es": {
+"t": "Hélice",
+"s": "Una curva 3D que gira alrededor de un eje con un paso constante, como un muelle o la rosca de un tornillo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Barre un círculo a lo largo de una hélice para modelar un muelle."
+}
+},
+{
+"k": "Graphic Communication|Hexagon across corners (A/C)",
+"es": {
+"t": "Hexágono entre vértices (A/C)",
+"s": "La medida de un hexágono tomada de un vértice al vértice opuesto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La tuerca mide 17 mm entre caras y 19,6 mm entre vértices."
+}
+},
+{
+"k": "Graphic Communication|Hexagon across flats (A/F)",
+"es": {
+"t": "Hexágono entre caras (A/F)",
+"s": "La medida de un hexágono tomada entre dos lados planos opuestos. Es la medida de la llave.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La tuerca mide 17 mm entre caras, así que usa una llave de 17 mm."
+}
+},
+{
+"k": "Graphic Communication|Hidden detail",
+"es": {
+"t": "Detalle oculto",
+"s": "Líneas discontinuas que muestran aristas o elementos que no se ven en esa vista.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Las líneas discontinuas son detalle oculto."
+}
+},
+{
+"k": "Graphic Communication|Hidden detail line",
+"es": {
+"t": "Línea de detalle oculto",
+"s": "Una línea discontinua que muestra una arista o un elemento que no se ve en esa vista.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La línea discontinua de detalle oculto muestra el agujero del interior."
+}
+},
+{
+"k": "Graphic Communication|Hierarchy",
+"es": {
+"t": "Jerarquía",
+"s": "Organizar los elementos por tamaño, peso, color y posición para que el observador lea primero el más importante.",
+"e": "En inglés cotidiano: una lista de personas o cosas de la más importante a la menos importante.",
+"x": "El título grande está en lo más alto de la jerarquía."
+}
+},
+{
+"k": "Graphic Communication|Highlight",
+"es": {
+"t": "Brillo (highlight)",
+"s": "El punto más brillante de una superficie brillante, donde la luz se refleja hacia el observador.",
+"e": "En inglés cotidiano: marcar un texto con un rotulador de color, o la mejor parte de un evento.",
+"x": "Añade un brillo blanco en la parte superior de la botella."
+}
+},
+{
+"k": "Graphic Communication|Horizon line",
+"es": {
+"t": "Línea del horizonte",
+"s": "El nivel de los ojos del observador en un dibujo en perspectiva. Los puntos de fuga están en ella.",
+"e": "Igual que en inglés cotidiano: la línea donde el cielo se encuentra con la tierra.",
+"x": "Dibuja la línea del horizonte y luego marca el punto de fuga."
+}
+},
+{
+"k": "Graphic Communication|Housekeeping",
+"es": {
+"t": "Orden y limpieza",
+"s": "Mantener ordenados los escritorios, los tableros y los suelos para que nadie tenga un accidente.",
+"e": "En inglés cotidiano: limpiar y cuidar una casa.",
+"x": "El buen orden y limpieza mantiene los cables fuera del suelo."
+}
+},
+{
+"k": "Graphic Communication|Hue",
+"es": {
+"t": "Tono (matiz)",
+"s": "El nombre puro de un color, como rojo, azul o verde. El tono te dice a qué familia de colores pertenece, no lo claro ni lo vivo que es.",
+"e": "No es una palabra común en inglés cotidiano. La gente suele decir «colour».",
+"x": "El azul claro y el azul oscuro tienen el mismo tono (azul) pero distinto valor."
+}
+},
+{
+"k": "Graphic Communication|Hyperbola",
+"es": {
+"t": "Hipérbola",
+"s": "Una curva que se forma cuando un plano corta las dos mitades de un cono doble.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un plano que corta un cono doble forma una hipérbola."
+}
+},
+{
+"k": "Graphic Communication|IGES",
+"es": {
+"t": "IGES",
+"s": "Un tipo de archivo neutro para pasar formas CAD 2D y 3D entre distintos programas.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «eye-jess».",
+"x": "Exporta el modelo como archivo IGES para la otra empresa."
+}
+},
+{
+"k": "Graphic Communication|Illustration",
+"es": {
+"t": "Ilustración",
+"s": "Una imagen dibujada o digital que explica, decora o promociona un producto o una idea.",
+"e": "En inglés cotidiano: una imagen de un libro.",
+"x": "La ilustración muestra las partes del producto."
+}
+},
+{
+"k": "Graphic Communication|Image based lighting (IBL)",
+"es": {
+"t": "Iluminación basada en imagen (IBL)",
+"s": "Iluminar una escena 3D con una fotografía de 360 grados, para que el modelo reciba los colores y la luz de un lugar real.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa iluminación basada en imagen para que el coche parezca estar al aire libre."
+}
+},
+{
+"k": "Graphic Communication|Image resolution",
+"es": {
+"t": "Resolución de imagen",
+"s": "La cantidad de detalle de una imagen, que se indica en píxeles por pulgada o en píxeles totales.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una resolución de imagen de 300 píxeles por pulgada es buena para imprimir."
+}
+},
+{
+"k": "Graphic Communication|Import",
+"es": {
+"t": "Importar",
+"s": "Traer un archivo o un modelo de otro programa al programa que estás usando.",
+"e": "En inglés cotidiano: traer mercancías a un país.",
+"x": "Importa el logotipo a la maquetación."
+}
+},
+{
+"k": "Graphic Communication|Improvement",
+"es": {
+"t": "Mejora",
+"s": "Un cambio que se hace después de la evaluación para cumplir mejor el planteamiento.",
+"e": "Igual que en inglés cotidiano: hacer algo mejor.",
+"x": "Una mejora es hacer más grande el título."
+}
+},
+{
+"k": "Graphic Communication|Indent",
+"es": {
+"t": "Sangría",
+"s": "Empezar una línea de texto más adentro del margen izquierdo que las demás líneas.",
+"e": "En inglés cotidiano: pedir mercancías, o una abolladura en una superficie.",
+"x": "Pon una sangría de 5 mm en la primera línea de cada párrafo."
+}
+},
+{
+"k": "Graphic Communication|Industry",
+"es": {
+"t": "Industria",
+"s": "Un tipo de negocio o de trabajo, como la arquitectura, la ingeniería o la imprenta.",
+"e": "En inglés cotidiano: trabajo duro.",
+"x": "La industria gráfica incluye la edición y la publicidad."
+}
+},
+{
+"k": "Graphic Communication|Infographics",
+"es": {
+"t": "Infografías",
+"s": "Una imagen que usa gráficos, símbolos y un poco de texto para mostrar información de forma rápida y clara.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Una infografía muestra cuánta agua usa cada persona en un día."
+}
+},
+{
+"k": "Graphic Communication|Information",
+"es": {
+"t": "Información",
+"s": "Datos, medidas, instrucciones o cifras que se muestran con claridad en dibujos, gráficos o texto.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El dibujo da información sobre las medidas."
+}
+},
+{
+"k": "Graphic Communication|Informational graphic",
+"es": {
+"t": "Gráfico informativo",
+"s": "Un gráfico hecho para dar datos, instrucciones o cifras con claridad a un público.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un mapa es un gráfico informativo."
+}
+},
+{
+"k": "Graphic Communication|Input",
+"es": {
+"t": "Entrada",
+"s": "Datos, órdenes o imágenes que entran en un ordenador, por ejemplo desde un ratón, un teclado o un escáner.",
+"e": "Igual que en inglés cotidiano: lo que se introduce.",
+"x": "El escáner se usa para la entrada."
+}
+},
+{
+"k": "Graphic Communication|Input device",
+"es": {
+"t": "Dispositivo de entrada",
+"s": "Hardware que envía información u órdenes a un ordenador, como un ratón, un teclado, un escáner o una tableta gráfica.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una tableta gráfica es un dispositivo de entrada."
+}
+},
+{
+"k": "Graphic Communication|Interference fit",
+"es": {
+"t": "Ajuste con interferencia",
+"s": "Un ajuste en el que el eje es un poco mayor que el agujero, de modo que las piezas se encajan a la fuerza y quedan apretadas.",
+"e": "En inglés cotidiano: «interference» significa estorbar.",
+"x": "Un pasador metido a presión en un agujero justo es un ajuste con interferencia."
+}
+},
+{
+"k": "Graphic Communication|Internal radius",
+"es": {
+"t": "Radio interior",
+"s": "Una esquina interior redondeada donde se encuentran dos superficies.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El radio interior redondea la esquina interior del soporte."
+}
+},
+{
+"k": "Graphic Communication|Internal tangency",
+"es": {
+"t": "Tangencia interior",
+"s": "Un círculo que toca a otro por dentro en un solo punto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un círculo pequeño dentro de uno grande que lo toca en un punto muestra una tangencia interior."
+}
+},
+{
+"k": "Graphic Communication|International communication",
+"es": {
+"t": "Comunicación internacional",
+"s": "Compartir dibujos y gráficos entre países sin problemas de idioma, usando símbolos y convenciones estándar.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un dibujo según la BS 8888 pueden leerlo ingenieros de distintos países."
+}
+},
+{
+"k": "Graphic Communication|Interpenetration",
+"es": {
+"t": "Interpenetración",
+"s": "Cuando dos formas 3D se atraviesan una a otra. La línea donde se encuentran se llama línea de intersección. En tu curso se suele decir intersección.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Dos tubos que se atraviesan forman una intersección."
+}
+},
+{
+"k": "Graphic Communication|Interrupted view",
+"es": {
+"t": "Vista interrumpida",
+"s": "Una vista de una pieza larga con la parte central omitida. Las líneas de rotura muestran dónde se acorta.",
+"e": "En inglés cotidiano: «interrupted» significa detenido durante un rato.",
+"x": "La estantería larga se dibuja con una vista interrumpida."
+}
+},
+{
+"k": "Graphic Communication|Intersect",
+"es": {
+"t": "Intersecar",
+"s": "Cruzarse o solaparse. En CAD 3D, conserva solo el volumen compartido donde se solapan dos sólidos.",
+"e": "Igual que en inglés cotidiano: cruzar.",
+"x": "Interseca los dos cilindros para conservar solo el volumen compartido."
+}
+},
+{
+"k": "Graphic Communication|Intersect operation",
+"es": {
+"t": "Operación de intersección",
+"s": "Una operación booleana que conserva solo el volumen compartido por sólidos que se solapan.",
+"e": "Igual que en inglés cotidiano: cruzar.",
+"x": "Usa la operación de intersección para conservar solo el solapamiento."
+}
+},
+{
+"k": "Graphic Communication|Intersecting surfaces",
+"es": {
+"t": "Superficies que se intersecan",
+"s": "Dos superficies o sólidos que se atraviesan y forman una línea donde se encuentran.",
+"e": "Igual que en inglés cotidiano: superficies que se cruzan.",
+"x": "Dos tubos que se intersecan forman una línea de intersección."
+}
+},
+{
+"k": "Graphic Communication|Intersection",
+"es": {
+"t": "Intersección",
+"s": "El punto o la línea donde se encuentran dos líneas, superficies o sólidos.",
+"e": "En inglés cotidiano: un lugar donde se cruzan dos carreteras.",
+"x": "La línea de intersección es donde se encuentran los dos tubos."
+}
+},
+{
+"k": "Graphic Communication|Investigation",
+"es": {
+"t": "Investigación",
+"s": "Estudiar los productos, los usuarios, los mercados y los límites al principio de un proyecto.",
+"e": "En inglés cotidiano: una investigación de la policía.",
+"x": "La investigación descubrió que los usuarios quieren una carcasa más pequeña."
+}
+},
+{
+"k": "Graphic Communication|Involute",
+"es": {
+"t": "Evolvente",
+"s": "Una curva que traza el extremo de un hilo tenso que se desenrolla de un círculo. Se usa para la forma de los dientes de los engranajes.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Los dientes de los engranajes tienen forma de evolvente."
+}
+},
+{
+"k": "Graphic Communication|Irregular chamfer",
+"es": {
+"t": "Chaflán irregular",
+"s": "Un borde cortado cuyo ancho cambia a lo largo de su longitud.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El chaflán irregular es ancho en un extremo de la arista y estrecho en el otro."
+}
+},
+{
+"k": "Graphic Communication|Irregular fillet",
+"es": {
+"t": "Redondeo irregular",
+"s": "Un borde redondeado cuyo radio cambia suavemente a lo largo de su longitud.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El redondeo irregular es mayor en un extremo de la arista."
+}
+},
+{
+"k": "Graphic Communication|Isometric axis",
+"es": {
+"t": "Eje isométrico",
+"s": "Una de las tres líneas de un dibujo isométrico. Están separadas 120 grados: una vertical y dos a 30 grados.",
+"e": "En inglés cotidiano: las potencias del Eje en la Segunda Guerra Mundial.",
+"x": "Dibuja los tres ejes isométricos desde la esquina."
+}
+},
+{
+"k": "Graphic Communication|Isometric drawing",
+"es": {
+"t": "Dibujo isométrico",
+"s": "Un método de dibujo 3D con las líneas verticales derechas y los otros dos ejes a 30 grados de la horizontal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un dibujo isométrico de un cubo muestra tres caras."
+}
+},
+{
+"k": "Graphic Communication|Isometric ellipse",
+"es": {
+"t": "Elipse isométrica",
+"s": "Un círculo dibujado en isométrico. Parece una elipse y se construye con un rombo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El agujero de la vista isométrica se dibuja como una elipse isométrica."
+}
+},
+{
+"k": "Graphic Communication|Isometric projection",
+"es": {
+"t": "Proyección isométrica",
+"s": "Un método de dibujo 3D en el que los tres ejes se acortan en la misma proporción.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una proyección isométrica se dibuja con líneas de 30 grados."
+}
+},
+{
+"k": "Graphic Communication|Isometric scale",
+"es": {
+"t": "Escala isométrica",
+"s": "Una escala para dibujos isométricos en la que las longitudes a lo largo de los ejes son más cortas que las longitudes reales.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La escala isométrica es de alrededor del 82 por ciento de la longitud real."
+}
+},
+{
+"k": "Graphic Communication|Isometric view",
+"es": {
+"t": "Vista isométrica",
+"s": "Un dibujo 3D con las líneas verticales derechas y los otros dos ejes a 30 grados de la horizontal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La vista isométrica muestra tres caras del cubo."
+}
+},
+{
+"k": "Graphic Communication|JPEG",
+"es": {
+"t": "JPEG",
+"s": "Un tipo de archivo (.jpg) para fotografías. Hace el archivo más pequeño quitando parte del detalle.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «jay-peg».",
+"x": "Guarda la fotografía como JPEG para que el archivo sea pequeño."
+}
+},
+{
+"k": "Graphic Communication|Justification",
+"es": {
+"t": "Justificación",
+"s": "Ajustar el texto para que todas las líneas tengan la misma longitud, con bordes rectos a la izquierda y a la derecha. El espacio entre las palabras cambia para que esto funcione.",
+"e": "En inglés cotidiano: una buena razón para hacer algo.",
+"x": "El texto justificado tiene bordes rectos a los dos lados, como en una columna de periódico."
+}
+},
+{
+"k": "Graphic Communication|Kerning",
+"es": {
+"t": "Interletraje (kerning)",
+"s": "Cambiar el espacio entre solo dos letras que están una al lado de otra. Algunas parejas, como A y V, se ven demasiado separadas, así que se acercan.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "En la palabra AVOCADO el hueco entre la A y la V parece demasiado grande, así que el diseñador usa el interletraje para acercarlas."
+}
+},
+{
+"k": "Graphic Communication|Keyframe",
+"es": {
+"t": "Fotograma clave",
+"s": "Un fotograma de una animación que fija una posición importante. El ordenador crea los fotogramas intermedios entre los fotogramas clave.",
+"e": "En inglés cotidiano: «key» significa importante.",
+"x": "Pon un fotograma clave al principio y otro al final del movimiento."
+}
+},
+{
+"k": "Graphic Communication|Knurling",
+"es": {
+"t": "Moleteado",
+"s": "Un dibujo de pequeñas estrías prensadas en una superficie redonda para que sea más fácil de agarrar.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «nurling».",
+"x": "El mango de la herramienta tiene moleteado para agarrarlo mejor."
+}
+},
+{
+"k": "Graphic Communication|Landscape",
+"es": {
+"t": "Horizontal (apaisado)",
+"s": "Una página más ancha que alta. Es horizontal.",
+"e": "En inglés cotidiano: «landscape» es un paisaje, como colinas y campos.",
+"x": "El folleto está en orientación horizontal."
+}
+},
+{
+"k": "Graphic Communication|Layer",
+"es": {
+"t": "Capa",
+"s": "Una hoja digital transparente en un programa de CAD o de autoedición. Las distintas partes de un diseño se guardan en capas separadas para que sea fácil editarlas.",
+"e": "En inglés cotidiano: un nivel de algo, como una capa de ropa.",
+"x": "Pon el texto en una capa y la fotografía en otra capa."
+}
+},
+{
+"k": "Graphic Communication|Layout",
+"es": {
+"t": "Maquetación",
+"s": "Cómo se organizan el texto, los títulos, las imágenes y el espacio en blanco en una página o pantalla.",
+"e": "En inglés cotidiano: la forma en que están colocadas las cosas en un lugar.",
+"x": "La maquetación tiene una fotografía grande y dos columnas de texto."
+}
+},
+{
+"k": "Graphic Communication|Leader line",
+"es": {
+"t": "Línea de llamada",
+"s": "Una línea fina que une una nota o un símbolo con el elemento que describe.",
+"e": "En inglés cotidiano: un «leader» es una persona que guía a un grupo.",
+"x": "La línea de llamada va de la nota al agujero."
+}
+},
+{
+"k": "Graphic Communication|Leading",
+"es": {
+"t": "Interlineado",
+"s": "El espacio entre una línea de texto y la siguiente. Más interlineado significa un hueco mayor entre las líneas, así que el texto largo es más fácil de leer.",
+"e": "En inglés cotidiano: ir delante, o estar al mando. (En esta asignatura se dice «ledding».)",
+"x": "El texto del cuerpo es de 10 pt con 12 pt de interlineado. Esto deja un hueco pequeño y uniforme entre las líneas."
+}
+},
+{
+"k": "Graphic Communication|Library component",
+"es": {
+"t": "Componente de biblioteca",
+"s": "Una pieza o símbolo estándar ya hecho y guardado en una biblioteca CAD, como un perno, una tuerca o una puerta.",
+"e": "En inglés cotidiano: una «library» es un edificio donde se toman libros prestados.",
+"x": "Inserta un componente de biblioteca para el perno M6."
+}
+},
+{
+"k": "Graphic Communication|Light",
+"es": {
+"t": "Luz",
+"s": "En un renderizado, la luz que produce brillos, medios tonos y sombras. Muestra la forma del objeto.",
+"e": "En inglés cotidiano: que no pesa, o el brillo del sol o de una lámpara.",
+"x": "Añade luz desde arriba a la izquierda."
+}
+},
+{
+"k": "Graphic Communication|Light source",
+"es": {
+"t": "Fuente de luz",
+"s": "El lugar, la dirección y el tipo de luz en un renderizado, como el sol, un foco o una luz puntual.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La fuente de luz está arriba y a la izquierda, así que la sombra cae hacia la derecha."
+}
+},
+{
+"k": "Graphic Communication|Lighting rig",
+"es": {
+"t": "Equipo de iluminación",
+"s": "Un conjunto planificado de luces digitales que se usa para iluminar una escena 3D.",
+"e": "En inglés cotidiano: un «rig» es un equipo, como una plataforma petrolífera.",
+"x": "Monta un equipo de iluminación con tres luces."
+}
+},
+{
+"k": "Graphic Communication|Limit of size",
+"es": {
+"t": "Límites de tamaño",
+"s": "Los tamaños mayor y menor permitidos para una pieza una vez aplicada la tolerancia.",
+"e": "En inglés cotidiano: un «limit» es un punto que no se puede pasar.",
+"x": "Los límites de tamaño son 19,5 mm y 20,5 mm."
+}
+},
+{
+"k": "Graphic Communication|Limitation",
+"es": {
+"t": "Limitación",
+"s": "Una debilidad o restricción de una herramienta, un tipo de archivo o un proceso.",
+"e": "Igual que en inglés cotidiano: algo que te limita.",
+"x": "Una limitación del JPEG es que pierde parte del detalle."
+}
+},
+{
+"k": "Graphic Communication|Line",
+"es": {
+"t": "Línea",
+"s": "Un elemento básico de diseño que une dos puntos. Se usa para los contornos y para guiar la vista.",
+"e": "En inglés cotidiano: una cola de personas, o una línea telefónica.",
+"x": "La línea gruesa muestra el contorno de la pieza."
+}
+},
+{
+"k": "Graphic Communication|Line of intersection",
+"es": {
+"t": "Línea de intersección",
+"s": "La línea o curva donde se encuentran dos superficies o sólidos, dibujada en las vistas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Traza la línea de intersección de los dos tubos."
+}
+},
+{
+"k": "Graphic Communication|Line of symmetry",
+"es": {
+"t": "Eje de simetría",
+"s": "Una línea de centro en el dibujo. La forma de un lado coincide con la forma del otro lado.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El eje de simetría pasa por el medio de la botella."
+}
+},
+{
+"k": "Graphic Communication|Line quality",
+"es": {
+"t": "Calidad de línea",
+"s": "Lo clara, uniforme y limpia que es una línea dibujada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un lápiz bien afilado para conseguir buena calidad de línea."
+}
+},
+{
+"k": "Graphic Communication|Line spacing",
+"es": {
+"t": "Espaciado entre líneas",
+"s": "El espacio entre líneas de texto. En autoedición también se llama interlineado.",
+"e": "Igual que en inglés cotidiano: el espacio entre líneas.",
+"x": "Aumenta el espaciado entre líneas para que el párrafo sea más fácil de leer."
+}
+},
+{
+"k": "Graphic Communication|Line tool",
+"es": {
+"t": "Herramienta línea",
+"s": "Un comando básico de dibujo que traza líneas rectas entre puntos.",
+"e": "Igual que en inglés cotidiano: una herramienta para líneas.",
+"x": "Usa la herramienta línea para dibujar el contorno."
+}
+},
+{
+"k": "Graphic Communication|Line type",
+"es": {
+"t": "Tipo de línea",
+"s": "Un estilo estándar de línea, como gruesa, discontinua o de trazo y punto, que tiene un significado concreto en la BS 8888.",
+"e": "En inglés cotidiano: un tipo de sedal de pesca, o un tipo de cuerda.",
+"x": "Un tipo de línea discontinua muestra el detalle oculto."
+}
+},
+{
+"k": "Graphic Communication|Line weight",
+"es": {
+"t": "Grosor de línea",
+"s": "Lo gruesa u oscura que es una línea. Las líneas gruesas muestran el contorno y las líneas finas muestran la construcción y las cotas.",
+"e": "En inglés cotidiano: «weight» significa lo pesado que es algo.",
+"x": "Dibuja el contorno con un grosor de línea grueso y las líneas de cota con uno fino."
+}
+},
+{
+"k": "Graphic Communication|Linear array",
+"es": {
+"t": "Matriz lineal",
+"s": "Un patrón de CAD que repite un elemento a lo largo de una línea recta con separaciones iguales.",
+"e": "En inglés cotidiano: un «array» es un grupo de cosas.",
+"x": "Haz una matriz lineal de cinco ranuras."
+}
+},
+{
+"k": "Graphic Communication|Linear constraint",
+"es": {
+"t": "Restricción lineal",
+"s": "Una regla de croquis que fija una distancia en línea recta entre puntos o líneas.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Aplica una restricción lineal de 30 mm entre los dos puntos."
+}
+},
+{
+"k": "Graphic Communication|Linear dimension",
+"es": {
+"t": "Cota lineal",
+"s": "Una cota que muestra una distancia en línea recta, como horizontal, vertical o inclinada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La cota lineal muestra que la placa mide 80 mm de largo."
+}
+},
+{
+"k": "Graphic Communication|Lintel",
+"es": {
+"t": "Dintel",
+"s": "Una viga sobre una ventana o una puerta que soporta el peso del muro de encima.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El dintel de acero está sobre la ventana."
+}
+},
+{
+"k": "Graphic Communication|Location plan",
+"es": {
+"t": "Plano de situación",
+"s": "Un dibujo a escala pequeña, basado en un mapa, que muestra dónde está un solar en la ciudad.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El plano de situación está a escala 1:1250."
+}
+},
+{
+"k": "Graphic Communication|Locus",
+"es": {
+"t": "Lugar geométrico",
+"s": "El recorrido de los puntos que cumplen una regla dada, como un punto que se mueve en una rueda.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El lugar geométrico de un punto de una rueda que rueda es una curva."
+}
+},
+{
+"k": "Graphic Communication|Loft",
+"es": {
+"t": "Solevación (loft)",
+"s": "Una operación de CAD que une con suavidad dos o más perfiles situados en planos distintos.",
+"e": "En inglés cotidiano: un «loft» es una habitación bajo el tejado de una casa.",
+"x": "Haz una solevación entre el círculo y el cuadrado para crear un embudo."
+}
+},
+{
+"k": "Graphic Communication|Lorem ipsum",
+"es": {
+"t": "Lorem ipsum",
+"s": "Un texto de relleno en latín sin significado. Se usa para probar una maquetación antes de escribir el texto real.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Rellena las columnas con lorem ipsum para comprobar la maquetación."
+}
+},
+{
+"k": "Graphic Communication|Manhole",
+"es": {
+"t": "Arqueta de registro",
+"s": "Un agujero cubierto de un desagüe que la gente puede abrir para revisar o limpiar el desagüe.",
+"e": "En inglés cotidiano: un agujero en la carretera con una tapa.",
+"x": "La arqueta de registro aparece en el plano de situación."
+}
+},
+{
+"k": "Graphic Communication|Manual process",
+"es": {
+"t": "Proceso manual",
+"s": "Hacer dibujos a mano con herramientas como lápices y tableros de dibujo, no en un ordenador.",
+"e": "En inglés cotidiano: hecho a mano.",
+"x": "Dibujar con lápiz es un proceso manual."
+}
+},
+{
+"k": "Graphic Communication|Manual technique",
+"es": {
+"t": "Técnica manual",
+"s": "Una habilidad de las manos, como el encajado, el sombreado o el grosor de línea.",
+"e": "Igual que en inglés cotidiano: una habilidad que se hace a mano.",
+"x": "Sombrear con lápiz es una técnica manual."
+}
+},
+{
+"k": "Graphic Communication|Manufacturing",
+"es": {
+"t": "Fabricación",
+"s": "Hacer productos físicos en una fábrica a partir de materias primas, usando dibujos de producción.",
+"e": "Igual que en inglés cotidiano: hacer cosas.",
+"x": "La fabricación usa dibujos acotados."
+}
+},
+{
+"k": "Graphic Communication|Manufacturing industry",
+"es": {
+"t": "Industria manufacturera",
+"s": "Empresas y fábricas que hacen productos físicos, a menudo en grandes cantidades.",
+"e": "Igual que en inglés cotidiano.",
+"x": "La industria manufacturera usa dibujos CAD para fabricar productos."
+}
+},
+{
+"k": "Graphic Communication|Margin",
+"es": {
+"t": "Margen",
+"s": "El espacio vacío entre el borde de la página y el contenido, como el texto y las imágenes. Evita que las cosas se corten o queden demasiado cerca del borde.",
+"e": "En inglés cotidiano: la diferencia entre dos números, o un beneficio extra.",
+"x": "La página tiene un margen de 15 mm por los cuatro lados, así que ningún texto toca el borde."
+}
+},
+{
+"k": "Graphic Communication|Marker",
+"es": {
+"t": "Rotulador",
+"s": "Un bolígrafo de punta de fieltro que se usa para añadir color rápidamente a los dibujos.",
+"e": "En inglés cotidiano: un bolígrafo para escribir en una pizarra.",
+"x": "Usa un rotulador para colorear el producto."
+}
+},
+{
+"k": "Graphic Communication|Marketing",
+"es": {
+"t": "Marketing",
+"s": "Promocionar y vender productos a los clientes usando la marca, los envases, los carteles y los anuncios.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El marketing usa un cartel para anunciar el producto."
+}
+},
+{
+"k": "Graphic Communication|Mass",
+"es": {
+"t": "Masa visual",
+"s": "El volumen visual de un elemento. Un elemento grande u oscuro tiene más masa en la página.",
+"e": "En inglés cotidiano: una gran cantidad de algo.",
+"x": "La forma negra grande tiene más masa que la forma gris pequeña."
+}
+},
+{
+"k": "Graphic Communication|Master page",
+"es": {
+"t": "Página maestra",
+"s": "Una plantilla de página que contiene elementos que se repiten en otras páginas, como los números de página, los encabezados y las guías.",
+"e": "En inglés cotidiano: «master» significa una persona que manda, o un experto.",
+"x": "Pon el folio y el titular corriente en la página maestra."
+}
+},
+{
+"k": "Graphic Communication|Mate",
+"es": {
+"t": "Coincidencia (mate)",
+"s": "En un ensamblaje 3D, una restricción que junta dos caras, ejes o aristas para que se toquen.",
+"e": "En inglés cotidiano: un amigo.",
+"x": "Haz coincidir la cara inferior de la tapa con la cara superior de la caja."
+}
+},
+{
+"k": "Graphic Communication|Mate constraint",
+"es": {
+"t": "Restricción de coincidencia",
+"s": "Una relación de ensamblaje que pone en contacto las caras o elementos elegidos.",
+"e": "En inglés cotidiano: un «mate» es un amigo.",
+"x": "Aplica una restricción de coincidencia entre la tapa y la caja."
+}
+},
+{
+"k": "Graphic Communication|Material",
+"es": {
+"t": "Material",
+"s": "La sustancia de la que está hecho un producto, o el tipo de superficie en un renderizado, como metal, plástico, madera, vidrio o cartón.",
+"e": "En inglés cotidiano: tela, o información usada para un trabajo.",
+"x": "Aplica un material de acero al modelo."
+}
+},
+{
+"k": "Graphic Communication|Measured perspective",
+"es": {
+"t": "Perspectiva medida",
+"s": "Un dibujo en perspectiva hecho con medidas dadas y un punto de vista indicado.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La perspectiva medida usa un punto de estación y un plano del cuadro."
+}
+},
+{
+"k": "Graphic Communication|Mediated reality",
+"es": {
+"t": "Realidad mediada",
+"s": "Colocar un modelo 3D realista en una fotografía real, ajustando la luz y el punto de vista.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La realidad mediada muestra el sofá en una fotografía de la habitación del cliente."
+}
+},
+{
+"k": "Graphic Communication|Mesh",
+"es": {
+"t": "Malla",
+"s": "Un grupo de puntos, aristas y caras conectados que forma una figura 3D en el ordenador.",
+"e": "En inglés cotidiano: una red hecha de alambre o de cuerda.",
+"x": "El archivo STL guarda el modelo como una malla de triángulos pequeños."
+}
+}
+]

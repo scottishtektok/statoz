@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Graphic Communication|Diameter constraint",
+  "fr": {
+   "t": "Contrainte de diamètre",
+   "s": "Une cote d'esquisse qui fixe la largeur totale d'un cercle en passant par son centre.",
+   "e": "En anglais courant : « constraint » veut dire une limite.",
+   "x": "Appliquez une contrainte de diamètre de 20 mm au cercle."
+  }
+ },
+ {
+  "k": "Graphic Communication|Diametric dimension",
+  "fr": {
+   "t": "Cote de diamètre",
+   "s": "Une cote qui indique le diamètre d'un cercle ou d'un élément rond.",
+   "e": "Pas une expression courante.",
+   "x": "La cote de diamètre porte le symbole Ø."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital camera",
+  "fr": {
+   "t": "Appareil photo numérique",
+   "s": "Un appareil qui prend des photos et les enregistre sous forme de fichiers numériques faits de pixels.",
+   "e": "Comme en anglais courant.",
+   "x": "Utilisez un appareil photo numérique pour prendre une photo pour l'affiche."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital input device",
+  "fr": {
+   "t": "Périphérique d'entrée numérique",
+   "s": "Un matériel qui envoie des informations vers un ordinateur, comme un clavier, une souris, un scanner ou une tablette graphique.",
+   "e": "Pas une expression courante.",
+   "x": "Un scanner est un périphérique d'entrée numérique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital output device",
+  "fr": {
+   "t": "Périphérique de sortie numérique",
+   "s": "Un matériel qui affiche ou produit des informations à partir d'un fichier informatique, comme un écran ou une imprimante.",
+   "e": "Pas une expression courante.",
+   "x": "Une imprimante laser est un périphérique de sortie numérique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital rights management",
+  "fr": {
+   "t": "Gestion des droits numériques",
+   "s": "Des contrôles qui limitent la façon dont un fichier numérique peut être utilisé ou copié.",
+   "e": "Pas une expression courante.",
+   "x": "La gestion des droits numériques empêche de copier le film."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dimension line",
+  "fr": {
+   "t": "Ligne de cote",
+   "s": "Une ligne fine avec des pointes de flèche qui montre la taille et la direction d'une mesure.",
+   "e": "En anglais courant : « dimension » veut dire une taille, ou un niveau de réalité.",
+   "x": "La ligne de cote montre que le bloc fait 50 mm de large."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dimensioning",
+  "fr": {
+   "t": "Cotation",
+   "s": "Ajouter des cotes, des lignes de cote, des lignes d'attache et des symboles à un dessin technique.",
+   "e": "Pas un mot courant.",
+   "x": "La cotation indique la longueur, la largeur et la taille du trou."
+  }
+ },
+ {
+  "k": "Graphic Communication|Divider",
+  "fr": {
+   "t": "Compas à pointes sèches",
+   "s": "Un outil de dessin avec deux pointes acérées. Il sert à marquer des distances égales ou à reporter des mesures.",
+   "e": "En anglais courant : quelque chose qui sépare deux zones.",
+   "x": "Utilisez un compas à pointes sèches pour marquer cinq parties égales le long de la ligne."
+  }
+ },
+ {
+  "k": "Graphic Communication|Document size",
+  "fr": {
+   "t": "Format du document",
+   "s": "La largeur et la hauteur exactes d'une page de PAO, comme A4 (210 × 297 mm).",
+   "e": "Pas une expression courante.",
+   "x": "Le format du document de l'affiche est A3."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dominance",
+  "fr": {
+   "t": "Dominance",
+   "s": "Rendre un élément plus fort que les autres pour qu'il attire le plus l'attention.",
+   "e": "En anglais courant : avoir du pouvoir ou du contrôle sur les autres.",
+   "x": "La grande photographie est l'élément dominant de l'affiche."
+  }
+ },
+ {
+  "k": "Graphic Communication|DPC (Damp Proof Course)",
+  "fr": {
+   "t": "Arase étanche (DPC)",
+   "s": "Une couche dans un mur qui empêche l'eau du sol de monter dans le mur.",
+   "e": "Pas une expression courante. On la prononce en disant chaque lettre.",
+   "x": "L'arase étanche est posée dans le mur en briques, au-dessus du sol."
+  }
+ },
+ {
+  "k": "Graphic Communication|DPM (Damp Proof Membrane)",
+  "fr": {
+   "t": "Membrane anti-humidité (DPM)",
+   "s": "Une feuille de plastique sous un sol en béton qui empêche l'humidité de remonter du sol.",
+   "e": "Pas une expression courante. On la prononce en disant chaque lettre.",
+   "x": "La membrane anti-humidité est posée sous le sol en béton."
+  }
+ },
+ {
+  "k": "Graphic Communication|Draft angle",
+  "fr": {
+   "t": "Angle de dépouille",
+   "s": "Une petite pente sur les parois d'une pièce moulée. Elle aide la pièce à sortir facilement du moule.",
+   "e": "En anglais courant : « draft » veut dire un premier brouillon d'un texte, ou un courant d'air froid dans une pièce.",
+   "x": "Ajoutez un angle de dépouille aux parois du boîtier moulé par injection."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drainage run",
+  "fr": {
+   "t": "Tracé d'évacuation",
+   "s": "Le parcours d'un tuyau d'évacuation qui éloigne les eaux usées et les eaux de pluie, sur un plan de situation.",
+   "e": "En anglais courant : « run » peut vouloir dire courir.",
+   "x": "Le tracé d'évacuation va de la maison au regard."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing board",
+  "fr": {
+   "t": "Planche à dessin",
+   "s": "Une planche plane et lisse avec une règle qui se déplace parallèlement. Elle maintient le papier d'équerre pour dessiner.",
+   "e": "Comme en anglais courant.",
+   "x": "Fixez le papier sur la planche à dessin avec du ruban adhésif."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing convention",
+  "fr": {
+   "t": "Convention de dessin",
+   "s": "Une façon convenue de représenter des éléments sur un dessin, comme les traits cachés, les axes et les hachures.",
+   "e": "En anglais courant : « convention » peut être une grande réunion.",
+   "x": "Les détails cachés sont une convention de dessin."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing instrument",
+  "fr": {
+   "t": "Instrument de dessin",
+   "s": "Un outil pour dessiner avec précision à la main, comme un compas, une équerre, un rapporteur ou une règle graduée.",
+   "e": "En anglais courant : « instrument » peut être un instrument de musique.",
+   "x": "Une équerre est un instrument de dessin."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing protocol",
+  "fr": {
+   "t": "Protocole de dessin",
+   "s": "Les règles convenues qu'une équipe de conception suit pour réaliser des dessins, comme les modèles, les calques et les normes.",
+   "e": "Pas une expression courante.",
+   "x": "Le protocole de dessin indique que chaque fichier doit avoir un cartouche."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing space",
+  "fr": {
+   "t": "Espace papier",
+   "s": "La zone, en CAO, où l'on dispose les vues sur une feuille de dessin, prête à être présentée ou imprimée.",
+   "e": "En anglais courant : une zone de place où une personne peut dessiner.",
+   "x": "Placez les trois vues dans l'espace papier et ajoutez un cartouche."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drawing standard",
+  "fr": {
+   "t": "Norme de dessin",
+   "s": "Des règles nationales ou internationales publiées, comme la BS 8888, pour que les dessins soient clairs et identiques partout.",
+   "e": "En anglais courant : « standard » veut dire le niveau de qualité de quelque chose.",
+   "x": "La BS 8888 est une norme de dessin."
+  }
+ },
+ {
+  "k": "Graphic Communication|DRM",
+  "fr": {
+   "t": "DRM",
+   "s": "Gestion des droits numériques : des contrôles qui limitent la façon dont un fichier numérique peut être utilisé ou copié.",
+   "e": "Pas un mot courant. On le prononce en disant chaque lettre.",
+   "x": "Le DRM empêche de copier le film."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drop cap",
+  "fr": {
+   "t": "Lettrine",
+   "s": "Une grande première lettre au début d'un paragraphe. Elle descend pour occuper deux lignes de texte ou plus.",
+   "e": "Pas une expression courante. « Cap » est l'abréviation de « capital letter » (lettre majuscule).",
+   "x": "L'article commence par une lettrine de trois lignes de haut."
+  }
+ },
+ {
+  "k": "Graphic Communication|Drop shadow",
+  "fr": {
+   "t": "Ombre portée",
+   "s": "Un effet qui ajoute une ombre derrière un objet ou un texte. Il donne l'impression que l'objet est décollé de la page.",
+   "e": "En anglais courant : une ombre qui tombe sur le sol.",
+   "x": "Ajoutez une ombre portée derrière le titre pour le faire ressortir."
+  }
+ },
+ {
+  "k": "Graphic Communication|DXF",
+  "fr": {
+   "t": "DXF",
+   "s": "Un type de fichier d'échange de dessins (.dxf). Il transfère les formes d'un dessin d'un logiciel de CAO à un autre.",
+   "e": "Pas un mot courant. On le prononce en disant chaque lettre.",
+   "x": "Enregistrez le dessin 2D en DXF pour la découpeuse laser."
+  }
+ },
+ {
+  "k": "Graphic Communication|Edge",
+  "fr": {
+   "t": "Arête",
+   "s": "La ligne où deux faces d'un modèle 3D se rejoignent.",
+   "e": "En anglais courant : la limite extérieure de quelque chose, ou le côté tranchant d'un couteau.",
+   "x": "Sélectionnez l'arête supérieure pour ajouter un congé."
+  }
+ },
+ {
+  "k": "Graphic Communication|Edge-defined surface",
+  "fr": {
+   "t": "Surface définie par les arêtes",
+   "s": "Une surface en CAO dont la forme est contrôlée par les arêtes qui l'entourent.",
+   "e": "Pas une expression courante.",
+   "x": "Créez une surface définie par les arêtes entre les quatre arêtes."
+  }
+ },
+ {
+  "k": "Graphic Communication|Electronic method",
+  "fr": {
+   "t": "Méthode électronique",
+   "s": "Créer, stocker ou envoyer des graphiques avec des ordinateurs et des réseaux au lieu du papier.",
+   "e": "Comme en anglais courant.",
+   "x": "Utiliser la CAO est une méthode électronique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Electronic sketching",
+  "fr": {
+   "t": "Croquis électronique",
+   "s": "Dessiner rapidement des idées à la main sur un écran ou une tablette graphique, avec un stylet numérique.",
+   "e": "Pas une expression courante.",
+   "x": "Utilisez le croquis électronique pour dessiner trois idées de logo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Electronic technique",
+  "fr": {
+   "t": "Technique électronique",
+   "s": "Une compétence réalisée sur ordinateur, comme le rendu numérique, la retouche photo ou la vectorisation.",
+   "e": "Pas une expression courante.",
+   "x": "Vectoriser un logo est une technique électronique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Elevation",
+  "fr": {
+   "t": "Élévation",
+   "s": "Une vue plane de l'avant d'un objet ou d'un bâtiment, vue de face à hauteur des yeux. Elle montre la hauteur et la largeur, mais pas la profondeur.",
+   "e": "En anglais courant : la hauteur d'un lieu au-dessus de la mer.",
+   "x": "L'élévation de face d'une maison montre la porte, les fenêtres et le toit vus de face."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ellipse",
+  "fr": {
+   "t": "Ellipse",
+   "s": "Une courbe ovale fermée. Elle a un grand axe et un petit axe. Un cercle vu en biais ressemble à une ellipse.",
+   "e": "Comme en anglais courant : une forme ovale.",
+   "x": "Dessinez une ellipse pour représenter le trou circulaire dans un dessin en perspective."
+  }
+ },
+ {
+  "k": "Graphic Communication|Emphasis",
+  "fr": {
+   "t": "Mise en évidence",
+   "s": "Donner à un élément plus d'importance pour que le spectateur le remarque.",
+   "e": "En anglais courant : l'accent mis sur un mot quand on parle.",
+   "x": "Utilisez des caractères gras rouges pour mettre le prix en évidence."
+  }
+ },
+ {
+  "k": "Graphic Communication|End elevation",
+  "fr": {
+   "t": "Élévation latérale",
+   "s": "Une vue plane du côté ou de l'extrémité d'un objet, placée à côté de l'élévation.",
+   "e": "Pas une expression courante.",
+   "x": "L'élévation latérale montre le bâtiment vu d'un bout."
+  }
+ },
+ {
+  "k": "Graphic Communication|Enlargement",
+  "fr": {
+   "t": "Agrandissement",
+   "s": "Dessiner un objet ou un détail plus grand que sa taille réelle, par exemple à l'échelle 2:1.",
+   "e": "En anglais courant : rendre une photographie plus grande.",
+   "x": "La petite vis est dessinée en agrandissement à l'échelle 5:1."
+  }
+ },
+ {
+  "k": "Graphic Communication|Enlargement scale",
+  "fr": {
+   "t": "Échelle d'agrandissement",
+   "s": "Une échelle qui montre l'objet plus grand que sa taille réelle, comme 2:1, pour que les détails soient clairs.",
+   "e": "Pas une expression courante.",
+   "x": "Une échelle de 5:1 est une échelle d'agrandissement."
+  }
+ },
+ {
+  "k": "Graphic Communication|Environmental impact",
+  "fr": {
+   "t": "Impact environnemental",
+   "s": "L'effet de la fabrication de graphiques sur l'environnement, comme le papier, les encres, l'énergie et les déchets.",
+   "e": "Comme en anglais courant : la façon dont quelque chose affecte la nature.",
+   "x": "Utiliser du papier recyclé réduit l'impact environnemental de l'impression."
+  }
+ },
+ {
+  "k": "Graphic Communication|Equipment",
+  "fr": {
+   "t": "Équipement",
+   "s": "Les outils, les machines et le matériel utilisés pour créer des graphiques à la main ou sur ordinateur.",
+   "e": "Comme en anglais courant.",
+   "x": "Une planche à dessin et une équerre sont de l'équipement."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ergonomics",
+  "fr": {
+   "t": "Ergonomie",
+   "s": "Concevoir les postes de travail, les sièges, l'éclairage et les outils pour qu'ils s'adaptent au corps humain et évitent la douleur ou les blessures.",
+   "e": "Pas un mot courant en anglais. Il se prononce « er-go-nom-ics ».",
+   "x": "Réglez la hauteur de l'écran pour une bonne ergonomie."
+  }
+ },
+ {
+  "k": "Graphic Communication|Evaluation",
+  "fr": {
+   "t": "Évaluation",
+   "s": "Juger un graphique terminé par rapport au cahier des charges et aux spécifications.",
+   "e": "Comme en anglais courant : juger la qualité de quelque chose.",
+   "x": "L'évaluation indique que l'affiche répond au cahier des charges."
+  }
+ },
+ {
+  "k": "Graphic Communication|Exploded view",
+  "fr": {
+   "t": "Vue éclatée",
+   "s": "Un dessin 3D qui montre les pièces écartées le long de lignes, pour voir comment elles s'assemblent.",
+   "e": "En anglais courant : « exploded » veut dire a explosé.",
+   "x": "La vue éclatée montre l'ordre de montage."
+  }
+ },
+ {
+  "k": "Graphic Communication|Export",
+  "fr": {
+   "t": "Exporter",
+   "s": "Enregistrer ou convertir un fichier pour qu'un autre logiciel ou une autre machine puisse l'utiliser.",
+   "e": "En anglais courant : envoyer des marchandises dans un autre pays.",
+   "x": "Exportez le modèle en fichier STL."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extend",
+  "fr": {
+   "t": "Prolonger",
+   "s": "Une commande de CAO qui allonge une ligne jusqu'à ce qu'elle rencontre une autre ligne ou une limite.",
+   "e": "Comme en anglais courant : rendre plus long.",
+   "x": "Prolongez la ligne jusqu'à ce qu'elle touche le cercle."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extended text",
+  "fr": {
+   "t": "Texte long",
+   "s": "De longs passages de texte courant, comme un article de magazine ou un rapport.",
+   "e": "En anglais courant : « extended » veut dire rendu plus long.",
+   "x": "Utilisez des colonnes et un interlignage suffisant pour que le texte long soit facile à lire."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extension line",
+  "fr": {
+   "t": "Ligne d'attache",
+   "s": "Une ligne fine qui part d'un élément pour montrer où une cote commence et se termine.",
+   "e": "En anglais courant : « extension » peut être un délai supplémentaire ou une partie ajoutée à un bâtiment.",
+   "x": "Les lignes d'attache vont des bords de la pièce à la ligne de cote."
+  }
+ },
+ {
+  "k": "Graphic Communication|External radius",
+  "fr": {
+   "t": "Rayon extérieur",
+   "s": "Un coin ou une arête arrondi à l'extérieur d'une pièce.",
+   "e": "Pas une expression courante.",
+   "x": "Le rayon extérieur arrondit le coin extérieur de l'équerre de fixation."
+  }
+ },
+ {
+  "k": "Graphic Communication|External tangency",
+  "fr": {
+   "t": "Tangence extérieure",
+   "s": "Deux cercles ou courbes qui se touchent en un seul point par l'extérieur.",
+   "e": "Pas une expression courante.",
+   "x": "Deux roues qui se touchent en un point montrent une tangence extérieure."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extrude",
+  "fr": {
+   "t": "Extruder",
+   "s": "Une opération de CAO qui tire une forme plane 2D en ligne droite pour créer une forme 3D.",
+   "e": "Pas un mot courant. Il veut dire pousser vers l'extérieur, par exemple du dentifrice hors d'un tube.",
+   "x": "Extrudez le cercle de 30 mm pour créer un cylindre."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extrude along a path (Sweep)",
+  "fr": {
+   "t": "Extruder le long d'un chemin (balayage)",
+   "s": "Déplacer une forme fermée le long d'une ligne ou d'une courbe pour créer une forme 3D. On dit couramment balayage ou balayage le long d'un chemin.",
+   "e": "Pas une expression courante.",
+   "x": "Extrudez un cercle le long d'un chemin courbe pour créer un tuyau."
+  }
+ },
+ {
+  "k": "Graphic Communication|Extrusion",
+  "fr": {
+   "t": "Extrusion",
+   "s": "Une opération de CAO qui tire une forme plane 2D dans une direction droite pour créer une forme 3D.",
+   "e": "Pas un mot courant.",
+   "x": "L'extrusion d'un carré crée une barre carrée."
+  }
+ },
+ {
+  "k": "Graphic Communication|Face",
+  "fr": {
+   "t": "Face",
+   "s": "Une surface plane ou courbe d'un modèle 3D.",
+   "e": "En anglais courant : l'avant de la tête.",
+   "x": "Sélectionnez la face supérieure et commencez une nouvelle esquisse."
+  }
+ },
+ {
+  "k": "Graphic Communication|Facia board (Fascia)",
+  "fr": {
+   "t": "Planche de rive (bandeau)",
+   "s": "La planche fixée aux extrémités des chevrons, au bord du toit. La gouttière y est attachée.",
+   "e": "En anglais courant : le panneau avant dans une voiture ou un magasin.",
+   "x": "La gouttière est fixée à la planche de rive."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fair dealing",
+  "fr": {
+   "t": "Exception de courte utilisation (fair dealing)",
+   "s": "Une règle du droit d'auteur britannique qui permet d'utiliser une petite partie d'une œuvre pour des raisons comme l'étude ou la critique.",
+   "e": "Pas une expression courante.",
+   "x": "L'exception de courte utilisation permet à un élève de citer une petite partie d'un livre dans une dissertation."
+  }
+ },
+ {
+  "k": "Graphic Communication|FEA",
+  "fr": {
+   "t": "FEA",
+   "s": "Analyse par éléments finis : une méthode informatique qui montre comment un modèle réagit aux forces, à la chaleur ou à d'autres conditions.",
+   "e": "Pas un mot courant. On le prononce en disant chaque lettre.",
+   "x": "La FEA montre où la pièce va plier."
+  }
+ },
+ {
+  "k": "Graphic Communication|Feature",
+  "fr": {
+   "t": "Fonction (feature)",
+   "s": "Une seule opération de modélisation en CAO, comme une extrusion, une révolution, un trou, un congé ou une coque.",
+   "e": "En anglais courant : une partie ou une qualité importante de quelque chose.",
+   "x": "Le trou est la dernière fonction dans l'arbre de construction."
+  }
+ },
+ {
+  "k": "Graphic Communication|File format",
+  "fr": {
+   "t": "Format de fichier",
+   "s": "Le type d'un fichier numérique, comme .stl, .dxf, .step, .pdf ou .png. Il détermine quel logiciel peut l'ouvrir.",
+   "e": "Pas une expression courante.",
+   "x": "Enregistrez le modèle au format de fichier STL pour l'imprimante 3D."
+  }
+ },
+ {
+  "k": "Graphic Communication|File management",
+  "fr": {
+   "t": "Gestion des fichiers",
+   "s": "Nommer, stocker et organiser des fichiers numériques pour les retrouver et les utiliser facilement.",
+   "e": "Pas une expression courante.",
+   "x": "Utilisez des noms de fichiers clairs et enregistrez une nouvelle version chaque jour pour une bonne gestion des fichiers."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fillet",
+  "fr": {
+   "t": "Congé",
+   "s": "Une arête arrondie entre deux surfaces.",
+   "e": "En anglais courant : un morceau de viande, de poulet ou de poisson sans os.",
+   "x": "Ajoutez un congé de 3 mm à l'arête du bloc."
+  }
+ },
+ {
+  "k": "Graphic Communication|Finite element analysis (FEA)",
+  "fr": {
+   "t": "Analyse par éléments finis (FEA)",
+   "s": "Une méthode informatique qui divise un modèle 3D en nombreuses petites parties pour calculer comment il réagit aux forces, à la chaleur ou à d'autres charges.",
+   "e": "Pas un mot courant.",
+   "x": "La FEA montre où le support risque de plier ou de casser."
+  }
+ },
+ {
+  "k": "Graphic Communication|First-angle projection",
+  "fr": {
+   "t": "Projection du premier dièdre",
+   "s": "Une façon de disposer les vues où la vue de dessus est placée sous l'élévation. Ce n'est pas la norme britannique.",
+   "e": "En anglais courant : un « angle » est l'espace entre deux lignes.",
+   "x": "En projection du premier dièdre, la vue de dessus est dessinée sous l'élévation."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fixed",
+  "fr": {
+   "t": "Fixe",
+   "s": "Une contrainte de CAO qui bloque un point ou une ligne en position pour qu'il ne puisse pas bouger.",
+   "e": "En anglais courant : réparé, ou incapable de bouger.",
+   "x": "Rendez le point central fixe pour que l'esquisse ne bouge pas."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fixed constraint",
+  "fr": {
+   "t": "Contrainte fixe",
+   "s": "Une règle d'esquisse qui empêche des formes choisies de bouger ou de changer de taille.",
+   "e": "En anglais courant : « fixed » veut dire réparé, ou incapable de bouger.",
+   "x": "Appliquez une contrainte fixe au point central."
+  }
+ },
+ {
+  "k": "Graphic Communication|Floating item",
+  "fr": {
+   "t": "Élément flottant",
+   "s": "Une image ou une citation mise en exergue placée volontairement en dehors de la grille de colonnes. Elle rend la mise en page moins régulière et attire l'attention.",
+   "e": "En anglais courant : quelque chose qui reste à la surface de l'eau.",
+   "x": "La photographie flottante chevauche deux colonnes."
+  }
+ },
+ {
+  "k": "Graphic Communication|Floor plan",
+  "fr": {
+   "t": "Plan d'étage",
+   "s": "Un dessin d'un bâtiment vu de dessus, comme s'il était coupé à hauteur des fenêtres. Il montre les pièces, les murs, les portes et les fenêtres.",
+   "e": "Comme en anglais courant : un plan d'un étage.",
+   "x": "Le plan d'étage montre la cuisine et le salon."
+  }
+ },
+ {
+  "k": "Graphic Communication|Flow text along a path",
+  "fr": {
+   "t": "Texte le long d'un tracé",
+   "s": "Faire suivre une courbe à une ligne de texte, comme un arc ou une vague.",
+   "e": "Pas une expression courante.",
+   "x": "Placez le titre le long d'un tracé circulaire autour du logo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fold line",
+  "fr": {
+   "t": "Ligne de pliage",
+   "s": "Une ligne qui indique où un matériau en feuille plate sera plié.",
+   "e": "Comme en anglais courant.",
+   "x": "Dessinez un trait mixte fin pour la ligne de pliage."
+  }
+ },
+ {
+  "k": "Graphic Communication|Folio",
+  "fr": {
+   "t": "Folio",
+   "s": "Un numéro de page imprimé dans une publication.",
+   "e": "En anglais courant : un grand livre, ou une chemise pour des papiers.",
+   "x": "Le folio se trouve en bas de chaque page."
+  }
+ },
+ {
+  "k": "Graphic Communication|Font",
+  "fr": {
+   "t": "Police",
+   "s": "Un ensemble de lettres, de chiffres et de symboles dans un seul style et une seule taille, comme Arial 12 pt. Sur un ordinateur, on choisit une police dans un menu.",
+   "e": "Pas un mot courant en dehors de l'informatique.",
+   "x": "Choisissez une police grasse pour le titre et une police simple pour le texte courant."
+  }
+ },
+ {
+  "k": "Graphic Communication|Font style",
+  "fr": {
+   "t": "Style de police",
+   "s": "Une version d'une police, comme le gras ou l'italique.",
+   "e": "En anglais courant : le style vestimentaire d'une personne.",
+   "x": "Utilisez un style de police italique pour la légende."
+  }
+ },
+ {
+  "k": "Graphic Communication|Footer",
+  "fr": {
+   "t": "Pied de page",
+   "s": "Une ligne de texte ou un numéro de page en bas d'une page. Il est répété sur chaque page.",
+   "e": "Pas un mot courant.",
+   "x": "Le pied de page indique le numéro de page et la date."
+  }
+ },
+ {
+  "k": "Graphic Communication|Foreshortening",
+  "fr": {
+   "t": "Raccourci",
+   "s": "L'effet par lequel une longueur paraît plus courte quand elle s'éloigne de vous ou qu'elle est inclinée.",
+   "e": "Pas un mot courant.",
+   "x": "Une route qui s'éloigne de vous paraît plus courte qu'elle ne l'est vraiment. C'est un raccourci."
+  }
+ },
+ {
+  "k": "Graphic Communication|Frame rate",
+  "fr": {
+   "t": "Fréquence d'images",
+   "s": "Le nombre d'images affichées chaque seconde dans une image animée.",
+   "e": "Pas une expression courante.",
+   "x": "Une fréquence d'images de 24 images par seconde est utilisée pour les films."
+  }
+ },
+ {
+  "k": "Graphic Communication|Freehand sketch",
+  "fr": {
+   "t": "Croquis à main levée",
+   "s": "Un dessin rapide fait à la main sans instruments, pour essayer des idées et des proportions.",
+   "e": "Comme en anglais courant : un dessin à la main.",
+   "x": "Faites un croquis à main levée de la chaise."
+  }
+ },
+ {
+  "k": "Graphic Communication|Fresnel effect",
+  "fr": {
+   "t": "Effet Fresnel",
+   "s": "Dans un rendu, le verre ou l'eau reflète plus de lumière quand on les regarde sous un angle faible.",
+   "e": "Pas une expression courante. Il se prononce « fray-nel ».",
+   "x": "L'effet Fresnel fait paraître le bord du verre plus réfléchissant."
+  }
+ },
+ {
+  "k": "Graphic Communication|Front view",
+  "fr": {
+   "t": "Vue de face",
+   "s": "Un autre nom pour l'élévation : la vue qui regarde directement l'avant d'un objet. Utilisez le mot élévation dans votre cours.",
+   "e": "Comme en anglais courant : la vue de l'avant.",
+   "x": "La vue de face s'appelle aussi l'élévation de face."
+  }
+ },
+ {
+  "k": "Graphic Communication|Frustum",
+  "fr": {
+   "t": "Tronc",
+   "s": "La partie d'un cône ou d'une pyramide qui reste quand le sommet est coupé par un plan parallèle à la base.",
+   "e": "Pas un mot courant. Il se prononce « frus-tum ».",
+   "x": "Un abat-jour a la forme d'un tronc de cône."
+  }
+ },
+ {
+  "k": "Graphic Communication|Full crop",
+  "fr": {
+   "t": "Recadrage serré",
+   "s": "Recadrer une image de façon à la couper tout près du sujet principal.",
+   "e": "En anglais courant : « crop » est une plante qu'un agriculteur cultive.",
+   "x": "Un recadrage serré du visage supprime l'arrière-plan."
+  }
+ },
+ {
+  "k": "Graphic Communication|Full exploded view",
+  "fr": {
+   "t": "Vue éclatée complète",
+   "s": "Une vue éclatée où chaque pièce est écartée le long de sa ligne d'assemblage.",
+   "e": "En anglais courant : « exploded » veut dire a explosé.",
+   "x": "Une vue éclatée complète montre chaque vis."
+  }
+ },
+ {
+  "k": "Graphic Communication|Full section",
+  "fr": {
+   "t": "Coupe totale",
+   "s": "Une vue en coupe réalisée par un plan de coupe qui traverse tout l'objet.",
+   "e": "En anglais courant : « section » est une partie de quelque chose.",
+   "x": "La coupe totale traverse toute la boîte."
+  }
+ },
+ {
+  "k": "Graphic Communication|Full size",
+  "fr": {
+   "t": "Grandeur nature",
+   "s": "Dessiner un objet à sa taille réelle, à l'échelle 1:1.",
+   "e": "Comme en anglais courant.",
+   "x": "La pièce est dessinée en grandeur nature."
+  }
+ },
+ {
+  "k": "Graphic Communication|Full-size scale",
+  "fr": {
+   "t": "Échelle réelle",
+   "s": "Une échelle où le dessin a la même taille que l'objet réel (1:1).",
+   "e": "Comme en anglais courant.",
+   "x": "Une échelle réelle est 1:1."
+  }
+ },
+ {
+  "k": "Graphic Communication|General dimensioning",
+  "fr": {
+   "t": "Cotation générale",
+   "s": "Utiliser des lignes de cote, des valeurs, des symboles et des conventions pour montrer la taille d'une pièce.",
+   "e": "Pas une expression courante.",
+   "x": "La cotation générale donne les dimensions hors tout de l'objet."
+  }
+ },
+ {
+  "k": "Graphic Communication|General tolerance",
+  "fr": {
+   "t": "Tolérance générale",
+   "s": "Une variation permise indiquée, qui s'applique à toutes les cotes sans tolérance propre.",
+   "e": "En anglais courant : « tolerance » veut dire la patience.",
+   "x": "Une tolérance générale de ±0,5 mm est indiquée dans le cartouche."
+  }
+ },
+ {
+  "k": "Graphic Communication|Geometric form",
+  "fr": {
+   "t": "Solide géométrique",
+   "s": "Une forme 3D pleine, comme un cube, un cylindre, un cône, une pyramide ou une sphère.",
+   "e": "Pas une expression courante.",
+   "x": "Un cylindre est un solide géométrique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Geometric shape",
+  "fr": {
+   "t": "Figure géométrique",
+   "s": "Une forme plane 2D, comme un cercle, un triangle ou un carré.",
+   "e": "Pas une expression courante.",
+   "x": "Un triangle est une figure géométrique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Glyph",
+  "fr": {
+   "t": "Glyphe",
+   "s": "La forme d'un seul caractère dans une police, comme une lettre, un chiffre ou un symbole.",
+   "e": "Pas un mot courant.",
+   "x": "L'esperluette (&) est un glyphe de la police."
+  }
+ },
+ {
+  "k": "Graphic Communication|Gradient fill",
+  "fr": {
+   "t": "Remplissage en dégradé",
+   "s": "Un passage progressif d'une couleur à une autre sur une forme ou un arrière-plan.",
+   "e": "Pas une expression courante. Un « gradient » est aussi l'inclinaison d'une pente.",
+   "x": "Le ciel a un remplissage en dégradé du bleu foncé au bleu clair."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic awareness",
+  "fr": {
+   "t": "Culture graphique",
+   "s": "Comprendre comment les éléments, la mise en page et la couleur influencent le message d'un graphique.",
+   "e": "Pas une expression courante.",
+   "x": "La culture graphique aide à choisir une couleur claire."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic communication",
+  "fr": {
+   "t": "Communication graphique",
+   "s": "Utiliser des dessins, des schémas, des caractères et des médias numériques pour partager des informations techniques, commerciales ou créatives.",
+   "e": "Pas une expression courante.",
+   "x": "Une carte est une forme de communication graphique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic communication standards",
+  "fr": {
+   "t": "Normes de communication graphique",
+   "s": "Des règles convenues, comme la BS 8888, qui rendent les dessins clairs et identiques partout.",
+   "e": "Pas une expression courante.",
+   "x": "Le dessin respecte les normes de communication graphique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic communication technology",
+  "fr": {
+   "t": "Technologie de la communication graphique",
+   "s": "Les logiciels, les outils de CAO/FAO et le matériel d'impression utilisés en communication graphique.",
+   "e": "Pas une expression courante.",
+   "x": "Un logiciel de CAO est une technologie de la communication graphique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic display",
+  "fr": {
+   "t": "Panneau graphique",
+   "s": "Un panneau de présentation, une affiche ou une mise en page sur écran qui montre un travail de conception.",
+   "e": "Pas une expression courante.",
+   "x": "Le panneau graphique montre les dessins et le rendu."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic form",
+  "fr": {
+   "t": "Forme graphique",
+   "s": "Le style ou le type choisi pour présenter des informations, comme un dessin orthographique, une affiche ou un schéma.",
+   "e": "Pas une expression courante.",
+   "x": "Une vue éclatée est une forme graphique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic item",
+  "fr": {
+   "t": "Élément graphique",
+   "s": "Un élément visuel sur une page, comme un titre, un bloc de texte ou une photographie.",
+   "e": "Pas une expression courante.",
+   "x": "Le logo est un élément graphique."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic media",
+  "fr": {
+   "t": "Supports graphiques",
+   "s": "Les matériaux et les outils utilisés pour créer des graphiques, comme les crayons, les feutres, le papier, la CAO et la PAO.",
+   "e": "En anglais courant : « media » veut dire les actualités, la télévision et les sites web.",
+   "x": "Les feutres et les crayons de couleur sont des supports graphiques."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphic type",
+  "fr": {
+   "t": "Type de graphique",
+   "s": "Une catégorie de graphique, comme préliminaire, de production, promotionnel ou informatif.",
+   "e": "Pas une expression courante.",
+   "x": "Trois types de graphiques sont promotionnel, de production et préliminaire."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphics tablet",
+  "fr": {
+   "t": "Tablette graphique",
+   "s": "Une plaque plate avec un stylet. On dessine dessus et le dessin apparaît à l'écran.",
+   "e": "Comme en anglais courant : une « tablet » peut aussi être un petit ordinateur ou un comprimé.",
+   "x": "Utilisez une tablette graphique pour dessiner à main levée."
+  }
+ },
+ {
+  "k": "Graphic Communication|Grid",
+  "fr": {
+   "t": "Grille",
+   "s": "Une structure de lignes non imprimées utilisée pour aligner les colonnes, les marges et les graphiques.",
+   "e": "En anglais courant : un motif de carrés, ou le réseau électrique.",
+   "x": "Utilisez une grille de trois colonnes pour placer le texte et les images."
+  }
+ },
+ {
+  "k": "Graphic Communication|Grid structure",
+  "fr": {
+   "t": "Structure de grille",
+   "s": "La disposition prévue des colonnes, des lignes, des marges et des gouttières qui organise une mise en page.",
+   "e": "Pas une expression courante.",
+   "x": "Le magazine utilise une structure de grille à quatre colonnes."
+  }
+ },
+ {
+  "k": "Graphic Communication|Guide",
+  "fr": {
+   "t": "Repère",
+   "s": "Une ligne non imprimée que l'on fait glisser sur la page pour aligner des objets.",
+   "e": "En anglais courant : une personne qui vous fait visiter un lieu.",
+   "x": "Faites glisser un repère pour marquer l'emplacement de la marge."
+  }
+ }
+]

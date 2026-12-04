@@ -1,0 +1,240 @@
+## Graphic Communication|Divider
+zh: 分规 ¦ 有两个尖头的绘图工具，用来标出相等的距离或复制尺寸。 ¦ 日常英语中：把两个区域分开的东西（隔断）。 ¦ 用分规沿着这条线标出五个相等的间隔。
+pl: Przymiar (dividers) ¦ Przyrząd kreślarski z dwoma ostrymi końcami. Służy do zaznaczania równych odległości lub przenoszenia wymiarów. ¦ W zwykłym angielskim: coś, co oddziela dwa obszary. ¦ Użyj przymiaru, aby zaznaczyć pięć równych odcinków wzdłuż linii.
+ur: ڈیوائیڈر (Divider) ¦ دو تیز نوکوں والا ڈرائنگ کا اوزار۔ برابر فاصلے نشان زد کرنے یا پیمائشیں نقل کرنے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: وہ چیز جو دو حصوں کو الگ کرتی ہے۔ ¦ لکیر کے ساتھ پانچ برابر قدم نشان زد کرنے کے لیے ڈیوائیڈر استعمال کریں۔
+ar: الفرجار (Divider) ¦ أداة رسم بنقطتين حادتين. تُستخدم لتعليم مسافات متساوية أو نسخ القياسات. ¦ في الإنجليزية اليومية: شيء يفصل بين منطقتين (فاصل). ¦ استخدم الفرجار لتعليم خمس خطوات متساوية على طول الخط.
+uk: Вимірювальний циркуль (divider) ¦ Креслярський інструмент із двома гострими кінцями. Використовується для відкладання рівних відстаней або копіювання розмірів. ¦ У звичайній англійській: те, що розділяє дві зони. ¦ Використайте вимірювальний циркуль, щоб відкласти п'ять рівних відрізків уздовж лінії.
+## Graphic Communication|Document size
+zh: 文档尺寸 ¦ 桌面排版页面的准确宽度和高度，例如 A4（210 × 297 毫米）。 ¦  ¦ 这张海报的文档尺寸是 A3。
+pl: Rozmiar dokumentu ¦ Dokładna szerokość i wysokość strony DTP, na przykład A4 (210 × 297 mm). ¦  ¦ Rozmiar dokumentu plakatu to A3.
+ur: دستاویز کا سائز (Document size) ¦ DTP صفحے کی ٹھیک چوڑائی اور اونچائی، جیسے A4 (210 × 297 ملی میٹر)۔ ¦  ¦ پوسٹر کی دستاویز کا سائز A3 ہے۔
+ar: حجم المستند (Document size) ¦ العرض والارتفاع الدقيقان لصفحة النشر المكتبي، مثل A4 (210 × 297 ملم). ¦  ¦ حجم مستند الملصق هو A3.
+uk: Розмір документа ¦ Точні ширина й висота сторінки DTP, наприклад A4 (210 × 297 мм). ¦  ¦ Розмір документа плаката — A3.
+## Graphic Communication|Drawing board
+zh: 绘图板 ¦ 一块平整光滑的板，带有能平行移动的直尺边。用来把纸固定平整以便绘图。 ¦ 日常英语中：与日常含义相同。 ¦ 用胶带把纸固定在绘图板上。
+pl: Deska kreślarska ¦ Płaska, gładka deska z prostą krawędzią poruszającą się równolegle. Trzyma papier równo do rysowania. ¦ Tak samo jak w zwykłym angielskim. ¦ Przymocuj papier do deski kreślarskiej taśmą.
+ur: ڈرائنگ بورڈ (Drawing board) ¦ چپٹا، ہموار تختہ جس پر سیدھا کنارہ متوازی حرکت کرتا ہے۔ یہ ڈرائنگ کے لیے کاغذ کو سیدھا رکھتا ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ کاغذ کو ٹیپ سے ڈرائنگ بورڈ پر جمائیں۔
+ar: لوح الرسم (Drawing board) ¦ لوح مسطح أملس بحافة مستقيمة تتحرك بالتوازي. يثبّت الورق مستقيمًا للرسم. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ ثبّت الورقة على لوح الرسم بشريط لاصق.
+uk: Креслярська дошка ¦ Пласка гладка дошка з прямою лінійкою, що рухається паралельно. Утримує папір рівно для креслення. ¦ У звичайній англійській: те саме. ¦ Закріпіть папір на креслярській дошці скотчем.
+## Graphic Communication|Drawing convention
+zh: 制图惯例 ¦ 在图纸上表示各种特征的统一方式，例如隐藏线、中心线和剖面线。 ¦ 日常英语中：convention 也可以指大型集会。 ¦ 用虚线表示隐藏细节是一种制图惯例。
+pl: Konwencja rysunkowa ¦ Uzgodniony sposób pokazywania elementów na rysunku, na przykład linii niewidocznych, osi i kreskowania przekroju. ¦ W zwykłym angielskim: „convention” może oznaczać duży zjazd ludzi. ¦ Pokazywanie ukrytych szczegółów to konwencja rysunkowa.
+ur: ڈرائنگ کنونشن (Drawing convention) ¦ ڈرائنگ پر خصوصیات دکھانے کا طے شدہ طریقہ، جیسے چھپی ہوئی لکیریں، سینٹر لائنیں اور سیکشن لائنیں۔ ¦ عام انگریزی میں: convention کا مطلب لوگوں کا بڑا اجتماع بھی ہو سکتا ہے۔ ¦ چھپی ہوئی تفصیل دکھانا ڈرائنگ کنونشن ہے۔
+ar: عُرف الرسم (Drawing convention) ¦ طريقة متفق عليها لإظهار الميزات في الرسم، مثل الخطوط المخفية وخطوط المركز وخطوط المقطع. ¦ في الإنجليزية اليومية: قد تعني «convention» تجمعًا كبيرًا للناس. ¦ إظهار التفاصيل المخفية من أعراف الرسم.
+uk: Креслярська умовність ¦ Узгоджений спосіб показу елементів на кресленні, наприклад прихованих ліній, осьових ліній і ліній розрізу. ¦ У звичайній англійській: convention може означати великий з'їзд людей. ¦ Показ прихованих деталей — креслярська умовність.
+## Graphic Communication|Drawing instrument
+zh: 绘图仪器 ¦ 用手准确绘图的工具，例如圆规、三角板、量角器或比例尺。 ¦ 日常英语中：instrument 也可以指乐器。 ¦ 三角板是一种绘图仪器。
+pl: Przyrząd kreślarski ¦ Narzędzie do dokładnego rysowania ręcznego, na przykład cyrkiel, ekierka, kątomierz lub podziałka. ¦ W zwykłym angielskim: „instrument” może być instrumentem muzycznym. ¦ Ekierka jest przyrządem kreślarskim.
+ur: ڈرائنگ کا آلہ (Drawing instrument) ¦ ہاتھ سے درست ڈرائنگ کا اوزار، جیسے کمپاس، سیٹ اسکوائر، چاندا (protractor) یا اسکیل رول۔ ¦ عام انگریزی میں: instrument کا مطلب موسیقی کا ساز بھی ہو سکتا ہے۔ ¦ سیٹ اسکوائر ڈرائنگ کا آلہ ہے۔
+ar: أداة الرسم (Drawing instrument) ¦ أداة للرسم اليدوي الدقيق، مثل البيكار أو المثلث أو المنقلة أو مسطرة المقياس. ¦ في الإنجليزية اليومية: «instrument» قد تعني آلة موسيقية. ¦ المثلث أداة رسم.
+uk: Креслярський інструмент ¦ Інструмент для точного креслення вручну, наприклад циркуль, косинець, транспортир чи масштабна лінійка. ¦ У звичайній англійській: instrument може бути музичним інструментом. ¦ Косинець — креслярський інструмент.
+## Graphic Communication|Drawing protocol
+zh: 制图规程 ¦ 设计团队在制作图纸时遵循的约定规则，例如模板、图层和标准。 ¦  ¦ 制图规程规定每个文件都必须有标题栏。
+pl: Protokół rysunkowy ¦ Uzgodnione zasady, których przestrzega zespół projektowy przy tworzeniu rysunków, takie jak szablony, warstwy i normy. ¦  ¦ Protokół rysunkowy mówi, że każdy plik musi mieć tabliczkę rysunkową.
+ur: ڈرائنگ پروٹوکول (Drawing protocol) ¦ وہ طے شدہ قواعد جن پر ڈیزائن ٹیم ڈرائنگز بناتے وقت عمل کرتی ہے، جیسے ٹیمپلیٹ، تہیں (layers) اور معیارات۔ ¦  ¦ ڈرائنگ پروٹوکول کہتا ہے کہ ہر فائل میں ٹائٹل بلاک ہونا چاہیے۔
+ar: بروتوكول الرسم (Drawing protocol) ¦ القواعد المتفق عليها التي يتبعها فريق التصميم عند إنتاج الرسوم، مثل القوالب والطبقات والمعايير. ¦  ¦ ينص بروتوكول الرسم على أن لكل ملف مربع عنوان.
+uk: Протокол креслення ¦ Узгоджені правила, яких дотримується команда проєктувальників під час створення креслень, як-от шаблони, шари й стандарти. ¦  ¦ Протокол креслення вимагає, щоб кожен файл мав основний напис.
+## Graphic Communication|Drawing space
+zh: 图纸空间 ¦ CAD 中在图纸上安排各个视图的区域，用于展示或打印。 ¦ 日常英语中：给人画画的一块空地方。 ¦ 把三个视图放在图纸空间里，再添加标题栏。
+pl: Przestrzeń papieru (drawing space) ¦ Obszar w CAD, w którym układa się widoki na arkuszu rysunkowym, gotowe do prezentacji lub wydruku. ¦ W zwykłym angielskim: miejsce w pokoju, gdzie ktoś może rysować. ¦ Umieść trzy widoki w przestrzeni papieru i dodaj tabliczkę rysunkową.
+ur: ڈرائنگ اسپیس (Drawing space) ¦ CAD میں وہ جگہ جہاں آپ ڈرائنگ شیٹ پر منظر ترتیب دیتے ہیں، تاکہ پیش کیے یا پرنٹ کیے جا سکیں۔ ¦ عام انگریزی میں: کمرے میں کسی کے ڈرائنگ بنانے کے لیے جگہ۔ ¦ تینوں مناظر ڈرائنگ اسپیس میں رکھیں اور ٹائٹل بلاک شامل کریں۔
+ar: فضاء الرسم (Drawing space) ¦ المنطقة في CAD التي ترتب فيها المناظر على ورقة الرسم، جاهزة للعرض أو الطباعة. ¦ في الإنجليزية اليومية: مساحة في الغرفة ليرسم فيها شخص. ¦ ضع المناظر الثلاثة في فضاء الرسم وأضف مربع العنوان.
+uk: Простір креслення (drawing space) ¦ Ділянка в CAD, де на аркуші креслення розміщують види, готові до показу чи друку. ¦ У звичайній англійській: місце в кімнаті, де людина може малювати. ¦ Розмістіть три види в просторі креслення й додайте основний напис.
+## Graphic Communication|Drawing standard
+zh: 制图标准 ¦ 国家或国际公布的规定，例如 BS 8888，使图纸清晰并在各处一致。 ¦ 日常英语中：standard 也指某样东西有多好（水准）。 ¦ BS 8888 是一项制图标准。
+pl: Norma rysunkowa ¦ Opublikowane krajowe lub międzynarodowe zasady, takie jak BS 8888, dzięki którym rysunki są jasne i wszędzie takie same. ¦ W zwykłym angielskim: „standard” to też poziom jakości. ¦ BS 8888 jest normą rysunkową.
+ur: ڈرائنگ اسٹینڈرڈ (Drawing standard) ¦ شائع شدہ قومی یا بین الاقوامی قواعد، جیسے BS 8888، تاکہ ڈرائنگز واضح اور ہر جگہ ایک جیسی ہوں۔ ¦ عام انگریزی میں: standard کا مطلب کسی چیز کا معیار بھی ہے۔ ¦ BS 8888 ایک ڈرائنگ اسٹینڈرڈ ہے۔
+ar: معيار الرسم (Drawing standard) ¦ قواعد وطنية أو دولية منشورة، مثل BS 8888، لتكون الرسوم واضحة ومتطابقة في كل مكان. ¦ في الإنجليزية اليومية: «standard» تعني أيضًا مستوى الجودة. ¦ BS 8888 معيار للرسم.
+uk: Стандарт креслення ¦ Опубліковані національні чи міжнародні правила, як-от BS 8888, щоб креслення були чіткими й однаковими всюди. ¦ У звичайній англійській: standard — також рівень якості. ¦ BS 8888 — стандарт креслення.
+## Graphic Communication|Drop shadow
+zh: 投影效果（阴影） ¦ 在物体或文字后面添加阴影的效果，使物体看起来浮在页面之上。 ¦ 日常英语中：落在地面上的影子。 ¦ 在标题后面加投影效果，让它更突出。
+pl: Cień (drop shadow) ¦ Efekt dodający cień za obiektem lub tekstem. Sprawia, że obiekt wygląda, jakby unosił się nad stroną. ¦ W zwykłym angielskim: cień padający na ziemię. ¦ Dodaj cień za tytułem, aby się wyróżniał.
+ur: ڈراپ شیڈو (Drop shadow) ¦ ایسا اثر جو کسی چیز یا متن کے پیچھے سایہ ڈالتا ہے۔ چیز صفحے سے اوپر اٹھی ہوئی لگتی ہے۔ ¦ عام انگریزی میں: وہ سایہ جو زمین پر پڑتا ہے۔ ¦ عنوان کے پیچھے ڈراپ شیڈو لگائیں تاکہ وہ نمایاں ہو۔
+ar: الظل المسقط (Drop shadow) ¦ تأثير يضيف ظلًّا خلف جسم أو نص. يجعل الجسم يبدو مرتفعًا عن الصفحة. ¦ في الإنجليزية اليومية: ظل يقع على الأرض. ¦ أضف ظلًّا مسقطًا خلف العنوان ليبرز.
+uk: Тінь (drop shadow) ¦ Ефект, що додає тінь позаду об'єкта чи тексту. Об'єкт здається піднятим над сторінкою. ¦ У звичайній англійській: тінь, що падає на землю. ¦ Додайте тінь за заголовком, щоб він виділявся.
+## Graphic Communication|Edge
+zh: 边（棱） ¦ 三维模型中两个面相交的那条线。 ¦ 日常英语中：某物的外缘，或刀的锋利一侧。 ¦ 选择顶部的边来添加圆角。
+pl: Krawędź ¦ Linia, w której spotykają się dwie ściany modelu 3D. ¦ W zwykłym angielskim: zewnętrzna granica czegoś albo ostra strona noża. ¦ Zaznacz górną krawędź, aby dodać zaokrąglenie.
+ur: کنارہ / دھار (Edge) ¦ وہ لکیر جہاں 3D ماڈل کے دو رخ ملتے ہیں۔ ¦ عام انگریزی میں: کسی چیز کی بیرونی حد، یا چھری کی تیز طرف۔ ¦ فِلیٹ (گول کنارہ) لگانے کے لیے اوپر کا کنارہ منتخب کریں۔
+ar: الحافة (Edge) ¦ الخط الذي يلتقي عنده وجهان من نموذج ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: الحد الخارجي لشيء ما، أو الجانب الحاد للسكين. ¦ اختر الحافة العلوية لإضافة تدوير.
+uk: Ребро ¦ Лінія, де зустрічаються дві грані 3D-моделі. ¦ У звичайній англійській: зовнішня межа чогось або гостра сторона ножа. ¦ Виберіть верхнє ребро, щоб додати скруглення.
+## Graphic Communication|Edged-defined surface
+zh: 边界定义曲面 ¦ 在 CAD 中，形状由周围的边来控制的曲面。 ¦  ¦ 在四条边之间做一个边界定义曲面。
+pl: Powierzchnia zdefiniowana krawędziami ¦ Powierzchnia w CAD, której kształt jest sterowany otaczającymi ją krawędziami. ¦  ¦ Utwórz powierzchnię zdefiniowaną krawędziami między czterema krawędziami.
+ur: کناروں سے متعین سطح (Edge-defined surface) ¦ CAD میں ایسی سطح جس کی شکل اس کے گرد کے کناروں سے طے ہوتی ہے۔ ¦  ¦ چاروں کناروں کے درمیان کناروں سے متعین سطح بنائیں۔
+ar: سطح محدَّدة بالحواف (Edge-defined surface) ¦ سطح في CAD يتحكم في شكلها الحواف المحيطة بها. ¦  ¦ أنشئ سطحًا محدَّدًا بالحواف بين الحواف الأربع.
+uk: Поверхня, задана ребрами ¦ Поверхня в CAD, форму якої визначають навколишні ребра. ¦  ¦ Створіть поверхню, задану ребрами, між чотирма ребрами.
+## Graphic Communication|Electronic method
+zh: 电子方法 ¦ 使用计算机和网络（而不是纸）来制作、存储或发送图形。 ¦ 日常英语中：与日常含义相同。 ¦ 使用 CAD 是一种电子方法。
+pl: Metoda elektroniczna ¦ Tworzenie, przechowywanie lub wysyłanie grafiki za pomocą komputerów i sieci zamiast papieru. ¦ Tak samo jak w zwykłym angielskim. ¦ Używanie CAD jest metodą elektroniczną.
+ur: برقی طریقہ (Electronic method) ¦ کاغذ کی بجائے کمپیوٹر اور نیٹ ورک سے گرافکس بنانا، محفوظ کرنا یا بھیجنا۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ CAD استعمال کرنا برقی طریقہ ہے۔
+ar: الطريقة الإلكترونية (Electronic method) ¦ إنشاء الرسوم أو تخزينها أو إرسالها باستخدام الحواسيب والشبكات بدلًا من الورق. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ استخدام CAD طريقة إلكترونية.
+uk: Електронний метод ¦ Створення, зберігання чи надсилання графіки за допомогою комп'ютерів і мереж замість паперу. ¦ У звичайній англійській: те саме. ¦ Використання CAD — електронний метод.
+## Graphic Communication|Electronic sketching
+zh: 电子草图 ¦ 用数字笔在屏幕或数位板上手绘快速的想法。 ¦  ¦ 用电子草图为标志画出三个想法。
+pl: Szkicowanie elektroniczne ¦ Szybkie rysowanie pomysłów ręcznie na ekranie lub tablecie graficznym za pomocą cyfrowego pióra. ¦  ¦ Użyj szkicowania elektronicznego, aby narysować trzy pomysły na logo.
+ur: برقی اسکیچنگ (Electronic sketching) ¦ ڈیجیٹل قلم سے اسکرین یا گرافکس ٹیبلٹ پر ہاتھ سے تیزی سے خیالات کا خاکہ بنانا۔ ¦  ¦ لوگو کے تین خیالات بنانے کے لیے برقی اسکیچنگ استعمال کریں۔
+ar: الرسم التخطيطي الإلكتروني (Electronic sketching) ¦ رسم الأفكار السريعة يدويًا على شاشة أو لوح رسم باستخدام قلم رقمي. ¦  ¦ استخدم الرسم التخطيطي الإلكتروني لرسم ثلاث أفكار للشعار.
+uk: Електронне ескізування ¦ Швидке малювання ідей від руки на екрані чи графічному планшеті цифровим пером. ¦  ¦ Використайте електронне ескізування, щоб намалювати три ідеї для логотипа.
+## Graphic Communication|Electronic technique
+zh: 电子技术 ¦ 在计算机上完成的技能，例如数字渲染、照片修饰或矢量描摹。 ¦  ¦ 把标志描成矢量图是一种电子技术。
+pl: Technika elektroniczna ¦ Umiejętność wykonywana na komputerze, na przykład renderowanie cyfrowe, retusz zdjęć lub wektoryzacja. ¦  ¦ Wektoryzacja logo jest techniką elektroniczną.
+ur: برقی تکنیک (Electronic technique) ¦ کمپیوٹر پر کی جانے والی مہارت، جیسے ڈیجیٹل رینڈرنگ، تصویر کی درستی یا ویکٹر ٹریسنگ۔ ¦  ¦ لوگو کو ویکٹر کے طور پر ٹریس کرنا برقی تکنیک ہے۔
+ar: التقنية الإلكترونية (Electronic technique) ¦ مهارة تُنجز على الحاسوب، مثل التجسيم الرقمي أو تنقيح الصور أو تتبّع المتجهات. ¦  ¦ تتبّع الشعار كمتجهات تقنية إلكترونية.
+uk: Електронна техніка (electronic technique) ¦ Навичка, що виконується на комп'ютері, наприклад цифровий рендеринг, ретуш фото чи векторизація. ¦  ¦ Векторизація логотипа — електронна техніка.
+## Graphic Communication|Ellipse
+zh: 椭圆 ¦ 一条封闭的卵形曲线，有一条长轴和一条短轴。斜着看的圆看上去就像椭圆。 ¦ 日常英语中：与日常含义相同：椭圆形。 ¦ 画一个椭圆来表示立体图中的圆孔。
+pl: Elipsa ¦ Zamknięta owalna krzywa. Ma oś dłuższą i krótszą. Okrąg oglądany pod kątem wygląda jak elipsa. ¦ Tak samo jak w zwykłym angielskim: owalny kształt. ¦ Narysuj elipsę, aby pokazać okrągły otwór na rysunku przestrzennym.
+ur: بیضہ (Ellipse) ¦ بند بیضوی منحنی۔ اس کا ایک لمبا محور اور ایک چھوٹا محور ہوتا ہے۔ ترچھا دیکھا جانے والا دائرہ بیضہ لگتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: انڈے جیسی شکل۔ ¦ تصویری ڈرائنگ میں گول سوراخ دکھانے کے لیے بیضہ بنائیں۔
+ar: القطع الناقص (Ellipse) ¦ منحنى بيضاوي مغلق. له محور طويل ومحور قصير. الدائرة المرئية بزاوية تبدو كقطع ناقص. ¦ في الإنجليزية اليومية: المعنى نفسه: شكل بيضاوي. ¦ ارسم قطعًا ناقصًا لإظهار الثقب الدائري في رسم مجسَّم.
+uk: Еліпс ¦ Замкнена овальна крива. Має довгу й коротку осі. Коло, яке бачимо під кутом, виглядає як еліпс. ¦ У звичайній англійській: те саме: овальна форма. ¦ Накресліть еліпс, щоб показати круглий отвір на наочному кресленні.
+## Graphic Communication|Emphasis
+zh: 强调 ¦ 给某一项更多重要性，让观看者注意到它。 ¦ 日常英语中：说话时对某个词加重语气。 ¦ 用红色粗体字来强调价格。
+pl: Akcent (emphasis) ¦ Nadanie elementowi większego znaczenia, aby odbiorca go zauważył. ¦ W zwykłym angielskim: mocniejszy nacisk na słowo w mowie. ¦ Użyj pogrubionej czerwonej czcionki, aby podkreślić cenę.
+ur: زور / نمایاں کرنا (Emphasis) ¦ کسی چیز کو زیادہ اہمیت دینا تاکہ دیکھنے والا اسے محسوس کرے۔ ¦ عام انگریزی میں: بولتے وقت کسی لفظ پر اضافی زور۔ ¦ قیمت کو نمایاں کرنے کے لیے موٹی سرخ تحریر استعمال کریں۔
+ar: التأكيد (Emphasis) ¦ إعطاء عنصر أهمية إضافية ليلاحظه المشاهد. ¦ في الإنجليزية اليومية: ضغط إضافي على كلمة عند الكلام. ¦ استخدم خطًا أحمر غامقًا للتأكيد على السعر.
+uk: Акцент ¦ Надання елементу додаткової важливості, щоб глядач його помітив. ¦ У звичайній англійській: додатковий наголос на слові під час мовлення. ¦ Використайте жирний червоний шрифт, щоб виділити ціну.
+## Graphic Communication|Enlargement
+zh: 放大图 ¦ 把物体或细部画得比实际尺寸大，例如按 2:1 的比例。 ¦ 日常英语中：把照片放大。 ¦ 小螺钉用 5:1 的比例画成放大图。
+pl: Powiększenie ¦ Rysowanie przedmiotu lub detalu większego niż w rzeczywistości, na przykład w skali 2:1. ¦ W zwykłym angielskim: powiększenie zdjęcia. ¦ Mała śruba jest narysowana jako powiększenie w skali 5:1.
+ur: بڑا کرنا / اینلارجمنٹ (Enlargement) ¦ کسی چیز یا تفصیل کو اصل سائز سے بڑا بنانا، مثلاً 2:1 کے پیمانے پر۔ ¦ عام انگریزی میں: تصویر کو بڑا کرنا۔ ¦ چھوٹا پیچ 5:1 کے پیمانے پر بڑا کر کے بنایا گیا ہے۔
+ar: التكبير (Enlargement) ¦ رسم جسم أو تفصيل أكبر من حجمه الحقيقي، مثلًا بمقياس 2:1. ¦ في الإنجليزية اليومية: تكبير صورة فوتوغرافية. ¦ رُسم المسمار الصغير مكبّرًا بمقياس 5:1.
+uk: Збільшення ¦ Креслення предмета чи деталі більшими за реальний розмір, наприклад у масштабі 2:1. ¦ У звичайній англійській: збільшення фотографії. ¦ Маленький гвинт накреслено зі збільшенням у масштабі 5:1.
+## Graphic Communication|Enlargement scale
+zh: 放大比例 ¦ 把物体画得比实际尺寸大的比例，例如 2:1，使细节清楚。 ¦  ¦ 5:1 的比例是一种放大比例。
+pl: Skala powiększenia ¦ Skala pokazująca przedmiot większy niż w rzeczywistości, na przykład 2:1, aby szczegóły były wyraźne. ¦  ¦ Skala 5:1 jest skalą powiększenia.
+ur: بڑا کرنے کا پیمانہ (Enlargement scale) ¦ وہ پیمانہ جو چیز کو اصل سائز سے بڑا دکھاتا ہے، جیسے 2:1، تاکہ تفصیل واضح ہو۔ ¦  ¦ 5:1 کا پیمانہ بڑا کرنے کا پیمانہ ہے۔
+ar: مقياس التكبير (Enlargement scale) ¦ مقياس يُظهر الجسم أكبر من حجمه الحقيقي، مثل 2:1، لتتضح التفاصيل. ¦  ¦ المقياس 5:1 مقياس تكبير.
+uk: Масштаб збільшення ¦ Масштаб, що показує предмет більшим за реальний розмір, наприклад 2:1, щоб деталі були чіткими. ¦  ¦ Масштаб 5:1 — масштаб збільшення.
+## Graphic Communication|Environmental impact
+zh: 环境影响 ¦ 制作图形对环境造成的影响，例如纸张、油墨、能源和废弃物。 ¦ 日常英语中：与日常含义相同：某事物如何影响自然。 ¦ 使用再生纸可以减少印刷的环境影响。
+pl: Wpływ na środowisko ¦ Skutek wytwarzania grafiki dla środowiska, na przykład papier, tusze, energia i odpady. ¦ Tak samo jak w zwykłym angielskim: jak coś wpływa na przyrodę. ¦ Papier z recyklingu zmniejsza wpływ druku na środowisko.
+ur: ماحولیاتی اثر (Environmental impact) ¦ گرافکس بنانے کا ماحول پر اثر، جیسے کاغذ، سیاہی، توانائی اور فضلہ۔ ¦ عام انگریزی میں: وہی مطلب: کوئی چیز فطرت پر کیسے اثر ڈالتی ہے۔ ¦ ری سائیکل کاغذ چھپائی کے ماحولیاتی اثر کو کم کرتا ہے۔
+ar: الأثر البيئي (Environmental impact) ¦ تأثير إنتاج الرسوم على البيئة، مثل الورق والأحبار والطاقة والنفايات. ¦ في الإنجليزية اليومية: المعنى نفسه: كيف يؤثر شيء على الطبيعة. ¦ استخدام الورق المعاد تدويره يقلل الأثر البيئي للطباعة.
+uk: Вплив на довкілля ¦ Вплив виготовлення графіки на довкілля, наприклад папір, фарби, енергія й відходи. ¦ У звичайній англійській: те саме: як щось впливає на природу. ¦ Використання вторинного паперу зменшує вплив друку на довкілля.
+## Graphic Communication|Equipment
+zh: 设备（器材） ¦ 用手工或在计算机上制作图形所使用的工具、机器和硬件。 ¦ 日常英语中：与日常含义相同。 ¦ 绘图板和三角板都是器材。
+pl: Sprzęt ¦ Narzędzia, maszyny i urządzenia używane do tworzenia grafiki ręcznie lub na komputerze. ¦ Tak samo jak w zwykłym angielskim. ¦ Deska kreślarska i ekierka to sprzęt.
+ur: سازوسامان (Equipment) ¦ گرافکس ہاتھ سے یا کمپیوٹر پر بنانے کے اوزار، مشینیں اور ہارڈ ویئر۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ ڈرائنگ بورڈ اور سیٹ اسکوائر سازوسامان ہیں۔
+ar: المعدّات (Equipment) ¦ الأدوات والآلات والعتاد المستخدمة لإنشاء الرسوم يدويًا أو على الحاسوب. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ لوح الرسم والمثلث من المعدّات.
+uk: Обладнання ¦ Інструменти, машини й апаратура, що використовуються для створення графіки вручну чи на комп'ютері. ¦ У звичайній англійській: те саме. ¦ Креслярська дошка й косинець — обладнання.
+## Graphic Communication|Ergonomics
+zh: 人体工程学（人机工学） ¦ 设计工作台、座椅、照明和工具，使其适合人体，避免疼痛或受伤。 ¦ 日常英语中：不是常用词。读作 “er-go-nom-ics”。 ¦ 调整显示器的高度，符合人体工程学。
+pl: Ergonomia ¦ Projektowanie stanowisk pracy, siedzisk, oświetlenia i narzędzi tak, aby pasowały do ciała człowieka i nie powodowały bólu ani urazów. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „er-go-no-mik-s”. ¦ Ustaw wysokość monitora zgodnie z ergonomią.
+ur: ارگونومکس (Ergonomics) ¦ کام کی جگہ، کرسیاں، روشنی اور اوزار ایسے ڈیزائن کرنا کہ انسانی جسم کے مطابق ہوں اور درد یا چوٹ سے بچایا جا سکے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "ار-گو-نوم-ِکس" پڑھا جاتا ہے۔ ¦ اچھی ارگونومکس کے لیے مانیٹر کی اونچائی ٹھیک کریں۔
+ar: بيئة العمل (الإرغونوميا) (Ergonomics) ¦ تصميم أماكن العمل والمقاعد والإضاءة والأدوات لتناسب جسم الإنسان وتتجنب الألم أو الإصابة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «إرغو-نوم-يكس». ¦ اضبط ارتفاع الشاشة لتحقيق إرغونوميا جيدة.
+uk: Ергономіка ¦ Проєктування робочих місць, сидінь, освітлення й інструментів так, щоб вони пасували людському тілу й не завдавали болю чи травм. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «ер-го-но-мікс». ¦ Відрегулюйте висоту монітора для доброї ергономіки.
+## Graphic Communication|Evaluation
+zh: 评价（评估） ¦ 对照设计任务书和规格来判断已完成的图形。 ¦ 日常英语中：与日常含义相同：判断某样东西有多好。 ¦ 评价指出这张海报符合设计任务书。
+pl: Ocena (evaluation) ¦ Ocenianie gotowej grafiki w odniesieniu do zadania projektowego (brief) i specyfikacji. ¦ Tak samo jak w zwykłym angielskim: ocenianie, jak dobre coś jest. ¦ Ocena mówi, że plakat spełnia założenia zadania.
+ur: جائزہ / تشخیص (Evaluation) ¦ تیار شدہ گرافک کو ڈیزائن کی ضرورت (brief) اور تفصیلات کے مقابل پرکھنا۔ ¦ عام انگریزی میں: وہی مطلب: پرکھنا کہ کوئی چیز کتنی اچھی ہے۔ ¦ جائزہ کہتا ہے کہ پوسٹر ضرورت (brief) پر پورا اترتا ہے۔
+ar: التقييم (Evaluation) ¦ الحكم على رسم منجز بالنسبة إلى المهمة (brief) والمواصفات. ¦ في الإنجليزية اليومية: المعنى نفسه: الحكم على مدى جودة شيء. ¦ يقول التقييم إن الملصق يلبّي المهمة.
+uk: Оцінювання ¦ Судження про готову графіку відповідно до завдання (brief) і специфікації. ¦ У звичайній англійській: те саме: оцінювання того, наскільки щось добре. ¦ Оцінювання каже, що плакат відповідає завданню.
+## Graphic Communication|Exploded view
+zh: 爆炸图（分解图） ¦ 一种三维图，把各个零件沿线拉开，让你看清它们如何装配在一起。 ¦ 日常英语中：exploded 的意思是炸开了。 ¦ 爆炸图显示了装配的顺序。
+pl: Rysunek rozstrzelony (exploded view) ¦ Rysunek 3D, na którym części są rozsunięte wzdłuż linii, aby było widać, jak do siebie pasują. ¦ W zwykłym angielskim: „exploded” znaczy wybuchł. ¦ Rysunek rozstrzelony pokazuje kolejność montażu.
+ur: ایکسپلوڈڈ ویو / کھلا ہوا منظر (Exploded view) ¦ تین ابعادی ڈرائنگ جس میں پرزے لکیروں کے ساتھ الگ کھینچے ہوتے ہیں تاکہ دیکھ سکیں کہ وہ کیسے جڑتے ہیں۔ ¦ عام انگریزی میں: exploded کا مطلب پھٹ گیا۔ ¦ ایکسپلوڈڈ ویو جوڑنے کی ترتیب دکھاتا ہے۔
+ar: المنظر المفكَّك (Exploded view) ¦ رسم ثلاثي الأبعاد تُسحب فيه الأجزاء بعيدًا على طول خطوط ليظهر كيف تتركّب معًا. ¦ في الإنجليزية اليومية: «exploded» تعني انفجر. ¦ يُظهر المنظر المفكَّك ترتيب التجميع.
+uk: Розібраний вигляд (exploded view) ¦ 3D-малюнок, де деталі розсунуто вздовж ліній, щоб було видно, як вони з'єднуються. ¦ У звичайній англійській: exploded означає «вибухнув». ¦ Розібраний вигляд показує порядок складання.
+## Graphic Communication|Export
+zh: 导出 ¦ 保存或转换文件，让另一个程序或机器可以使用它。 ¦ 日常英语中：把货物运到另一个国家（出口）。 ¦ 把模型导出为 STL 文件。
+pl: Eksport (export) ¦ Zapisanie lub przekonwertowanie pliku tak, aby inny program lub maszyna mogły go używać. ¦ W zwykłym angielskim: wysyłanie towarów za granicę. ¦ Wyeksportuj model jako plik STL.
+ur: ایکسپورٹ (Export) ¦ فائل کو محفوظ یا تبدیل کرنا تاکہ کوئی دوسرا پروگرام یا مشین اسے استعمال کر سکے۔ ¦ عام انگریزی میں: سامان دوسرے ملک بھیجنا (برآمد)۔ ¦ ماڈل کو STL فائل کے طور پر ایکسپورٹ کریں۔
+ar: التصدير (Export) ¦ حفظ ملف أو تحويله ليتمكن برنامج أو آلة أخرى من استخدامه. ¦ في الإنجليزية اليومية: إرسال البضائع إلى بلد آخر. ¦ صدّر النموذج كملف STL.
+uk: Експорт ¦ Збереження чи перетворення файлу так, щоб його могла використати інша програма чи машина. ¦ У звичайній англійській: відправляти товари в іншу країну. ¦ Експортуйте модель як файл STL.
+## Graphic Communication|Extend
+zh: 延伸 ¦ CAD 命令，把一条线加长，直到碰到另一条线或边界。 ¦ 日常英语中：与日常含义相同：使变长。 ¦ 把这条线延伸，直到碰到圆。
+pl: Wydłuż (extend) ¦ Polecenie CAD, które wydłuża linię, aż spotka inną linię lub granicę. ¦ Tak samo jak w zwykłym angielskim: wydłużyć. ¦ Wydłuż linię, aż dotknie okręgu.
+ur: ایکسٹینڈ / بڑھانا (Extend) ¦ CAD کا کمانڈ جو لکیر کو اس وقت تک لمبا کرتا ہے جب تک وہ کسی دوسری لکیر یا حد سے مل نہ جائے۔ ¦ عام انگریزی میں: وہی مطلب: لمبا کرنا۔ ¦ لکیر کو اتنا بڑھائیں کہ وہ دائرے کو چھو لے۔
+ar: تمديد (Extend) ¦ أمر في CAD يطيل الخط حتى يلتقي بخط آخر أو بحدّ. ¦ في الإنجليزية اليومية: المعنى نفسه: جعل شيء أطول. ¦ مدّد الخط حتى يلمس الدائرة.
+uk: Подовжити (extend) ¦ Команда CAD, що подовжує лінію, доки вона не зустріне іншу лінію чи межу. ¦ У звичайній англійській: те саме: зробити довшим. ¦ Подовжте лінію, доки вона не торкнеться кола.
+## Graphic Communication|Extended text
+zh: 长篇正文 ¦ 篇幅较长的正文段落，例如杂志文章或报告。 ¦ 日常英语中：extended 的意思是被加长了。 ¦ 用分栏和足够的行距，让长篇正文容易阅读。
+pl: Tekst ciągły (extended text) ¦ Długie fragmenty tekstu zasadniczego, na przykład artykuł w magazynie lub raport. ¦ W zwykłym angielskim: „extended” znaczy wydłużony. ¦ Użyj szpalt i odpowiedniego interlinii, aby tekst ciągły był łatwy do czytania.
+ur: طویل متن (Extended text) ¦ بنیادی متن کے لمبے حصے، جیسے رسالے کا مضمون یا رپورٹ۔ ¦ عام انگریزی میں: extended کا مطلب لمبا کیا گیا۔ ¦ طویل متن کو پڑھنے میں آسان بنانے کے لیے کالم اور مناسب لیڈنگ (سطروں کا فاصلہ) استعمال کریں۔
+ar: النص الممتد (Extended text) ¦ مقاطع طويلة من النص الأساسي، مثل مقال مجلة أو تقرير. ¦ في الإنجليزية اليومية: «extended» تعني مُطوَّل. ¦ استخدم الأعمدة وتباعد الأسطر الكافي لتسهيل قراءة النص الممتد.
+uk: Суцільний текст (extended text) ¦ Довгі уривки основного тексту, наприклад стаття в журналі чи звіт. ¦ У звичайній англійській: extended означає «подовжений». ¦ Використовуйте колонки й достатній інтерліньяж, щоб суцільний текст легко читався.
+## Graphic Communication|Extension line
+zh: 尺寸界线（延伸线） ¦ 从特征向外引出的细线，表示尺寸从哪里开始、到哪里结束。 ¦ 日常英语中：extension 也可以指额外增加的时间，或建筑上加建的部分。 ¦ 尺寸界线显示这条边的长度。
+pl: Linia pomocnicza wymiarowa (extension line) ¦ Cienka linia wychodząca z elementu, pokazująca, gdzie wymiar się zaczyna i kończy. ¦ W zwykłym angielskim: „extension” to dodatkowy czas albo dobudówka. ¦ Linie pomocnicze wymiarowe pokazują długość krawędzi.
+ur: ایکسٹینشن لائن (Extension line) ¦ پتلی لکیر جو کسی خصوصیت سے باہر نکلتی ہے اور دکھاتی ہے کہ پیمائش کہاں سے شروع اور کہاں ختم ہوتی ہے۔ ¦ عام انگریزی میں: extension کا مطلب اضافی وقت یا عمارت میں بڑھایا گیا حصہ بھی ہو سکتا ہے۔ ¦ ایکسٹینشن لائنیں کنارے کی لمبائی دکھاتی ہیں۔
+ar: خط الامتداد (Extension line) ¦ خط رفيع يخرج من ميزة ليُظهر أين يبدأ البُعد وأين ينتهي. ¦ في الإنجليزية اليومية: «extension» قد تعني وقتًا إضافيًا أو جزءًا مضافًا إلى مبنى. ¦ تُظهر خطوط الامتداد طول الحافة.
+uk: Виносна лінія (extension line) ¦ Тонка лінія, що виходить від елемента й показує, де розмір починається й закінчується. ¦ У звичайній англійській: extension — додатковий час або прибудова до будівлі. ¦ Виносні лінії показують довжину ребра.
+## Graphic Communication|External radius
+zh: 外圆角 ¦ 零件外侧的圆角或圆边。 ¦  ¦ 外圆角把支架外侧的角做圆。
+pl: Promień zewnętrzny ¦ Zaokrąglony zewnętrzny róg lub krawędź części. ¦  ¦ Promień zewnętrzny zaokrągla zewnętrzny róg wspornika.
+ur: بیرونی رداس (External radius) ¦ پرزے کا گول کیا ہوا بیرونی کونا یا کنارہ۔ ¦  ¦ بیرونی رداس بریکٹ کے بیرونی کونے کو گول کرتا ہے۔
+ar: نصف القطر الخارجي (External radius) ¦ زاوية أو حافة خارجية مستديرة في القطعة. ¦  ¦ نصف القطر الخارجي يستدير الزاوية الخارجية للحامل.
+uk: Зовнішній радіус ¦ Заокруглений зовнішній кут чи ребро деталі. ¦  ¦ Зовнішній радіус заокруглює зовнішній кут кронштейна.
+## Graphic Communication|External tangency
+zh: 外切 ¦ 两个圆或曲线在外侧只碰在一起一次。 ¦  ¦ 两个轮子只在一点接触，就是外切。
+pl: Styczność zewnętrzna ¦ Dwa okręgi lub krzywe dotykające się z zewnątrz w jednym punkcie. ¦  ¦ Dwa koła stykające się w jednym punkcie pokazują styczność zewnętrzną.
+ur: بیرونی مماس (External tangency) ¦ دو دائرے یا خم جو باہر کی طرف سے صرف ایک بار ایک دوسرے کو چھوتے ہیں۔ ¦  ¦ دو پہیے جو ایک ہی نقطے پر چھوتے ہیں بیرونی مماس دکھاتے ہیں۔
+ar: التماس الخارجي (External tangency) ¦ دائرتان أو منحنيان يتلامسان مرة واحدة من الخارج. ¦  ¦ عجلتان تتلامسان عند نقطة واحدة تُظهران التماسًّا خارجيًا.
+uk: Зовнішній дотик ¦ Два кола чи криві, що торкаються одне одного один раз ззовні. ¦  ¦ Два колеса, що торкаються в одній точці, показують зовнішній дотик.
+## Graphic Communication|Extrude
+zh: 拉伸 ¦ CAD 操作，把平面二维图形沿直线拉出，做成三维形体。 ¦ 日常英语中：不是常用词。意思是挤出，例如从管子里挤出牙膏。 ¦ 把圆拉伸 30 毫米，做成圆柱体。
+pl: Wyciągnij (extrude) ¦ Operacja CAD, która wyciąga płaski kształt 2D po prostej, tworząc bryłę 3D. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Znaczy wyciskać, na przykład pastę z tubki. ¦ Wyciągnij okrąg o 30 mm, aby powstał walec.
+ur: ایکسٹروڈ (Extrude) ¦ CAD کا عمل جو چپٹی 2D شکل کو سیدھی لکیر میں کھینچ کر 3D شکل بناتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اس کا مطلب باہر دھکیلنا ہے، جیسے ٹیوب سے ٹوتھ پیسٹ۔ ¦ دائرے کو 30 ملی میٹر ایکسٹروڈ کریں تاکہ بیلن بن جائے۔
+ar: البثق (Extrude) ¦ عملية في CAD تسحب شكلًا ثنائي الأبعاد مسطحًا في خط مستقيم لتكوين شكل ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تعني الدفع للخارج، مثل معجون الأسنان من الأنبوب. ¦ ابثق الدائرة 30 ملم لتكوين أسطوانة.
+uk: Витягти (extrude) ¦ Операція CAD, що тягне плоску 2D-форму по прямій, створюючи 3D-форму. ¦ У звичайній англійській: це не повсякденне слово. Означає видавлювати, наприклад зубну пасту з тюбика. ¦ Витягніть коло на 30 мм, щоб утворити циліндр.
+## Graphic Communication|Extrusion
+zh: 拉伸（挤出） ¦ CAD 操作，把平面二维图形沿直线方向拉出，做成三维形体。 ¦ 日常英语中：不是常用词。 ¦ 把正方形拉伸，得到立方体形状的条。
+pl: Wyciągnięcie (extrusion) ¦ Operacja CAD, która wyciąga płaski kształt 2D w prostym kierunku, tworząc bryłę 3D. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wyciągnięcie kwadratu daje pręt o przekroju kwadratowym.
+ur: ایکسٹروژن (Extrusion) ¦ CAD کا عمل جو چپٹی 2D شکل کو سیدھی سمت میں کھینچ کر 3D شکل بناتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مربع کا ایکسٹروژن مکعب نما سلاخ بناتا ہے۔
+ar: البثق (Extrusion) ¦ عملية في CAD تسحب شكلًا ثنائي الأبعاد مسطحًا في اتجاه مستقيم لتكوين شكل ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ بثق المربع ينتج قضيبًا بشكل مكعب.
+uk: Видавлювання (extrusion) ¦ Операція CAD, що тягне плоску 2D-форму в прямому напрямку, створюючи 3D-форму. ¦ У звичайній англійській: це не повсякденне слово. ¦ Видавлювання квадрата дає брусок кубічної форми.
+## Graphic Communication|FEA
+zh: FEA（有限元分析） ¦ 有限元分析：一种计算机方法，显示模型在受力、受热或其他条件下的反应。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ FEA 显示零件会在哪里弯曲。
+pl: FEA ¦ Analiza metodą elementów skończonych: komputerowa metoda pokazująca, jak model reaguje na siły, ciepło lub inne warunki. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ FEA pokazuje, gdzie część się wygnie.
+ur: FEA (محدود عنصری تجزیہ) ¦ فینائٹ ایلیمنٹ اینالسس: کمپیوٹر کا طریقہ جو دکھاتا ہے کہ ماڈل قوتوں، حرارت یا دوسری حالتوں پر کیسے ردِعمل دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ FEA دکھاتا ہے کہ پرزہ کہاں مڑے گا۔
+ar: FEA (تحليل العناصر المحدودة) ¦ تحليل العناصر المحدودة: طريقة حاسوبية تُظهر كيف يستجيب النموذج للقوى أو الحرارة أو ظروف أخرى. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ يُظهر FEA أين ستنحني القطعة.
+uk: FEA (метод скінченних елементів) ¦ Аналіз методом скінченних елементів: комп'ютерний метод, що показує, як модель реагує на сили, тепло чи інші умови. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ FEA показує, де деталь зігнеться.
+## Graphic Communication|Face
+zh: 面 ¦ 三维模型的一个平面或曲面。 ¦ 日常英语中：头的前面，脸。 ¦ 选择顶面，开始一个新草图。
+pl: Ściana (face) ¦ Płaska lub zakrzywiona powierzchnia modelu 3D. ¦ W zwykłym angielskim: przednia część głowy, twarz. ¦ Zaznacz górną ścianę i zacznij nowy szkic.
+ur: رخ / سطح (Face) ¦ 3D ماڈل کی چپٹی یا خمدار سطح۔ ¦ عام انگریزی میں: سر کا اگلا حصہ، چہرہ۔ ¦ اوپر کا رخ منتخب کریں اور نیا اسکیچ شروع کریں۔
+ar: الوجه (Face) ¦ سطح مستوية أو منحنية لنموذج ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: مقدمة الرأس، الوجه. ¦ اختر الوجه العلوي وابدأ مخططًا جديدًا.
+uk: Грань (face) ¦ Плоска чи крива поверхня 3D-моделі. ¦ У звичайній англійській: передня частина голови, обличчя. ¦ Виберіть верхню грань і почніть новий ескіз.
+## Graphic Communication|Feature
+zh: 特征（建模特征） ¦ CAD 中的一个建模操作，例如拉伸、旋转、孔、圆角或抽壳。 ¦ 日常英语中：某样东西的一个重要部分或特点。 ¦ 孔是模型树中的最后一个特征。
+pl: Operacja modelowania (feature) ¦ Jedna operacja modelowania w CAD, na przykład wyciągnięcie, obrót, otwór, zaokrąglenie lub wydrążenie. ¦ W zwykłym angielskim: ważna część lub cecha czegoś. ¦ Otwór jest ostatnią operacją w drzewie modelu.
+ur: فیچر (Feature) ¦ CAD میں ماڈل بنانے کا ایک عمل، جیسے ایکسٹروڈ، ریوالو، سوراخ، فِلیٹ یا شیل۔ ¦ عام انگریزی میں: کسی چیز کا اہم حصہ یا خوبی۔ ¦ سوراخ ماڈل ٹری کا آخری فیچر ہے۔
+ar: الميزة (Feature) ¦ عملية نمذجة واحدة في CAD، مثل البثق أو الدوران أو الثقب أو التدوير أو التجويف. ¦ في الإنجليزية اليومية: جزء مهم أو صفة في شيء ما. ¦ الثقب هو آخر ميزة في شجرة النموذج.
+uk: Елемент моделювання (feature) ¦ Одна операція моделювання в CAD, наприклад витягування, обертання, отвір, скруглення чи оболонка. ¦ У звичайній англійській: важлива частина чи риса чогось. ¦ Отвір — останній елемент у дереві моделі.
+## Graphic Communication|File format
+zh: 文件格式 ¦ 数字文件的类型，例如 .stl、.dxf、.step、.pdf 或 .png。它决定哪些软件能打开它。 ¦  ¦ 把模型存成 STL 文件格式，用于 3D 打印机。
+pl: Format pliku ¦ Rodzaj pliku cyfrowego, na przykład .stl, .dxf, .step, .pdf lub .png. Decyduje, które oprogramowanie może go otworzyć. ¦  ¦ Zapisz model w formacie pliku STL dla drukarki 3D.
+ur: فائل فارمیٹ (File format) ¦ ڈیجیٹل فائل کی قسم، جیسے .stl، .dxf، .step، .pdf یا .png۔ یہ طے کرتی ہے کہ کون سا سافٹ ویئر اسے کھول سکتا ہے۔ ¦  ¦ 3D پرنٹر کے لیے ماڈل کو STL فائل فارمیٹ میں محفوظ کریں۔
+ar: صيغة الملف (File format) ¦ نوع الملف الرقمي، مثل .stl أو .dxf أو .step أو .pdf أو .png. تحدد أي برنامج يستطيع فتحه. ¦  ¦ احفظ النموذج بصيغة STL للطابعة ثلاثية الأبعاد.
+uk: Формат файлу ¦ Тип цифрового файлу, наприклад .stl, .dxf, .step, .pdf чи .png. Визначає, яка програма може його відкрити. ¦  ¦ Збережіть модель у форматі STL для 3D-принтера.
+## Graphic Communication|File management
+zh: 文件管理 ¦ 给数字文件命名、存放和整理，使你能轻松找到和使用它们。 ¦  ¦ 使用清晰的文件名，每天保存一个新版本，做好文件管理。
+pl: Zarządzanie plikami ¦ Nazywanie, przechowywanie i porządkowanie plików cyfrowych, aby łatwo je znajdować i używać. ¦  ¦ Używaj czytelnych nazw plików i zapisuj nową wersję każdego dnia, aby dobrze zarządzać plikami.
+ur: فائل مینجمنٹ (File management) ¦ ڈیجیٹل فائلوں کے نام رکھنا، انہیں محفوظ کرنا اور ترتیب دینا تاکہ انہیں آسانی سے ڈھونڈ کر استعمال کر سکیں۔ ¦  ¦ اچھی فائل مینجمنٹ کے لیے واضح فائل نام رکھیں اور روزانہ نیا ورژن محفوظ کریں۔
+ar: إدارة الملفات (File management) ¦ تسمية الملفات الرقمية وتخزينها وتنظيمها لتجدها وتستخدمها بسهولة. ¦  ¦ استخدم أسماء ملفات واضحة واحفظ نسخة جديدة كل يوم لإدارة ملفات جيدة.
+uk: Керування файлами ¦ Іменування, зберігання й упорядкування цифрових файлів, щоб легко їх знаходити й використовувати. ¦  ¦ Використовуйте зрозумілі назви файлів і щодня зберігайте нову версію для доброго керування файлами.
+## Graphic Communication|First-angle projection
+zh: 第一角投影 ¦ 一种排列视图的方法，平面图在立面图的下方。它不是英国的标准。 ¦ 日常英语中：angle 的意思是两条线之间的空间（角度）。 ¦ 在第一角投影中，平面图画在立面图的下方。
+pl: Rzutowanie w pierwszym kącie (first-angle projection) ¦ Sposób rozmieszczenia widoków, w którym rzut z góry (plan) jest pod widokiem z przodu (elevation). Nie jest to standard brytyjski. ¦ W zwykłym angielskim: „angle” to kąt, czyli przestrzeń między dwiema liniami. ¦ W rzutowaniu w pierwszym kącie plan rysuje się pod elevation.
+ur: فرسٹ اینگل پروجیکشن (First-angle projection) ¦ مناظر ترتیب دینے کا طریقہ جس میں پلان (plan) ایلیویشن (elevation) کے نیچے ہوتا ہے۔ یہ برطانیہ کا معیار نہیں ہے۔ ¦ عام انگریزی میں: angle کا مطلب دو لکیروں کے درمیان کی جگہ (زاویہ) ہے۔ ¦ فرسٹ اینگل پروجیکشن میں پلان ایلیویشن کے نیچے بنایا جاتا ہے۔
+ar: الإسقاط بالزاوية الأولى (First-angle projection) ¦ طريقة لترتيب المناظر يكون فيها المسقط الأفقي (plan) أسفل المسقط الأمامي (elevation). ليس المعيار البريطاني. ¦ في الإنجليزية اليومية: «angle» هي المساحة بين خطين (زاوية). ¦ في الإسقاط بالزاوية الأولى يُرسم المسقط الأفقي أسفل المسقط الأمامي.
+uk: Проєкція першого кута (first-angle projection) ¦ Спосіб розташування виглядів, за якого план розташований під виглядом спереду (elevation). Не є британським стандартом. ¦ У звичайній англійській: angle — простір між двома лініями (кут). ¦ У проєкції першого кута план креслять під виглядом спереду.
+## Graphic Communication|Fixed
+zh: 固定 ¦ 一种 CAD 约束，把点或线锁定在原位，使其不能移动。 ¦ 日常英语中：修好了，或者不能移动。 ¦ 把圆心设为固定，这样草图就不会移动。
+pl: Stałe (fixed) ¦ Wiązanie CAD, które blokuje punkt lub linię w miejscu, aby nie mogły się przesunąć. ¦ W zwykłym angielskim: naprawiony albo nieruchomy. ¦ Ustaw środek jako stały, aby szkic się nie przesuwał.
+ur: فکسڈ / مقرر (Fixed) ¦ CAD کی پابندی جو کسی نقطے یا لکیر کو اس کی جگہ پر بند کر دیتی ہے تاکہ وہ ہل نہ سکے۔ ¦ عام انگریزی میں: مرمت کیا ہوا، یا جو ہل نہ سکے۔ ¦ مرکزی نقطے کو فکسڈ کریں تاکہ اسکیچ نہ ہلے۔
+ar: ثابت (Fixed) ¦ قيد في CAD يقفل نقطة أو خطًا في مكانه فلا يتحرك. ¦ في الإنجليزية اليومية: مُصلَح، أو لا يستطيع التحرك. ¦ اجعل نقطة المركز ثابتة حتى لا يتحرك المخطط.
+uk: Фіксоване (fixed) ¦ Обмеження CAD, що фіксує точку чи лінію на місці, щоб вони не могли рухатися. ¦ У звичайній англійській: полагоджений або нерухомий. ¦ Зробіть центральну точку фіксованою, щоб ескіз не зсувався.
+## Graphic Communication|Fixed constraint
+zh: 固定约束 ¦ 一种草图规则，让选定的图形不能移动或改变大小。 ¦ 日常英语中：fixed 的意思是修好了，或者不能移动。 ¦ 给圆心应用固定约束。
+pl: Wiązanie stałe ¦ Reguła szkicu, która nie pozwala wybranym kształtom się przesuwać ani zmieniać rozmiaru. ¦ W zwykłym angielskim: „fixed” to naprawiony albo nieruchomy. ¦ Zastosuj wiązanie stałe do punktu środkowego.
+ur: فکسڈ کنسٹرینٹ (Fixed constraint) ¦ اسکیچ کا قاعدہ جو منتخب شکلوں کو ہلنے یا سائز بدلنے سے روکتا ہے۔ ¦ عام انگریزی میں: fixed کا مطلب مرمت کیا ہوا، یا جو ہل نہ سکے۔ ¦ مرکزی نقطے پر فکسڈ کنسٹرینٹ لگائیں۔
+ar: القيد الثابت (Fixed constraint) ¦ قاعدة في المخطط تمنع أشكالًا مختارة من التحرك أو تغيير الحجم. ¦ في الإنجليزية اليومية: «fixed» تعني مُصلَح أو لا يتحرك. ¦ طبّق القيد الثابت على نقطة المركز.
+uk: Фіксоване обмеження ¦ Правило ескіза, що не дозволяє вибраним формам рухатися чи змінювати розмір. ¦ У звичайній англійській: fixed — полагоджений або нерухомий. ¦ Застосуйте фіксоване обмеження до центральної точки.
+## Graphic Communication|Floor plan
+zh: 平面布置图（楼层平面图） ¦ 从上方看建筑的图，就像在窗户高度处被切开。它显示房间、墙、门和窗。 ¦ 日常英语中：与日常含义相同：楼层的平面图。 ¦ 平面布置图显示了厨房和客厅。
+pl: Rzut piętra (floor plan) ¦ Rysunek budynku widzianego z góry, tak jakby był przecięty na wysokości okien. Pokazuje pomieszczenia, ściany, drzwi i okna. ¦ Tak samo jak w zwykłym angielskim: plan piętra. ¦ Rzut piętra pokazuje kuchnię i salon.
+ur: فلور پلان (Floor plan) ¦ اوپر سے دیکھی گئی عمارت کی ڈرائنگ، گویا کھڑکی کی اونچائی پر کاٹی گئی ہو۔ اس میں کمرے، دیواریں، دروازے اور کھڑکیاں دکھائی جاتی ہیں۔ ¦ عام انگریزی میں: وہی مطلب: منزل کا نقشہ۔ ¦ فلور پلان باورچی خانہ اور بیٹھک دکھاتا ہے۔
+ar: مخطط الطابق (Floor plan) ¦ رسم لمبنى يُرى من الأعلى كما لو قُطع عند ارتفاع النوافذ. يُظهر الغرف والجدران والأبواب والنوافذ. ¦ في الإنجليزية اليومية: المعنى نفسه: مخطط لطابق. ¦ يُظهر مخطط الطابق المطبخ وغرفة المعيشة.
+uk: План поверху (floor plan) ¦ Креслення будівлі, побаченої зверху, наче розрізаної на висоті вікон. Показує кімнати, стіни, двері й вікна. ¦ У звичайній англійській: те саме: план поверху. ¦ План поверху показує кухню й вітальню.

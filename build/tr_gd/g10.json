@@ -1,0 +1,272 @@
+[
+{
+"k": "Practical Metalworking|Countersinking",
+"gd": {
+"t": "Countersinking (sloc-cònach a dhèanamh)",
+"s": "A’ gearradh cumadh còn timcheall toll gus am bi ceann na sgriubha rèidh leis an uachdar.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh countersinking a’ stad ceann na sgriubha bho bhith a’ stobadh a-mach."
+}
+},
+{
+"k": "Practical Metalworking|Cross filing",
+"gd": {
+"t": "Easgadh tarsainn (cross filing)",
+"s": "A’ easgadh le bhith a’ putadh na eige (file) gu trastanach tarsainn na meatailt gus stuth a thoirt air falbh gu luath agus an t-uachdar a chumail còmhnard.",
+"e": "Anns a’ Bheurla làitheil: faodaidh cross a bhith a’ ciallachadh feargach no cumadh X.",
+"x": "Cleachd easgadh tarsainn gus an oir a dhèanamh còmhnard."
+}
+},
+{
+"k": "Practical Metalworking|Deburring",
+"gd": {
+"t": "Deburring (toirt air falbh oirean biorach)",
+"s": "A’ toirt air falbh oirean biorach agus pìosan garbha a dh’fhàgadh às dèidh gearradh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh deburring a’ fàgail an oir sàbhailte airson suathadh."
+}
+},
+{
+"k": "Practical Metalworking|Die",
+"gd": {
+"t": "Die (die)",
+"s": "Inneal airson snàithlean-sgriubha a-muigh a ghearradh air slat.",
+"e": "Anns a’ Bheurla làitheil: bàsachadh.",
+"x": "Cleachd die gus snàithlean a ghearradh air a’ bholt."
+}
+},
+{
+"k": "Practical Metalworking|Die stock",
+"gd": {
+"t": "Die stock",
+"s": "Greimiche le dà làimh a chumas agus a thionndaidheas an die.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cuir an die anns an die stock agus tionndaidh e."
+}
+},
+{
+"k": "Practical Metalworking|Dip coating",
+"gd": {
+"t": "Còmhdach le bogadh (dip coating)",
+"s": "A’ teasachadh pàirt mheatailt agus ga tumadh ann am pùdar plastaig gus sreath rèidh plastaig fhaighinn.",
+"e": "Anns a’ Bheurla làitheil: tha dip a’ ciallachadh rudeigin a chur ann an lionn.",
+"x": "Tha làmh inneil air a còmhdach le plastaig le tumadh."
+}
+},
+{
+"k": "Practical Metalworking|Dot punch",
+"gd": {
+"t": "Dot punch (puinsean-dotaig)",
+"s": "Inneal biorach a nì dotagan beaga air loidhne scribed gus am fan i follaiseach.",
+"e": "Anns a’ Bheurla làitheil: is e comharra beag cruinn a th’ ann an dot.",
+"x": "Cleachd dot punch air loidhne a’ chomharraidh."
+}
+},
+{
+"k": "Practical Metalworking|Engineer's blue (marking-out fluid)",
+"gd": {
+"t": "Engineer’s blue (lionn comharrachaidh gorm)",
+"s": "Lionn gorm a thèid a pheantadh air meatailt gus am bi loidhnichean scribed ri fhaicinn gu soilleir.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Peant engineer’s blue air a’ mheatailt mus dèan thu comharrachadh."
+}
+},
+{
+"k": "Practical Metalworking|Facing",
+"gd": {
+"t": "Facing (aghachadh)",
+"s": "A’ gearradh ceann pìos a a tha a’ dol timcheall ann an lathe gus a dhèanamh còmhnard.",
+"e": "Anns a’ Bheurla làitheil: aghaidh rudeigin.",
+"x": "Bidh facing a’ fàgail ceann an bhàr còmhnard."
+}
+},
+{
+"k": "Practical Metalworking|File",
+"gd": {
+"t": "Eige (file)",
+"s": "Inneal stàilinn chruaidh le sreathan fhiaclan airson beagan meatailt a thoirt air falbh.",
+"e": "Anns a’ Bheurla làitheil: pasgan airson phàipearan.",
+"x": "Cleachd eige gus an oir a dhèanamh rèidh."
+}
+},
+{
+"k": "Practical Metalworking|File card",
+"gd": {
+"t": "Cairt-eige (file card)",
+"s": "Bruis uèir a bhios a’ glanadh fiaclan eige.",
+"e": "Anns a’ Bheurla làitheil: is e pìos pàipeir chruaidh a th’ ann an card.",
+"x": "Glan an eige le cairt-eige."
+}
+},
+{
+"k": "Practical Metalworking|Filing",
+"gd": {
+"t": "Easgadh (filing)",
+"s": "A’ cleachdadh eige gus meatailt a chumadh no a dhèanamh rèidh.",
+"e": "Anns a’ Bheurla làitheil: a’ cur phàipearan ann am pasgan.",
+"x": "Bidh easgadh a’ toirt air falbh an oir bhiorach."
+}
+},
+{
+"k": "Practical Metalworking|Flux",
+"gd": {
+"t": "Flux (flux)",
+"s": "Taois no pùdar a bhios a’ glanadh na meatailt agus a’ cuideachadh an t-solder no an umha brazing a’ sruthadh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cuir flux air a’ cheangal mus teasaich thu e."
+}
+},
+{
+"k": "Practical Metalworking|Four-jaw chuck",
+"gd": {
+"t": "Chuck ceithir-ghialach (four-jaw chuck)",
+"s": "Chuck lathe le ceithir giallan a ghluaiseas tu fear às dèidh fir. Bidh e a’ cumail cumaidhean ceàrnagach no neo-àbhaisteach.",
+"e": "Anns a’ Bheurla làitheil: tha jaw na phàirt de d’ aodann.",
+"x": "Cleachd chuck ceithir-ghialach gus bàr ceàrnagach a chumail."
+}
+},
+{
+"k": "Practical Metalworking|Guillotine",
+"gd": {
+"t": "Guillotine (inneal-gearraidh meatailt-siota)",
+"s": "Inneal le lann fhada a ghearras loidhnichean dìreach ann am meatailt-siota.",
+"e": "Anns a’ Bheurla làitheil: inneal a chleachdadh san àm a dh’fhalbh airson cur gu bàs.",
+"x": "Gearr an siota air a’ ghuillotine."
+}
+},
+{
+"k": "Practical Metalworking|Hardening",
+"gd": {
+"t": "Cruadhachadh (hardening)",
+"s": "A’ teasachadh stàilinn agus ga fhuarachadh gu luath gus a dhèanamh cruaidh.",
+"e": "Anns a’ Bheurla làitheil: a’ fàs cruaidh.",
+"x": "Bidh cruadhachadh a’ fàgail na gilbe cruaidh."
+}
+},
+{
+"k": "Practical Metalworking|Hazard",
+"gd": {
+"t": "Cunnart (hazard)",
+"s": "Rudeigin a dh’fhaodadh cron a dhèanamh, leithid oir bhiorach no uachdar teth.",
+"e": "Mar a tha sa Bheurla làitheil: gàbhadh.",
+"x": "Tha swarf na chunnart oir tha e biorach."
+}
+},
+{
+"k": "Practical Metalworking|Knurling",
+"gd": {
+"t": "Knurling (garbhachadh grèim)",
+"s": "A’ brùthadh pàtran de dh’eagan beaga air uachdar cruinn gus grèim a thoirt.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “nurling”.",
+"x": "Tha an làmh air a knurladh gus nach sleamhnaich i."
+}
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"gd": {
+"t": "Picleadh (pickling, acid bath)",
+"s": "A’ cur meatailt theth ann an searbhag lag gus scale agus flux a thoirt air falbh.",
+"e": "Anns a’ Bheurla làitheil: a’ gleidheadh bìdh ann am fìon-geur.",
+"x": "Bidh picleadh a’ glanadh a’ chopair a chaidh a bhraseadh (brazed)."
+}
+},
+{
+"k": "Practical Metalworking|Pilot hole",
+"gd": {
+"t": "Toll-iùil (pilot hole)",
+"s": "Toll beag tòiseachaidh a stiùireas drile nas motha.",
+"e": "Anns a’ Bheurla làitheil: bidh pìleat ag itealaich itealain.",
+"x": "Dèan toll-iùil mus dèan thu an toll mòr."
+}
+},
+{
+"k": "Practical Metalworking|Pinning (file pinning)",
+"gd": {
+"t": "Pinning (meatailt glaiste ann am fiaclan na h-eige)",
+"s": "Nuair a thèid pìosan beaga meatailt an sàs ann am fiaclan na h-eige agus a sgrìobas iad an t-uachdar.",
+"e": "Anns a’ Bheurla làitheil: is e pìos tana biorach meatailt a th’ ann am pin.",
+"x": "Bidh pinning a’ fàgail sgrìoban air an obair."
+}
+},
+{
+"k": "Practical Metalworking|Reaming",
+"gd": {
+"t": "Reaming (crìochnachadh toll le reamer)",
+"s": "A’ dèanamh toll a chaidh a dhrileadh rud beag nas motha agus nas rèidhe le reamer.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh reaming a’ fàgail an tuill cruinn."
+}
+},
+{
+"k": "Practical Metalworking|Scriber",
+"gd": {
+"t": "Scriber (sgrìobair)",
+"s": "Inneal biorach airson loidhnichean a sgrìobadh air meatailt.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cleachd scriber gus an loidhne a chomharrachadh."
+}
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"gd": {
+"t": "Tàthadh airgid (silver soldering)",
+"s": "A’ ceangal mheatailtean le meatailt lìonaidh stèidhichte air airgead aig teòthachd àrd.",
+"e": "Anns a’ Bheurla làitheil: is e meatailt a th’ ann an airgead.",
+"x": "Bidh tàthadh airgid a’ ceangal phàirtean umha-bhuidhe."
+}
+},
+{
+"k": "Practical Metalworking|Slag",
+"gd": {
+"t": "Slag (sgùm tàthaidh)",
+"s": "An rùsg glainneach air mullach tàthaidh bhon chòmhdach air an electrode. Bidh thu ga ghearradh dheth.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Gearr an slag dheth às dèidh tàthadh MMA."
+}
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"gd": {
+"t": "Rivet ceann-snap (snap-head rivet)",
+"s": "Rivet cruaidh le ceann cruinn. Bidh a earball air a bhualadh gu cruth cruinneig.",
+"e": "Anns a’ Bheurla làitheil: tha snap a’ ciallachadh briseadh.",
+"x": "Cleachd rivet ceann-snap gus dà phlàta a cheangal."
+}
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"gd": {
+"t": "Tàthadh bog (soft soldering)",
+"s": "A’ ceangal mheatailtean le measgachadh meatailtean aig a bheil puing-leaghaidh ìosal agus iarann-tàthaidh.",
+"e": "Anns a’ Bheurla làitheil: tha soft a’ ciallachadh nach eil e cruaidh.",
+"x": "Bidh tàthadh bog a’ ceangal uèirichean."
+}
+},
+{
+"k": "Practical Metalworking|Soldering",
+"gd": {
+"t": "Tàthadh (soldering)",
+"s": "A’ ceangal mheatailtean le meatailt lìonaidh leaghte a shruthas a-steach don cheangal.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh tàthadh a’ ceangal nam pìoban copair."
+}
+},
+{
+"k": "Practical Metalworking|Spelter",
+"gd": {
+"t": "Spelter",
+"s": "Slat lìonaidh umha-bhuidhe air a chleachdadh airson brazing.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Cleachd spelter le flux gus an stàilinn a bhrasadh (braze)."
+}
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"gd": {
+"t": "Truinnsear uachdair (surface plate)",
+"s": "Bloc glè rèidh de dh’iarann-teilgte no clach-ghràin a thathar a’ cleachdadh mar iùlaire nuair a thathar a’ comharrachadh a-mach.",
+"e": "Anns a’ Bheurla làitheil: tha truinnsear airson bìdh.",
+"x": "Cuir a’ mheatailt air an truinnsear uachdair gus a chomharrachadh a-mach."
+}
+}
+]

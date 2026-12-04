@@ -1,0 +1,152 @@
+## Graphic Communication
+Shadow ¦ 谢多 ¦ szedoł ¦ شیڈو ¦ شادو ¦ шадоу
+Shape ¦ 谢普 ¦ szejp ¦ شیپ ¦ شيب ¦ шейп
+Shell ¦ 谢尔 ¦ szel ¦ شیل ¦ شيل ¦ шел
+Shell feature ¦ 谢尔 菲彻 ¦ szel ficzer ¦ شیل فیچر ¦ شيل فيتشر ¦ шел фічер
+Side view ¦ 赛德 维尤 ¦ sajd wju ¦ سائیڈ ویو ¦ سايد فيو ¦ сайд в'ю
+Single-page format ¦ 辛格尔 佩奇 福尔马特 ¦ syngl pejdż format ¦ سنگل پیج فارمیٹ ¦ سينغل بيدج فورمات ¦ сінґл пейдж формат
+Single-point perspective ¦ 辛格尔 波因特 珀斯佩克提夫 ¦ syngl pojnt perspektyw ¦ سنگل پوائنٹ پرسپیکٹو ¦ سينغل بوينت بيرسبكتيف ¦ сінґл пойнт перспектів
+Site plan (Block plan) ¦ 赛特 普兰（布洛克 普兰） ¦ sajt plen blok plen ¦ سائٹ پلان (بلاک پلان) ¦ سايت بلان (بلوك بلان) ¦ сайт плен (блок плен)
+Sketch ¦ 斯凯奇 ¦ sketcz ¦ اسکیچ ¦ سكيتش ¦ скетч
+Sketch plane ¦ 斯凯奇 普雷恩 ¦ sketcz plejn ¦ اسکیچ پلین ¦ سكيتش بلين ¦ скетч плейн
+Snap ¦ 斯纳普 ¦ snap ¦ اسنیپ ¦ سناب ¦ снеп
+Society ¦ 索塞提 ¦ sosajeti ¦ سوسائٹی ¦ سوسايتي ¦ сосайєті
+Software ¦ 索夫特韦尔 ¦ softłer ¦ سافٹ ویئر ¦ سوفتوير ¦ софтвер
+Solid model ¦ 索利德 莫德尔 ¦ solid model ¦ سولڈ ماڈل ¦ سوليد مودل ¦ солід модел
+Spatial awareness ¦ 斯佩肖尔 阿威尔内斯 ¦ spejszal ełernes ¦ اسپیشل اویئرنس ¦ سبيشال أويرنس ¦ спейшл авернес
+Spatial path sweeping ¦ 斯佩肖尔 帕斯 斯威平 ¦ spejszal paf słiping ¦ اسپیشل پاتھ سویپنگ ¦ سبيشال باث سوبينغ ¦ спейшл пас свіпінг
+Sphere ¦ 斯菲尔 ¦ sfir ¦ اسفیئر ¦ سفير ¦ сфір
+Spiral ¦ 斯派勒尔 ¦ spajral ¦ سپائرل ¦ سبايرال ¦ спайрал
+Square crop ¦ 斯奎尔 克罗普 ¦ skłer krop ¦ اسکوائر کراپ ¦ سكوير كروب ¦ сквер кроп
+Station point ¦ 斯泰申 波因特 ¦ stejszyn pojnt ¦ اسٹیشن پوائنٹ ¦ ستيشن بوينت ¦ стейшн пойнт
+Stepped section ¦ 斯特普特 塞克申 ¦ stept sekszyn ¦ اسٹیپٹ سیکشن ¦ ستيبت سكشن ¦ степт секшн
+Stitch / knit surfaces ¦ 斯蒂奇 尼特 瑟费塞兹 ¦ stycz nit serfysyz ¦ اسٹچ / نٹ سرفیسز ¦ ستيتش / نيت سيرفيسز ¦ стіч / ніт серфісіз
+Stock component ¦ 斯托克 肯颇嫩特 ¦ stok komponent ¦ اسٹاک کمپوننٹ ¦ ستوك كومبوننت ¦ сток компонент
+Stock model ¦ 斯托克 莫德尔 ¦ stok model ¦ اسٹاک ماڈل ¦ ستوك مودل ¦ сток модел
+Storyboard ¦ 斯托里博德 ¦ storibord ¦ اسٹوری بورڈ ¦ ستوري بورد ¦ сторіборд
+Studio ¦ 斯图迪奥 ¦ studio ¦ اسٹوڈیو ¦ ستوديو ¦ студіо
+Sub-assembly ¦ 萨布 阿森布利 ¦ sab asembli ¦ سب اسمبلی ¦ ساب أسمبلي ¦ саб асембли
+Subtract ¦ 萨布特拉克特 ¦ sabtrakt ¦ سب ٹریکٹ ¦ سابتراكت ¦ сабтракт
+Subtract operation ¦ 萨布特拉克特 奥普雷申 ¦ sabtrakt operejszyn ¦ سب ٹریکٹ آپریشن ¦ سابتراكت أوبريشن ¦ сабтракт оперейшн
+Subtractive colour ¦ 萨布特拉克提夫 卡勒 ¦ sabtraktyw kalor ¦ سب ٹریکٹو کلر ¦ سابتراكتيف كالر ¦ сабтрактів калер
+Suppress ¦ 萨普雷斯 ¦ sapres ¦ سپریس ¦ سابرس ¦ саппрес
+Surface ¦ 瑟费斯 ¦ serfys ¦ سرفیس ¦ سيرفس ¦ серфіс
+Surface development ¦ 瑟费斯 迪维洛普门特 ¦ serfys dywelopment ¦ سرفیس ڈویلپمنٹ ¦ سيرفس ديفيلوبمنت ¦ серфіс дівелопмент
+Surface finish ¦ 瑟费斯 菲尼什 ¦ serfys finysz ¦ سرفیس فنش ¦ سيرفس فينيش ¦ серфіс фініш
+Surface generator ¦ 瑟费斯 杰纳雷特 ¦ serfys dżenerejtor ¦ سرفیس جنریٹر ¦ سيرفس جنريتور ¦ серфіс генерейтор
+Surface model ¦ 瑟费斯 莫德尔 ¦ serfys model ¦ سرفیس ماڈل ¦ سيرفس مودل ¦ серфіс модел
+Surface texture symbol ¦ 瑟费斯 泰克斯彻 辛博尔 ¦ serfys tekscer symbol ¦ سرفیس ٹیکسچر سمبل ¦ سيرفس تكستشر سيمبول ¦ серфіс текстчер сімбол
+Sweep ¦ 斯威普 ¦ słip ¦ سویپ ¦ سويب ¦ свіп
+Sweep along a path ¦ 斯威普 阿隆 阿 帕斯 ¦ słip along e paf ¦ سویپ ایلانگ اے پاتھ ¦ سويب ألونغ إي باث ¦ свіп елонг е пас
+Symbol ¦ 辛博尔 ¦ symbol ¦ سمبل ¦ سيمبول ¦ сімбол
+TIFF ¦ 蒂夫 ¦ tif ¦ ٹف (TIFF) ¦ تيف (TIFF) ¦ тіф (TIFF)
+Tangency ¦ 坦金西 ¦ tendżensi ¦ ٹینجنسی ¦ تانجنسي ¦ тендженсі
+Tangency continuity (G1) ¦ 坦金西 康提纽伊提 ¦ tendżensi kontinjuiti dżi wan ¦ ٹینجنسی کنٹینیوٹی (جی ون) ¦ تانجنسي كونتينيوتي (جي وان) ¦ тендженсі контінюїті (джі уан)
+Tangent ¦ 坦金特 ¦ tendżent ¦ ٹینجنٹ ¦ تانجنت ¦ тенджент
+Tangent constraint ¦ 坦金特 肯斯特雷恩特 ¦ tendżent konstrejnt ¦ ٹینجنٹ کنسٹرینٹ ¦ تانجنت كونسترينت ¦ тенджент констрейнт
+Taper ¦ 泰珀 ¦ tejper ¦ ٹیپر ¦ تيبر ¦ тейпер
+Technical pen ¦ 泰克尼克尔 彭 ¦ teknikal pen ¦ ٹیکنیکل پین ¦ تكنيكال بن ¦ текнікал пен
+Text box ¦ 泰克斯特 博克斯 ¦ tekst boks ¦ ٹیکسٹ باکس ¦ تكست بوكس ¦ текст бокс
+Text wrap ¦ 泰克斯特 拉普 ¦ tekst rap ¦ ٹیکسٹ ریپ ¦ تكست راب ¦ текст реп
+Texture ¦ 泰克斯彻 ¦ tekscer ¦ ٹیکسچر ¦ تكستشر ¦ текстчер
+Texture map ¦ 泰克斯彻 马普 ¦ tekscer mep ¦ ٹیکسچر میپ ¦ تكستشر ماب ¦ текстчер мап
+Texture tessellation ¦ 泰克斯彻 特塞莱申 ¦ tekscer teselejszyn ¦ ٹیکسچر ٹیسیلیشن ¦ تكستشر تيسيليشن ¦ текстчер тесселейшн
+Textured fill ¦ 泰克斯彻德 菲尔 ¦ teksczerd fil ¦ ٹیکسچرڈ فل ¦ تكستشرد فيل ¦ текстчерд філ
+Third-angle projection ¦ 瑟德 安格尔 普罗杰克申 ¦ serd engl prodżekszyn ¦ تھرڈ اینگل پروجیکشن ¦ ثيرد أنغل بروجكشن ¦ сьорд енґл проджекшн
+Thumbnail ¦ 瑟姆内尔 ¦ famnejl ¦ تھمب نیل ¦ ثامبنيل ¦ самбнейл
+Title ¦ 泰特尔 ¦ tajtl ¦ ٹائٹل ¦ تايتل ¦ тайтл
+Title block ¦ 泰特尔 布洛克 ¦ tajtl blok ¦ ٹائٹل بلاک ¦ تايتل بلوك ¦ тайтл блок
+Tolerance ¦ 托勒伦斯 ¦ tolerans ¦ ٹالرنس ¦ تولرنس ¦ толеранс
+Tolerance dimension ¦ 托勒伦斯 迪门申 ¦ tolerans dajmenszyn ¦ ٹالرنس ڈائمینشن ¦ تولرنس دايمنشن ¦ толеранс даймеошн
+Tone ¦ 托恩 ¦ toun ¦ ٹون ¦ تون ¦ тоун
+Tongue and groove (T&G) ¦ 唐 安德 格鲁夫（提安吉） ¦ tang end gruw ti end dżi ¦ ٹنگ اینڈ گروو (ٹی اینڈ جی) ¦ تونغ أند غروف (تي أند جي) ¦ танг енд груув (ті енд джі)
+Top-down modelling ¦ 托普 当 莫德陵 ¦ top daun modeling ¦ ٹاپ ڈاؤن ماڈلنگ ¦ توب داون مودلينغ ¦ топ даун моделінг
+Tracing paper ¦ 特雷辛 佩珀 ¦ trejsing pejper ¦ ٹریسنگ پیپر ¦ تريسينغ بيبر ¦ трейсінг пейпер
+Tracking ¦ 特拉金 ¦ traking ¦ ٹریکنگ ¦ تراكينغ ¦ тракінг
+Transition fit ¦ 特兰西申 菲特 ¦ transyszyn fit ¦ ٹرانزیشن فٹ ¦ ترانزيشن فيت ¦ транзішн фіт
+Transparency ¦ 特兰斯帕伦西 ¦ transparensi ¦ ٹرانسپیرنسی ¦ ترانسبارنسي ¦ транспарінсі
+Trapped white space ¦ 特拉普特 怀特 斯佩斯 ¦ trapt łajt spejs ¦ ٹریپڈ وائٹ اسپیس ¦ تراببد وايت سبيس ¦ трепт вайт спейс
+Trapping ¦ 特拉平 ¦ traping ¦ ٹریپنگ ¦ ترابينغ ¦ трепінг
+Trim ¦ 特里姆 ¦ trym ¦ ٹرم ¦ ترم ¦ трім
+Trim size ¦ 特里姆 赛兹 ¦ trym sajz ¦ ٹرم سائز ¦ ترم سايز ¦ трім сайз
+True length ¦ 特鲁 伦斯 ¦ tru lenf ¦ ٹرو لینتھ ¦ ترو لنث ¦ тру ленс
+True shape ¦ 特鲁 谢普 ¦ tru szejp ¦ ٹرو شیپ ¦ ترو شيب ¦ тру шейп
+Two-point perspective ¦ 图 波因特 珀斯佩克提夫 ¦ tu pojnt perspektyw ¦ ٹو پوائنٹ پرسپیکٹو ¦ تو بوينت بيرسبكتيف ¦ ту пойнт перспектів
+Type hierarchy ¦ 泰普 海勒奇 ¦ tajp hajerarki ¦ ٹائپ ہائرارکی ¦ تايب هايراركي ¦ тайп гайєрарклі
+Typeface ¦ 泰普费斯 ¦ tajpfejs ¦ ٹائپ فیس ¦ تايب فيس ¦ тайпфейс
+Typography ¦ 泰波格拉菲 ¦ tajpografi ¦ ٹائپوگرافی ¦ تايبوغرافي ¦ тайпоґрафі
+Typography metrics ¦ 泰波格拉菲 梅特里克斯 ¦ tajpografi metryks ¦ ٹائپوگرافی میٹرکس ¦ تايبوغرافي ميتريكس ¦ тайпоґрафі метрікс
+Unity ¦ 尤尼提 ¦ juniti ¦ یونٹی ¦ يونيتي ¦ юніті
+Value ¦ 瓦留 ¦ welju ¦ ویلیو ¦ فاليو ¦ веліу
+Vanishing point ¦ 瓦尼辛 波因特 ¦ wanyszing pojnt ¦ وینشنگ پوائنٹ ¦ فانيشينغ بوينت ¦ венішінг пойнт
+Vector graphic ¦ 维克托 格拉菲克 ¦ wektor grafik ¦ ویکٹر گرافک ¦ فيكتور غرافيك ¦ вектор графік
+Vector image ¦ 维克托 伊梅奇 ¦ wektor imydż ¦ ویکٹر امیج ¦ فيكتور إيميج ¦ вектор імідж
+Vehicle wrap ¦ 维希克尔 拉普 ¦ wihikl rap ¦ وہیکل ریپ ¦ فيهيكل راب ¦ віхікл реп
+Vertex ¦ 维尔特克斯 ¦ werteks ¦ ورٹیکس ¦ فيرتكس ¦ вертекс
+Vertices ¦ 维尔提西兹 ¦ wertysiz ¦ ورٹیسیز ¦ فيرتيسيز ¦ вертісіз
+Viewing direction ¦ 维尤因 迪雷克申 ¦ wjuing dajrekszyn ¦ ویونگ ڈائریکشن ¦ فيوينغ ديركشن ¦ в'юїнг дайрекшн
+Visible outline ¦ 维西博尔 奥特莱因 ¦ wizybl autlajn ¦ ویزیبل آؤٹ لائن ¦ فيزيبل أوتلاين ¦ візібл аутлайн
+Visual ¦ 维朱尔 ¦ wizjuel ¦ ویژول ¦ فيجوال ¦ віжуал
+Visual enhancement ¦ 维朱尔 因汉斯门特 ¦ wizjuel enhansment ¦ ویژول اینہانسمنٹ ¦ فيجوال إنهانسمنت ¦ віжуал енгенсмент
+Visual hierarchy ¦ 维朱尔 海勒奇 ¦ wizjuel hajerarki ¦ ویژول ہائرارکی ¦ فيجوال هايراركي ¦ віжуал гайєрарклі
+Visual impact ¦ 维朱尔 因帕克特 ¦ wizjuel impakt ¦ ویژول امپیکٹ ¦ فيجوال إمباكت ¦ віжуал імпакт
+Visual literacy ¦ 维朱尔 利特拉西 ¦ wizjuel literasi ¦ ویژول لٹریسی ¦ فيجوال ليتراسي ¦ віжуал літерасі
+Volumetric lighting ¦ 沃卢梅特里克 莱廷 ¦ wolumetryk lajting ¦ والیومیٹرک لائٹنگ ¦ فوليوميتريك لايتينغ ¦ волюметрік лайтінг
+Wall tie ¦ 沃尔 泰 ¦ łol taj ¦ وال ٹائی ¦ وول تاي ¦ вол тай
+Warm colour ¦ 沃姆 卡勒 ¦ łorm kalor ¦ وارم کلر ¦ وورم كالر ¦ ворм калер
+Web (Rib) ¦ 韦布（里布） ¦ łeb rib ¦ ویب (رب) ¦ ويب (ريب) ¦ веб (риб)
+Weight ¦ 维特 ¦ łejt ¦ ویٹ ¦ وايت ¦ вейт
+White space ¦ 怀特 斯佩斯 ¦ łajt spejs ¦ وائٹ اسپیس ¦ وايت سبيس ¦ вайт спейс
+Widow ¦ 威多 ¦ łidoł ¦ وڈو ¦ ويدو ¦ відоу
+Window sill ¦ 温多 西尔 ¦ łindoł syl ¦ ونڈو سل ¦ ويندو سيل ¦ віндоу сіл
+Work environment ¦ 沃克 因瓦伊伦门特 ¦ łerk inwajronment ¦ ورک انوائرنمنٹ ¦ وورك إنفايرونمنت ¦ ворк інвайронмент
+Work plane ¦ 沃克 普雷恩 ¦ łerk plejn ¦ ورک پلین ¦ وورك بلين ¦ ворк плейн
+Workplace ¦ 沃克普雷斯 ¦ łerkplejs ¦ ورک پلیس ¦ ووركبليس ¦ воркплейс
+Zebra stripe analysis ¦ 斑马 斯特莱普 阿纳利西斯 ¦ zebra strajp analysys ¦ زیبرا اسٹرائپ اینالیسس ¦ زيبرا سترايب أناليسيس ¦ зебра страйп аналісіс
+## Engineering Science
+3/2 valve ¦ 三二 阀 ¦ tri tu walw ¦ تھری ٹو والو ¦ ثري تو فالف ¦ сгрі ту вейлв
+5/2 valve ¦ 五二 阀 ¦ fajw tu walw ¦ فائیو ٹو والو ¦ فايف تو فالف ¦ файв ту вейлв
+Actuator ¦ 阿克丘埃特 ¦ aktjuejter ¦ ایکچویٹر ¦ أكتشويتر ¦ актюейтор
+Analogue signal ¦ 阿纳洛格 西格纳尔 ¦ analog sygnal ¦ اینالاگ سگنل ¦ أنالوغ سيغنال ¦ аналог сіґнал
+Back-EMF ¦ 巴克 伊艾姆艾弗 ¦ bak i em ef ¦ بیک ای ایم ایف ¦ باك إي إم إف ¦ бек і ем еф
+Bearing ¦ 贝陵 ¦ bering ¦ بیئرنگ ¦ بيرينغ ¦ беарінг
+Belt drive ¦ 贝尔特 德莱夫 ¦ belt drajw ¦ بیلٹ ڈرائیو ¦ بيلت درايف ¦ белт драйв
+Bending moment ¦ 本丁 莫门特 ¦ bending moment ¦ بینڈنگ مومنٹ ¦ بندينغ مومنت ¦ бендінг моумент
+Bending stress ¦ 本丁 斯特雷斯 ¦ bending stres ¦ بینڈنگ اسٹریس ¦ بندينغ ستريس ¦ бендінг стрес
+Bipolar junction transistor (BJT) ¦ 拜波勒 詹克申 特兰西斯特 ¦ bajpoler dżankszyn tranzystor ¦ بائی پولر جنکشن ٹرانزسٹر (بی جے ٹی) ¦ بايبولار جانكشن ترانزستور (بي جي تي) ¦ байполар джанкшн транзистор (бі джей ті)
+Boolean expression ¦ 布尔 伊克斯普雷申 ¦ bulijan ekspreszyn ¦ بولین ایکسپریشن ¦ بوليان إكسبرشن ¦ буліан експрешн
+Brake ¦ 布雷克 ¦ brejk ¦ بریک ¦ بريك ¦ брейк
+Cam and follower ¦ 卡姆 安德 弗洛尔 ¦ kam end folołer ¦ کیم اینڈ فالوور ¦ كام أند فولور ¦ кем енд фолоуер
+Capacitor ¦ 卡帕西特 ¦ kapasytor ¦ کیپیسیٹر ¦ كاباسيتور ¦ капасітор
+Chain drive ¦ 钱 德莱夫 ¦ czejn drajw ¦ چین ڈرائیو ¦ تشين درايف ¦ чейн драйв
+Closed-loop control ¦ 克洛斯德 卢普 肯特罗尔 ¦ kloused lup kontrol ¦ کلوزڈ لوپ کنٹرول ¦ كلوزد لوب كونترول ¦ клоузд луп контрол
+Clutch ¦ 克拉奇 ¦ klacz ¦ کلچ ¦ كلتش ¦ клач
+Combinational logic ¦ 肯比内申纳尔 洛吉克 ¦ kombinejszynal lodżik ¦ کمبینیشنل لاجک ¦ كومبينيشنال لوجيك ¦ комбінейшнл лоджік
+Comparator ¦ 肯帕拉特 ¦ komparejtor ¦ کمپیریٹر ¦ كومباريتور ¦ компаретор
+Compound gear train ¦ 康朴恩德 吉尔 特雷恩 ¦ kompaund gir trejn ¦ کمپاؤنڈ گیئر ٹرین ¦ كومباوند غير ترين ¦ компаунд гір трейн
+Compression ¦ 肯普雷申 ¦ kompreszyn ¦ کمپریشن ¦ كومبرشن ¦ компрешн
+Compressive member ¦ 肯普雷西夫 门伯 ¦ kompresyw member ¦ کمپریسیو ممبر ¦ كومبرسيف ممبر ¦ компресів мембер
+Control diagram ¦ 肯特罗尔 戴亚格拉姆 ¦ kontrol dajagram ¦ کنٹرول ڈائیاگرام ¦ كونترول دايغرام ¦ контрол дайаґрем
+Control routine ¦ 肯特罗尔 鲁廷 ¦ kontrol rutyn ¦ کنٹرول روٹین ¦ كونترول روتين ¦ контрол рутін
+Crank and slider ¦ 克兰克 安德 斯莱德 ¦ krank end slajder ¦ کرینک اینڈ سلائیڈر ¦ كرانك أند سلايدر ¦ кренк енд слайдер
+Current ¦ 卡伦特 ¦ karent ¦ کرنٹ ¦ كارنت ¦ каррент
+Current gain ¦ 卡伦特 盖恩 ¦ karent gejn ¦ کرنٹ گین ¦ كارنت غين ¦ каррент гейн
+Difference amplifier ¦ 迪弗伦斯 安普利法耶 ¦ difirens amplifajer ¦ ڈفرنس ایمپلیفائر ¦ ديفرنس أمبليفاير ¦ діфренс емпліфайєр
+Digital signal ¦ 迪吉特尔 西格纳尔 ¦ dydżital sygnal ¦ ڈیجیٹل سگنل ¦ ديجيتال سيغنال ¦ діджитал сіґнал
+Diode ¦ 戴奥德 ¦ dajod ¦ ڈائیوڈ ¦ دايود ¦ даюд
+Distributed load ¦ 迪斯特里比尤提德 洛德 ¦ dystrybjutyd loud ¦ ڈسٹری بیوٹڈ لوڈ ¦ ديستريبيوتد لود ¦ дістрібьютід лоуд
+Double-acting cylinder ¦ 达博尔 阿克廷 西林德 ¦ dabl akting sylinder ¦ ڈبل ایکٹنگ سلنڈر ¦ دابل أكتينغ سيليندر ¦ дабл актінг сіліндер
+EOR gate ¦ 伊奥阿尔 盖特 ¦ i o ar gejt ¦ ای او آر گیٹ ¦ إي أو آر غيت ¦ і оу ар гейт
+Efficiency ¦ 伊菲森西 ¦ efyszensi ¦ ایفیشنسی ¦ إفيشنسي ¦ ефішенсі
+Electrical energy ¦ 伊莱克特里卡尔 埃纳吉 ¦ elektrikal energi ¦ الیکٹریکل انرجی ¦ إلكتريكال إنرجي ¦ електрікал енерджі
+Energy audit ¦ 埃纳吉 奥迪特 ¦ energi odyt ¦ انرجی آڈٹ ¦ إنرجي أوديت ¦ енерджі оудіт
+Energy input ¦ 埃纳吉 因普特 ¦ energi input ¦ انرجی ان پٹ ¦ إنرجي إنبوت ¦ енерджі інпут
+Energy loss ¦ 埃纳吉 洛斯 ¦ energi los ¦ انرجی لاس ¦ إنرجي لوس ¦ енерджі лос
+Equilibrant ¦ 伊奎利布兰特 ¦ ikłilibrant ¦ ایکوئلبرنٹ ¦ إكويليبرانت ¦ іквілібрант
+Equilibrium ¦ 伊奎利布里姆 ¦ ikłilibrium ¦ ایکوئلبریم ¦ إكويليبريوم ¦ іквілібріум
+Error detection ¦ 埃勒 迪泰克申 ¦ eror ditekszyn ¦ ایرر ڈٹیکشن ¦ إيرور ديتكشن ¦ ерор детекшн
+Error signal ¦ 埃勒 西格纳尔 ¦ eror sygnal ¦ ایرر سگنل ¦ إيرور سيغنال ¦ ерор сіґнал
+Exclusive OR (XOR) ¦ 伊克斯克鲁西夫 奥尔（艾克斯奥尔） ¦ iksklusyw or eks or ¦ ایکسکلوسیو آر (ایکس آر) ¦ إكسكلوسيف أور (إكس أور) ¦ ексклюзів ор (екс ор)
+Factor of safety ¦ 法克特 奥夫 赛弗提 ¦ fakter of sejfti ¦ فیکٹر آف سیفٹی ¦ فاكتور أوف سيفتي ¦ фактор оф сейфті
+Feedback ¦ 菲德巴克 ¦ fidbak ¦ فیڈ بیک ¦ فيدباك ¦ фідбек
+Finite loop ¦ 法伊奈特 卢普 ¦ fajnajt lup ¦ فائنائٹ لوپ ¦ فاينايت لوب ¦ файнайт луп

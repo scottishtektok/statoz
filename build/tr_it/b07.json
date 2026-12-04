@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Graphic Communication|Radial dimension",
+  "it": {
+   "t": "Quota del raggio",
+   "s": "Una quota che indica il raggio di un arco o di un cerchio.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "La quota del raggio è R10."
+  }
+ },
+ {
+  "k": "Graphic Communication|Radius",
+  "it": {
+   "t": "Raggio",
+   "s": "La distanza dal centro di un cerchio al suo bordo. È la metà del diametro.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Il raggio del cerchio è di 15 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Radius constraint",
+  "it": {
+   "t": "Vincolo di raggio",
+   "s": "Una misura dello schizzo che fissa il raggio di un arco o di un cerchio.",
+   "e": "In inglese comune: «constraint» significa un limite.",
+   "x": "Applicare un vincolo di raggio di 10 mm all'arco."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rapid prototyping",
+  "it": {
+   "t": "Prototipazione rapida",
+   "s": "Realizzare in fretta un prototipo fisico direttamente da un modello CAD 3D, di solito con la stampa 3D.",
+   "e": "In inglese comune: non è un'espressione di uso comune. Un «prototype» è un primo modello di prova.",
+   "x": "Usare la prototipazione rapida per stampare un modello della maniglia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Raster graphic",
+  "it": {
+   "t": "Grafica raster",
+   "s": "Un'immagine formata da una griglia di pixel. Può sembrare a blocchi se viene ingrandita troppo.",
+   "e": "In inglese comune: non è una parola di uso comune.",
+   "x": "Una fotografia è una grafica raster."
+  }
+ },
+ {
+  "k": "Graphic Communication|Raster image",
+  "it": {
+   "t": "Immagine raster",
+   "s": "Un'immagine formata da una griglia di piccoli quadrati chiamati pixel. Diventa sfocata se viene ingrandita troppo.",
+   "e": "In inglese comune: non è una parola di uso comune.",
+   "x": "Una fotografia è un'immagine raster."
+  }
+ },
+ {
+  "k": "Graphic Communication|Receding colour",
+  "it": {
+   "t": "Colore arretrante",
+   "s": "Un colore freddo, come il blu, che sembra allontanarsi dall'osservatore.",
+   "e": "In inglese comune: «to recede» significa tornare indietro o allontanarsi.",
+   "x": "Le colline azzurre sembrano lontane perché il blu è un colore arretrante."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rectangle",
+  "it": {
+   "t": "Rettangolo",
+   "s": "Una figura con quattro lati e quattro angoli retti. I lati opposti hanno la stessa lunghezza.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Disegnare un rettangolo largo 40 mm e alto 20 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Recycled material",
+  "it": {
+   "t": "Materiale riciclato",
+   "s": "Carta, cartoncino o plastica ottenuti da rifiuti che sono stati lavorati di nuovo.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "L'imballaggio è fatto di cartoncino riciclato."
+  }
+ },
+ {
+  "k": "Graphic Communication|Reduction",
+  "it": {
+   "t": "Riduzione",
+   "s": "Disegnare un oggetto grande più piccolo della sua dimensione reale, per esempio in scala 1:50.",
+   "e": "In inglese comune: «reduction» significa rendere qualcosa più piccolo.",
+   "x": "La casa è disegnata in riduzione in scala 1:100."
+  }
+ },
+ {
+  "k": "Graphic Communication|Reduction scale",
+  "it": {
+   "t": "Scala di riduzione",
+   "s": "Una scala che mostra l'oggetto più piccolo della sua dimensione reale, come 1:50.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Una scala di 1:50 è una scala di riduzione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Reflection",
+  "it": {
+   "t": "Riflesso",
+   "s": "La luce che rimbalza su una superficie lucida, così si vedono gli oggetti intorno.",
+   "e": "In inglese comune: «reflection» significa un'immagine in uno specchio, oppure una riflessione seria.",
+   "x": "Il riflesso della finestra si vede sulla superficie del metallo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Registration mark",
+  "it": {
+   "t": "Segno di registro",
+   "s": "Un piccolo bersaglio a croce stampato fuori dall'area della pagina. Lo stampatore lo usa per allineare esattamente ogni colore. Viene eliminato quando la carta è rifilata.",
+   "e": "In inglese comune: «registration» significa iscrizione, per esempio a una scuola o per un'auto.",
+   "x": "I segni di registro aiutano lo stampatore ad allineare i quattro colori."
+  }
+ },
+ {
+  "k": "Graphic Communication|Regular chamfer",
+  "it": {
+   "t": "Smusso regolare",
+   "s": "Un bordo inclinato standard a 45 gradi, con la stessa misura su entrambi i lati.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Sullo spigolo è applicato uno smusso regolare di 2 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Regular fillet",
+  "it": {
+   "t": "Raccordo regolare",
+   "s": "Un bordo arrotondato con lo stesso raggio per tutta la sua lunghezza.",
+   "e": "In inglese comune: «fillet» significa un pezzo di pesce o di carne senza ossa.",
+   "x": "Il raccordo regolare ha un raggio costante di 4 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Related orthographic views",
+  "it": {
+   "t": "Viste ortogonali correlate",
+   "s": "Due o più viste, come il prospetto, la pianta e il prospetto laterale, allineate tra loro.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Il prospetto e la pianta sono viste ortogonali correlate."
+  }
+ },
+ {
+  "k": "Graphic Communication|Remote working",
+  "it": {
+   "t": "Lavoro da remoto",
+   "s": "Lavorare a un progetto da un luogo diverso, usando l'archiviazione online e la comunicazione online.",
+   "e": "In inglese comune: «remote» può significare lontano.",
+   "x": "Il lavoro da remoto permette a due progettisti di condividere un file CAD."
+  }
+ },
+ {
+  "k": "Graphic Communication|Render",
+  "it": {
+   "t": "Render",
+   "s": "Un'immagine realistica creata dal computer a partire da un modello 3D. Il programma aggiunge colore, materiali, luce e ombre in modo che sembri una foto.",
+   "e": "In inglese comune: «to render» significa far diventare qualcosa in un certo modo, oppure intonacare un muro con il cemento.",
+   "x": "Il progettista fa il render del modello della sedia con un materiale legno e la luce di una finestra per mostrarlo a un cliente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rendering",
+  "it": {
+   "t": "Rendering",
+   "s": "Aggiungere toni, colore, luci e ombre a un disegno per mostrare la forma, il materiale o la superficie.",
+   "e": "In inglese comune: «to render» significa dare, oppure intonacare un muro con il cemento.",
+   "x": "Il rendering fa sembrare rotondo il cilindro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rendering marker",
+  "it": {
+   "t": "Marker per rendering",
+   "s": "Una penna professionale, spesso a base di alcol, usata per stendere strati di colore e di tono ben uniformi.",
+   "e": "In inglese comune: «to render» significa dare, oppure intonacare un muro.",
+   "x": "Usare un marker per rendering per colorare il lato della bottiglia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Repetitive strain injury (RSI)",
+  "it": {
+   "t": "Lesione da sforzo ripetitivo (RSI)",
+   "s": "Dolore o danno a mani, polsi o braccia causato dal ripetere molte volte lo stesso movimento, per esempio usando il mouse.",
+   "e": "In inglese comune: stesso significato: un problema di salute dovuto a un movimento ripetuto.",
+   "x": "Fare pause regolari per evitare le lesioni da sforzo ripetitivo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Research",
+  "it": {
+   "t": "Ricerca",
+   "s": "Trovare informazioni sugli utenti, sull'ergonomia, sui materiali e su grafiche simili per aiutare il progetto.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "La ricerca ha mostrato che gli utenti preferiscono i caratteri grandi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Resolution",
+  "it": {
+   "t": "Risoluzione",
+   "s": "La quantità di dettagli di un'immagine. Si misura in pixel, o in pixel per pollice.",
+   "e": "In inglese comune: «resolution» significa una decisione, oppure la soluzione di un problema.",
+   "x": "Un'immagine ad alta risoluzione è nitida quando viene stampata."
+  }
+ },
+ {
+  "k": "Graphic Communication|Resolution independence",
+  "it": {
+   "t": "Indipendenza dalla risoluzione",
+   "s": "La capacità di una grafica vettoriale di essere ingrandita o rimpicciolita senza sembrare a blocchi.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Un logo ha l'indipendenza dalla risoluzione perché è una grafica vettoriale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Reverse text",
+  "it": {
+   "t": "Testo in negativo",
+   "s": "Testo bianco o chiaro su uno sfondo scuro, invece di testo scuro su uno sfondo chiaro. I bianchi e i neri si scambiano.",
+   "e": "In inglese comune: «reverse» significa andare indietro.",
+   "x": "Usare un testo in negativo per il titolo sul pannello blu scuro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Reversed type",
+  "it": {
+   "t": "Carattere in negativo",
+   "s": "Carattere bianco o chiaro su uno sfondo scuro, invece di carattere scuro su uno sfondo chiaro. I bianchi e i neri si scambiano.",
+   "e": "In inglese comune: «reversed» significa andare indietro.",
+   "x": "Il titolo è in negativo nel banner nero, quindi le lettere sono bianche."
+  }
+ },
+ {
+  "k": "Graphic Communication|Review",
+  "it": {
+   "t": "Revisione",
+   "s": "Controllare un disegno o un impaginato mentre si lavora per trovare gli errori e verificare che il brief sia rispettato.",
+   "e": "In inglese comune: stesso significato: guardare di nuovo.",
+   "x": "Rivedere l'impaginato e controllare che ogni elemento del brief sia incluso."
+  }
+ },
+ {
+  "k": "Graphic Communication|Revolution feature",
+  "it": {
+   "t": "Funzione di rivoluzione",
+   "s": "Una funzione CAD creata facendo ruotare un profilo attorno a un asse per ottenere un solido o una superficie.",
+   "e": "In inglese comune: non è un'espressione di uso comune. «revolution» può significare un grande cambiamento o un giro completo.",
+   "x": "Usare una funzione di rivoluzione per creare una bottiglia rotonda a partire da un profilo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Revolve",
+  "it": {
+   "t": "Rivoluzione",
+   "s": "Un'operazione CAD che fa ruotare un profilo attorno a un asse per creare una forma 3D.",
+   "e": "In inglese comune: «to revolve» significa girare in tondo.",
+   "x": "Fare la rivoluzione del mezzo profilo di 360 gradi per creare una ciotola."
+  }
+ },
+ {
+  "k": "Graphic Communication|Revolved section",
+  "it": {
+   "t": "Sezione ribaltata",
+   "s": "Una sezione in cui la forma tagliata viene ruotata di 90 gradi nel piano del disegno e disegnata sulla vista.",
+   "e": "In inglese comune: «to revolve» significa girare in tondo.",
+   "x": "Una sezione ribaltata mostra la forma del raggio della ruota."
+  }
+ },
+ {
+  "k": "Graphic Communication|Revolved surface",
+  "it": {
+   "t": "Superficie di rivoluzione",
+   "s": "Una superficie creata facendo ruotare una curva attorno a un asse.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Un vaso ha una superficie di rivoluzione."
+  }
+ },
+ {
+  "k": "Graphic Communication|RGB",
+  "it": {
+   "t": "RGB",
+   "s": "La luce rossa, verde e blu usata sugli schermi. Mescolando le tre luci si ottiene il bianco.",
+   "e": "In inglese comune: non è una parola di uso comune. Si pronuncia dicendo ogni lettera in inglese.",
+   "x": "Usare l'RGB per un sito web e il CMYK per la stampa."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rhythm",
+  "it": {
+   "t": "Ritmo",
+   "s": "La ripetizione di elementi, come linee, forme o colori, secondo uno schema regolare o che cambia. Guida l'occhio dell'osservatore sulla pagina.",
+   "e": "In inglese comune: «rhythm» significa il ritmo nella musica.",
+   "x": "Ripetere lo stesso cerchio su una linea crea un ritmo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Right prism",
+  "it": {
+   "t": "Prisma retto",
+   "s": "Un prisma i cui lati sono a 90 gradi rispetto alle facce superiore e inferiore.",
+   "e": "In inglese comune: «right» può anche significare giusto.",
+   "x": "Una scatola è un prisma retto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Risk",
+  "it": {
+   "t": "Rischio",
+   "s": "La probabilità che un pericolo causi un danno, e quanto sarebbe grave quel danno.",
+   "e": "In inglese comune: stesso significato: la possibilità che accada qualcosa di brutto.",
+   "x": "Il rischio di inciampare nel cavo è alto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Risk assessment",
+  "it": {
+   "t": "Valutazione dei rischi",
+   "s": "Cercare i pericoli, decidere quanto è grande il rischio e decidere come ridurlo prima di iniziare il lavoro.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "La valutazione dei rischi dice di indossare gli occhiali protettivi quando si taglia."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rotate",
+  "it": {
+   "t": "Ruotare",
+   "s": "Girare un oggetto, un modello o una vista attorno a un punto centrale o a un asse secondo un angolo.",
+   "e": "In inglese comune: stesso significato: girare.",
+   "x": "Ruotare la forma di 90 gradi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rule",
+  "it": {
+   "t": "Filetto",
+   "s": "Una linea aggiunta a una pagina. Il suo spessore si misura in punti.",
+   "e": "In inglese comune: «rule» significa un'istruzione su ciò che si deve o non si deve fare.",
+   "x": "Aggiungere un filetto da 1 pt sotto il titolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Rule of thirds",
+  "it": {
+   "t": "Regola dei terzi",
+   "s": "Dividere un impaginato in nove parti uguali con due linee orizzontali e due linee verticali. Gli elementi importanti si mettono dove le linee si incrociano.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Mettere il soggetto principale della fotografia dove si incrociano due linee dei terzi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ruled surface",
+  "it": {
+   "t": "Superficie rigata",
+   "s": "Una superficie creata da linee rette che uniscono punti corrispondenti di due curve o di due spigoli.",
+   "e": "In inglese comune: non è un'espressione di uso comune. Qui «ruled» non significa tracciato con il righello.",
+   "x": "Una superficie rigata unisce la curva superiore alla curva inferiore con linee rette."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ruler",
+  "it": {
+   "t": "Righello",
+   "s": "Uno strumento di misura dritto, con i millimetri segnati, usato per misurare le lunghezze e tracciare linee dritte.",
+   "e": "In inglese comune: «ruler» significa un re o una regina.",
+   "x": "Usare un righello per misurare la linea."
+  }
+ },
+ {
+  "k": "Graphic Communication|Running dimensioning",
+  "it": {
+   "t": "Quotatura progressiva",
+   "s": "Un modo breve di quotare in cui tutte le misure partono da un unico punto e sono scritte lungo una sola linea.",
+   "e": "In inglese comune: «running» significa correre.",
+   "x": "La quotatura progressiva fa risparmiare spazio sul disegno."
+  }
+ },
+ {
+  "k": "Graphic Communication|Running headline",
+  "it": {
+   "t": "Titolo corrente",
+   "s": "Una riga di testo che si ripete nel margine superiore di ogni pagina, o di una pagina su due.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Il titolo corrente indica il nome del libro in alto in ogni pagina."
+  }
+ },
+ {
+  "k": "Graphic Communication|Safe working",
+  "it": {
+   "t": "Lavoro in sicurezza",
+   "s": "Seguire le regole di sicurezza in uno studio o in un'officina per evitare incidenti o infortuni.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Lavorare in sicurezza comprende regolare la sedia e fare pause dallo schermo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Safe working practice",
+  "it": {
+   "t": "Buone pratiche di lavoro sicuro",
+   "s": "Abitudini di sicurezza, come regolare l'altezza del monitor, fare pause e usare una riga di sicurezza per tagliare.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Tagliare la carta su un tappetino per seguire le buone pratiche di lavoro sicuro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sans serif",
+  "it": {
+   "t": "Senza grazie",
+   "s": "Un carattere senza grazie, quindi le estremità delle lettere sono semplici. Arial e Helvetica sono caratteri senza grazie.",
+   "e": "In inglese comune: «sans» non è una parola inglese. Viene dal francese e significa «senza».",
+   "x": "Usare un carattere senza grazie per il titolo perché è chiaro e semplice."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sans serif font",
+  "it": {
+   "t": "Font senza grazie",
+   "s": "Un font senza grazie, quindi le estremità delle lettere sono semplici. Arial è un font senza grazie.",
+   "e": "In inglese comune: «sans» non è una parola inglese. Viene dal francese e significa «senza».",
+   "x": "Usare un font senza grazie per il titolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sans serif type",
+  "it": {
+   "t": "Carattere senza grazie",
+   "s": "Un carattere senza grazie, quindi le estremità delle lettere sono semplici. Arial e Helvetica sono caratteri senza grazie.",
+   "e": "In inglese comune: «sans» non è una parola inglese. Viene dal francese e significa «senza».",
+   "x": "Il carattere senza grazie è facile da leggere su uno schermo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Saturation",
+  "it": {
+   "t": "Saturazione",
+   "s": "Quanto è intenso e brillante un colore. Un colore con alta saturazione è vivido e puro. Un colore con bassa saturazione sembra spento e grigio.",
+   "e": "In inglese comune: «saturated» significa completamente bagnato.",
+   "x": "Un cartello stradale rosso ha un'alta saturazione. Un mattone rosso sbiadito ha una bassa saturazione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Scale",
+  "it": {
+   "t": "Scala",
+   "s": "Un rapporto che indica quanto è grande il disegno rispetto all'oggetto reale. Una scala di 1:2 significa che il disegno è la metà della dimensione reale.",
+   "e": "In inglese comune: «scale» significa una bilancia per pesare, oppure la squama di un pesce.",
+   "x": "Un pezzo è lungo 100 mm nella realtà. È disegnato lungo 50 mm, quindi la scala è 1:2."
+  }
+ },
+ {
+  "k": "Graphic Communication|Scale rule",
+  "it": {
+   "t": "Scalimetro",
+   "s": "Un righello speciale con più scale, come 1:20 o 1:50, per misurare i disegni a quelle scale.",
+   "e": "In inglese comune: «scale» può significare la squama di un pesce.",
+   "x": "Usare uno scalimetro per misurare la pianta in scala 1:50."
+  }
+ },
+ {
+  "k": "Graphic Communication|Scanner",
+  "it": {
+   "t": "Scanner",
+   "s": "Un dispositivo che trasforma un disegno su carta, uno schizzo o una fotografia in un file digitale.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Usare uno scanner per portare il disegno a mano sul computer."
+  }
+ },
+ {
+  "k": "Graphic Communication|Scene",
+  "it": {
+   "t": "Scena",
+   "s": "L'intero ambiente 3D di un render, con il modello, il suolo, lo sfondo, i materiali, le luci e la camera.",
+   "e": "In inglese comune: «scene» significa una parte di un film o di una commedia, oppure un luogo dove è successo qualcosa.",
+   "x": "Mettere il modello in una scena con uno sfondo bianco semplice."
+  }
+ },
+ {
+  "k": "Graphic Communication|Script font",
+  "it": {
+   "t": "Font script",
+   "s": "Un font che sembra una scrittura a mano con le lettere unite.",
+   "e": "In inglese comune: «script» significa il testo scritto di una commedia o di un film.",
+   "x": "Un font script su un invito è elegante, ma è difficile da leggere in paragrafi lunghi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Section",
+  "it": {
+   "t": "Sezione",
+   "s": "Un disegno che mostra l'interno di un oggetto, come se un piano di sezione lo avesse tagliato. Una linea sulla vista principale indica dove si trova il piano di sezione.",
+   "e": "In inglese comune: «section» significa una parte di qualcosa di più grande, come una sezione di un libro.",
+   "x": "Una sezione di una tazza mostra lo spessore delle pareti e lo spazio vuoto all'interno."
+  }
+ },
+ {
+  "k": "Graphic Communication|Section hatching",
+  "it": {
+   "t": "Tratteggio di sezione",
+   "s": "Linee sottili tracciate a 45 gradi su una sezione. Mostrano il materiale che il piano di sezione ha tagliato.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Il tratteggio di sezione riempie la superficie tagliata."
+  }
+ },
+ {
+  "k": "Graphic Communication|Section symbol",
+  "it": {
+   "t": "Simbolo di sezione",
+   "s": "Le frecce e le lettere, come A-A, alle estremità della linea del piano di sezione. Indicano dove si trova il taglio e in quale direzione guardare.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Il simbolo di sezione A-A indica dove si trova il piano di sezione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sectional view",
+  "it": {
+   "t": "Vista in sezione",
+   "s": "Una vista che mostra l'interno di un oggetto come se fosse stato tagliato da un piano di sezione.",
+   "e": "In inglese comune: «section» significa una parte di qualcosa.",
+   "x": "La vista in sezione mostra lo spessore delle pareti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sectioned exploded view",
+  "it": {
+   "t": "Vista esplosa in sezione",
+   "s": "Una vista esplosa in cui una parte dell'esterno è tagliata via per mostrare sia l'ordine dei pezzi sia l'interno.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "La vista esplosa in sezione mostra i pezzi all'interno dell'involucro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Serif",
+  "it": {
+   "t": "Grazia",
+   "s": "Il piccolo tratto all'estremità del tratto principale di una lettera. Times New Roman è un carattere con le grazie.",
+   "e": "In inglese comune: non è una parola di uso comune.",
+   "x": "Le lettere di un giornale hanno spesso le grazie alle estremità dei tratti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Serif font",
+  "it": {
+   "t": "Font con grazie",
+   "s": "Un font che ha le grazie, cioè piccoli tratti alle estremità delle lettere. Times New Roman è un font con grazie.",
+   "e": "In inglese comune: non è una parola di uso comune.",
+   "x": "Usare un font con grazie per il testo principale della relazione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Serif type",
+  "it": {
+   "t": "Carattere con grazie",
+   "s": "Un carattere che ha le grazie, cioè piccoli tratti alle estremità delle lettere. Times New Roman è un carattere con grazie.",
+   "e": "In inglese comune: non è una parola di uso comune.",
+   "x": "Il carattere con grazie è spesso usato per i testi lunghi nei libri."
+  }
+ },
+ {
+  "k": "Graphic Communication|Set square",
+  "it": {
+   "t": "Squadra",
+   "s": "Uno strumento da disegno a forma di triangolo con un angolo retto, usato per tracciare linee a 90, 45, 30 o 60 gradi.",
+   "e": "In inglese comune: «square» può essere una figura, oppure una piazza aperta in una città.",
+   "x": "Usare una squadra a 30-60 per tracciare gli assi isometrici."
+  }
+ },
+ {
+  "k": "Graphic Communication|Shade",
+  "it": {
+   "t": "Tono scuro",
+   "s": "Un colore a cui è stato aggiunto il nero. Il colore diventa più scuro. (Un colore a cui è stato aggiunto il bianco si chiama tono chiaro.)",
+   "e": "In inglese comune: «shade» significa un posto al riparo dal sole.",
+   "x": "Aggiungere nero a un blu vivo per ottenere un blu marino scuro. Questo è un tono scuro di blu."
+  }
+ },
+ {
+  "k": "Graphic Communication|Shadow",
+  "it": {
+   "t": "Ombra",
+   "s": "Una zona scura dove un oggetto blocca la luce. Aggiunge profondità e realismo.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Aggiungere un'ombra sotto il prodotto in modo che non sembri fluttuare."
+  }
+ },
+ {
+  "k": "Graphic Communication|Shape",
+  "it": {
+   "t": "Forma",
+   "s": "Un'area piatta e chiusa, creata da linee o curve, come un cerchio o un quadrato.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Un cerchio è una forma."
+  }
+ },
+ {
+  "k": "Graphic Communication|Shell",
+  "it": {
+   "t": "Svuotamento",
+   "s": "Una funzione CAD che svuota un solido fino a uno spessore di parete stabilito, spesso togliendo una faccia.",
+   "e": "In inglese comune: «shell» significa un rivestimento duro esterno, come il guscio di un uovo o una conchiglia.",
+   "x": "Usare lo strumento di svuotamento per rendere cava la scatola con pareti di 2 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Shell feature",
+  "it": {
+   "t": "Funzione di svuotamento",
+   "s": "Un'operazione CAD che svuota un solido, lasciando pareti di uno spessore stabilito. Si può togliere una faccia per renderlo aperto.",
+   "e": "In inglese comune: «shell» significa un rivestimento duro esterno, come il guscio di un uovo.",
+   "x": "Usare una funzione di svuotamento per rendere cava la scatola con pareti di 2 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|Side view",
+  "it": {
+   "t": "Vista laterale",
+   "s": "Un altro nome del prospetto laterale: la vista del lato di un oggetto. Nel corso, usare le parole «prospetto laterale».",
+   "e": "In inglese comune: stesso significato.",
+   "x": "La vista laterale si chiama anche prospetto laterale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Single-page format",
+  "it": {
+   "t": "Formato a pagina singola",
+   "s": "Un impaginato progettato su una sola pagina, come un poster, un volantino o una pubblicità.",
+   "e": "In inglese comune: stesso significato: una sola pagina.",
+   "x": "Un volantino è un formato a pagina singola."
+  }
+ },
+ {
+  "k": "Graphic Communication|Single-point perspective",
+  "it": {
+   "t": "Prospettiva a un punto di fuga",
+   "s": "Un disegno in prospettiva in cui una faccia è parallela al quadro. Tutte le linee che si allontanano si incontrano in un solo punto di fuga.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Una prospettiva a un punto di fuga di un corridoio ha un solo punto di fuga."
+  }
+ },
+ {
+  "k": "Graphic Communication|Site plan (Block plan)",
+  "it": {
+   "t": "Planimetria generale (planimetria del lotto)",
+   "s": "Un disegno che mostra la posizione di un edificio sul suo terreno.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "La planimetria generale mostra la casa, il giardino e la strada."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sketch",
+  "it": {
+   "t": "Schizzo",
+   "s": "Una figura 2D o un insieme di linee che è il punto di partenza di una funzione CAD.",
+   "e": "In inglese comune: «sketch» significa un disegno veloce, oppure una breve scena comica.",
+   "x": "Disegnare uno schizzo del profilo e poi estruderlo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sketch plane",
+  "it": {
+   "t": "Piano di schizzo",
+   "s": "La superficie piana scelta nel CAD 3D per disegnare un nuovo schizzo 2D.",
+   "e": "In inglese comune: «plane» significa un aeroplano.",
+   "x": "Selezionare la faccia anteriore come piano di schizzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Snap",
+  "it": {
+   "t": "Snap",
+   "s": "Nel CAD, un aiuto al disegno che fa saltare il cursore su un punto esatto, come un'estremità o un punto medio.",
+   "e": "In inglese comune: «snap» significa spezzarsi all'improvviso, oppure una fotografia veloce.",
+   "x": "Attivare lo snap in modo che la linea parta esattamente dall'angolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Society",
+  "it": {
+   "t": "Società",
+   "s": "La comunità più ampia di persone su cui influiscono la grafica, la pubblicità e la facilità d'uso delle cose.",
+   "e": "In inglese comune: «society» significa un gruppo di persone che condividono un interesse, oppure le persone in generale.",
+   "x": "La pubblicità può influire sulla società orientando ciò che le persone comprano."
+  }
+ },
+ {
+  "k": "Graphic Communication|Software",
+  "it": {
+   "t": "Software",
+   "s": "Programmi per computer, come i programmi di CAD, di DTP e di ritocco delle immagini.",
+   "e": "In inglese comune: stesso significato: programmi, non parti fisiche.",
+   "x": "Il software CAD serve a modellare il prodotto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Solid model",
+  "it": {
+   "t": "Modello solido",
+   "s": "Un modello 3D che ha un volume interno oltre all'esterno. È un oggetto solido completo.",
+   "e": "In inglese comune: «solid» significa non cavo, e non liquido.",
+   "x": "Un modello solido permette di calcolare la massa del pezzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Spatial awareness",
+  "it": {
+   "t": "Percezione spaziale",
+   "s": "La capacità di immaginare oggetti 3D, ruotarli nella mente e capire come i pezzi si incastrano.",
+   "e": "In inglese comune: «spatial» significa che riguarda lo spazio.",
+   "x": "La percezione spaziale aiuta a immaginare la pianta partendo dal prospetto."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sphere",
+  "it": {
+   "t": "Sfera",
+   "s": "Una forma 3D perfettamente rotonda. Ogni punto della superficie è alla stessa distanza dal centro.",
+   "e": "In inglese comune: stesso significato: la forma di una palla.",
+   "x": "Un pallone da calcio è una sfera."
+  }
+ },
+ {
+  "k": "Graphic Communication|Spiral",
+  "it": {
+   "t": "Spirale",
+   "s": "Una curva piatta che si avvolge attorno a un punto e se ne allontana sempre di più. Una molla in 3D si chiama elica, non spirale.",
+   "e": "In inglese comune: stesso significato: una forma che gira e rigira avvolgendosi.",
+   "x": "La molla di un orologio è una spirale piatta. Una molla a elica è un'elica."
+  }
+ },
+ {
+  "k": "Graphic Communication|Square crop",
+  "it": {
+   "t": "Ritaglio quadrato",
+   "s": "Ritagliare un'immagine in un quadrato con i lati uguali (1:1).",
+   "e": "In inglese comune: «crop» significa una pianta coltivata da un agricoltore.",
+   "x": "Usare un ritaglio quadrato per l'immagine dei social media."
+  }
+ },
+ {
+  "k": "Graphic Communication|STEP",
+  "it": {
+   "t": "STEP",
+   "s": "Un tipo di file neutro per trasferire modelli 3D di prodotti tra sistemi CAD diversi.",
+   "e": "In inglese comune: «step» significa un movimento del piede, oppure una fase di un processo.",
+   "x": "Salvare il modello come file STEP da inviare al produttore."
+  }
+ },
+ {
+  "k": "Graphic Communication|Stepped section",
+  "it": {
+   "t": "Sezione a gradini",
+   "s": "Una sezione in cui il piano di sezione cambia direzione a gradini per passare attraverso più elementi.",
+   "e": "In inglese comune: «step» significa un movimento del piede.",
+   "x": "La sezione a gradini passa attraverso due fori di profondità diverse."
+  }
+ },
+ {
+  "k": "Graphic Communication|STL file",
+  "it": {
+   "t": "File STL",
+   "s": "Un tipo di file 3D (.stl) usato per la stampa 3D. Memorizza la forma del modello come tanti piccoli triangoli.",
+   "e": "In inglese comune: non è una parola di uso comune. Si pronuncia dicendo ogni lettera in inglese.",
+   "x": "Esportare il modello come file STL da inviare alla stampante 3D."
+  }
+ },
+ {
+  "k": "Graphic Communication|Stock component",
+  "it": {
+   "t": "Componente normalizzato",
+   "s": "Un pezzo standard che si compra, come una vite, un cuscinetto o una cerniera. Si inserisce da una libreria invece di modellarlo.",
+   "e": "In inglese comune: «stock» significa merci tenute in magazzino per la vendita.",
+   "x": "Usare un componente normalizzato per la cerniera."
+  }
+ },
+ {
+  "k": "Graphic Communication|Stock model",
+  "it": {
+   "t": "Modello da catalogo",
+   "s": "Un modello 3D già pronto usato come base o come riferimento in un assieme.",
+   "e": "In inglese comune: «stock» significa merci tenute in magazzino per la vendita.",
+   "x": "Inserire nell'assieme un modello da catalogo di una vite."
+  }
+ },
+ {
+  "k": "Graphic Communication|Storyboard",
+  "it": {
+   "t": "Storyboard",
+   "s": "Una serie di piccoli disegni in ordine che mostrano le scene previste di un'animazione o di un video.",
+   "e": "In inglese comune: «storyboard» significa il piano di una storia mostrato con immagini.",
+   "x": "Disegnare uno storyboard di sei riquadri per l'animazione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Studio",
+  "it": {
+   "t": "Studio",
+   "s": "Una stanza di lavoro per la progettazione, con tavoli da disegno, computer, stampanti e altri strumenti.",
+   "e": "In inglese comune: «studio» significa un posto dove si fanno film, musica o arte.",
+   "x": "Lo studio di progettazione ha dieci computer."
+  }
+ },
+ {
+  "k": "Graphic Communication|Sub-assembly",
+  "it": {
+   "t": "Sottoassieme",
+   "s": "Un gruppo più piccolo di pezzi che è a sua volta parte di un assieme più grande.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Il motore e il cambio sono un sottoassieme della macchina."
+  }
+ },
+ {
+  "k": "Graphic Communication|Subtract",
+  "it": {
+   "t": "Sottrarre",
+   "s": "Un'operazione booleana che toglie una forma da un'altra, per esempio per fare un foro o una scanalatura.",
+   "e": "In inglese comune: stesso significato: togliere.",
+   "x": "Sottrarre il cilindro dal blocco per fare un foro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Subtract operation",
+  "it": {
+   "t": "Operazione di sottrazione",
+   "s": "Un'operazione booleana che toglie il volume di un solido da un altro.",
+   "e": "In inglese comune: stesso significato: togliere.",
+   "x": "Usare l'operazione di sottrazione per fare una scanalatura nel blocco."
+  }
+ },
+ {
+  "k": "Graphic Communication|Subtractive colour",
+  "it": {
+   "t": "Colore sottrattivo",
+   "s": "Il colore che si ottiene quando inchiostri o vernici assorbono (trattengono) una parte della luce. Più inchiostri si mescolano, più il colore è scuro.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "La stampa usa il colore sottrattivo con inchiostri ciano, magenta, giallo e nero."
+  }
+ },
+ {
+  "k": "Graphic Communication|Suppress",
+  "it": {
+   "t": "Sopprimere",
+   "s": "Spegnere per ora una funzione nella cronologia del modello. Viene conservata, così si può riattivare.",
+   "e": "In inglese comune: «to suppress» significa fermare qualcosa con la forza.",
+   "x": "Sopprimere il raccordo per vedere il modello senza di esso."
+  }
+ },
+ {
+  "k": "Graphic Communication|Surface",
+  "it": {
+   "t": "Superficie",
+   "s": "La pelle esterna di un oggetto 3D. Può essere piatta o curva.",
+   "e": "In inglese comune: «surface» significa la parte alta dell'acqua o di un tavolo.",
+   "x": "La superficie superiore del blocco è piatta."
+  }
+ },
+ {
+  "k": "Graphic Communication|Surface development",
+  "it": {
+   "t": "Sviluppo della superficie",
+   "s": "Un modello piatto delle superfici di una forma 3D, disposto come se fosse aperto, spesso per la fabbricazione.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Lo sviluppo della superficie della scatola è uno sviluppo piano."
+  }
+ },
+ {
+  "k": "Graphic Communication|Surface finish",
+  "it": {
+   "t": "Finitura superficiale",
+   "s": "L'aspetto e la sensazione al tatto di una superficie, come lucida, opaca, metallo spazzolato o plastica goffrata.",
+   "e": "In inglese comune: «finish» significa la fine di qualcosa.",
+   "x": "Scegliere una finitura superficiale opaca per l'involucro."
+  }
+ },
+ {
+  "k": "Graphic Communication|Surface generator",
+  "it": {
+   "t": "Generatrice",
+   "s": "Una linea su una superficie curva che serve a trovare punti quando si fa uno sviluppo o un'intersezione.",
+   "e": "In inglese comune: non è un'espressione di uso comune.",
+   "x": "Tracciare le generatrici sul cono per ricavare l'intersezione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Surface model",
+  "it": {
+   "t": "Modello a superfici",
+   "s": "Un modello digitale che è solo la superficie esterna di un oggetto. Può non avere un interno pieno.",
+   "e": "In inglese comune: «surface» significa lo strato superiore di qualcosa.",
+   "x": "Un modello a superfici della carrozzeria dell'auto mostra bene le curve."
+  }
+ },
+ {
+  "k": "Graphic Communication|SVG",
+  "it": {
+   "t": "SVG",
+   "s": "Un tipo di file vettoriale (.svg). Resta nitido a qualsiasi dimensione ed è usato sui siti web e nelle macchine per il taglio laser.",
+   "e": "In inglese comune: non è una parola di uso comune. Si pronuncia dicendo ogni lettera in inglese.",
+   "x": "Salvare il logo come SVG in modo che possa essere ingrandito senza perdere qualità."
+  }
+ }
+]

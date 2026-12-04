@@ -1,0 +1,263 @@
+[
+ {
+  "k": "Graphic Communication|Drawing sets",
+  "it": {
+   "t": "Serie di disegni",
+   "s": "Un gruppo di disegni che insieme mostrano un prodotto o un edificio per intero.",
+   "e": "In inglese comune: «set» può indicare un gruppo di cose che stanno insieme.",
+   "x": "La serie di disegni della lampada comprende un disegno di assieme e un disegno di ogni parte."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing flat surfaces",
+  "it": {
+   "t": "Rappresentazione di una superficie piana",
+   "s": "Sottili linee incrociate disegnate su un pezzo tondo per mostrare che una faccia è piana.",
+   "e": "Non significa far sembrare piana una superficie: è un simbolo disegnato su un pezzo tondo.",
+   "x": "Le linee incrociate sull'albero indicano una superficie piana dove si inserisce una chiave."
+  }
+ },
+ {
+  "k": "Graphic Communication|Showing a web",
+  "it": {
+   "t": "Rappresentazione di una nervatura",
+   "s": "In una sezione, una sottile parete di sostegno (nervatura) tagliata nel senso della lunghezza non è tratteggiata.",
+   "e": "In inglese comune: «web» è la tela di un ragno. Qui è una sottile parete di sostegno in un pezzo.",
+   "x": "La nervatura della staffa non è tratteggiata nella vista in sezione."
+  }
+ },
+ {
+  "k": "Graphic Communication|Partial views",
+  "it": {
+   "t": "Viste parziali",
+   "s": "Una vista che mostra solo la parte utile di un oggetto, non tutto l'oggetto.",
+   "e": "In inglese comune: «partial» significa non completo.",
+   "x": "Una vista parziale mostra solo la faccia inclinata del pezzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Digital advertising",
+  "it": {
+   "t": "Pubblicità digitale",
+   "s": "Pubblicità che compaiono sugli schermi, come siti web, app e social media.",
+   "e": "In inglese comune: «digital» significa che usa computer o schermi.",
+   "x": "Un banner pubblicitario su un sito di notizie è pubblicità digitale."
+  }
+ },
+ {
+  "k": "Graphic Communication|Internet advertising",
+  "it": {
+   "t": "Pubblicità su internet",
+   "s": "Pubblicità mostrate online, come banner, finestre pop-up e video pubblicitari.",
+   "e": "In inglese comune: «the internet» è la rete mondiale di computer.",
+   "x": "Un video pubblicitario parte prima di un filmato su un sito di video."
+  }
+ },
+ {
+  "k": "Graphic Communication|Graphics in society",
+  "it": {
+   "t": "La grafica nella società",
+   "s": "Il modo in cui la grafica, come pubblicità e segnali, influenza le persone e il mondo intorno a loro.",
+   "e": "In inglese comune: «society» significa tutte le persone che vivono insieme in un luogo.",
+   "x": "I segnali stradali aiutano a proteggere le persone: è un esempio di grafica nella società."
+  }
+ },
+ {
+  "k": "Graphic Communication|Section (Printing)",
+  "it": {
+   "t": "Segnatura (stampa)",
+   "s": "Un foglio stampato piegato in un gruppo di pagine.",
+   "e": "In inglese comune: «section» è una parte di qualcosa, come una sezione di un libro o uno spicchio d'arancia. Nella stampa, una «section» è un foglio stampato piegato.",
+   "x": "Lo stampatore ha piegato il foglio in una segnatura di otto pagine."
+  }
+ },
+ {
+  "k": "Practical Woodworking|G clamp",
+  "it": {
+   "t": "Morsetto a C",
+   "s": "Un morsetto a forma di C. Si gira la vite per tenere stretto il legno.",
+   "e": "In inglese comune: «clamp» tiene le cose strette. La «G» descrive la sua forma.",
+   "x": "Usare un morsetto a C per tenere fermo il giunto incollato mentre asciuga."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Band clamp",
+  "it": {
+   "t": "Morsetto a nastro",
+   "s": "Una cinghia che gira intorno a un telaio e si stringe per tenerlo insieme mentre la colla asciuga.",
+   "e": "In inglese comune: «band» è una striscia di materiale, o un gruppo di musicisti.",
+   "x": "Un morsetto a nastro tiene insieme i quattro lati di una cornice."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Knifing and notching",
+  "it": {
+   "t": "Tracciatura a coltello e tacca",
+   "s": "Segnare una linea con un coltello, poi tagliare una piccola scanalatura a V in modo che la sega parta esattamente nel punto giusto.",
+   "e": "In inglese comune: «notch» è un piccolo taglio o un livello su una scala.",
+   "x": "Ha tracciato la linea della spalla con il coltello e ha fatto una tacca prima di segare il tenone."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Squareness",
+  "it": {
+   "t": "Squadratura",
+   "s": "Quanto esattamente due bordi si incontrano a 90°. Si controlla con una squadra.",
+   "e": "In inglese comune: «square» è una forma con quattro lati uguali. Qui la squadratura indica un angolo retto esatto.",
+   "x": "Ha controllato la squadratura della testata con una squadra."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Granny's tooth",
+  "it": {
+   "t": "Pialletto per incavi",
+   "s": "Un utensile a mano con una piccola lama che rende il fondo di una scanalatura piano e di profondità uniforme.",
+   "e": "In inglese comune: non è una parte del corpo. Il nome è un vecchio soprannome dell'utensile.",
+   "x": "Usare il pialletto per incavi per rendere piano il fondo dell'incavo."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Turning blank",
+  "it": {
+   "t": "Pezzo grezzo per tornitura",
+   "s": "Un pezzo di legno preparato per essere lavorato al tornio.",
+   "e": "In inglese comune: «blank» significa vuoto.",
+   "x": "Piallare gli spigoli del pezzo grezzo per tornitura prima di metterlo sul tornio."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Twist drill bit",
+  "it": {
+   "t": "Punta elicoidale",
+   "s": "Una punta da trapano con scanalature a spirale che fa fori rotondi.",
+   "e": "In inglese comune: «to twist» significa girare. Qui descrive la forma a spirale.",
+   "x": "Una punta elicoidale fa il foro per la vite."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Tee halving joint",
+  "it": {
+   "t": "Giunto a metà legno a T",
+   "s": "Un giunto a forma di T in cui ogni pezzo ha metà dello spessore asportata, così i pezzi combaciano a filo.",
+   "e": "In inglese comune: «tee» è la lettera T, o un supporto usato nel golf.",
+   "x": "Un giunto a metà legno a T unisce il traverso al centro della gamba."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Corner halving joint",
+  "it": {
+   "t": "Giunto a metà legno ad angolo",
+   "s": "Un giunto in cui due pezzi si incontrano in un angolo, ognuno con metà dello spessore asportata.",
+   "e": "In inglese comune: «corner» è il punto in cui due bordi si incontrano.",
+   "x": "Il giunto a metà legno ad angolo unisce i due traversi superiori del telaio."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Machine vice",
+  "it": {
+   "t": "Morsa per macchina",
+   "s": "Una morsa robusta fissata alla tavola di una macchina. Tiene fermo il metallo mentre viene tagliato o forato.",
+   "e": "In inglese comune: «vice» può anche significare una cattiva abitudine.",
+   "x": "Bloccare la barra nella morsa per macchina prima di forare."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Through hole",
+  "it": {
+   "t": "Foro passante",
+   "s": "Un foro che attraversa completamente il materiale.",
+   "e": "In inglese comune: «hole» è un vuoto. «Through» significa da un lato all'altro.",
+   "x": "Un foro passante lascia passare il bullone attraverso la piastra."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Twist drill bit",
+  "it": {
+   "t": "Punta elicoidale",
+   "s": "Una punta da trapano con scanalature a spirale che fa fori rotondi.",
+   "e": "In inglese comune: «to twist» significa girare. Qui descrive la forma a spirale.",
+   "x": "Una punta elicoidale fa il foro per la vite."
+  }
+ },
+ {
+  "k": "Engineering Science|Pitch circle diameter",
+  "it": {
+   "t": "Diametro primitivo",
+   "s": "La misura della circonferenza immaginaria a metà altezza dei denti di un ingranaggio, usata per misurare gli ingranaggi.",
+   "e": "In inglese comune: «pitch» può indicare l'altezza di un suono, o un discorso di vendita.",
+   "x": "Due ingranaggi si accoppiano correttamente quando le loro circonferenze primitive si toccano."
+  }
+ },
+ {
+  "k": "Graphic Communication|Blueprint",
+  "it": {
+   "t": "Cianografia",
+   "s": "Un disegno tecnico, tradizionalmente con linee bianche su carta blu, che mostra come fare o costruire qualcosa.",
+   "e": "In inglese comune: «blueprint» può indicare un piano dettagliato o un'idea per qualcosa.",
+   "x": "Il costruttore ha lavorato sulla cianografia dell'ampliamento."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ray tracing",
+  "it": {
+   "t": "Ray tracing",
+   "s": "Un modo per il computer di creare immagini realistiche seguendo i percorsi della luce.",
+   "e": "In inglese comune: «ray» è un raggio di luce e «tracing» significa seguire una linea.",
+   "x": "Il ray tracing fa sembrare il vetro trasparente, con riflessi reali."
+  }
+ },
+ {
+  "k": "Graphic Communication|Projection line",
+  "it": {
+   "t": "Linea di proiezione",
+   "s": "Una linea sottile che unisce lo stesso punto in due viste diverse di un disegno.",
+   "e": "In inglese comune: «projection» può indicare una previsione sul futuro, o la proiezione di un film su uno schermo.",
+   "x": "Le linee di proiezione collegano la vista frontale alla pianta."
+  }
+ },
+ {
+  "k": "Graphic Communication|Engineering drawing",
+  "it": {
+   "t": "Disegno tecnico",
+   "s": "Un disegno che dice a chi lo realizza esattamente come fare un pezzo, con misure e note.",
+   "e": "In inglese comune: «drawing» può essere uno schizzo o un'immagine.",
+   "x": "Il disegno tecnico mostra il diametro del foro e la sua tolleranza."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dimension",
+  "it": {
+   "t": "Quota",
+   "s": "Una misura su un disegno, come lunghezza, larghezza o diametro.",
+   "e": "In inglese comune: «dimension» può anche indicare un aspetto, come in «a new dimension».",
+   "x": "La quota indica che la piastra è lunga 80 mm."
+  }
+ },
+ {
+  "k": "Graphic Communication|BSI (British Standards Institute)",
+  "it": {
+   "t": "BSI (British Standards Institute)",
+   "s": "L'ente britannico che scrive le regole condivise per disegni e prodotti.",
+   "e": "In inglese comune: «standard» può indicare un livello di qualità.",
+   "x": "Il disegno segue la norma BSI per i tipi di linea e le quote."
+  }
+ },
+ {
+  "k": "Graphic Communication|Architecture",
+  "it": {
+   "t": "Architettura",
+   "s": "Progettare edifici e disegnarne le piante.",
+   "e": "In inglese comune: «architecture» può anche indicare lo stile degli edifici, o la struttura di un sistema informatico.",
+   "x": "Uno studente di architettura ha disegnato le piante della biblioteca."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD modelling",
+  "it": {
+   "t": "Modellazione CAD",
+   "s": "Creare un modello 3D al computer, di solito disegnando uno schizzo e poi estrudendolo.",
+   "e": "In inglese comune: «modelling» può indicare indossare vestiti per una foto, o costruire un piccolo modello a mano.",
+   "x": "Nella modellazione CAD si estrude lo schizzo per creare un blocco."
+  }
+ }
+]

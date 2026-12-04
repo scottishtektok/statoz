@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Full exploded view",
+"term": "Full exploded view",
+"simple": "An exploded view where every part is pulled apart along its line of assembly.",
+"everyday": "In everyday English: exploded means blew up.",
+"example": "A full exploded view shows every screw."
+},
+{
+"k": "Graphic Communication|Full section",
+"term": "Full section",
+"simple": "A sectional view made by a cutting plane that passes all the way through the object.",
+"everyday": "In everyday English: a section is one part of something.",
+"example": "The full section cuts through the whole box."
+},
+{
+"k": "Graphic Communication|Full size",
+"term": "Full size",
+"simple": "Drawing an object at its real size, at a scale of 1:1.",
+"everyday": "Same as everyday English.",
+"example": "The part is drawn full size."
+},
+{
+"k": "Graphic Communication|Full-size scale",
+"term": "Full-size scale",
+"simple": "A scale where the drawing is the same size as the real object (1:1).",
+"everyday": "Same as everyday English.",
+"example": "A full-size scale is 1:1."
+},
+{
+"k": "Graphic Communication|General dimensioning",
+"term": "General dimensioning",
+"simple": "Using dimension lines, values, symbols and conventions to show the size of a part.",
+"everyday": "Not an everyday phrase.",
+"example": "General dimensioning shows the sizes of the whole drawing."
+},
+{
+"k": "Graphic Communication|General tolerance",
+"term": "General tolerance",
+"simple": "A stated allowed variation that applies to all dimensions without their own tolerance.",
+"everyday": "In everyday English: tolerance means patience.",
+"example": "A general tolerance of ±0.5 mm is in the title block."
+},
+{
+"k": "Graphic Communication|Geometric form",
+"term": "Geometric form",
+"simple": "A 3D solid shape, such as a cube, cylinder, cone, pyramid or sphere.",
+"everyday": "Not an everyday phrase.",
+"example": "A cylinder is a geometric form."
+},
+{
+"k": "Graphic Communication|Geometric shape",
+"term": "Geometric shape",
+"simple": "A flat 2D shape, such as a circle, triangle or square.",
+"everyday": "Not an everyday phrase.",
+"example": "A triangle is a geometric shape."
+},
+{
+"k": "Graphic Communication|Glyph",
+"term": "Glyph",
+"simple": "One single character shape in a typeface, such as a letter, a number or a symbol.",
+"everyday": "Not an everyday word.",
+"example": "The ampersand (&) is a glyph in the typeface."
+},
+{
+"k": "Graphic Communication|Gradient fill",
+"term": "Gradient fill",
+"simple": "A smooth change from one colour into another across a shape or background.",
+"everyday": "Not an everyday phrase. A gradient is also the steepness of a slope.",
+"example": "The sky has a gradient fill from dark blue to light blue."
+},
+{
+"k": "Graphic Communication|Graphic awareness",
+"term": "Graphic awareness",
+"simple": "Understanding how elements, layout and colour affect the message of a graphic.",
+"everyday": "Not an everyday phrase.",
+"example": "Graphic awareness helps you choose a clear colour."
+},
+{
+"k": "Graphic Communication|Graphic communication",
+"term": "Graphic communication",
+"simple": "Using drawings, diagrams, type and digital media to share technical, commercial or creative information.",
+"everyday": "Not an everyday phrase.",
+"example": "A map is a form of graphic communication."
+},
+{
+"k": "Graphic Communication|Graphic communication standards",
+"term": "Graphic communication standards",
+"simple": "Agreed rules, such as BS 8888, that make drawings clear and the same everywhere.",
+"everyday": "Not an everyday phrase.",
+"example": "The drawing follows graphic communication standards."
+},
+{
+"k": "Graphic Communication|Graphic communication technology",
+"term": "Graphic communication technology",
+"simple": "The software, CAD/CAM tools and printing equipment used in graphic communication.",
+"everyday": "Not an everyday phrase.",
+"example": "CAD software is graphic communication technology."
+},
+{
+"k": "Graphic Communication|Graphic display",
+"term": "Graphic display",
+"simple": "A presentation board, poster or screen layout that shows design work.",
+"everyday": "Not an everyday phrase.",
+"example": "The graphic display shows the drawings and the rendering."
+},
+{
+"k": "Graphic Communication|Graphic form",
+"term": "Graphic form",
+"simple": "The style or type chosen to present information, such as an orthographic drawing, a poster or a diagram.",
+"everyday": "Not an everyday phrase.",
+"example": "The graphic form is an exploded view."
+},
+{
+"k": "Graphic Communication|Graphic item",
+"term": "Graphic item",
+"simple": "One visual element on a page, such as a heading, a text frame or a photograph.",
+"everyday": "Not an everyday phrase.",
+"example": "The logo is a graphic item."
+},
+{
+"k": "Graphic Communication|Graphic media",
+"term": "Graphic media",
+"simple": "The materials and tools used to make graphics, such as pencils, markers, paper, CAD and DTP.",
+"everyday": "In everyday English: media means news, television and websites.",
+"example": "Marker is a graphic media."
+},
+{
+"k": "Graphic Communication|Graphic type",
+"term": "Graphic type",
+"simple": "A category of graphic, such as preliminary, production, promotional or informational.",
+"everyday": "Not an everyday phrase.",
+"example": "A poster is a promotional graphic type."
+},
+{
+"k": "Graphic Communication|Graphics tablet",
+"term": "Graphics tablet",
+"simple": "A flat pad with a pen. You draw on it and the drawing appears on the screen.",
+"everyday": "Same as everyday English: a tablet can also be a small computer or a pill.",
+"example": "Use a graphics tablet to sketch freehand."
+},
+{
+"k": "Graphic Communication|Grid",
+"term": "Grid",
+"simple": "A framework of non-printing lines used to line up columns, margins and graphics.",
+"everyday": "In everyday English: a pattern of squares, or the electricity network.",
+"example": "Use a three-column grid to place the text and pictures."
+},
+{
+"k": "Graphic Communication|Grid structure",
+"term": "Grid structure",
+"simple": "The planned arrangement of columns, rows, margins and gutters that organises a layout.",
+"everyday": "Not an everyday phrase.",
+"example": "The magazine uses a four-column grid structure."
+},
+{
+"k": "Graphic Communication|Guide",
+"term": "Guide",
+"simple": "A non-printing line that you drag onto the page to line up objects.",
+"everyday": "In everyday English: a person who shows you around a place.",
+"example": "Drag a guide to mark where the margin is."
+},
+{
+"k": "Graphic Communication|Handle",
+"term": "Handle",
+"simple": "A small square on the edge of a selected frame or shape. You drag it to change the size.",
+"everyday": "In everyday English: the part of a door or cup that you hold.",
+"example": "Drag a corner handle to make the picture bigger."
+},
+{
+"k": "Graphic Communication|Hardware",
+"term": "Hardware",
+"simple": "The physical parts of a computer system, such as the monitor, mouse and scanner.",
+"everyday": "In everyday English: tools and metal items sold in a shop.",
+"example": "The mouse and the monitor are hardware."
+},
+{
+"k": "Graphic Communication|Hazard",
+"term": "Hazard",
+"simple": "Something that could hurt you, such as a trailing cable, glare or a sharp craft knife.",
+"everyday": "Same as everyday English: a danger.",
+"example": "A trailing cable is a hazard."
+},
+{
+"k": "Graphic Communication|Header",
+"term": "Header",
+"simple": "A line of text or a page number at the top of a page. It is repeated on every page.",
+"everyday": "In everyday English: hitting a ball with your head.",
+"example": "The header shows the title of the magazine on every page."
+},
+{
+"k": "Graphic Communication|Heading",
+"term": "Heading",
+"simple": "A line of text above a section, in larger or bolder type. It tells the reader what the section is about.",
+"everyday": "Same as everyday English: a title above a piece of writing.",
+"example": "The heading is 24 pt bold."
+},
+{
+"k": "Graphic Communication|Helix",
+"term": "Helix",
+"simple": "A 3D curve that winds round an axis at a steady pitch, like a spring or a screw thread.",
+"everyday": "Not an everyday word.",
+"example": "Sweep a circle along a helix to model a spring."
+},
+{
+"k": "Graphic Communication|Hidden detail",
+"term": "Hidden detail",
+"simple": "Dashed lines that show edges or features that you cannot see in that view.",
+"everyday": "Not an everyday phrase.",
+"example": "The dashed lines are hidden detail."
+}
+]

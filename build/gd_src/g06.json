@@ -1,0 +1,212 @@
+[
+{
+"k": "Engineering Science|Double-acting cylinder",
+"term": "Double-acting cylinder",
+"simple": "A cylinder where air pushes the piston out and then pushes it back in.",
+"everyday": "In everyday English: a cylinder is a tube shape.",
+"example": "A double-acting cylinder uses air for both movements."
+},
+{
+"k": "Engineering Science|Efficiency",
+"term": "Efficiency",
+"simple": "How much of the energy put in gives useful output. It is often shown as a percentage.",
+"everyday": "Same as everyday English: working well without waste.",
+"example": "The motor has an efficiency of 80%."
+},
+{
+"k": "Engineering Science|Equilibrant",
+"term": "Equilibrant",
+"simple": "A force the same size as the resultant but in the opposite direction. It balances the other forces.",
+"everyday": "Not an everyday word.",
+"example": "The equilibrant stops the object from moving."
+},
+{
+"k": "Engineering Science|Feedback",
+"term": "Feedback",
+"simple": "Information about the output that is sent back to the input to change what happens next.",
+"everyday": "In everyday English: comments on your work.",
+"example": "The sensor gives feedback to the controller."
+},
+{
+"k": "Engineering Science|Free-body diagram",
+"term": "Free-body diagram",
+"simple": "A simple sketch of one part showing all the forces on it, including support reactions.",
+"everyday": "Not an everyday phrase.",
+"example": "The free-body diagram of the beam shows two reactions and a point load."
+},
+{
+"k": "Engineering Science|Idler gear",
+"term": "Idler gear",
+"simple": "A gear between two gears that changes the direction of turning but not the gear ratio.",
+"everyday": "In everyday English: an idler is a lazy person.",
+"example": "An idler gear makes both gears turn the same way."
+},
+{
+"k": "Engineering Science|Input",
+"term": "Input",
+"simple": "In your course, a signal or energy that goes into a system, such as a switch or a sensor signal.",
+"everyday": "Same as everyday English: what you put in.",
+"example": "The light sensor is the input."
+},
+{
+"k": "Engineering Science|Microcontroller",
+"term": "Microcontroller",
+"simple": "A small computer on one chip that reads inputs and controls outputs.",
+"everyday": "Not an everyday word.",
+"example": "The microcontroller turns the motor on."
+},
+{
+"k": "Engineering Science|Moment",
+"term": "Moment",
+"simple": "The turning effect of a force. Moment = force x perpendicular distance.",
+"everyday": "In everyday English: a very short time.",
+"example": "A spanner gives a moment of 20 Nm."
+},
+{
+"k": "Engineering Science|Output",
+"term": "Output",
+"simple": "In your course, the signal or action that comes out of a system, such as a lamp or a motor.",
+"everyday": "Same as everyday English: what comes out.",
+"example": "The motor is the output."
+},
+{
+"k": "Engineering Science|Pawl and ratchet",
+"term": "Pawl and ratchet",
+"simple": "A toothed wheel and a catch that lets the wheel turn one way only.",
+"everyday": "Not an everyday word.",
+"example": "A ratchet spanner works with a pawl."
+},
+{
+"k": "Engineering Science|Power",
+"term": "Power",
+"simple": "How fast energy is used or work is done. It is measured in watts.",
+"everyday": "In everyday English: strength or control.",
+"example": "A 60 W lamp uses 60 joules each second."
+},
+{
+"k": "Engineering Science|Process",
+"term": "Process",
+"simple": "The action in a system that changes the input into the output.",
+"everyday": "In everyday English: a series of steps.",
+"example": "The microcontroller is the process."
+},
+{
+"k": "Engineering Science|Reaction force",
+"term": "Reaction force",
+"simple": "The force from a support that balances the loads.",
+"everyday": "In everyday English: a reaction is how you respond.",
+"example": "Each end of the beam has a reaction force."
+},
+{
+"k": "Engineering Science|Relay",
+"term": "Relay",
+"simple": "An electric switch that uses a small current to switch a larger current.",
+"everyday": "Not an everyday word.",
+"example": "A relay lets a small circuit switch a motor."
+},
+{
+"k": "Engineering Science|Sankey diagram",
+"term": "Sankey diagram",
+"simple": "A diagram with arrows. The width of each arrow shows how much energy is useful or lost.",
+"everyday": "Not an everyday word.",
+"example": "The Sankey diagram shows 80% useful energy and 20% heat loss."
+},
+{
+"k": "Engineering Science|Saturation (Transistor / Op-amp)",
+"term": "Saturation (Transistor / Op-amp)",
+"simple": "When a transistor is fully on, or an op-amp output is at its maximum voltage.",
+"everyday": "In everyday English: completely full of water.",
+"example": "The transistor is in saturation when the lamp is at full brightness."
+},
+{
+"k": "Engineering Science|Shuttle valve (OR gate)",
+"term": "Shuttle valve (OR gate)",
+"simple": "An air valve with two inlets and one outlet. Air from either inlet reaches the outlet. It is an OR function.",
+"everyday": "In everyday English: a shuttle is a bus or a spacecraft.",
+"example": "A shuttle valve lets either button start the cylinder."
+},
+{
+"k": "Engineering Science|Single-acting cylinder",
+"term": "Single-acting cylinder",
+"simple": "A cylinder where air pushes the piston out and a spring pushes it back.",
+"everyday": "In everyday English: a cylinder is a tube shape.",
+"example": "A single-acting cylinder has one air port."
+},
+{
+"k": "Engineering Science|Strain",
+"term": "Strain",
+"simple": "How much a material stretches compared with its original length.",
+"everyday": "In everyday English: to strain is to try very hard.",
+"example": "A strain of 0.01 means a 1% stretch."
+},
+{
+"k": "Engineering Science|Stress",
+"term": "Stress",
+"simple": "The force on a material divided by its area.",
+"everyday": "In everyday English: feeling worried.",
+"example": "Stress = force divided by area."
+},
+{
+"k": "Engineering Science|Subroutine",
+"term": "Subroutine",
+"simple": "A small program stored separately and called when needed by the main program.",
+"everyday": "Not an everyday word.",
+"example": "The subroutine flashes the LED."
+},
+{
+"k": "Engineering Science|Subsystem",
+"term": "Subsystem",
+"simple": "A smaller system that is part of a larger system.",
+"everyday": "Not an everyday phrase.",
+"example": "A sensor is a subsystem of the alarm."
+},
+{
+"k": "Engineering Science|System",
+"term": "System",
+"simple": "Parts that work together to do a job.",
+"everyday": "Same as everyday English.",
+"example": "A heating system has a sensor, a controller and a boiler."
+},
+{
+"k": "Engineering Science|Torque",
+"term": "Torque",
+"simple": "The turning force on a shaft. It is measured in newton metres.",
+"everyday": "Not an everyday word.",
+"example": "The motor gives a torque of 5 Nm."
+},
+{
+"k": "Engineering Science|Transducer",
+"term": "Transducer",
+"simple": "A device that changes one kind of energy or signal into another.",
+"everyday": "Not an everyday word.",
+"example": "A microphone is a transducer."
+},
+{
+"k": "Engineering Science|Ultimate tensile strength (UTS)",
+"term": "Ultimate tensile strength (UTS)",
+"simple": "The highest pulling stress a material can take before it breaks.",
+"everyday": "In everyday English: ultimate means the greatest.",
+"example": "Steel has a high UTS."
+},
+{
+"k": "Engineering Science|Unidirectional restrictor",
+"term": "Unidirectional restrictor",
+"simple": "An air valve that slows the air one way and lets it flow freely the other way.",
+"everyday": "Not an everyday phrase.",
+"example": "The restrictor slows the outstroke of the cylinder."
+},
+{
+"k": "Engineering Science|Velocity ratio",
+"term": "Velocity ratio",
+"simple": "The distance the effort moves divided by the distance the load moves.",
+"everyday": "In everyday English: velocity means speed.",
+"example": "A velocity ratio of 4 means the effort moves 4 times as far."
+},
+{
+"k": "Engineering Science|Voltage",
+"term": "Voltage",
+"simple": "The push that drives current round a circuit. It is measured in volts.",
+"everyday": "Not an everyday word.",
+"example": "The battery voltage is 9 V."
+}
+]

@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Mirror",
+"it": {
+"t": "Specchio",
+"s": "Un comando che crea una copia esatta di una forma dall'altra parte di una linea o di un piano, come un riflesso.",
+"e": "In inglese comune: un pezzo di vetro che mostra il tuo riflesso («mirror»).",
+"x": "Specchiare il lato sinistro dello schizzo per ottenere il lato destro."
+}
+},
+{
+"k": "Graphic Communication|Mirror feature",
+"it": {
+"t": "Funzione speculare",
+"s": "Un'operazione CAD che crea una copia di una funzione riflessa rispetto a un piano o a una linea.",
+"e": "In inglese comune: un «mirror» è un pezzo di vetro che mostra il tuo riflesso.",
+"x": "Usare la funzione speculare per copiare il foro sull'altro lato."
+}
+},
+{
+"k": "Graphic Communication|Model",
+"it": {
+"t": "Modello",
+"s": "Una versione digitale 3D di un oggetto, oppure un oggetto fisico di prova. Serve a provare e a mostrare un progetto.",
+"e": "In inglese comune: una persona che mostra i vestiti, o una piccola copia di qualcosa («model»).",
+"x": "Costruire un modello della sedia con il cartoncino."
+}
+},
+{
+"k": "Graphic Communication|Model space",
+"it": {
+"t": "Spazio modello",
+"s": "L'area della CAD dove si crea il modello nella sua dimensione reale.",
+"e": "In inglese comune: lo spazio per una persona o un giocattolo («model»).",
+"x": "Realizzare il pezzo nello spazio modello in scala reale, poi disporre le viste sul foglio da disegno."
+}
+},
+{
+"k": "Graphic Communication|Modelling edit",
+"it": {
+"t": "Modifica del modello",
+"s": "Cambiare una funzione già presente nel modello, per esempio la profondità di un'estrusione o il raggio di un raccordo.",
+"e": "Non è un'espressione comune.",
+"x": "Fare una modifica del modello per portare lo spessore della piastra da 5 mm a 8 mm."
+}
+},
+{
+"k": "Graphic Communication|Modelling feature",
+"it": {
+"t": "Funzione di modellazione",
+"s": "Un'operazione 3D, come estrusione, rivoluzione, loft, sweep, foro, guscio o raccordo, che costruisce un pezzo digitale.",
+"e": "Non è un'espressione comune.",
+"x": "L'estrusione è una funzione di modellazione."
+}
+},
+{
+"k": "Graphic Communication|Modelling history tree",
+"it": {
+"t": "Albero della cronologia di modellazione",
+"s": "Un elenco sul lato dello schermo che mostra ogni schizzo e ogni funzione nell'ordine in cui sono stati creati.",
+"e": "In inglese comune: un albero è una pianta («tree»).",
+"x": "Fare clic su un elemento dell'albero della cronologia di modellazione per modificarlo."
+}
+},
+{
+"k": "Graphic Communication|Modelling plan",
+"it": {
+"t": "Piano di modellazione",
+"s": "Un elenco pianificato di schizzi e funzioni, in ordine, che servirà a costruire un modello.",
+"e": "Non è un'espressione comune.",
+"x": "Il piano di modellazione inizia con un rettangolo estruso di 20 mm."
+}
+},
+{
+"k": "Graphic Communication|Modelling tree",
+"it": {
+"t": "Albero di modellazione",
+"s": "Un elenco di schizzi, funzioni e operazioni nell'ordine in cui sono stati creati.",
+"e": "In inglese comune: un albero è una pianta («tree»).",
+"x": "Fare clic con il tasto destro sulla funzione nell'albero di modellazione per modificarla."
+}
+},
+{
+"k": "Graphic Communication|Monitor",
+"it": {
+"t": "Monitor",
+"s": "Uno schermo usato per vedere i modelli CAD, gli impaginati DTP e le prove colore.",
+"e": "In inglese comune: tenere sotto controllo qualcosa con attenzione («monitor»).",
+"x": "Calibrare il monitor in modo che i colori siano corretti."
+}
+},
+{
+"k": "Graphic Communication|Multi-page format",
+"it": {
+"t": "Formato multipagina",
+"s": "Un impaginato con più pagine collegate, come una rivista o un opuscolo. Usa pagine master e una griglia.",
+"e": "Come nell'inglese comune: più di una pagina.",
+"x": "Una rivista è un formato multipagina."
+}
+},
+{
+"k": "Graphic Communication|Network",
+"it": {
+"t": "Rete",
+"s": "Computer collegati tra loro in modo che le persone possano condividere file, librerie e spazio di archiviazione.",
+"e": "In inglese comune: un gruppo di persone o di cose collegate («network»).",
+"x": "Salvare il file sulla rete della scuola."
+}
+},
+{
+"k": "Graphic Communication|Nominal size",
+"it": {
+"t": "Dimensione nominale",
+"s": "La dimensione di base su un disegno, per esempio 6 mm, prima di aggiungere la tolleranza.",
+"e": "In inglese comune: «nominal» può voler dire molto piccolo.",
+"x": "La dimensione nominale del foro è di 20 mm."
+}
+},
+{
+"k": "Graphic Communication|Nutritional traffic light label",
+"it": {
+"t": "Etichetta nutrizionale a semaforo",
+"s": "Un'etichetta sulla confezione di un alimento che usa verde, giallo e rosso per mostrare i livelli di grassi, zuccheri e sale.",
+"e": "Non è un'espressione comune.",
+"x": "L'etichetta a semaforo rossa mostra che l'alimento è ricco di zuccheri."
+}
+},
+{
+"k": "Graphic Communication|Oblique drawing",
+"it": {
+"t": "Disegno obliquo",
+"s": "Un metodo di disegno 3D che mostra la faccia anteriore in vera forma, con le linee di profondità che vanno indietro in obliquo.",
+"e": "In inglese comune: «oblique» vuol dire non dritto.",
+"x": "Un disegno obliquo mantiene i cerchi della faccia anteriore come cerchi."
+}
+},
+{
+"k": "Graphic Communication|Oblique projection",
+"it": {
+"t": "Proiezione obliqua",
+"s": "Un metodo di disegno in cui la faccia anteriore è mostrata in vera forma e la profondità va indietro in obliquo.",
+"e": "In inglese comune: «oblique» vuol dire non dritto.",
+"x": "Una proiezione obliqua mostra la parte anteriore dell'armadio in vera forma."
+}
+},
+{
+"k": "Graphic Communication|Oblique view",
+"it": {
+"t": "Vista obliqua",
+"s": "Un disegno 3D che mostra la faccia anteriore in vera forma e le linee di profondità a 45 gradi.",
+"e": "In inglese comune: indiretto, non dritto («oblique»).",
+"x": "La vista obliqua mostra la parte anteriore dell'armadio senza deformazione."
+}
+},
+{
+"k": "Graphic Communication|Off-set lithography",
+"it": {
+"t": "Litografia offset",
+"s": "Un metodo di stampa per un gran numero di copie. L'inchiostro passa da quattro lastre di stampa (CMYK) a dei caucciù di gomma, poi alla carta.",
+"e": "In inglese comune: «offset» vuol dire bilanciare una cosa con un'altra.",
+"x": "I giornali e le riviste sono stampati in litografia offset."
+}
+},
+{
+"k": "Graphic Communication|Offset",
+"it": {
+"t": "Offset",
+"s": "Un comando CAD che crea una copia parallela di una linea, o una copia di una curva con lo stesso centro, a una distanza stabilita.",
+"e": "In inglese comune: bilanciare una cosa con un'altra («offset»).",
+"x": "Applicare un offset di 2 mm al contorno per mostrare lo spessore della parete."
+}
+},
+{
+"k": "Graphic Communication|One-point perspective",
+"it": {
+"t": "Prospettiva a un punto di fuga",
+"s": "Un disegno in prospettiva in cui tutte le linee che si allontanano si incontrano in un solo punto di fuga.",
+"e": "In inglese comune: una «perspective» è un punto di vista.",
+"x": "Una prospettiva a un punto di fuga di un corridoio mostra un solo punto di fuga."
+}
+},
+{
+"k": "Graphic Communication|Opacity",
+"it": {
+"t": "Opacità",
+"s": "La quantità di luce che un oggetto blocca. Un'opacità bassa vuol dire che si vede attraverso.",
+"e": "Non è una parola comune. «Opaque» vuol dire che non si vede attraverso.",
+"x": "Impostare l'opacità della forma al 50 per cento."
+}
+},
+{
+"k": "Graphic Communication|Open web joist",
+"it": {
+"t": "Travetto a traliccio",
+"s": "Una trave di solaio o di tetto fatta con un telaio di legno e diagonali di metallo al posto di un'anima piena.",
+"e": "Non è un'espressione comune.",
+"x": "Un travetto a traliccio lascia passare i tubi."
+}
+},
+{
+"k": "Graphic Communication|Ordnance Survey (OS) map",
+"it": {
+"t": "Mappa dell'Ordnance Survey (OS)",
+"s": "La mappa ufficiale della Gran Bretagna, realizzata dall'agenzia nazionale di cartografia, chiamata Ordnance Survey.",
+"e": "Non è un'espressione comune.",
+"x": "La planimetria del sito si basa su una mappa dell'Ordnance Survey."
+}
+},
+{
+"k": "Graphic Communication|Orientate",
+"it": {
+"t": "Orientare",
+"s": "Ruotare un modello o una vista in modo che una faccia scelta guardi verso l'osservatore.",
+"e": "Come nell'inglese comune: posizionarsi («orientate»).",
+"x": "Orientare il modello in modo che la faccia anteriore sia il prospetto."
+}
+},
+{
+"k": "Graphic Communication|Orphan",
+"it": {
+"t": "Riga orfana",
+"s": "La prima riga di un paragrafo rimasta da sola in fondo a una pagina o a una colonna. Va evitata.",
+"e": "In inglese comune: un bambino i cui genitori sono morti («orphan»).",
+"x": "La prima riga del paragrafo è sola in fondo alla colonna. È una riga orfana."
+}
+},
+{
+"k": "Graphic Communication|Orthographic projection",
+"it": {
+"t": "Proiezione ortogonale",
+"s": "Un modo di mostrare un oggetto 3D con viste piane, disegnate ad angolo retto tra loro, come il prospetto e la pianta.",
+"e": "Non è una parola comune.",
+"x": "La proiezione ortogonale mostra la forma esatta e le dimensioni del pezzo."
+}
+},
+{
+"k": "Graphic Communication|Orthographic sketch",
+"it": {
+"t": "Schizzo ortogonale",
+"s": "Un disegno a mano libera o con gli strumenti che mostra un oggetto con viste allineate.",
+"e": "Non è una parola comune.",
+"x": "Fare uno schizzo ortogonale della pianta e del prospetto."
+}
+},
+{
+"k": "Graphic Communication|Orthographic view",
+"it": {
+"t": "Vista ortogonale",
+"s": "Una vista piana di un oggetto in proiezione ortogonale. Nel tuo corso le viste si chiamano prospetto, pianta e prospetto laterale.",
+"e": "Non è una parola comune.",
+"x": "La pianta è una vista ortogonale dall'alto."
+}
+},
+{
+"k": "Graphic Communication|Output",
+"it": {
+"t": "Output",
+"s": "Il disegno finito, il rendering, il PDF o la stampa 3D che un sistema informatico produce.",
+"e": "Come nell'inglese comune: ciò che viene prodotto.",
+"x": "L'output è un disegno stampato in A3."
+}
+},
+{
+"k": "Graphic Communication|Output device",
+"it": {
+"t": "Dispositivo di output",
+"s": "Un hardware che mostra o produce informazioni provenienti da un computer, come un monitor, una stampante o un plotter.",
+"e": "Non è un'espressione comune.",
+"x": "Una stampante è un dispositivo di output."
+}
+},
+{
+"k": "Graphic Communication|Oversized (OS) paper",
+"it": {
+"t": "Carta sovradimensionata (OS)",
+"s": "Carta più grande del formato finale della pagina. Lo stampatore ci stampa l'abbondanza, i segni di taglio e i segni di registro, poi la rifila. La SRA3 si usa per l'A3.",
+"e": "In inglese comune: «oversized» vuol dire troppo grande.",
+"x": "Un manifesto A3 è stampato su carta SRA3 per avere spazio per l'abbondanza e i segni di taglio."
+}
+},
+{
+"k": "Graphic Communication|Page orientation",
+"it": {
+"t": "Orientamento della pagina",
+"s": "Il fatto che la pagina sia verticale (ritratto) oppure orizzontale (paesaggio).",
+"e": "In inglese comune: «orientation» può essere la direzione in cui si guarda.",
+"x": "Cambiare l'orientamento della pagina in orizzontale."
+}
+},
+{
+"k": "Graphic Communication|Page size",
+"it": {
+"t": "Formato della pagina",
+"s": "La dimensione della pagina, per esempio A4, A3 o A5.",
+"e": "Non è un'espressione comune.",
+"x": "Impostare il formato della pagina su A4."
+}
+},
+{
+"k": "Graphic Communication|Paper",
+"it": {
+"t": "Carta",
+"s": "Fogli usati per disegnare o stampare, nei formati ISO A e di grammature diverse (g/m²).",
+"e": "Come nell'inglese comune.",
+"x": "Stampare il disegno su carta A3."
+}
+},
+{
+"k": "Graphic Communication|Paperless office",
+"it": {
+"t": "Ufficio senza carta",
+"s": "Un modo di lavorare in cui i disegni e i documenti si condividono sui computer invece che su carta.",
+"e": "Non è un'espressione comune.",
+"x": "Un ufficio senza carta fa risparmiare carta e stampa."
+}
+},
+{
+"k": "Graphic Communication|Parabola",
+"it": {
+"t": "Parabola",
+"s": "Una curva che si ottiene quando un piano taglia un cono parallelamente al suo lato inclinato.",
+"e": "Non è una parola comune.",
+"x": "La sezione di un'antenna parabolica è una parabola."
+}
+},
+{
+"k": "Graphic Communication|Parallel",
+"it": {
+"t": "Parallelo",
+"s": "Linee o facce che sono sempre alla stessa distanza tra loro e non si incontrano mai.",
+"e": "Come nell'inglese comune.",
+"x": "I bordi superiore e inferiore del rettangolo sono paralleli."
+}
+},
+{
+"k": "Graphic Communication|Parallel dimensioning",
+"it": {
+"t": "Quotatura in parallelo",
+"s": "Mettere più quote una accanto all'altra. Tutte partono dalla stessa linea.",
+"e": "Non è un'espressione comune.",
+"x": "La quotatura in parallelo misura tutti i fori dal bordo sinistro."
+}
+},
+{
+"k": "Graphic Communication|Parametric modelling",
+"it": {
+"t": "Modellazione parametrica",
+"s": "Creare un modello le cui dimensioni e i cui collegamenti sono controllati da valori modificabili. Quando si cambia un valore, il modello si aggiorna.",
+"e": "Non è un'espressione comune. Un «parameter» è un valore che può cambiare.",
+"x": "Cambiare il diametro del foro da 8 mm a 10 mm e tutto il modello si aggiorna."
+}
+},
+{
+"k": "Graphic Communication|Part section",
+"it": {
+"t": "Sezione locale",
+"s": "Una sezione in cui solo una piccola zona viene asportata per mostrare un dettaglio all'interno.",
+"e": "In inglese comune: «part» è un pezzo di qualcosa.",
+"x": "La sezione locale mostra il bullone dentro il foro."
+}
+},
+{
+"k": "Graphic Communication|Partial cut",
+"it": {
+"t": "Spaccato parziale",
+"s": "Togliere solo una parte di un modello o di una vista per mostrare il dettaglio all'interno mantenendo l'esterno.",
+"e": "Non è un'espressione comune.",
+"x": "Uno spaccato parziale mostra la vite dentro l'involucro."
+}
+},
+{
+"k": "Graphic Communication|Partial section",
+"it": {
+"t": "Sezione parziale",
+"s": "Una sezione che mostra solo una parte scelta, asportata per mostrare il dettaglio all'interno.",
+"e": "In inglese comune: «partial» vuol dire non completo.",
+"x": "La sezione parziale mostra solo la filettatura della vite."
+}
+},
+{
+"k": "Graphic Communication|Paste",
+"it": {
+"t": "Incollare",
+"s": "Mettere testo, immagini o forme copiati o tagliati in un impaginato.",
+"e": "In inglese comune: un composto molle e appiccicoso, come la colla («paste»).",
+"x": "Copiare il logo e incollarlo sulla pagina successiva."
+}
+},
+{
+"k": "Graphic Communication|PCD",
+"it": {
+"t": "PCD",
+"s": "Diametro della circonferenza primitiva («pitch circle diameter»). Il diametro di una circonferenza immaginaria che passa per i centri di una corona di fori.",
+"e": "Non è una parola comune. Si dice pronunciando ogni lettera.",
+"x": "I quattro fori dei bulloni sono su un PCD di 50 mm."
+}
+},
+{
+"k": "Graphic Communication|PDF",
+"it": {
+"t": "PDF",
+"s": "Portable Document Format. Un tipo di file che mantiene lo stesso impaginato su qualsiasi dispositivo.",
+"e": "Non è una parola comune. Si dice pronunciando ogni lettera.",
+"x": "Salvare il disegno come PDF da inviare al cliente."
+}
+},
+{
+"k": "Graphic Communication|Pencil",
+"it": {
+"t": "Matita",
+"s": "Uno strumento da disegno con una mina di diverse durezze, da dura (H) a morbida (B).",
+"e": "Come nell'inglese comune.",
+"x": "Usare una matita dura H per le linee di costruzione."
+}
+},
+{
+"k": "Graphic Communication|Perpendicular",
+"it": {
+"t": "Perpendicolare",
+"s": "Che si incontra o si incrocia esattamente a 90 gradi.",
+"e": "Non è una parola comune.",
+"x": "Il muro è perpendicolare alla base."
+}
+},
+{
+"k": "Graphic Communication|Perpendicular constraint",
+"it": {
+"t": "Vincolo di perpendicolarità",
+"s": "Una regola di schizzo che mantiene due linee a 90 gradi tra loro.",
+"e": "In inglese comune: un «constraint» è un limite.",
+"x": "Applicare un vincolo di perpendicolarità tra le due linee."
+}
+},
+{
+"k": "Graphic Communication|Perspective",
+"it": {
+"t": "Prospettiva",
+"s": "Un metodo di disegno che mostra la profondità con linee che vanno verso uno o più punti di fuga.",
+"e": "In inglese comune: un punto di vista, o un'opinione («perspective»).",
+"x": "Un disegno in prospettiva fa sembrare che la strada vada molto lontano."
+}
+},
+{
+"k": "Graphic Communication|Perspective convergence",
+"it": {
+"t": "Convergenza prospettica",
+"s": "Linee parallele che sembrano incontrarsi in un punto di fuga in un disegno in prospettiva.",
+"e": "Non è un'espressione comune.",
+"x": "I binari della ferrovia mostrano la convergenza prospettica."
+}
+},
+{
+"k": "Graphic Communication|Perspective drawing",
+"it": {
+"t": "Disegno in prospettiva",
+"s": "Un disegno 3D realistico in cui le linee parallele che si allontanano sembrano incontrarsi in un punto di fuga.",
+"e": "In inglese comune: un punto di vista o un'opinione («perspective»).",
+"x": "Un disegno in prospettiva della stanza mostra come appare a un osservatore."
+}
+},
+{
+"k": "Graphic Communication|Pictorial view",
+"it": {
+"t": "Vista pittorica",
+"s": "Un disegno in stile 3D che mostra tre facce di un oggetto, come un disegno isometrico, obliquo, planometrico o in prospettiva.",
+"e": "In inglese comune: che ha a che fare con le immagini («pictorial»).",
+"x": "Un disegno isometrico è una vista pittorica."
+}
+},
+{
+"k": "Graphic Communication|Pivot window",
+"it": {
+"t": "Finestra a bilico",
+"s": "Una finestra che si apre ruotando attorno a un punto al centro dei suoi lati.",
+"e": "In inglese comune: ruotare attorno a un punto («pivot»).",
+"x": "La finestra a bilico ruota sul suo centro."
+}
+},
+{
+"k": "Graphic Communication|Pixel",
+"it": {
+"t": "Pixel",
+"s": "Il quadratino di colore più piccolo di un'immagine raster.",
+"e": "Non è una parola comune.",
+"x": "L'immagine è larga 800 pixel."
+}
+},
+{
+"k": "Graphic Communication|Pixel density (PPI)",
+"it": {
+"t": "Densità di pixel (PPI)",
+"s": "Il numero di pixel in un pollice. Più pixel per pollice ci sono, più l'immagine è nitida.",
+"e": "Non è un'espressione comune.",
+"x": "Un'immagine da stampare deve avere 300 pixel per pollice."
+}
+},
+{
+"k": "Graphic Communication|Placeholder text",
+"it": {
+"t": "Testo segnaposto",
+"s": "Un testo provvisorio inserito in una cornice di testo per mostrare il carattere, l'allineamento e la disposizione in colonne prima che il testo vero sia pronto.",
+"e": "In inglese comune: un «placeholder» è qualcosa che tiene il posto di un'altra cosa.",
+"x": "Usare un testo segnaposto per provare l'impaginato."
+}
+},
+{
+"k": "Graphic Communication|Plan",
+"it": {
+"t": "Pianta",
+"s": "Una vista piana di un oggetto o di un edificio presa esattamente dall'alto, come se si guardasse dal soffitto. Mostra la forma sul pavimento.",
+"e": "In inglese comune: un'idea di ciò che si farà («plan»).",
+"x": "La pianta di un'aula mostra i muri, la porta e i banchi visti dall'alto."
+}
+},
+{
+"k": "Graphic Communication|Plan view",
+"it": {
+"t": "Vista in pianta",
+"s": "Un altro nome per la pianta: la vista che guarda dritto verso il basso dall'alto. Nel corso si usa la parola pianta.",
+"e": "Come nell'inglese comune.",
+"x": "La vista in pianta si chiama anche pianta."
+}
+},
+{
+"k": "Graphic Communication|Plane",
+"it": {
+"t": "Piano (superficie piana)",
+"s": "Una superficie piana in un programma CAD. Si sceglie prima un piano, per esempio il piano frontale, poi si disegna sopra lo schizzo 2D.",
+"e": "In inglese comune: un aeroplano, o un attrezzo per lisciare il legno («plane»).",
+"x": "Selezionare il piano frontale, disegnarci sopra un cerchio, poi estrudere il cerchio per fare un cilindro."
+}
+},
+{
+"k": "Graphic Communication|Plane surface",
+"it": {
+"t": "Superficie piana",
+"s": "Una superficie completamente piatta su un solido.",
+"e": "In inglese comune: un «plane» è un aeroplano.",
+"x": "La parte superiore di un cubo è una superficie piana."
+}
+},
+{
+"k": "Graphic Communication|Planning department",
+"it": {
+"t": "Ufficio urbanistica",
+"s": "L'ufficio del comune che decide se un edificio può essere costruito.",
+"e": "Come nell'inglese comune.",
+"x": "L'ufficio urbanistica controlla la planimetria del sito."
+}
+},
+{
+"k": "Graphic Communication|Planometric drawing",
+"it": {
+"t": "Disegno planometrico",
+"s": "Un disegno 3D realizzato a partire da una pianta ruotata di un certo angolo, con linee verticali proiettate verso l'alto. Si usa spesso per gli edifici.",
+"e": "Non è una parola comune.",
+"x": "Un disegno planometrico mostra le stanze di una casa viste dall'alto."
+}
+},
+{
+"k": "Graphic Communication|Planometric projection",
+"it": {
+"t": "Proiezione planometrica",
+"s": "Un metodo di disegno che mostra una vista in pianta con linee verticali proiettate verso l'alto.",
+"e": "Non è una parola comune.",
+"x": "Una proiezione planometrica mostra in 3D la disposizione delle stanze."
+}
+},
+{
+"k": "Graphic Communication|Planometric view",
+"it": {
+"t": "Vista planometrica",
+"s": "Una vista 3D realizzata a partire da una pianta ruotata di un certo angolo, con linee verticali proiettate verso l'alto.",
+"e": "Non è una parola comune.",
+"x": "La vista planometrica mostra la disposizione dell'officina."
+}
+},
+{
+"k": "Graphic Communication|Plotter",
+"it": {
+"t": "Plotter",
+"s": "Una grande stampante che stampa disegni di grandi dimensioni, come i fogli A1 e A0.",
+"e": "Non è una parola comune.",
+"x": "L'architetto stampa la planimetria del sito con un plotter."
+}
+},
+{
+"k": "Graphic Communication|PNG",
+"it": {
+"t": "PNG",
+"s": "Un tipo di file (.png) che mantiene tutti i dettagli e può avere lo sfondo trasparente. È adatto ai loghi.",
+"e": "Non è una parola comune. Si dice pronunciando ogni lettera, oppure «ping».",
+"x": "Salvare il logo come PNG in modo che lo sfondo sia trasparente."
+}
+},
+{
+"k": "Graphic Communication|Point of sale (POS)",
+"it": {
+"t": "Punto vendita (POS)",
+"s": "Il posto in un negozio dove le persone pagano. Si usa per espositori e confezioni progettati per essere visti lì.",
+"e": "Non è un'espressione comune.",
+"x": "Un espositore da punto vendita è messo accanto alla cassa."
+}
+},
+{
+"k": "Graphic Communication|Portrait",
+"it": {
+"t": "Verticale",
+"s": "Una pagina più alta che larga. È verticale.",
+"e": "In inglese comune: un dipinto o una fotografia di una persona («portrait», in italiano «ritratto»).",
+"x": "La lettera è impostata con orientamento verticale."
+}
+},
+{
+"k": "Graphic Communication|Pre-flight",
+"it": {
+"t": "Preflight",
+"s": "Il controllo di un file digitale prima che vada in tipografia. Si controlla che i caratteri, le immagini, l'abbondanza, i segni di taglio e i colori siano corretti.",
+"e": "In inglese comune: prima di un volo in aeroplano («pre-flight»).",
+"x": "Fare il preflight del file per controllare che tutti i caratteri siano inclusi."
+}
+},
+{
+"k": "Graphic Communication|Pre-press",
+"it": {
+"t": "Prestampa",
+"s": "Il lavoro fatto tra la fine del progetto e l'inizio della stampa, per esempio separare i colori in CMYK e realizzare le lastre di stampa.",
+"e": "Non è una parola comune.",
+"x": "La prestampa si assicura che i file siano pronti per la tipografia."
+}
+},
+{
+"k": "Graphic Communication|Pre-press proof",
+"it": {
+"t": "Prova di prestampa",
+"s": "Una stampa di prova fatta prima della tiratura finale. Si controllano l'impaginato, il testo e il colore per trovare gli errori.",
+"e": "Non è un'espressione comune.",
+"x": "Il cliente controlla la prova di prestampa e la firma."
+}
+},
+{
+"k": "Graphic Communication|Preliminary graphic",
+"it": {
+"t": "Grafico preliminare",
+"s": "Uno schizzo a mano libera, una miniatura o una bacheca d'ispirazione fatti all'inizio per esplorare idee.",
+"e": "In inglese comune: «preliminary» vuol dire che viene per primo.",
+"x": "Una miniatura è un grafico preliminare."
+}
+},
+{
+"k": "Graphic Communication|Preliminary graphics",
+"it": {
+"t": "Grafici preliminari",
+"s": "Grafici realizzati all'inizio per esplorare e sviluppare idee in risposta a un brief.",
+"e": "In inglese comune: «preliminary» vuol dire che viene per primo.",
+"x": "Gli schizzi in miniatura sono grafici preliminari."
+}
+},
+{
+"k": "Graphic Communication|Presentation",
+"it": {
+"t": "Presentazione",
+"s": "Mostrare un progetto finito a un cliente o a un pubblico con disegni, rendering o modelli.",
+"e": "In inglese comune: tenere un discorso («presentation»).",
+"x": "La presentazione mostra il rendering del prodotto."
+}
+},
+{
+"k": "Graphic Communication|Primitive",
+"it": {
+"t": "Primitiva",
+"s": "Una forma 3D di base, già pronta, come un cubo o un cilindro, usata come punto di partenza.",
+"e": "In inglese comune: molto semplice o molto antico («primitive»).",
+"x": "Iniziare con una primitiva parallelepipedo, poi tagliarla per darle forma."
+}
+},
+{
+"k": "Graphic Communication|Printer",
+"it": {
+"t": "Stampante",
+"s": "Una macchina che stampa testo e grafica digitali su carta o su un altro materiale.",
+"e": "Come nell'inglese comune.",
+"x": "Una stampante laser stampa la prova."
+}
+},
+{
+"k": "Graphic Communication|Prism",
+"it": {
+"t": "Prisma",
+"s": "Un solido con due basi uguali e parallele e lati piatti che le uniscono.",
+"e": "In inglese comune: una forma di vetro che separa la luce nei colori («prism»).",
+"x": "Un prisma triangolare ha due basi a forma di triangolo."
+}
+},
+{
+"k": "Graphic Communication|Product",
+"it": {
+"t": "Prodotto",
+"s": "Un oggetto fabbricato o una pubblicazione realizzati per rispondere a un bisogno.",
+"e": "Come nell'inglese comune: qualcosa che viene fabbricato e venduto.",
+"x": "Il prodotto è una nuova bottiglia d'acqua."
+}
+},
+{
+"k": "Graphic Communication|Production graphic",
+"it": {
+"t": "Grafico di produzione",
+"s": "Un disegno dettagliato, come una vista ortogonale quotata o una sezione, usato per fabbricare o costruire il prodotto.",
+"e": "In inglese comune: «production» vuol dire fabbricare qualcosa.",
+"x": "Il prospetto quotato è un grafico di produzione."
+}
+},
+{
+"k": "Graphic Communication|Production graphics",
+"it": {
+"t": "Grafici di produzione",
+"s": "Grafici che mostrano le informazioni necessarie per fabbricare o produrre un progetto.",
+"e": "In inglese comune: «production» vuol dire fabbricare qualcosa.",
+"x": "Un disegno ortogonale con le quote è un grafico di produzione."
+}
+},
+{
+"k": "Graphic Communication|Profile",
+"it": {
+"t": "Profilo",
+"s": "Un contorno 2D chiuso disegnato in CAD, prima di essere estruso, rivoluzionato o fatto scorrere lungo un percorso.",
+"e": "In inglese comune: la vista laterale di un viso, o la descrizione di una persona («profile»).",
+"x": "Disegnare il profilo della sezione, poi estruderlo."
+}
+},
+{
+"k": "Graphic Communication|Project edge",
+"it": {
+"t": "Proietta spigolo",
+"s": "Un comando CAD che copia gli spigoli di un modello esistente su un piano di schizzo per usarli come linee di riferimento.",
+"e": "In inglese comune: un «project» è un lavoro pianificato.",
+"x": "Proiettare lo spigolo della faccia sul nuovo piano di schizzo."
+}
+},
+{
+"k": "Graphic Communication|Projected geometry",
+"it": {
+"t": "Geometria proiettata",
+"s": "Spigoli o facce di un pezzo esistente copiati sul piano di schizzo attuale per servire da riferimento.",
+"e": "Non è un'espressione comune.",
+"x": "La geometria proiettata mostra lo spigolo della faccia sottostante."
+}
+},
+{
+"k": "Graphic Communication|Projection",
+"it": {
+"t": "Proiezione",
+"s": "Un metodo per trasferire punti e spigoli da un oggetto 3D su un disegno piano.",
+"e": "In inglese comune: una previsione, o il fatto di mostrare un'immagine su un muro («projection»).",
+"x": "Le linee di proiezione uniscono il prospetto alla pianta."
+}
+},
+{
+"k": "Graphic Communication|Projection symbol",
+"it": {
+"t": "Simbolo di proiezione",
+"s": "Un simbolo normalizzato su un disegno che indica se si tratta di una proiezione nel primo diedro o nel terzo diedro.",
+"e": "Non è un'espressione comune.",
+"x": "Il simbolo di proiezione si trova nel cartiglio."
+}
+},
+{
+"k": "Graphic Communication|Promotional activity",
+"it": {
+"t": "Attività promozionale",
+"s": "Azioni che fanno pubblicità a un prodotto, come manifesti, volantini, confezioni e rivestimenti di veicoli.",
+"e": "Non è un'espressione comune. Una «promotion» è una pubblicità o un'offerta speciale.",
+"x": "Una campagna di manifesti è un'attività promozionale."
+}
+},
+{
+"k": "Graphic Communication|Promotional display",
+"it": {
+"t": "Espositore promozionale",
+"s": "Una disposizione visiva che fa pubblicità a un prodotto o a un evento.",
+"e": "In inglese comune: «promotion» vuol dire pubblicità.",
+"x": "La vetrina di un negozio è un espositore promozionale."
+}
+},
+{
+"k": "Graphic Communication|Promotional graphic",
+"it": {
+"t": "Grafica promozionale",
+"s": "Una grafica accattivante, come un manifesto, una confezione o una pubblicità, creata per promuovere un prodotto.",
+"e": "In inglese comune: «promotion» vuol dire pubblicità.",
+"x": "Il manifesto è una grafica promozionale."
+}
+},
+{
+"k": "Graphic Communication|Promotional graphics",
+"it": {
+"t": "Grafica promozionale",
+"s": "Grafiche che promuovono o presentano un prodotto, un servizio o un'idea a un pubblico.",
+"e": "In inglese comune: «promotion» vuol dire pubblicità.",
+"x": "Un manifesto è una grafica promozionale."
+}
+},
+{
+"k": "Graphic Communication|Proof",
+"it": {
+"t": "Prova di stampa",
+"s": "Una stampa di prova che si controlla per trovare gli errori prima della tiratura finale.",
+"e": "In inglese comune: la prova che qualcosa è vero («proof»).",
+"x": "Stampare una prova e controllare l'ortografia prima della tiratura completa."
+}
+},
+{
+"k": "Graphic Communication|Proportion",
+"it": {
+"t": "Proporzione",
+"s": "La dimensione di una parte rispetto a un'altra parte o all'insieme.",
+"e": "In inglese comune: una parte di un tutto, come una percentuale («proportion»).",
+"x": "Il logo è ben proporzionato rispetto al manifesto."
+}
+},
+{
+"k": "Graphic Communication|Proposal",
+"it": {
+"t": "Proposta",
+"s": "Un'idea di progetto mostrata con schizzi, modelli CAD e note per spiegare come risolve il brief.",
+"e": "In inglese comune: un suggerimento, o il chiedere a qualcuno di sposarsi («proposal»).",
+"x": "La proposta comprende un rendering e una sezione."
+}
+},
+{
+"k": "Graphic Communication|Protocol",
+"it": {
+"t": "Protocollo",
+"s": "Un insieme di regole concordate per dare un nome, archiviare e formattare i file di progetto condivisi.",
+"e": "In inglese comune: le regole ufficiali di comportamento («protocol»).",
+"x": "Il protocollo dice che ogni nome di file deve contenere la data."
+}
+},
+{
+"k": "Graphic Communication|Protractor",
+"it": {
+"t": "Rapportatore",
+"s": "Uno strumento a semicerchio graduato in gradi. Serve a misurare e a tracciare gli angoli.",
+"e": "Non è una parola comune.",
+"x": "Usare un rapportatore per tracciare un angolo di 60 gradi."
+}
+},
+{
+"k": "Graphic Communication|Proximity",
+"it": {
+"t": "Prossimità",
+"s": "Mettere gli elementi vicini tra loro per mostrare che stanno insieme.",
+"e": "In inglese comune: l'essere vicino a qualcosa («proximity»).",
+"x": "La fotografia e la sua didascalia sono vicine tra loro, grazie alla prossimità."
+}
+},
+{
+"k": "Graphic Communication|Publication",
+"it": {
+"t": "Pubblicazione",
+"s": "Un'opera stampata o digitale di più pagine, come una rivista, un opuscolo o un libro.",
+"e": "Come nell'inglese comune.",
+"x": "Una rivista è una pubblicazione."
+}
+},
+{
+"k": "Graphic Communication|Pull quote",
+"it": {
+"t": "Citazione in evidenza",
+"s": "Una frase breve e importante presa dall'articolo e stampata in caratteri grandi per attirare l'attenzione del lettore.",
+"e": "Non è un'espressione comune.",
+"x": "Una citazione in evidenza in corsivo grande è posta tra le due colonne."
+}
+},
+{
+"k": "Graphic Communication|Purpose",
+"it": {
+"t": "Finalità",
+"s": "Il motivo per cui si crea una grafica: preliminare (esplorare), di produzione (fabbricare), promozionale (fare pubblicità) o informativa (informare).",
+"e": "Come nell'inglese comune: il motivo di qualcosa.",
+"x": "La finalità del manifesto è fare pubblicità al concerto."
+}
+},
+{
+"k": "Graphic Communication|Pyramid",
+"it": {
+"t": "Piramide",
+"s": "Un solido 3D con una base poligonale piatta e lati triangolari che si incontrano in un punto in alto.",
+"e": "Come nell'inglese comune: la forma delle piramidi egizie.",
+"x": "Una piramide a base quadrata ha quattro facce triangolari e una base quadrata."
+}
+},
+{
+"k": "Graphic Communication|Radial array",
+"it": {
+"t": "Serie polare",
+"s": "Una disposizione CAD che ripete una funzione attorno a un punto centrale o a un asse.",
+"e": "In inglese comune: un «array» è un gruppo di cose.",
+"x": "Fare una serie polare di otto fori attorno al centro."
+}
+}
+]

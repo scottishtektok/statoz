@@ -1,0 +1,657 @@
+{
+ "Practical Woodworking|Abrasion": {
+  "simple": "Rubbing a surface with something rough, such as glasspaper, to smooth it.",
+  "everyday": "In everyday English: a scrape on skin.",
+  "example": "Abrasion removes the marks left by the plane."
+ },
+ "Practical Woodworking|Adjusting lever": {
+  "simple": "The part of a plane that moves the cutting iron sideways to level the blade.",
+  "everyday": "In everyday English: a lever is a bar you push to move something.",
+  "example": "Move the adjusting lever to make the cut level."
+ },
+ "Practical Woodworking|Band saw": {
+  "simple": "A machine saw with a long loop of toothed steel that runs round two wheels. It cuts curves.",
+  "everyday": "In everyday English: a band is also a group of musicians.",
+  "example": "Use the band saw to cut a curve in the board."
+ },
+ "Practical Woodworking|Belt sander": {
+  "simple": "A machine with a moving loop of sandpaper that quickly smooths wood.",
+  "everyday": "In everyday English: a belt holds up trousers.",
+  "example": "The belt sander smooths the table top."
+ },
+ "Practical Woodworking|Bench hook": {
+  "simple": "A flat board that hooks onto the edge of the bench. It holds wood still while you saw it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Put the wood against the bench hook and saw."
+ },
+ "Practical Woodworking|Bench vice": {
+  "simple": "A tool fixed to the bench. Its jaws hold the wood tightly.",
+  "everyday": "In everyday English: a vice is a bad habit.",
+  "example": "Hold the wood in the bench vice."
+ },
+ "Practical Woodworking|Between-centres turning": {
+  "simple": "Turning wood on a lathe with the wood held between two points, the headstock and the tailstock.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Table legs are made by between-centres turning."
+ },
+ "Practical Woodworking|Bevel-edged chisel": {
+  "simple": "A chisel with sloping sides so it can reach into corners.",
+  "everyday": "In everyday English: a chisel is a tool for carving stone.",
+  "example": "Use a bevel-edged chisel to clean out a corner."
+ },
+ "Practical Woodworking|Biscuit joint": {
+  "simple": "A joint where a flat oval piece of wood (biscuit) fits into slots in two boards. Glue makes it swell and hold.",
+  "everyday": "In everyday English: a biscuit is something you eat.",
+  "example": "Use biscuit joints to join two boards edge to edge."
+ },
+ "Practical Woodworking|Block plane": {
+  "simple": "A small plane used for end grain, edges and small surfaces.",
+  "everyday": "In everyday English: a plane is also an aeroplane.",
+  "example": "Use a block plane to trim the end of the board."
+ },
+ "Practical Woodworking|Blockboard": {
+  "simple": "A thick board with strips of wood in the middle and thin wood on the outside.",
+  "everyday": "Not an everyday word.",
+  "example": "Blockboard is used for a strong shelf."
+ },
+ "Practical Woodworking|Bradawl": {
+  "simple": "A small pointed tool that makes a starting hole for a screw.",
+  "everyday": "Not an everyday word.",
+  "example": "Make a hole with a bradawl before you screw."
+ },
+ "Practical Woodworking|Bridle joint": {
+  "simple": "A joint where a slot in one piece takes a tongue on the end of another piece.",
+  "everyday": "In everyday English: a bridle is part of a horse's harness.",
+  "example": "A bridle joint is used for a frame corner."
+ },
+ "Practical Woodworking|Bull-nose plane": {
+  "simple": "A short plane with the front blade close to the front. It can plane close to a corner.",
+  "everyday": "In everyday English: a bull is a male cow.",
+  "example": "Use a bull-nose plane to clean up inside a rebate."
+ },
+ "Practical Woodworking|Cap iron": {
+  "simple": "A metal part that sits on the blade of a plane. It controls the shaving.",
+  "everyday": "In everyday English: a cap is a hat or a lid.",
+  "example": "Fit the cap iron close to the edge of the blade."
+ },
+ "Practical Woodworking|Carcase construction": {
+  "simple": "Making a box shape from panels joined together, such as a cupboard.",
+  "everyday": "In everyday English: a carcass is the body of a dead animal.",
+  "example": "A drawer unit uses carcase construction."
+ },
+ "Practical Woodworking|Cedar": {
+  "simple": "A softwood that smells nice and lasts well outdoors.",
+  "everyday": "Not an everyday word.",
+  "example": "Cedar is used for garden sheds."
+ },
+ "Practical Woodworking|Chipboard": {
+  "simple": "A board made from small chips of wood stuck together with glue and pressed.",
+  "everyday": "In everyday English: a chip is a small piece, or a French fry.",
+  "example": "Cheap flat-pack furniture is made from chipboard."
+ },
+ "Practical Woodworking|Combination plane": {
+  "simple": "A plane with many different cutters, used to make grooves and shapes.",
+  "everyday": "In everyday English: a combination is a mix.",
+  "example": "Use a combination plane to cut a moulding."
+ },
+ "Practical Woodworking|Coping saw": {
+  "simple": "A saw with a thin blade in a frame. It cuts curves.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a coping saw to cut a curve."
+ },
+ "Practical Woodworking|Corner rebate joint": {
+  "simple": "A corner joint where one piece has a step cut in the edge to take the other piece.",
+  "everyday": "In everyday English: a rebate is a refund of money.",
+  "example": "A drawer back can use a corner rebate joint."
+ },
+ "Practical Woodworking|Countersink bit": {
+  "simple": "A drill bit that makes a cone-shaped hole so the screw head sits flush.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a countersink bit so the screw head is flat."
+ },
+ "Practical Woodworking|Cramping blocks (Scrap blocks)": {
+  "simple": "Small pieces of scrap wood between the cramp and your work. They stop the cramp from marking the surface.",
+  "everyday": "In everyday English: a block is a lump of wood.",
+  "example": "Put cramping blocks under the G-cramp to stop dents."
+ },
+ "Practical Woodworking|Cross halving joint": {
+  "simple": "A joint where two pieces cross. Half the thickness is removed from each piece so they sit flat.",
+  "everyday": "In everyday English: halving means dividing by two.",
+  "example": "A cross halving joint is used in a lattice."
+ },
+ "Practical Woodworking|Cross-cut saw": {
+  "simple": "A saw with teeth for cutting across the grain.",
+  "everyday": "In everyday English: a cross is an X shape, or an angry person.",
+  "example": "Use a cross-cut saw to cut the board to length."
+ },
+ "Practical Woodworking|Cupping / Warping": {
+  "simple": "When a board bends because it dries unevenly. Cupping is bending across the width.",
+  "everyday": "In everyday English: a cup is for a drink.",
+  "example": "The board shows cupping, so it is not flat."
+ },
+ "Practical Woodworking|Cutting gauge": {
+  "simple": "A tool with a small knife blade. It marks a line along or across the grain.",
+  "everyday": "In everyday English: a gauge is a measuring tool.",
+  "example": "Use a cutting gauge to mark a line across the grain."
+ },
+ "Practical Woodworking|Cutting iron": {
+  "simple": "The sharp blade in a plane that cuts thin shavings.",
+  "everyday": "In everyday English: iron is a metal, or a tool for pressing clothes.",
+  "example": "Sharpen the cutting iron on a stone."
+ },
+ "Practical Woodworking|Cutting list": {
+  "simple": "A list of all the parts you need, with sizes and numbers.",
+  "everyday": "In everyday English: a list of things.",
+  "example": "The cutting list says four legs, 400 mm long."
+ },
+ "Practical Woodworking|Danish oil": {
+  "simple": "A thin oil that soaks into the wood. It protects it and shows the grain.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Wipe Danish oil on the table with a cloth."
+ },
+ "Practical Woodworking|Diametric dimension": {
+  "simple": "A measurement on a drawing that shows the diameter of a circle.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The diametric dimension of the dowel is 10 mm."
+ },
+ "Practical Woodworking|Dip coating": {
+  "simple": "A finish where an item is dipped into a liquid coating and lifted out.",
+  "everyday": "In everyday English: to dip is to put something quickly into a liquid.",
+  "example": "A tool handle can be dip coated."
+ },
+ "Practical Woodworking|Disc sander": {
+  "simple": "A machine with a round spinning sandpaper disc.",
+  "everyday": "In everyday English: a disc is a flat circle.",
+  "example": "Use a disc sander to smooth a curved edge."
+ },
+ "Practical Woodworking|Dovetail halving": {
+  "simple": "A halving joint with angled sides that stops the two pieces from pulling apart.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A dovetail halving joint holds a frame together."
+ },
+ "Practical Woodworking|Dovetail joint": {
+  "simple": "A strong joint with wedge-shaped tails and pins that lock together.",
+  "everyday": "Not an everyday word.",
+  "example": "Drawers often have dovetail joints."
+ },
+ "Practical Woodworking|Dovetail template": {
+  "simple": "A guide for marking the angle of a dovetail.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use the dovetail template to mark the tails."
+ },
+ "Practical Woodworking|Dowel": {
+  "simple": "A short round wooden pin that lines up and strengthens a joint.",
+  "everyday": "Not an everyday word.",
+  "example": "Push a dowel into the hole with glue."
+ },
+ "Practical Woodworking|Dowel joint": {
+  "simple": "A joint where round wooden pins fit into holes in both pieces.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A dowel joint joins the rail to the leg."
+ },
+ "Practical Woodworking|Dowel rod": {
+  "simple": "A long wooden round stick that is cut into dowels.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Cut the dowel rod into 30 mm lengths."
+ },
+ "Practical Woodworking|Dry cramping": {
+  "simple": "Putting the joint together with cramps and no glue to check that it fits.",
+  "everyday": "In everyday English: dry means not wet.",
+  "example": "Do a dry cramp before gluing."
+ },
+ "Practical Woodworking|Epoxy resin": {
+  "simple": "A strong two-part glue. You mix two liquids and it sets hard.",
+  "everyday": "Not an everyday word.",
+  "example": "Mix the epoxy resin and spread it on the joint."
+ },
+ "Practical Woodworking|Faceplate turning": {
+  "simple": "Turning wood on a lathe where the wood is screwed to a flat plate. It is used for bowls.",
+  "everyday": "In everyday English: a face is the front of your head.",
+  "example": "A bowl is made by faceplate turning."
+ },
+ "Practical Woodworking|Finishing": {
+  "simple": "Putting a coating on the surface of the wood to protect it and make it look good.",
+  "everyday": "In everyday English: ending something.",
+  "example": "Finishing includes sanding and varnishing."
+ },
+ "Practical Woodworking|Firmer chisel": {
+  "simple": "A strong chisel with a square cross-section for general use.",
+  "everyday": "In everyday English: firm means hard, and firmer means more firm.",
+  "example": "Use a firmer chisel to remove waste."
+ },
+ "Practical Woodworking|Flat-frame construction": {
+  "simple": "Making a frame from narrow pieces joined at the ends, such as a door.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A picture frame is flat-frame construction."
+ },
+ "Practical Woodworking|Fluidiser": {
+  "simple": "A machine that blows air up through powder so that it acts like a liquid. It is used for powder coating.",
+  "everyday": "Not an everyday word.",
+  "example": "The fluidiser holds the plastic powder."
+ },
+ "Practical Woodworking|Forstner bit": {
+  "simple": "A drill bit that makes a flat-bottomed hole with a clean round edge.",
+  "everyday": "Not an everyday word. It is said \"forst-ner\".",
+  "example": "Use a Forstner bit for a hinge hole."
+ },
+ "Practical Woodworking|G-cramp": {
+  "simple": "A clamp shaped like the letter G. A screw tightens it to hold the work.",
+  "everyday": "In everyday English: to cramp is to hurt from lack of space.",
+  "example": "Use a G-cramp to hold the wood to the bench."
+ },
+ "Practical Woodworking|Glasspaper (Abrasive paper)": {
+  "simple": "Paper with rough grit stuck on it, used to smooth wood.",
+  "everyday": "In everyday English: glass is what a window is made of.",
+  "example": "Rub with glasspaper along the grain."
+ },
+ "Practical Woodworking|Grain": {
+  "simple": "The lines in the wood from the direction of the fibres.",
+  "everyday": "In everyday English: a seed, such as wheat or rice.",
+  "example": "Plane in the direction of the grain."
+ },
+ "Practical Woodworking|Grain raising": {
+  "simple": "When the wood fibres stand up after getting wet, so the surface feels rough.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Water-based stain can cause grain raising."
+ },
+ "Practical Woodworking|Hardboard": {
+  "simple": "A thin, hard board made from pressed wood fibres.",
+  "everyday": "In everyday English: hard means not soft.",
+  "example": "The back of a cabinet is made from hardboard."
+ },
+ "Practical Woodworking|Hardwood": {
+  "simple": "Wood from broad-leaved trees, such as oak or beech. It is usually hard and heavy.",
+  "everyday": "In everyday English: hard wood, but not always hard to cut.",
+  "example": "A chair is often made from hardwood."
+ },
+ "Practical Woodworking|Haunched mortise and tenon": {
+  "simple": "A mortise and tenon joint with a small step (haunch) on the tenon to stop it twisting.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A door frame uses a haunched mortise and tenon."
+ },
+ "Practical Woodworking|Hidden detail": {
+  "simple": "Dashed lines on a drawing that show an edge you cannot see.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The dashed line is hidden detail."
+ },
+ "Practical Woodworking|Housing joint": {
+  "simple": "A joint where one piece fits into a groove across another, such as a shelf in a side.",
+  "everyday": "In everyday English: housing means a house.",
+  "example": "A shelf sits in a housing joint."
+ },
+ "Practical Woodworking|Jack plane": {
+  "simple": "A medium-sized plane for making wood flat and straight.",
+  "everyday": "In everyday English: Jack is a man's name.",
+  "example": "Use a jack plane to flatten the board."
+ },
+ "Practical Woodworking|Kerf": {
+  "simple": "The width of wood removed by the saw blade.",
+  "everyday": "Not an everyday word.",
+  "example": "Allow for the kerf when you mark the line."
+ },
+ "Practical Woodworking|Knot": {
+  "simple": "A hard dark round part in wood where a branch grew.",
+  "everyday": "In everyday English: a knot is in a rope.",
+  "example": "The knot makes the wood weak."
+ },
+ "Practical Woodworking|Lacquer": {
+  "simple": "A coating that dries to a hard shiny film.",
+  "everyday": "Not an everyday word.",
+  "example": "Spray lacquer on the guitar."
+ },
+ "Practical Woodworking|Lap joint": {
+  "simple": "A joint where one piece overlaps another.",
+  "everyday": "In everyday English: your lap is the top of your legs when you sit.",
+  "example": "A lap joint is used for a frame."
+ },
+ "Practical Woodworking|Larch": {
+  "simple": "A softwood that is strong and lasts well outdoors.",
+  "everyday": "Not an everyday word.",
+  "example": "Larch is used for fences."
+ },
+ "Practical Woodworking|Mallet": {
+  "simple": "A hammer with a wooden head. It is used to hit chisels.",
+  "everyday": "In everyday English: a hammer.",
+  "example": "Hit the chisel with a mallet."
+ },
+ "Practical Woodworking|Manufactured board": {
+  "simple": "A flat board made from wood fibres, chips or layers stuck together.",
+  "everyday": "In everyday English: manufactured means made in a factory.",
+  "example": "MDF and plywood are manufactured boards."
+ },
+ "Practical Woodworking|Marking gauge": {
+  "simple": "A tool that scratches a line parallel to an edge at a set distance.",
+  "everyday": "In everyday English: a gauge measures something.",
+  "example": "Use a marking gauge to mark the thickness."
+ },
+ "Practical Woodworking|Marking knife": {
+  "simple": "A sharp knife that cuts a fine line on wood to guide a saw or chisel.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use a marking knife to mark the shoulder line."
+ },
+ "Practical Woodworking|MDF": {
+  "simple": "A smooth board made from fine wood fibres pressed together. It is called medium-density fibreboard.",
+  "everyday": "Not an everyday word.",
+  "example": "MDF is used for painted furniture."
+ },
+ "Practical Woodworking|Meranti": {
+  "simple": "A red-brown hardwood used for windows and furniture.",
+  "everyday": "Not an everyday word.",
+  "example": "Meranti is used for window frames."
+ },
+ "Practical Woodworking|Mitre cramp": {
+  "simple": "A cramp that holds two pieces cut at 45 degrees so they make a right angle.",
+  "everyday": "In everyday English: a mitre is a bishop's hat.",
+  "example": "Use a mitre cramp for a picture frame."
+ },
+ "Practical Woodworking|Mitre joint": {
+  "simple": "A corner joint where both pieces are cut at 45 degrees.",
+  "everyday": "Not an everyday word.",
+  "example": "A picture frame has mitre joints."
+ },
+ "Practical Woodworking|Mortise and tenon joint": {
+  "simple": "A strong joint where a tongue (tenon) fits into a slot (mortise).",
+  "everyday": "Not an everyday word.",
+  "example": "A chair uses mortise and tenon joints."
+ },
+ "Practical Woodworking|Mortise chisel": {
+  "simple": "A thick, strong chisel for cutting mortises.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a mortise chisel and mallet to cut the slot."
+ },
+ "Practical Woodworking|Mortise gauge": {
+  "simple": "A marking gauge with two pins to mark both sides of a mortise at once.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a mortise gauge to mark a 10 mm mortise."
+ },
+ "Practical Woodworking|Mortise machine": {
+  "simple": "A machine that cuts a square slot in wood.",
+  "everyday": "Not an everyday word.",
+  "example": "The mortise machine cuts the slot quickly."
+ },
+ "Practical Woodworking|Nail punch": {
+  "simple": "A small tool that pushes a nail head below the surface.",
+  "everyday": "In everyday English: to punch is to hit with a fist.",
+  "example": "Use a nail punch to sink the nails."
+ },
+ "Practical Woodworking|Outside calipers": {
+  "simple": "A tool for measuring the outside width of round or flat pieces.",
+  "everyday": "Not an everyday word.",
+  "example": "Use outside calipers to measure the diameter of the spindle."
+ },
+ "Practical Woodworking|Panel saw": {
+  "simple": "A hand saw for cutting boards and large sheets.",
+  "everyday": "In everyday English: a panel is a flat piece.",
+  "example": "Use a panel saw to cut plywood."
+ },
+ "Practical Woodworking|Personal protective equipment": {
+  "simple": "Safety clothing and gear, such as goggles and ear defenders.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Wear personal protective equipment when you use a saw."
+ },
+ "Practical Woodworking|Pictorial drawing": {
+  "simple": "A drawing that shows an object in 3D so you can see how it looks.",
+  "everyday": "In everyday English: pictorial means using pictures.",
+  "example": "An isometric drawing is a pictorial drawing."
+ },
+ "Practical Woodworking|Pillar drill": {
+  "simple": "A drilling machine on a vertical column. It makes accurate straight holes.",
+  "everyday": "In everyday English: a pillar is a tall column.",
+  "example": "Use the pillar drill to drill a straight hole."
+ },
+ "Practical Woodworking|Pincers": {
+  "simple": "A tool with jaws for gripping and pulling out nails.",
+  "everyday": "Not an everyday word.",
+  "example": "Use pincers to pull out the nail."
+ },
+ "Practical Woodworking|Plough plane": {
+  "simple": "A plane that cuts a groove along the edge of a board.",
+  "everyday": "In everyday English: a plough is a farm tool.",
+  "example": "Use a plough plane to cut a groove for the back panel."
+ },
+ "Practical Woodworking|Plywood": {
+  "simple": "A board made from thin layers of wood glued with the grain at 90 degrees.",
+  "everyday": "In everyday English: ply means a layer.",
+  "example": "Plywood is strong and does not warp much."
+ },
+ "Practical Woodworking|PVA adhesive": {
+  "simple": "A white wood glue that is water-based.",
+  "everyday": "In everyday English: adhesive means glue.",
+  "example": "Use PVA adhesive to glue the joint."
+ },
+ "Practical Woodworking|Radial dimension": {
+  "simple": "A measurement on a drawing that shows the radius of a curve.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The radial dimension is R20."
+ },
+ "Practical Woodworking|Ratio dimension": {
+  "simple": "A measurement shown as a fraction of another, such as half the thickness.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The tenon is one third of the thickness, so the ratio is 1:3."
+ },
+ "Practical Woodworking|Rebate joint": {
+  "simple": "A joint where a step is cut along an edge to take another piece.",
+  "everyday": "In everyday English: a rebate is a refund of money.",
+  "example": "The back of the cabinet fits in a rebate joint."
+ },
+ "Practical Woodworking|Rebate plane": {
+  "simple": "A plane that cuts a step along the edge of a piece of wood.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a rebate plane to cut the step."
+ },
+ "Practical Woodworking|Rip saw": {
+  "simple": "A saw with teeth for cutting along the grain.",
+  "everyday": "In everyday English: to rip is to tear.",
+  "example": "Use a rip saw to cut along the length of the board."
+ },
+ "Practical Woodworking|Rubbed joint": {
+  "simple": "A glued joint made by rubbing two pieces together to spread the glue.",
+  "everyday": "In everyday English: to rub is to move something against another.",
+  "example": "Rub the two glued boards together to make a rubbed joint."
+ },
+ "Practical Woodworking|Sash cramp": {
+  "simple": "A long cramp that holds large frames or boards together.",
+  "everyday": "Not an everyday word.",
+  "example": "Use sash cramps to clamp the table top."
+ },
+ "Practical Woodworking|Scroll saw": {
+  "simple": "A machine saw with a thin blade. It cuts curves and small details.",
+  "everyday": "In everyday English: a scroll is a rolled paper.",
+  "example": "Cut the pattern with the scroll saw."
+ },
+ "Practical Woodworking|Seasoning": {
+  "simple": "Drying freshly cut wood slowly so it does not bend or crack.",
+  "everyday": "In everyday English: adding salt or spices to food.",
+  "example": "Seasoning takes a few years in air or a few days in a kiln."
+ },
+ "Practical Woodworking|Shooting board": {
+  "simple": "A wooden jig that holds the wood while you plane the end square.",
+  "everyday": "In everyday English: shooting means firing a weapon.",
+  "example": "Use a shooting board to plane the end grain at 90 degrees."
+ },
+ "Practical Woodworking|Sliding bevel": {
+  "simple": "A tool with an adjustable blade. It copies and marks angles.",
+  "everyday": "In everyday English: to slide is to move smoothly.",
+  "example": "Set the sliding bevel to 75 degrees."
+ },
+ "Practical Woodworking|Smoothing plane": {
+  "simple": "A small plane for the final smooth cut before sanding.",
+  "everyday": "In everyday English: to smooth is to make flat.",
+  "example": "Use a smoothing plane for the last cuts."
+ },
+ "Practical Woodworking|Softwood": {
+  "simple": "Wood from needle-bearing trees, such as pine. It grows fast and is often softer.",
+  "everyday": "In everyday English: soft wood, but not always soft to cut.",
+  "example": "Softwood is used for building."
+ },
+ "Practical Woodworking|Spokeshave": {
+  "simple": "A hand tool with a short blade for shaping curved wood.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a spokeshave to smooth the curved chair leg."
+ },
+ "Practical Woodworking|Stopped housing": {
+  "simple": "A groove that does not go all the way to the edge.",
+  "everyday": "In everyday English: stopped means not moving.",
+  "example": "A stopped housing hides the end of the shelf."
+ },
+ "Practical Woodworking|Stopping": {
+  "simple": "Filling small holes or dents in wood before finishing.",
+  "everyday": "In everyday English: not moving any more.",
+  "example": "Use stopping to fill the nail holes."
+ },
+ "Practical Woodworking|Strip heater": {
+  "simple": "A hot wire in a frame that heats a line on a plastic sheet so it can be bent.",
+  "everyday": "In everyday English: a heater warms a room.",
+  "example": "Use a strip heater to bend acrylic."
+ },
+ "Practical Woodworking|Tailstock": {
+  "simple": "The part of a lathe that supports the end of the wood.",
+  "everyday": "Not an everyday word.",
+  "example": "The tailstock holds the end of the spindle."
+ },
+ "Practical Woodworking|Tenon saw": {
+  "simple": "A saw with a stiff back for cutting straight and accurately.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a tenon saw to cut the shoulder."
+ },
+ "Practical Woodworking|Through housing": {
+  "simple": "A groove that goes across the full width of the board.",
+  "everyday": "In everyday English: through means from one side to the other.",
+  "example": "A shelf sits in a through housing."
+ },
+ "Practical Woodworking|Tool rest": {
+  "simple": "The support on a lathe that holds the turning tool.",
+  "everyday": "In everyday English: to rest is to relax.",
+  "example": "Keep the tool rest close to the wood."
+ },
+ "Practical Woodworking|Try square": {
+  "simple": "A tool with a handle and a blade at 90 degrees. It checks and marks right angles.",
+  "everyday": "In everyday English: try means to attempt, square means a shape.",
+  "example": "Use a try square to mark a line across the board."
+ },
+ "Practical Woodworking|Varnish": {
+  "simple": "A clear coating that dries hard on wood.",
+  "everyday": "Not an everyday word.",
+  "example": "Brush two coats of varnish on the table."
+ },
+ "Practical Woodworking|Veneered board": {
+  "simple": "A board covered with a thin layer of real wood.",
+  "everyday": "In everyday English: a veneer is a thin surface.",
+  "example": "The veneered board looks like oak."
+ },
+ "Practical Woodworking|White pine": {
+  "simple": "A softwood used in joinery.",
+  "everyday": "Not an everyday phrase.",
+  "example": "White pine is easy to cut."
+ },
+ "Practical Woodworking|Wood stain": {
+  "simple": "A liquid that changes the colour of wood and keeps the grain visible.",
+  "everyday": "In everyday English: a stain is a dirty mark.",
+  "example": "Brush wood stain on the shelf."
+ },
+ "Practical Woodworking|Working drawing": {
+  "simple": "A technical drawing with sizes that tells you how to make the part.",
+  "everyday": "In everyday English: working means doing a job.",
+  "example": "The working drawing shows all the sizes."
+ },
+ "Practical Woodworking|Face side and face edge": {
+  "simple": "The two flat, straight surfaces next to each other at 90 degrees. All measuring starts from them.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Mark the face side and face edge with a pencil."
+ },
+ "Practical Woodworking|Shoulder line": {
+  "simple": "A line cut with a knife across the wood. It shows where the tenon ends.",
+  "everyday": "In everyday English: your shoulder is part of your body.",
+  "example": "Cut the shoulder line with a marking knife."
+ },
+ "Practical Woodworking|Cheek (tenon cheek)": {
+  "simple": "The wide flat side of a tenon.",
+  "everyday": "In everyday English: the side of your face.",
+  "example": "Cut the cheek of the tenon along the grain."
+ },
+ "Practical Woodworking|Haunch": {
+  "simple": "A small step on a tenon. It stops the rail from twisting.",
+  "everyday": "In everyday English: the top of a leg.",
+  "example": "Cut the haunch on the tenon."
+ },
+ "Practical Woodworking|Stile and rail": {
+  "simple": "In a frame, the stile is the upright side and the rail is the cross piece.",
+  "everyday": "In everyday English: a stile is steps over a fence.",
+  "example": "A door has two stiles and three rails."
+ },
+ "Practical Woodworking|Through mortise and tenon": {
+  "simple": "A joint where the slot goes right through and you can see the end of the tenon.",
+  "everyday": "In everyday English: through means all the way.",
+  "example": "The tenon shows on the outside of a through mortise and tenon."
+ },
+ "Practical Woodworking|Stopped mortise (blind mortise)": {
+  "simple": "A slot that does not go all the way through, so the joint is hidden.",
+  "everyday": "In everyday English: blind means not able to see.",
+  "example": "A stopped mortise is hidden from the front."
+ },
+ "Practical Woodworking|Paring": {
+  "simple": "Taking off thin slices of wood with a sharp chisel, using hand pressure only.",
+  "everyday": "In everyday English: to pare is to cut thin pieces from fruit.",
+  "example": "Pare the shoulder with a bevel-edged chisel."
+ },
+ "Practical Woodworking|Chopping (mortise chopping)": {
+  "simple": "Cutting a deep slot by hitting a mortise chisel with a mallet.",
+  "everyday": "In everyday English: to chop is to cut with an axe.",
+  "example": "Chopping removes the waste from the mortise."
+ },
+ "Practical Woodworking|Sole (plane sole)": {
+  "simple": "The flat bottom of a plane.",
+  "everyday": "In everyday English: the bottom of a shoe, or a type of fish.",
+  "example": "Keep the sole of the plane flat."
+ },
+ "Practical Woodworking|Mouth (plane mouth)": {
+  "simple": "The narrow opening in the sole of a plane where the blade comes out.",
+  "everyday": "In everyday English: the opening in your face.",
+  "example": "Shavings leave through the mouth of the plane."
+ },
+ "Practical Woodworking|Tear-out (spelching)": {
+  "simple": "Rough splintering of wood fibres when you plane against the grain or the tool breaks out at the end.",
+  "everyday": "In everyday English: to tear is to rip paper.",
+  "example": "Plane the other way to stop tear-out."
+ },
+ "Practical Woodworking|Winding sticks": {
+  "simple": "Two straight sticks that you put across a board to see if it is twisted.",
+  "everyday": "In everyday English: winding means going round and round.",
+  "example": "Use winding sticks to check for twist."
+ },
+ "Practical Woodworking|Wasting (waste wood)": {
+  "simple": "Removing the unwanted wood between the saw cuts.",
+  "everyday": "In everyday English: wasting means using something badly.",
+  "example": "Mark the waste with a cross, then remove it."
+ },
+ "Practical Woodworking|Pin and tail (dovetail joint)": {
+  "simple": "The pins and tails are the wedge shapes that lock together in a dovetail joint.",
+  "everyday": "In everyday English: a pin is a thin metal point, and a tail is part of an animal.",
+  "example": "Cut the tails first, then mark the pins."
+ },
+ "Practical Woodworking|Lapped dovetail": {
+  "simple": "A dovetail where the tails do not go through the front, so the end grain is hidden.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A drawer front has a lapped dovetail."
+ },
+ "Practical Woodworking|Gouge (woodturning gouge)": {
+  "simple": "A curved chisel used on a lathe or for carving.",
+  "everyday": "Not an everyday word. It is said \"gowj\".",
+  "example": "Use a gouge to rough out a bowl."
+ },
+ "Practical Woodworking|Skew chisel": {
+  "simple": "A flat lathe chisel with an angled edge for smooth cuts and beads.",
+  "everyday": "In everyday English: skew means crooked.",
+  "example": "Use a skew chisel to make the cylinder smooth."
+ },
+ "Practical Woodworking|Denibbing": {
+  "simple": "Lightly sanding a dry coat of varnish with fine paper to remove dust bumps.",
+  "everyday": "Not an everyday word.",
+  "example": "Denibbing makes the surface smooth before the next coat."
+ },
+ "Practical Woodworking|Beeswax finish": {
+  "simple": "A natural wax rubbed on and polished to protect wood with a soft shine.",
+  "everyday": "In everyday English: wax made by bees.",
+  "example": "Buff the beeswax finish with a soft cloth."
+ }
+}

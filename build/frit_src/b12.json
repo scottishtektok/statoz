@@ -1,0 +1,234 @@
+[
+{
+"k": "Graphic Communication|Drawing sets",
+"term": "Drawing sets",
+"s": "A group of drawings that together show one product or building in full.",
+"e": "In everyday English, a set can mean a group of things that belong together.",
+"x": "The drawing set for the lamp has an assembly drawing and a drawing of each part.",
+"es_ref": "Juegos de dibujos"
+},
+{
+"k": "Graphic Communication|Showing flat surfaces",
+"term": "Showing flat surfaces",
+"s": "Thin crossed lines drawn on a round part to show that one face is flat.",
+"e": "Not about making a surface look flat; it is a symbol drawn on a round part.",
+"x": "Crossed lines on the shaft show a flat surface where a spanner fits.",
+"es_ref": "Representación de superficies planas"
+},
+{
+"k": "Graphic Communication|Showing a web",
+"term": "Showing a web",
+"s": "In a section, a thin supporting wall (web) cut lengthways is not hatched.",
+"e": "In everyday English, a web is a spider's net. Here it is a thin supporting wall in a part.",
+"x": "The rib in the bracket is left without hatching in the section view.",
+"es_ref": "Representación de un nervio (web)"
+},
+{
+"k": "Graphic Communication|Partial views",
+"term": "Partial views",
+"s": "A view that shows only the useful part of an object, not all of it.",
+"e": "In everyday English, partial means not complete.",
+"x": "A partial view shows just the inclined face of the part.",
+"es_ref": "Vistas parciales"
+},
+{
+"k": "Graphic Communication|Digital advertising",
+"term": "Digital advertising",
+"s": "Adverts that appear on screens, such as websites, apps and social media.",
+"e": "In everyday English, digital means using computers or screens.",
+"x": "A banner advert on a news website is digital advertising.",
+"es_ref": "Publicidad digital"
+},
+{
+"k": "Graphic Communication|Internet advertising",
+"term": "Internet advertising",
+"s": "Adverts shown online, such as banners, pop-ups and video adverts.",
+"e": "In everyday English, the internet is the worldwide network of computers.",
+"x": "A video advert plays before a clip on a video website.",
+"es_ref": "Publicidad en internet"
+},
+{
+"k": "Graphic Communication|Graphics in society",
+"term": "Graphics in society",
+"s": "How graphics, such as adverts and signs, affect people and the world around them.",
+"e": "In everyday English, society means all the people who live together in a place.",
+"x": "Road signs help keep people safe, which is an example of graphics in society.",
+"es_ref": "Los gráficos en la sociedad"
+},
+{
+"k": "Graphic Communication|Section (Printing)",
+"term": "Section (Printing)",
+"s": "A printed sheet folded into a group of pages.",
+"e": "In everyday English, a section is a part of something, such as a section of a book or a piece of an orange. In printing, a section is one folded printed sheet.",
+"x": "The printer folded the sheet into an eight-page section.",
+"es_ref": "Cuadernillo (impresión)"
+},
+{
+"k": "Practical Woodworking|G clamp",
+"term": "G clamp",
+"s": "A clamp shaped like a G. You turn the screw to hold wood tight.",
+"e": "In everyday English, a clamp holds things tight. The G describes its shape.",
+"x": "Use a G clamp to hold the glued joint while it dries.",
+"es_ref": "Sargento en G"
+},
+{
+"k": "Practical Woodworking|Band clamp",
+"term": "Band clamp",
+"s": "A strap that goes round a frame and is tightened to hold it together while the glue dries.",
+"e": "In everyday English, a band is a strip of material, or a group of musicians.",
+"x": "A band clamp holds the four sides of a picture frame together.",
+"es_ref": "Abrazadera de cinta"
+},
+{
+"k": "Practical Woodworking|Knifing and notching",
+"term": "Knifing and notching",
+"s": "Marking a line with a knife, then cutting a small V groove so the saw starts in exactly the right place.",
+"e": "In everyday English, a notch is a small cut or a level on a scale.",
+"x": "He knifed the shoulder line and cut a notch before sawing the tenon.",
+"es_ref": "Marcado con cuchillo y muesca"
+},
+{
+"k": "Practical Woodworking|Squareness",
+"term": "Squareness",
+"s": "How exactly two edges meet at 90°. You check it with a try square.",
+"e": "In everyday English, square is a shape with four equal sides. Squareness here means a true right angle.",
+"x": "She checked the squareness of the end with a try square.",
+"es_ref": "Escuadrado"
+},
+{
+"k": "Practical Woodworking|Granny's tooth",
+"term": "Granny's tooth",
+"s": "A hand tool with a small cutter that makes the bottom of a groove flat and an even depth.",
+"e": "In everyday English, this is not a body part. The name is an old nickname for the tool.",
+"x": "Use a granny's tooth to make the bottom of the housing flat.",
+"es_ref": "Fresa de fondos (granny's tooth)"
+},
+{
+"k": "Practical Woodworking|Turning blank",
+"term": "Turning blank",
+"s": "A piece of wood prepared so it can be turned on a lathe.",
+"e": "In everyday English, blank means empty.",
+"x": "Plane the corners off the turning blank before it goes on the lathe.",
+"es_ref": "Taco para tornear"
+},
+{
+"k": "Practical Woodworking|Twist drill bit",
+"term": "Twist drill bit",
+"s": "A drill bit with spiral grooves that cuts round holes.",
+"e": "In everyday English, to twist means to turn. Here it describes the spiral shape.",
+"x": "A twist drill bit makes the hole for the screw.",
+"es_ref": "Broca helicoidal"
+},
+{
+"k": "Practical Woodworking|Tee halving joint",
+"term": "Tee halving joint",
+"s": "A T-shaped joint where each piece has half its thickness cut away so they fit flush.",
+"e": "In everyday English, a tee is the letter T, or a peg used in golf.",
+"x": "A tee halving joint joins the rail to the middle of the leg.",
+"es_ref": "Unión a media madera en T"
+},
+{
+"k": "Practical Woodworking|Corner halving joint",
+"term": "Corner halving joint",
+"s": "A joint where two pieces meet at a corner, each with half its thickness cut away.",
+"e": "In everyday English, a corner is where two edges meet.",
+"x": "The corner halving joint joins the two top rails of the frame.",
+"es_ref": "Unión a media madera en esquina"
+},
+{
+"k": "Practical Metalworking|Machine vice",
+"term": "Machine vice",
+"s": "A strong vice fixed to a machine table. It holds the metal still while it is cut or drilled.",
+"e": "In everyday English, vice can also mean a bad habit.",
+"x": "Clamp the bar in the machine vice before drilling.",
+"es_ref": "Tornillo de máquina"
+},
+{
+"k": "Practical Metalworking|Through hole",
+"term": "Through hole",
+"s": "A hole that goes all the way through the material.",
+"e": "In everyday English, a hole is a gap. Through means from one side to the other.",
+"x": "A through hole lets the bolt pass through the plate.",
+"es_ref": "Agujero pasante"
+},
+{
+"k": "Practical Metalworking|Twist drill bit",
+"term": "Twist drill bit",
+"s": "A drill bit with spiral grooves that cuts round holes.",
+"e": "In everyday English, to twist means to turn. Here it describes the spiral shape.",
+"x": "A twist drill bit makes the hole for the screw.",
+"es_ref": "Broca helicoidal"
+},
+{
+"k": "Engineering Science|Pitch circle diameter",
+"term": "Pitch circle diameter",
+"s": "The size of the imaginary circle halfway up the gear teeth, used to measure gears.",
+"e": "In everyday English, pitch can mean the tone of a sound, or a sales talk.",
+"x": "Two gears mesh correctly when their pitch circles touch.",
+"es_ref": "Diámetro de la circunferencia primitiva"
+},
+{
+"k": "Graphic Communication|Blueprint",
+"term": "Blueprint",
+"s": "A technical drawing, traditionally white lines on blue paper, that shows how to make or build something.",
+"e": "In everyday English, a blueprint can mean a detailed plan or idea for something.",
+"x": "The builder worked from the blueprint of the extension.",
+"es_ref": "Plano heliográfico (blueprint)"
+},
+{
+"k": "Graphic Communication|Ray tracing",
+"term": "Ray tracing",
+"s": "A way for the computer to make realistic images by following the paths of light.",
+"e": "In everyday English, a ray is a beam of light and tracing means following a line.",
+"x": "Ray tracing makes the glass look see-through, with real reflections.",
+"es_ref": "Trazado de rayos"
+},
+{
+"k": "Graphic Communication|Projection line",
+"term": "Projection line",
+"s": "A thin line that joins the same point in two different views of a drawing.",
+"e": "In everyday English, projection can mean a guess about the future, or showing a film on a screen.",
+"x": "Projection lines connect the front view to the plan.",
+"es_ref": "Línea de proyección"
+},
+{
+"k": "Graphic Communication|Engineering drawing",
+"term": "Engineering drawing",
+"s": "A drawing that tells the maker exactly how to make a part, with sizes and notes.",
+"e": "In everyday English, a drawing can be a sketch or a picture.",
+"x": "The engineering drawing shows the hole diameter and its tolerance.",
+"es_ref": "Dibujo de ingeniería"
+},
+{
+"k": "Graphic Communication|Dimension",
+"term": "Dimension",
+"s": "A measurement on a drawing, such as length, width or diameter.",
+"e": "In everyday English, dimension can also mean an aspect, as in \"a new dimension\".",
+"x": "The dimension shows that the plate is 80 mm long.",
+"es_ref": "Cota (dimensión)"
+},
+{
+"k": "Graphic Communication|BSI (British Standards Institute)",
+"term": "BSI (British Standards Institute)",
+"s": "The UK organisation that writes the agreed rules for drawings and products.",
+"e": "In everyday English, standard can mean a level of quality.",
+"x": "The drawing follows the BSI standard for line types and dimensions.",
+"es_ref": "BSI (Instituto Británico de Normalización)"
+},
+{
+"k": "Graphic Communication|Architecture",
+"term": "Architecture",
+"s": "Designing buildings and drawing the plans for them.",
+"e": "In everyday English, architecture can also mean the style of buildings, or the structure of a computer system.",
+"x": "An architecture student drew floor plans of the library.",
+"es_ref": "Arquitectura"
+},
+{
+"k": "Graphic Communication|CAD modelling",
+"term": "CAD modelling",
+"s": "Making a 3D model on a computer, usually by drawing a sketch and then extruding it.",
+"e": "In everyday English, modelling can mean wearing clothes for a photo, or making a small model by hand.",
+"x": "In CAD modelling, you extrude the sketch to make a block.",
+"es_ref": "Modelado CAD"
+}
+]

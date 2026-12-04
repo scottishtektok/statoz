@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Plane",
+"term": "Plane",
+"simple": "A flat surface in a CAD program. You choose a plane first, such as the front plane, and then draw your 2D sketch on it.",
+"everyday": "In everyday English: an aeroplane, or a tool for smoothing wood.",
+"example": "Select the front plane, draw a circle on it, then extrude the circle to make a cylinder."
+},
+{
+"k": "Graphic Communication|Plane surface",
+"term": "Plane surface",
+"simple": "A completely flat surface on a solid.",
+"everyday": "In everyday English: a plane is an aeroplane.",
+"example": "The top of a cube is a plane surface."
+},
+{
+"k": "Graphic Communication|Planometric projection",
+"term": "Planometric projection",
+"simple": "A drawing method that shows a plan view with vertical lines projected up.",
+"everyday": "Not an everyday word.",
+"example": "A planometric projection shows the layout of the rooms in 3D."
+},
+{
+"k": "Graphic Communication|Planometric view",
+"term": "Planometric view",
+"simple": "A 3D view made from a plan turned at an angle, with vertical lines projected up from it.",
+"everyday": "Not an everyday word.",
+"example": "The planometric view shows the shop layout."
+},
+{
+"k": "Graphic Communication|Plotter",
+"term": "Plotter",
+"simple": "A large printer that prints big drawings, such as A1 and A0 sheets.",
+"everyday": "Not an everyday word.",
+"example": "The architect prints the site plan on a plotter."
+},
+{
+"k": "Graphic Communication|Point of sale (POS)",
+"term": "Point of sale (POS)",
+"simple": "The place in a shop where people pay. It is used for displays and packaging designed to be seen there.",
+"everyday": "Not an everyday phrase.",
+"example": "A point of sale display is placed next to the till."
+},
+{
+"k": "Graphic Communication|Portrait",
+"term": "Portrait",
+"simple": "A page that is taller than it is wide. It is vertical.",
+"everyday": "In everyday English: a painting or photograph of a person.",
+"example": "The letter is set in portrait orientation."
+},
+{
+"k": "Graphic Communication|Pre-press proof",
+"term": "Pre-press proof",
+"simple": "A trial print made before the final print run. You check the layout, the text and the colour for mistakes.",
+"everyday": "Not an everyday phrase.",
+"example": "The client checks the pre-press proof and signs it off."
+},
+{
+"k": "Graphic Communication|Preliminary graphic",
+"term": "Preliminary graphic",
+"simple": "An early freehand sketch, thumbnail or mood board used to explore ideas.",
+"everyday": "In everyday English: preliminary means coming first.",
+"example": "A thumbnail is a preliminary graphic."
+},
+{
+"k": "Graphic Communication|Preliminary graphics",
+"term": "Preliminary graphics",
+"simple": "Early graphics that explore and develop ideas in response to a brief.",
+"everyday": "In everyday English: preliminary means coming first.",
+"example": "Thumbnail sketches are preliminary graphics."
+},
+{
+"k": "Graphic Communication|Presentation",
+"term": "Presentation",
+"simple": "Showing a finished design to a client or audience using drawings, renders or models.",
+"everyday": "In everyday English: giving a talk.",
+"example": "The presentation shows the render of the product."
+},
+{
+"k": "Graphic Communication|Primitive",
+"term": "Primitive",
+"simple": "A basic ready-made 3D shape, such as a cube or a cylinder, used as a starting point.",
+"everyday": "In everyday English: very simple or very old.",
+"example": "Start with a box primitive and then cut it into shape."
+},
+{
+"k": "Graphic Communication|Printer",
+"term": "Printer",
+"simple": "A machine that prints digital text and graphics onto paper or other material.",
+"everyday": "Same as everyday English.",
+"example": "A laser printer prints the proof."
+},
+{
+"k": "Graphic Communication|Prism",
+"term": "Prism",
+"simple": "A solid with two matching parallel ends and flat sides that join them.",
+"everyday": "In everyday English: a glass shape that splits light into colours.",
+"example": "A triangular prism has two triangle ends."
+},
+{
+"k": "Graphic Communication|Product",
+"term": "Product",
+"simple": "A manufactured item or publication made to meet a need.",
+"everyday": "Same as everyday English: something that is made and sold.",
+"example": "The product is a new water bottle."
+},
+{
+"k": "Graphic Communication|Production graphic",
+"term": "Production graphic",
+"simple": "A detailed drawing, such as a dimensioned orthographic view or section, used to make or build the product.",
+"everyday": "In everyday English: production means making something.",
+"example": "The dimensioned elevation is a production graphic."
+},
+{
+"k": "Graphic Communication|Production graphics",
+"term": "Production graphics",
+"simple": "Graphics that show the information needed to make or produce a design.",
+"everyday": "In everyday English: production means making something.",
+"example": "An orthographic drawing with dimensions is a production graphic."
+},
+{
+"k": "Graphic Communication|Profile",
+"term": "Profile",
+"simple": "A closed 2D outline sketched in CAD, before it is extruded, revolved or swept.",
+"everyday": "In everyday English: the side view of a face, or a description of a person.",
+"example": "Draw the profile of the cross-section, then extrude it."
+},
+{
+"k": "Graphic Communication|Projection",
+"term": "Projection",
+"simple": "A method of transferring points and edges from a 3D object onto a flat drawing.",
+"everyday": "In everyday English: a forecast, or showing a picture on a wall.",
+"example": "Projection lines join the elevation to the plan."
+},
+{
+"k": "Graphic Communication|Projection symbol",
+"term": "Projection symbol",
+"simple": "A standard symbol on a drawing that shows whether it is first-angle or third-angle projection.",
+"everyday": "Not an everyday phrase.",
+"example": "The projection symbol is in the title block."
+},
+{
+"k": "Graphic Communication|Projector",
+"term": "Projector",
+"simple": "A thin construction line that joins matching points in two views.",
+"everyday": "In everyday English: a machine that shows pictures on a wall.",
+"example": "Draw a projector from the top of the elevation across to the end elevation."
+},
+{
+"k": "Graphic Communication|Promotional activity",
+"term": "Promotional activity",
+"simple": "Actions that advertise a product, such as posters, flyers, packaging and vehicle wraps.",
+"everyday": "Not an everyday phrase. A promotion is advertising or a special offer.",
+"example": "A poster campaign is a promotional activity."
+},
+{
+"k": "Graphic Communication|Promotional display",
+"term": "Promotional display",
+"simple": "A visual arrangement that advertises a product or an event.",
+"everyday": "In everyday English: promotion means advertising.",
+"example": "A shop window is a promotional display."
+},
+{
+"k": "Graphic Communication|Promotional graphic",
+"term": "Promotional graphic",
+"simple": "An eye-catching graphic, such as a poster, packaging or an advert, that is made to promote a product.",
+"everyday": "In everyday English: promotion means advertising.",
+"example": "The poster is a promotional graphic."
+},
+{
+"k": "Graphic Communication|Promotional graphics",
+"term": "Promotional graphics",
+"simple": "Graphics that promote or present a product, service or idea to an audience.",
+"everyday": "In everyday English: promotion means advertising.",
+"example": "A poster is a promotional graphic."
+},
+{
+"k": "Graphic Communication|Proportion",
+"term": "Proportion",
+"simple": "The size of one part compared with another part or with the whole.",
+"everyday": "In everyday English: a part of a whole, such as a percentage.",
+"example": "The logo is in good proportion to the poster."
+},
+{
+"k": "Graphic Communication|Proposal",
+"term": "Proposal",
+"simple": "A design idea shown with sketches, CAD models and notes to explain how it solves the brief.",
+"everyday": "In everyday English: a suggestion, or asking someone to marry you.",
+"example": "The proposal includes a render and a section."
+},
+{
+"k": "Graphic Communication|Protocol",
+"term": "Protocol",
+"simple": "An agreed set of rules for naming, storing and formatting shared design files.",
+"everyday": "In everyday English: official rules of behaviour.",
+"example": "The protocol says each file name must include the date."
+},
+{
+"k": "Graphic Communication|Protractor",
+"term": "Protractor",
+"simple": "A half-circle tool marked in degrees. It is used to measure and draw angles.",
+"everyday": "Not an everyday word.",
+"example": "Use a protractor to draw an angle of 60 degrees."
+},
+{
+"k": "Graphic Communication|Proximity",
+"term": "Proximity",
+"simple": "Placing items close together to show that they belong together.",
+"everyday": "In everyday English: being near something.",
+"example": "The photograph and its caption are close together, using proximity."
+}
+]

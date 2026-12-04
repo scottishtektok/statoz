@@ -1,0 +1,240 @@
+## Graphic Communication|Tangent constraint
+zh: 相切约束 ¦ 一种草图规则，使曲线和直线（或两条曲线）在一点平滑相接。 ¦ 日常英语中：tangent 也指谈话中的离题内容。 ¦ 在直线和圆弧之间加相切约束。
+pl: Ograniczenie styczności ¦ Reguła szkicu, która sprawia, że krzywa i prosta (albo dwie krzywe) stykają się gładko w jednym punkcie. ¦ W zwykłym angielskim: „tangent” to też dygresja w rozmowie. ¦ Dodaj ograniczenie styczności między linią a łukiem.
+ur: مماس کی پابندی (Tangent constraint) ¦ اسکیچ کا اصول جو منحنی اور لکیر، یا دو منحنیوں کو ایک نقطے پر ہموار طریقے سے ملاتا ہے۔ ¦ عام انگریزی میں: tangent گفتگو میں ضمنی موضوع کو بھی کہتے ہیں۔ ¦ لکیر اور قوس کے درمیان مماس کی پابندی لگائیں۔
+ar: قيد التماس (Tangent constraint) ¦ قاعدة في المخطط تجعل المنحنى والخط، أو منحنيين، يتلامسان بسلاسة عند نقطة واحدة. ¦ في الإنجليزية اليومية: «tangent» أيضًا موضوع جانبي في حديث. ¦ طبّق قيد التماس بين الخط والقوس.
+uk: Обмеження дотичності ¦ Правило ескіза, що змушує криву й пряму (або дві криві) плавно торкатися в одній точці. ¦ У звичайній англійській: tangent — також побічна тема в розмові. ¦ Застосуйте обмеження дотичності між лінією та дугою.
+## Graphic Communication|Taper
+zh: 锥度（拔锥） ¦ 沿形体宽度或直径逐渐变化，有一个倾斜的侧面。 ¦ 日常英语中：一端变窄，或者一种细蜡烛。 ¦ 给拉伸体加锥度，使顶部比底部窄。
+pl: Zbieżność (taper) ¦ Stopniowa zmiana szerokości lub średnicy wzdłuż kształtu, ze skośnym bokiem. ¦ W zwykłym angielskim: zwężać się na jednym końcu albo cienka świeca. ¦ Dodaj zbieżność do wyciągnięcia, aby góra była węższa niż podstawa.
+ur: ٹیپر / تدریجی تنگی (Taper) ¦ کسی شکل کی چوڑائی یا قطر میں آہستہ آہستہ تبدیلی، ترچھے پہلو کے ساتھ۔ ¦ عام انگریزی میں: ایک سرے پر تنگ ہو جانا، یا پتلی موم بتی۔ ¦ ایکسٹروژن پر ٹیپر لگائیں تاکہ اوپر کا حصہ بنیاد سے تنگ ہو۔
+ar: التدبيب (Taper) ¦ تغيّر تدريجي في العرض أو القطر على طول الشكل، مع جانب مائل. ¦ في الإنجليزية اليومية: أن يضيق أحد الطرفين، أو شمعة رفيعة. ¦ أضف تدبيبًا إلى البثق ليصبح الأعلى أضيق من القاعدة.
+uk: Конусність (taper) ¦ Поступова зміна ширини чи діаметра вздовж форми з похилою стороною. ¦ У звичайній англійській: звужуватися з одного кінця, або тонка свічка. ¦ Додайте конусність до видавлювання, щоб верх був вужчий за основу.
+## Graphic Communication|Technical pen
+zh: 针管笔 ¦ 一种绘图笔，画出的线宽度完全相同，例如 0.25 毫米或 0.5 毫米。 ¦ 日常英语中：与日常含义相同。 ¦ 用 0.5 毫米针管笔画轮廓。
+pl: Pióro techniczne (technical pen) ¦ Pióro kreślarskie, które rysuje linie o dokładnie tej samej grubości, na przykład 0,25 mm lub 0,5 mm. ¦ Tak samo jak w zwykłym angielskim. ¦ Użyj pióra technicznego 0,5 mm do narysowania konturu.
+ur: ٹیکنیکل پین (Technical pen) ¦ ڈرائنگ کا قلم جو بالکل ایک جیسی چوڑائی کی لکیریں بناتا ہے، جیسے 0.25 ملی میٹر یا 0.5 ملی میٹر۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ خاکہ بنانے کے لیے 0.5 ملی میٹر کا ٹیکنیکل پین استعمال کریں۔
+ar: قلم الرسم الفني (Technical pen) ¦ قلم رسم يرسم خطوطًا بالعرض نفسه تمامًا، مثل 0.25 ملم أو 0.5 ملم. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ استخدم قلم رسم فنيًا 0.5 ملم لرسم الحدود الخارجية.
+uk: Рейсфедер-ручка (technical pen) ¦ Креслярська ручка, що проводить лінії точно однакової товщини, наприклад 0,25 мм чи 0,5 мм. ¦ У звичайній англійській: те саме. ¦ Використайте технічну ручку 0,5 мм, щоб накреслити контур.
+## Graphic Communication|Text box
+zh: 文本框 ¦ 桌面排版页面上放文字的框。可以移动并改变大小。 ¦ 日常英语中：与日常含义相同：放文字的框。 ¦ 画一个文本框，然后在里面输入标题。
+pl: Pole tekstowe (text box) ¦ Ramka na stronie DTP, w której jest tekst. Możesz ją przesuwać i zmieniać jej rozmiar. ¦ Tak samo jak w zwykłym angielskim: pudełko na tekst. ¦ Narysuj pole tekstowe, a potem wpisz w nim nagłówek.
+ur: ٹیکسٹ باکس (Text box) ¦ DTP صفحے پر وہ فریم جس میں متن ہوتا ہے۔ آپ اسے ہلا سکتے ہیں اور اس کا سائز بدل سکتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: متن کے لیے ڈبہ۔ ¦ ٹیکسٹ باکس بنائیں، پھر اس کے اندر عنوان ٹائپ کریں۔
+ar: مربع النص (Text box) ¦ إطار في صفحة النشر المكتبي يحتوي على نص. يمكنك تحريكه وتغيير حجمه. ¦ في الإنجليزية اليومية: المعنى نفسه: صندوق للنص. ¦ ارسم مربع نص ثم اكتب العنوان بداخله.
+uk: Текстове поле (text box) ¦ Рамка на сторінці DTP, що містить текст. Її можна переміщувати й змінювати її розмір. ¦ У звичайній англійській: те саме: рамка для тексту. ¦ Намалюйте текстове поле, а потім введіть у ньому заголовок.
+## Graphic Communication|Text wrap
+zh: 文字环绕 ¦ 文字绕着图片或形状的边缘排布，而不是盖在上面。 ¦ 日常英语中：用纸包礼物。 ¦ 打开文字环绕，使段落绕着照片排布。
+pl: Opływanie tekstem (text wrap) ¦ Tekst opływa krawędź obrazu lub kształtu zamiast go zakrywać. ¦ W zwykłym angielskim: „wrap” to owijać prezent w papier. ¦ Włącz opływanie tekstem, aby akapit opływał zdjęcie.
+ur: ٹیکسٹ ریپ (Text wrap) ¦ متن جو تصویر یا شکل کے کنارے کے گرد چلتا ہے، اس کے اوپر نہیں جاتا۔ ¦ عام انگریزی میں: تحفے کو کاغذ میں لپیٹنا۔ ¦ ٹیکسٹ ریپ آن کریں تاکہ پیراگراف تصویر کے گرد چلے۔
+ar: التفاف النص (Text wrap) ¦ نص ينساب حول حافة صورة أو شكل بدل أن يمر فوقه. ¦ في الإنجليزية اليومية: لفّ هدية بالورق. ¦ فعّل التفاف النص ليلتف الفقرة حول الصورة.
+uk: Обтікання текстом (text wrap) ¦ Текст огинає край зображення чи форми замість того, щоб іти поверх. ¦ У звичайній англійській: wrap — загортати подарунок у папір. ¦ Увімкніть обтікання текстом, щоб абзац огинав фотографію.
+## Graphic Communication|Texture
+zh: 纹理（质感） ¦ 表面的粗糙程度、纹路或图案，例如木头、金属、织物或混凝土。 ¦ 日常英语中：与日常含义相同：某物摸起来的感觉。 ¦ 给桌子贴上木纹纹理。
+pl: Faktura (texture) ¦ Chropowatość, usłojenie lub wzór powierzchni, na przykład drewna, metalu, tkaniny lub betonu. ¦ Tak samo jak w zwykłym angielskim: jak coś w dotyku. ¦ Nałóż fakturę drewna na stół.
+ur: بناوٹ / ٹیکسچر (Texture) ¦ سطح کی کھردرا پن، ریشے یا نمونہ، جیسے لکڑی، دھات، کپڑا یا کنکریٹ۔ ¦ عام انگریزی میں: وہی مطلب: کوئی چیز چھونے میں کیسی لگتی ہے۔ ¦ میز پر لکڑی کی ٹیکسچر لگائیں۔
+ar: الملمس (Texture) ¦ خشونة السطح أو نسيجه أو نقشه، مثل الخشب أو المعدن أو القماش أو الخرسانة. ¦ في الإنجليزية اليومية: المعنى نفسه: كيف يبدو الشيء عند لمسه. ¦ طبّق ملمس الخشب على الطاولة.
+uk: Текстура (texture) ¦ Шорсткість, волокна чи візерунок поверхні, наприклад дерева, металу, тканини чи бетону. ¦ У звичайній англійській: те саме: який предмет на дотик. ¦ Застосуйте текстуру дерева до столу.
+## Graphic Communication|Texture map
+zh: 纹理贴图 ¦ 包裹在三维模型上的图像，使它看起来像某种材料。 ¦ 日常英语中：map 是显示地点的地图。 ¦ 给墙贴上砖的纹理贴图。
+pl: Mapa tekstury (texture map) ¦ Obraz nałożony na model 3D, aby wyglądał jak jakiś materiał. ¦ W zwykłym angielskim: „map” to mapa pokazująca miejsca. ¦ Nałóż na ścianę mapę tekstury cegły.
+ur: ٹیکسچر میپ (Texture map) ¦ تصویر جو 3D ماڈل پر لپیٹی جاتی ہے تاکہ وہ کسی مادّے جیسا لگے۔ ¦ عام انگریزی میں: map نقشہ ہے جو جگہیں دکھاتا ہے۔ ¦ دیوار پر اینٹ کی ٹیکسچر میپ لگائیں۔
+ar: خريطة الملمس (Texture map) ¦ صورة تُلَفّ حول نموذج ثلاثي الأبعاد ليبدو كمادة معينة. ¦ في الإنجليزية اليومية: «map» خريطة تُظهر الأماكن. ¦ طبّق خريطة ملمس الطوب على الجدار.
+uk: Карта текстури (texture map) ¦ Зображення, що обгортається навколо 3D-моделі, щоб вона виглядала як певний матеріал. ¦ У звичайній англійській: map — карта, що показує місця. ¦ Застосуйте карту текстури цегли до стіни.
+## Graphic Communication|Texture tessellation
+zh: 纹理平铺（无缝纹理） ¦ 把纹理图像做成上边与下边、左边与右边相接，重复时看不见接缝。 ¦ 日常英语中：不是常用短语。tessellation 是由瓷砖式小块重复组成的图案。 ¦ 无缝的砖纹理铺满整面墙，没有接缝。
+pl: Kafelkowanie tekstury (texture tessellation) ¦ Wykonanie obrazu tekstury tak, aby góra pasowała do dołu, a lewa strona do prawej. Powtarza się bez widocznego łączenia. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. Tessellation to powtarzający się wzór z płytek. ¦ Kafelkowana tekstura cegły pokrywa całą ścianę bez łączeń.
+ur: ٹیکسچر ٹیسلیشن (Texture tessellation) ¦ ٹیکسچر کی تصویر یوں بنانا کہ اس کا اوپر نیچے سے اور بایاں دائیں سے ملے۔ یہ بغیر نظر آنے والے جوڑ کے دہرائی جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ tessellation ٹائلوں کا دہرایا جانے والا نمونہ ہے۔ ¦ اینٹ کی ٹیسلیٹڈ ٹیکسچر پوری دیوار کو بغیر جوڑ کے ڈھانپتی ہے۔
+ar: تبليط الملمس (Texture tessellation) ¦ إعداد صورة ملمس بحيث يطابق أعلاها أسفلها ويسارها يمينها. تتكرر دون وصلة ظاهرة. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. التبليط (tessellation) نمط متكرر من البلاطات. ¦ يغطي ملمس الطوب المبلَّط الجدار كله دون وصلة.
+uk: Тайлінг текстури (texture tessellation) ¦ Створення зображення текстури так, щоб його верх збігався з низом, а лівий край — з правим. Воно повторюється без видимого шва. ¦ У звичайній англійській: це не поширена фраза. Tessellation — візерунок із повторюваних плиток. ¦ Текстура цегли з тайлінгом покриває всю стіну без швів.
+## Graphic Communication|Textured fill
+zh: 纹理填充 ¦ 形状内部重复的表面图案或纹理，而不是单一的平面颜色。 ¦ 日常英语中：不是常用短语。 ¦ 给矩形使用木纹的纹理填充。
+pl: Wypełnienie fakturą (textured fill) ¦ Powtarzający się wzór powierzchni lub faktura wewnątrz kształtu zamiast jednolitego koloru. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Użyj wypełnienia fakturą usłojenia drewna dla prostokąta.
+ur: ٹیکسچر فل (Textured fill) ¦ شکل کے اندر دہرایا جانے والا سطحی نمونہ یا ٹیکسچر، سادہ رنگ کی جگہ۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ مستطیل پر لکڑی کے ریشوں کا ٹیکسچر فل استعمال کریں۔
+ar: التعبئة بالملمس (Textured fill) ¦ نقش أو ملمس سطحي متكرر داخل شكل بدل لون مسطح. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ استخدم تعبئة بملمس عروق الخشب للمستطيل.
+uk: Текстурна заливка (textured fill) ¦ Повторюваний візерунок чи текстура поверхні всередині форми замість рівного кольору. ¦ У звичайній англійській: це не поширена фраза. ¦ Використайте текстурну заливку з деревним візерунком для прямокутника.
+## Graphic Communication|Third-angle projection
+zh: 第三角投影 ¦ 英国排列正投影视图的标准方法。平面图画在立面图的上方，端立面图画在它的右边。 ¦ 日常英语中：angle 是两条线之间的空间（角）。 ¦ 图纸使用第三角投影，所以平面图在立面图上方。
+pl: Rzutowanie w trzecim kącie (third-angle) ¦ Standardowy brytyjski sposób układania rzutów ortogonalnych. Plan rysuje się nad elewacją, a elewację boczną po jej prawej stronie. ¦ W zwykłym angielskim: „angle” to przestrzeń między dwiema liniami (kąt). ¦ Rysunek używa rzutowania w trzecim kącie, więc plan jest nad elewacją.
+ur: تھرڈ اینگل پروجیکشن (Third-angle projection) ¦ برطانیہ میں آرتھوگرافک منظروں کو ترتیب دینے کا معیاری طریقہ۔ پلان (plan) ایلیویشن کے اوپر اور اینڈ ایلیویشن اس کے دائیں طرف بنایا جاتا ہے۔ ¦ عام انگریزی میں: angle دو لکیروں کے درمیان کی جگہ (زاویہ) ہے۔ ¦ ڈرائنگ تھرڈ اینگل پروجیکشن استعمال کرتی ہے، اس لیے پلان ایلیویشن کے اوپر ہے۔
+ar: الإسقاط بالزاوية الثالثة (Third-angle projection) ¦ الطريقة البريطانية القياسية لترتيب المساقط المتعامدة. يُرسم المسقط الأفقي (plan) فوق الواجهة الأمامية (elevation) وتُرسم الواجهة الجانبية (end elevation) إلى يمينها. ¦ في الإنجليزية اليومية: «angle» هي الفراغ بين خطين (زاوية). ¦ يستخدم الرسم الإسقاط بالزاوية الثالثة، لذا يكون المسقط الأفقي فوق الواجهة الأمامية.
+uk: Проєкція третього кута (third-angle) ¦ Стандартний британський спосіб розташування ортогональних виглядів. План креслять над фасадом, а торцевий фасад — праворуч від нього. ¦ У звичайній англійській: angle — простір між двома лініями (кут). ¦ Креслення використовує проєкцію третього кута, тому план над фасадом.
+## Graphic Communication|Thumbnail
+zh: 缩略草图 ¦ 非常小、快速、粗略的草图，用来快速尝试许多版面想法。 ¦ 日常英语中：thumbnail 也指视频的小预览图，或拇指的指甲。 ¦ 五分钟内画六个海报版面的缩略草图。
+pl: Miniatura (thumbnail) ¦ Bardzo mały, szybki, niedokładny szkic do szybkiego wypróbowania wielu pomysłów na układ. ¦ W zwykłym angielskim: miniatura to też mały obrazek filmu albo paznokieć kciuka. ¦ Narysuj sześć miniatur układu plakatu w pięć minut.
+ur: تھمب نیل خاکہ (Thumbnail) ¦ بہت چھوٹا، تیز اور موٹا خاکہ جو بہت سے لے آؤٹ خیالات جلدی آزمانے کے لیے بنایا جاتا ہے۔ ¦ عام انگریزی میں: thumbnail ویڈیو کی چھوٹی تصویر یا انگوٹھے کا ناخن بھی ہے۔ ¦ پانچ منٹ میں پوسٹر کے لے آؤٹ کے چھ تھمب نیل بنائیں۔
+ar: الرسم المصغّر (Thumbnail) ¦ رسم تخطيطي صغير جدًا وسريع وتقريبي لتجربة أفكار تخطيط كثيرة بسرعة. ¦ في الإنجليزية اليومية: «thumbnail» أيضًا الصورة الصغيرة لمقطع فيديو، أو ظفر الإبهام. ¦ ارسم ستة رسوم مصغّرة لتخطيط الملصق في خمس دقائق.
+uk: Мініатюрний ескіз (thumbnail) ¦ Дуже маленький, швидкий, грубий ескіз для швидкого випробування багатьох ідей макета. ¦ У звичайній англійській: thumbnail — також маленька картинка відео чи ніготь великого пальця. ¦ Намалюйте шість мініатюрних ескізів макета плаката за п'ять хвилин.
+## Graphic Communication|Title
+zh: 标题（名称） ¦ 出版物、海报或技术图纸的主要名称。 ¦ 日常英语中：书的名字，或者 Mr、Dr 这样的称呼。 ¦ 标题在图纸的标题栏里。
+pl: Tytuł (title) ¦ Główna nazwa publikacji, plakatu lub rysunku technicznego. ¦ W zwykłym angielskim: nazwa książki albo słowo takie jak Mr czy Dr (tytuł). ¦ Tytuł jest w tabliczce rysunkowej.
+ur: عنوان (Title) ¦ اشاعت، پوسٹر یا تکنیکی ڈرائنگ کا اصل نام۔ ¦ عام انگریزی میں: کتاب کا نام، یا Mr یا Dr جیسا لفظ (خطاب)۔ ¦ عنوان ڈرائنگ کے ٹائٹل بلاک میں ہے۔
+ar: العنوان (Title) ¦ الاسم الرئيسي لمنشور أو ملصق أو رسم فني. ¦ في الإنجليزية اليومية: اسم كتاب، أو لقب مثل Mr أو Dr. ¦ العنوان في جدول العنوان (title block) في الرسم.
+uk: Назва (title) ¦ Головна назва публікації, плаката чи технічного креслення. ¦ У звичайній англійській: назва книги або слово на кшталт Mr чи Dr (титул). ¦ Назва — у штампі креслення.
+## Graphic Communication|Title block
+zh: 标题栏 ¦ 图纸上的一个框，写着标题、比例、日期、绘图者姓名和其他信息。 ¦ 日常英语中：不是常用短语。 ¦ 标题栏显示这张图的比例是 1:2。
+pl: Tabliczka rysunkowa (title block) ¦ Ramka na rysunku z tytułem, skalą, datą, nazwiskiem rysownika i innymi informacjami. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Tabliczka rysunkowa pokazuje, że rysunek jest w skali 1:2.
+ur: ٹائٹل بلاک (Title block) ¦ ڈرائنگ پر ایک خانہ جس میں عنوان، پیمانہ (scale)، تاریخ، ڈرائنگ بنانے والے کا نام اور دوسری معلومات ہوں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ٹائٹل بلاک دکھاتا ہے کہ ڈرائنگ 1:2 پر ہے۔
+ar: جدول العنوان (Title block) ¦ مربع في الرسم فيه العنوان والمقياس والتاريخ واسم الرسّام ومعلومات أخرى. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُظهر جدول العنوان أن الرسم بمقياس 1:2.
+uk: Штамп креслення (title block) ¦ Блок на кресленні з назвою, масштабом, датою, іменем автора й іншою інформацією. ¦ У звичайній англійській: це не поширена фраза. ¦ Штамп показує, що креслення виконано в масштабі 1:2.
+## Graphic Communication|Tolerance dimension
+zh: 公差尺寸 ¦ 包含允许偏差的尺寸，例如 20 ± 0.5 毫米。 ¦ 日常英语中：不是常用短语。 ¦ 公差尺寸是 20 ± 0.5 毫米。
+pl: Wymiar z tolerancją (tolerance dimension) ¦ Wymiar zawierający dozwoloną odchyłkę, na przykład 20 ± 0,5 mm. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wymiar z tolerancją to 20 ± 0,5 mm.
+ur: رواداری والی پیمائش (Tolerance dimension) ¦ ایسی پیمائش جس میں اجازت یافتہ فرق شامل ہو، جیسے 20 ± 0.5 ملی میٹر۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ رواداری والی پیمائش 20 ± 0.5 ملی میٹر ہے۔
+ar: القياس بالتفاوت (Tolerance dimension) ¦ قياس يتضمن التفاوت المسموح به، مثل 20 ± 0.5 ملم. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ القياس بالتفاوت هو 20 ± 0.5 ملم.
+uk: Розмір із допуском (tolerance dimension) ¦ Розмір, що включає дозволене відхилення, наприклад 20 ± 0,5 мм. ¦ У звичайній англійській: це не поширена фраза. ¦ Розмір із допуском — 20 ± 0,5 мм.
+## Graphic Communication|Top-down modelling
+zh: 自上而下建模 ¦ 在装配体内部制作零件，使一个零件的形状以其他零件为基础。 ¦ 日常英语中：不是常用短语。 ¦ 自上而下建模中，盖子的大小根据装配体里的盒子来确定。
+pl: Modelowanie od góry do dołu (top-down) ¦ Tworzenie części wewnątrz złożenia tak, aby kształt jednej części opierał się na innych. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ W modelowaniu od góry do dołu pokrywka jest dopasowana do pudełka w złożeniu.
+ur: ٹاپ ڈاؤن ماڈلنگ (Top-down modelling) ¦ اسمبلی کے اندر پرزے بنانا تاکہ ایک پرزے کی شکل دوسروں پر مبنی ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ ٹاپ ڈاؤن ماڈلنگ میں ڈھکن کا سائز اسمبلی میں ڈبے کے مطابق بنتا ہے۔
+ar: النمذجة من الأعلى إلى الأسفل (Top-down modelling) ¦ صنع الأجزاء داخل التجميع بحيث يستند شكل جزء إلى الأجزاء الأخرى. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ في النمذجة من الأعلى إلى الأسفل يُحدَّد حجم الغطاء ليلائم الصندوق في التجميع.
+uk: Моделювання зверху вниз (top-down) ¦ Створення деталей усередині складання, щоб форма однієї деталі ґрунтувалася на інших. ¦ У звичайній англійській: це не поширена фраза. ¦ У моделюванні зверху вниз кришку підганяють за розміром до коробки у складанні.
+## Graphic Communication|Tracing paper
+zh: 描图纸（拷贝纸） ¦ 薄而透明的纸，放在图上面，可以描摹或展开。 ¦ 日常英语中：与日常含义相同。 ¦ 把描图纸放在草图上，画一个新版本。
+pl: Kalka (tracing paper) ¦ Cienki przezroczysty papier kładziony na rysunek, aby go odrysować lub rozwinąć. ¦ Tak samo jak w zwykłym angielskim. ¦ Połóż kalkę na szkicu i narysuj nową wersję.
+ur: ٹریسنگ پیپر (Tracing paper) ¦ پتلا شفاف کاغذ جو ڈرائنگ پر رکھا جاتا ہے تاکہ آپ اسے نقل کر سکیں یا ڈیولپ کر سکیں۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ اسکیچ پر ٹریسنگ پیپر رکھیں اور نیا ورژن بنائیں۔
+ar: ورق الشفاف (Tracing paper) ¦ ورق رقيق شفاف يوضع فوق رسم لتتمكن من نسخه أو تطويره. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ ضع ورق الشفاف فوق المخطط وارسم نسخة جديدة.
+uk: Калька (tracing paper) ¦ Тонкий прозорий папір, який кладуть на креслення, щоб його перекреслити чи розгорнути. ¦ У звичайній англійській: те саме. ¦ Покладіть кальку на ескіз і накресліть нову версію.
+## Graphic Communication|Transparency
+zh: 透明度 ¦ 让形状、图层或材料部分透明，这样能看到它后面的物体。 ¦ 日常英语中：诚实和公开。 ¦ 降低形状的透明度，使照片透出来。
+pl: Przezroczystość (transparency) ¦ Sprawienie, że kształt, warstwa lub materiał jest częściowo przezroczysty i widać obiekty za nim. ¦ W zwykłym angielskim: uczciwość i otwartość (przejrzystość). ¦ Zmniejsz przezroczystość kształtu, aby zdjęcie prześwitywało.
+ur: شفافیت (Transparency) ¦ کسی شکل، تہہ یا مادّے کو جزوی طور پر آر پار دکھائی دینے والا بنانا تاکہ اس کے پیچھے کی چیزیں نظر آئیں۔ ¦ عام انگریزی میں: ایمانداری اور کھلا پن۔ ¦ شکل کی شفافیت کم کریں تاکہ تصویر جھلکے۔
+ar: الشفافية (Transparency) ¦ جعل شكل أو طبقة أو مادة شفافة جزئيًا ليظهر ما خلفها من أجسام. ¦ في الإنجليزية اليومية: الصدق والانفتاح. ¦ قلّل شفافية الشكل لتظهر الصورة من خلاله.
+uk: Прозорість (transparency) ¦ Робить форму, шар чи матеріал частково прозорим, щоб було видно предмети за ним. ¦ У звичайній англійській: чесність і відкритість. ¦ Зменште прозорість форми, щоб крізь неї проглядала фотографія.
+## Graphic Communication|Trim
+zh: 修剪（剪切命令） ¦ CAD 命令，把线或曲线的一部分删掉，直到它与另一条线相交的地方。 ¦ 日常英语中：从某物上剪去一点点。 ¦ 修剪圆内多余的线段。
+pl: Przytnij (trim) ¦ Polecenie CAD, które usuwa część linii lub krzywej do miejsca, w którym przecina inną linię. ¦ W zwykłym angielskim: odciąć odrobinę czegoś. ¦ Przytnij nadmiar linii wewnątrz okręgu.
+ur: ٹرم (Trim) ¦ CAD کا حکم جو لکیر یا منحنی کا کچھ حصہ وہاں تک ہٹا دیتا ہے جہاں وہ دوسری لکیر کو کاٹتی ہے۔ ¦ عام انگریزی میں: کسی چیز سے تھوڑا سا کاٹ دینا۔ ¦ دائرے کے اندر لکیر کا فالتو حصہ ٹرم کریں۔
+ar: القص (Trim) ¦ أمر في CAD يزيل جزءًا من خط أو منحنى حتى المكان الذي يقطع فيه خطًّا آخر. ¦ في الإنجليزية اليومية: قطع مقدار صغير من شيء. ¦ قصّ الجزء الزائد من الخط داخل الدائرة.
+uk: Обрізати (trim) ¦ Команда CAD, що видаляє частину лінії чи кривої до місця, де вона перетинає іншу лінію. ¦ У звичайній англійській: відрізати трохи від чогось. ¦ Обріжте зайву частину лінії всередині кола.
+## Graphic Communication|Trim size
+zh: 成品尺寸（裁切后尺寸） ¦ 纸张裁切之后，印刷页面的最终尺寸。 ¦ 日常英语中：不是常用短语。 ¦ 这份传单的成品尺寸是 A5。
+pl: Format po przycięciu (trim size) ¦ Ostateczny rozmiar wydrukowanej strony po przycięciu papieru. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Format po przycięciu ulotki to A5.
+ur: ٹرم سائز / کٹائی کے بعد سائز (Trim size) ¦ کاغذ کی کٹائی (trimming) کے بعد چھپے ہوئے صفحے کا حتمی سائز۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ پرچے کا ٹرم سائز A5 ہے۔
+ar: حجم القص النهائي (Trim size) ¦ الحجم النهائي للصفحة المطبوعة بعد قصّ الورق. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ حجم القص النهائي للنشرة A5.
+uk: Розмір після обрізання (trim size) ¦ Остаточний розмір надрукованої сторінки після обрізання паперу. ¦ У звичайній англійській: це не поширена фраза. ¦ Розмір листівки після обрізання — A5.
+## Graphic Communication|True length
+zh: 实长 ¦ 倾斜棱边的真实长度，通过能显示其实际大小的投影求得。 ¦ 日常英语中：true 的意思是正确。 ¦ 辅助视图显示倾斜棱边的实长。
+pl: Rzeczywista długość (true length) ¦ Prawdziwa długość skośnej krawędzi, znaleziona za pomocą rzutu pokazującego ją w pełnym rozmiarze. ¦ W zwykłym angielskim: „true” znaczy prawdziwy. ¦ Widok pomocniczy pokazuje rzeczywistą długość skośnej krawędzi.
+ur: حقیقی لمبائی (True length) ¦ ترچھے کنارے کی اصل لمبائی، جو ایسی پروجیکشن سے ملتی ہے جو اسے پورے سائز میں دکھائے۔ ¦ عام انگریزی میں: true کا مطلب درست۔ ¦ معاون منظر (auxiliary view) ترچھے کنارے کی حقیقی لمبائی دکھاتا ہے۔
+ar: الطول الحقيقي (True length) ¦ الطول الفعلي لحافة مائلة، يُوجد باستخدام إسقاط يُظهرها بحجمها الكامل. ¦ في الإنجليزية اليومية: «true» تعني صحيح. ¦ يُظهر المنظر المساعد (auxiliary view) الطول الحقيقي للحافة المائلة.
+uk: Справжня довжина (true length) ¦ Реальна довжина похилого ребра, що знаходиться за допомогою проєкції, яка показує його в натуральну величину. ¦ У звичайній англійській: true означає правильний. ¦ Допоміжний вигляд показує справжню довжину похилого ребра.
+## Graphic Communication|Two-point perspective
+zh: 两点透视 ¦ 一种透视图，向远处延伸的两组线交于两个灭点。 ¦ 日常英语中：perspective 是看法。 ¦ 两点透视从墙角处显示一座建筑。
+pl: Perspektywa dwupunktowa (two-point) ¦ Rysunek perspektywiczny, w którym dwa zestawy oddalających się linii zbiegają się w dwóch punktach zbiegu. ¦ W zwykłym angielskim: „perspective” to punkt widzenia. ¦ Perspektywa dwupunktowa pokazuje budynek od narożnika.
+ur: دو نقطوں کی پرسپیکٹو (Two-point perspective) ¦ پرسپیکٹو ڈرائنگ جس میں دور جاتی لکیروں کے دو سیٹ دو غائب ہونے والے نقطوں پر ملتے ہیں۔ ¦ عام انگریزی میں: perspective کا مطلب نقطۂ نظر۔ ¦ دو نقطوں کی پرسپیکٹو عمارت کو کونے سے دکھاتی ہے۔
+ar: المنظور بنقطتين (Two-point perspective) ¦ رسم منظوري تلتقي فيه مجموعتان من الخطوط الذاهبة بعيدًا عند نقطتي تلاشٍ. ¦ في الإنجليزية اليومية: «perspective» وجهة نظر. ¦ يُظهر المنظور بنقطتين المبنى من الزاوية.
+uk: Двоточкова перспектива (two-point) ¦ Перспективне креслення, де два набори ліній, що йдуть удалину, сходяться у двох точках сходу. ¦ У звичайній англійській: perspective — точка зору. ¦ Двоточкова перспектива показує будівлю з кута.
+## Graphic Communication|Type hierarchy
+zh: 字体层级 ¦ 用不同大小和粗细的字来显示哪些文字最重要。读者先看到大标题，然后是副标题，再是正文。 ¦ 日常英语中：不是常用短语。hierarchy 是从最重要到最不重要的排序。 ¦ 标题是 36 磅粗体，副标题 18 磅，正文 10 磅。这形成了清晰的字体层级。
+pl: Hierarchia typograficzna (type hierarchy) ¦ Użycie różnych rozmiarów i grubości pisma, aby pokazać, który tekst jest najważniejszy. Czytelnik widzi najpierw nagłówek, potem podtytuł, potem tekst główny. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Hierarchy” to lista od najważniejszego do najmniej ważnego. ¦ Nagłówek ma 36 pt pogrubiony, podtytuł 18 pt, a tekst główny 10 pt. Tworzy to wyraźną hierarchię typograficzną.
+ur: ٹائپ ہائرارکی (Type hierarchy) ¦ مختلف سائز اور موٹائی کے حروف استعمال کرنا تاکہ دکھایا جائے کون سا متن سب سے اہم ہے۔ قاری پہلے سرخی، پھر ذیلی عنوان، پھر اصل متن دیکھتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ hierarchy سب سے اہم سے کم اہم تک کی فہرست ہے۔ ¦ سرخی 36 پوائنٹ موٹی، ذیلی عنوان 18 پوائنٹ اور اصل متن 10 پوائنٹ ہے۔ یہ واضح ٹائپ ہائرارکی بناتا ہے۔
+ar: التسلسل الهرمي للخطوط (Type hierarchy) ¦ استخدام أحجام وسماكات مختلفة من الخط لإظهار أي نص هو الأهم. يرى القارئ العنوان الرئيسي أولًا ثم العنوان الفرعي ثم النص الأساسي. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «hierarchy» قائمة من الأهم إلى الأقل أهمية. ¦ العنوان 36 نقطة غامق، والعنوان الفرعي 18 نقطة، والنص الأساسي 10 نقاط. هذا يصنع تسلسلًا هرميًا واضحًا للخطوط.
+uk: Типографічна ієрархія (type hierarchy) ¦ Використання різних розмірів і насиченості шрифту, щоб показати, який текст найважливіший. Читач спершу бачить заголовок, потім підзаголовок, потім основний текст. ¦ У звичайній англійській: це не поширена фраза. Hierarchy — список від найважливішого до найменш важливого. ¦ Заголовок — 36 пт напівжирний, підзаголовок — 18 пт, основний текст — 10 пт. Це створює чітку типографічну ієрархію.
+## Graphic Communication|Typography
+zh: 排版（字体设计） ¦ 选择和安排字体，使文字易读而且好看。 ¦ 日常英语中：不是常用词。 ¦ 好的排版只用少数几种字体和清晰的字体层级。
+pl: Typografia (typography) ¦ Wybieranie i układanie pisma tak, aby tekst był czytelny i dobrze wyglądał. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Dobra typografia używa kilku krojów pisma i wyraźnej hierarchii typograficznej.
+ur: ٹائپوگرافی (Typography) ¦ حروف کا انتخاب اور ترتیب تاکہ متن آسانی سے پڑھا جائے اور اچھا لگے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اچھی ٹائپوگرافی میں چند ٹائپ فیس اور واضح ٹائپ ہائرارکی استعمال ہوتی ہے۔
+ar: فن الطباعة والخطوط (Typography) ¦ اختيار الخطوط وترتيبها ليكون النص سهل القراءة وحسن المظهر. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ تستخدم الطباعة الجيدة عددًا قليلًا من الخطوط وتسلسلًا هرميًا واضحًا.
+uk: Типографіка (typography) ¦ Вибір і розташування шрифтів так, щоб текст легко читався й гарно виглядав. ¦ У звичайній англійській: це не повсякденне слово. ¦ Хороша типографіка використовує кілька гарнітур і чітку типографічну ієрархію.
+## Graphic Communication|Vanishing point
+zh: 灭点 ¦ 视平线上的一个点，伸向画面深处的线在此相交。它使图看起来是三维的。 ¦ 日常英语中：某物消失的地方。 ¦ 在道路的透视图中，路的两边在远处交于灭点。
+pl: Punkt zbiegu (vanishing point) ¦ Punkt na linii horyzontu, w którym spotykają się linie biegnące w głąb obrazu. Dzięki niemu rysunek wygląda na 3D. ¦ W zwykłym angielskim: miejsce, w którym coś znika. ¦ Na perspektywicznym rysunku drogi obie strony drogi zbiegają się w oddali w punkcie zbiegu.
+ur: غائب ہونے کا نقطہ (Vanishing point) ¦ افق کی لکیر پر وہ نقطہ جہاں تصویر کے اندر جاتی لکیریں ملتی ہیں۔ اس سے ڈرائنگ 3D لگتی ہے۔ ¦ عام انگریزی میں: وہ جگہ جہاں کوئی چیز غائب ہو جائے۔ ¦ سڑک کی پرسپیکٹو ڈرائنگ میں سڑک کے دونوں کنارے دور غائب ہونے والے نقطے پر ملتے ہیں۔
+ar: نقطة التلاشي (Vanishing point) ¦ نقطة على خط الأفق تلتقي عندها الخطوط الذاهبة إلى عمق الصورة. تجعل الرسم يبدو ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: مكان يختفي فيه شيء. ¦ في الرسم المنظوري لطريق، يلتقي جانبا الطريق عند نقطة التلاشي البعيدة.
+uk: Точка сходу (vanishing point) ¦ Точка на лінії горизонту, де сходяться лінії, що йдуть углиб зображення. Вона робить креслення схожим на 3D. ¦ У звичайній англійській: місце, де щось зникає. ¦ На перспективному кресленні дороги обидва боки дороги сходяться вдалині в точці сходу.
+## Graphic Communication|Vector graphic
+zh: 矢量图 ¦ 由数学路径和形状构成的图像，不是由像素构成。 ¦ 日常英语中：不是常用短语。 ¦ 这个标志是矢量图，放大后仍然清晰。
+pl: Grafika wektorowa (vector graphic) ¦ Obraz zbudowany ze ścieżek matematycznych i kształtów, a nie z pikseli. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Logo jest grafiką wektorową i po powiększeniu pozostaje ostre.
+ur: ویکٹر گرافک (Vector graphic) ¦ تصویر جو ریاضیاتی راستوں اور شکلوں سے بنی ہو، پکسلوں سے نہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ لوگو ویکٹر گرافک ہے اور بڑا کرنے پر بھی صاف رہتا ہے۔
+ar: رسم متجهي (Vector graphic) ¦ صورة مبنية من مسارات وأشكال رياضية لا من بكسلات. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ الشعار رسم متجهي ويبقى واضحًا عند تكبيره.
+uk: Векторна графіка (vector graphic) ¦ Зображення, побудоване з математичних контурів і форм, а не з пікселів. ¦ У звичайній англійській: це не поширена фраза. ¦ Логотип — векторна графіка й залишається чітким при збільшенні.
+## Graphic Communication|Vertex
+zh: 顶点 ¦ 模型的棱边相交的点，例如立方体的角。 ¦ 日常英语中：不是常用词。 ¦ 立方体有八个顶点。
+pl: Wierzchołek (vertex) ¦ Punkt, w którym spotykają się krawędzie modelu, na przykład róg sześcianu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Sześcian ma osiem wierzchołków.
+ur: راس / کونہ (Vertex) ¦ وہ نقطہ جہاں ماڈل کے کنارے ملتے ہیں، جیسے مکعب کا کونا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مکعب کے آٹھ راس (vertices) ہوتے ہیں۔
+ar: الرأس (Vertex) ¦ نقطة تلتقي عندها حواف النموذج، مثل زاوية المكعب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ للمكعب ثمانية رؤوس (vertices).
+uk: Вершина (vertex) ¦ Точка, де сходяться ребра моделі, наприклад кут куба. ¦ У звичайній англійській: це не повсякденне слово. ¦ Куб має вісім вершин.
+## Graphic Communication|Vertices
+zh: 顶点（复数） ¦ 棱边相交的角点。它是 vertex 的复数。 ¦ 日常英语中：不是常用词。 ¦ 立方体有八个顶点。
+pl: Wierzchołki (vertices) ¦ Punkty narożne, w których spotykają się krawędzie. To liczba mnoga od „vertex”. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Sześcian ma osiem wierzchołków.
+ur: رؤوس / کونے (Vertices) ¦ کونے کے وہ نقطے جہاں کنارے ملتے ہیں۔ یہ vertex کی جمع ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مکعب کے آٹھ رؤوس ہوتے ہیں۔
+ar: الرؤوس (Vertices) ¦ نقاط الزوايا التي تلتقي عندها الحواف. هي جمع «vertex». ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ للمكعب ثمانية رؤوس.
+uk: Вершини (vertices) ¦ Кутові точки, де сходяться ребра. Це множина від vertex. ¦ У звичайній англійській: це не повсякденне слово. ¦ Куб має вісім вершин.
+## Graphic Communication|Viewing direction
+zh: 观察方向 ¦ 为了得到某个视图，你观察物体的方向。 ¦ 日常英语中：与日常含义相同。 ¦ 箭头显示端立面图的观察方向。
+pl: Kierunek patrzenia (viewing direction) ¦ Kierunek, z którego patrzysz na przedmiot, aby uzyskać dany widok. ¦ Tak samo jak w zwykłym angielskim. ¦ Strzałka pokazuje kierunek patrzenia dla elewacji bocznej.
+ur: دیکھنے کی سمت (Viewing direction) ¦ وہ سمت جس سے آپ کسی چیز کو دیکھتے ہیں تاکہ خاص منظر بنے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ تیر اینڈ ایلیویشن (end elevation) کے لیے دیکھنے کی سمت دکھاتا ہے۔
+ar: اتجاه النظر (Viewing direction) ¦ الاتجاه الذي تنظر منه إلى جسم للحصول على منظر معين. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يُظهر السهم اتجاه النظر للواجهة الجانبية (end elevation).
+uk: Напрямок погляду (viewing direction) ¦ Напрямок, з якого ви дивитеся на предмет, щоб отримати певний вигляд. ¦ У звичайній англійській: те саме. ¦ Стрілка показує напрямок погляду для торцевого фасаду.
+## Graphic Communication|Visible outline
+zh: 可见轮廓线 ¦ 一条连续的粗线，显示视图中能看到的边。 ¦ 日常英语中：不是常用短语。 ¦ 用粗线画可见轮廓线。
+pl: Kontur widoczny (visible outline) ¦ Ciągła gruba linia pokazująca krawędzie widoczne w danym widoku. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Narysuj kontur widoczny grubą linią.
+ur: نظر آنے والی خارجی لکیر (Visible outline) ¦ مسلسل موٹی لکیر جو منظر میں نظر آنے والے کنارے دکھاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ نظر آنے والی خارجی لکیر موٹی لکیر سے بنائیں۔
+ar: الخط الخارجي المرئي (Visible outline) ¦ خط سميك متصل يُظهر الحواف التي يمكن رؤيتها في المنظر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ ارسم الخط الخارجي المرئي بخط سميك.
+uk: Видимий контур (visible outline) ¦ Суцільна товста лінія, що показує ребра, які видно на вигляді. ¦ У звичайній англійській: це не поширена фраза. ¦ Накресліть видимий контур товстою лінією.
+## Graphic Communication|Visual enhancement
+zh: 视觉增强 ¦ 添加粗细轮廓线、阴影、高光或投影，使草图看起来更立体。 ¦ 日常英语中：不是常用短语。 ¦ 用粗轮廓线和阴影给草图做视觉增强。
+pl: Wzbogacenie wizualne (visual enhancement) ¦ Dodawanie grubych i cienkich konturów, cieniowania, rozjaśnień lub cieni rzucanych, aby szkic wyglądał bardziej przestrzennie. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Dodaj do szkicu wzbogacenie wizualne: gruby kontur i cień.
+ur: بصری بہتری (Visual enhancement) ¦ موٹی اور پتلی خارجی لکیریں، سایہ بندی، روشن حصے یا ڈراپ شیڈو شامل کرنا تاکہ اسکیچ زیادہ 3D لگے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ موٹی خارجی لکیر اور سائے سے اسکیچ میں بصری بہتری لائیں۔
+ar: التحسين البصري (Visual enhancement) ¦ إضافة خطوط خارجية سميكة ورفيعة وتظليل وإبرازات وظلال ساقطة ليبدو المخطط أكثر ثلاثية الأبعاد. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ أضف تحسينًا بصريًا إلى المخطط بخط خارجي سميك وظل.
+uk: Візуальне покращення (visual enhancement) ¦ Додавання товстих і тонких контурів, затінення, відблисків чи падаючих тіней, щоб ескіз виглядав об'ємнішим. ¦ У звичайній англійській: це не поширена фраза. ¦ Додайте до ескіза візуальне покращення: товстий контур і тінь.
+## Graphic Communication|Visual hierarchy
+zh: 视觉层级 ¦ 安排各项内容，使观众先看最重要的一项，再看下一项。靠大小、颜色和位置来实现。 ¦ 日常英语中：不是常用短语。hierarchy 是从最重要到最不重要的排序。 ¦ 大的红色标题最先被看到，所以它在视觉层级的最上面。
+pl: Hierarchia wizualna (visual hierarchy) ¦ Układanie elementów tak, aby odbiorca najpierw patrzył na najważniejszy, potem na następny. Używa się rozmiaru, koloru i położenia. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Hierarchy” to lista od najważniejszego do najmniej ważnego. ¦ Duży czerwony nagłówek widać najpierw, więc jest na szczycie hierarchii wizualnej.
+ur: بصری ہائرارکی (Visual hierarchy) ¦ چیزوں کو یوں ترتیب دینا کہ دیکھنے والا پہلے سب سے اہم چیز دیکھے، پھر اگلی۔ سائز، رنگ اور جگہ استعمال ہوتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ hierarchy سب سے اہم سے کم اہم تک کی فہرست ہے۔ ¦ بڑی سرخ سرخی سب سے پہلے نظر آتی ہے، اس لیے وہ بصری ہائرارکی میں سب سے اوپر ہے۔
+ar: التسلسل الهرمي البصري (Visual hierarchy) ¦ ترتيب العناصر بحيث ينظر المشاهد إلى الأهم أولًا ثم التالي. يُستخدم الحجم واللون والموضع. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «hierarchy» قائمة من الأهم إلى الأقل أهمية. ¦ العنوان الأحمر الكبير يُرى أولًا، لذا هو في أعلى التسلسل الهرمي البصري.
+uk: Візуальна ієрархія (visual hierarchy) ¦ Розташування елементів так, щоб глядач спершу бачив найважливіший, потім наступний. Використовують розмір, колір і положення. ¦ У звичайній англійській: це не поширена фраза. Hierarchy — список від найважливішого до найменш важливого. ¦ Великий червоний заголовок видно першим, тож він на вершині візуальної ієрархії.
+## Graphic Communication|Visual impact
+zh: 视觉冲击力 ¦ 图形用对比、大小或颜色吸引观众注意的强烈和迅速程度。 ¦ 日常英语中：与日常含义相同：impact 的意思是强烈的影响。 ¦ 大的红色标题给海报带来很强的视觉冲击力。
+pl: Siła wizualna (visual impact) ¦ Jak mocno i szybko grafika przyciąga uwagę odbiorcy dzięki kontrastowi, skali lub kolorowi. ¦ Tak samo jak w zwykłym angielskim: „impact” to silny wpływ. ¦ Duży czerwony nagłówek nadaje plakatowi silny wpływ wizualny.
+ur: بصری اثر (Visual impact) ¦ گرافک تضاد، سائز یا رنگ کے ذریعے دیکھنے والے کی توجہ کتنی مضبوطی اور جلدی سے کھینچتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: impact کا مطلب مضبوط اثر۔ ¦ بڑی سرخ سرخی پوسٹر کو مضبوط بصری اثر دیتی ہے۔
+ar: التأثير البصري (Visual impact) ¦ مدى قوة وسرعة جذب الرسم لانتباه المشاهد باستخدام التباين أو الحجم أو اللون. ¦ في الإنجليزية اليومية: المعنى نفسه: «impact» تعني تأثيرًا قويًا. ¦ العنوان الأحمر الكبير يمنح الملصق تأثيرًا بصريًا قويًا.
+uk: Візуальний вплив (visual impact) ¦ Наскільки сильно й швидко графіка привертає увагу глядача за допомогою контрасту, масштабу чи кольору. ¦ У звичайній англійській: те саме: impact означає сильний вплив. ¦ Великий червоний заголовок надає плакату сильного візуального впливу.
+## Graphic Communication|Visual literacy
+zh: 视觉素养 ¦ 阅读、理解和制作清晰视觉信息的能力。 ¦ 日常英语中：literacy 的意思是会读会写。 ¦ 视觉素养帮助你看懂图表。
+pl: Umiejętność czytania obrazu (visual literacy) ¦ Zdolność czytania, rozumienia i tworzenia jasnych przekazów wizualnych. ¦ W zwykłym angielskim: „literacy” to umiejętność czytania i pisania. ¦ Umiejętność czytania obrazu pomaga zrozumieć diagram.
+ur: بصری خواندگی (Visual literacy) ¦ واضح بصری پیغامات کو پڑھنے، سمجھنے اور بنانے کی صلاحیت۔ ¦ عام انگریزی میں: literacy کا مطلب پڑھنا لکھنا آنا۔ ¦ بصری خواندگی آپ کو خاکہ سمجھنے میں مدد دیتی ہے۔
+ar: الإلمام البصري (Visual literacy) ¦ القدرة على قراءة الرسائل البصرية الواضحة وفهمها وصنعها. ¦ في الإنجليزية اليومية: «literacy» تعني القدرة على القراءة والكتابة. ¦ يساعدك الإلمام البصري على فهم المخطط.
+uk: Візуальна грамотність (visual literacy) ¦ Здатність читати, розуміти й створювати чіткі візуальні повідомлення. ¦ У звичайній англійській: literacy — вміння читати й писати. ¦ Візуальна грамотність допомагає зрозуміти діаграму.
+## Graphic Communication|Warm colour
+zh: 暖色 ¦ 色轮上红、橙、黄一侧的颜色。给人有活力的感觉，看起来向前凸出。 ¦ 日常英语中：与日常含义相同：warm 的意思是有点热。 ¦ 夏日节海报使用暖色。
+pl: Kolor ciepły (warm colour) ¦ Kolor z czerwonej, pomarańczowej i żółtej strony koła barw. Wydaje się energiczny i jakby wysuwa się do przodu. ¦ Tak samo jak w zwykłym angielskim: „warm” znaczy trochę gorący. ¦ Użyj ciepłych kolorów na plakacie letniego festiwalu.
+ur: گرم رنگ (Warm colour) ¦ کلر وہیل کے سرخ، نارنجی اور پیلے حصے کا رنگ۔ یہ پُرجوش لگتا ہے اور آگے بڑھتا ہوا محسوس ہوتا ہے۔ ¦ عام انگریزی میں: وہی مطلب: warm کا مطلب تھوڑا گرم۔ ¦ گرمیوں کے میلے کے پوسٹر کے لیے گرم رنگ استعمال کریں۔
+ar: اللون الدافئ (Warm colour) ¦ لون من جهة الأحمر والبرتقالي والأصفر في عجلة الألوان. يبدو نشيطًا ويبدو كأنه يتقدم إلى الأمام. ¦ في الإنجليزية اليومية: المعنى نفسه: «warm» تعني حارًّا قليلًا. ¦ استخدم الألوان الدافئة لملصق مهرجان صيفي.
+uk: Теплий колір (warm colour) ¦ Колір з боку червоного, помаранчевого й жовтого на колірному колі. Здається енергійним і наче виступає вперед. ¦ У звичайній англійській: те саме: warm означає трохи гарячий. ¦ Використайте теплі кольори для плаката літнього фестивалю.
+## Graphic Communication|White space
+zh: 留白（空白） ¦ 页面上没有文字或图片的空白区域。它使版面清晰，帮助读者注意到重要内容。 ¦ 日常英语中：与日常含义相同，但这里的空白不一定是白色。 ¦ 标志周围宽大的留白使它很突出。
+pl: Biała przestrzeń (white space) ¦ Puste miejsce na stronie bez tekstu i obrazów. Czyni układ czytelnym i pomaga zauważyć ważne elementy. ¦ Tak samo jak w zwykłym angielskim, ale tu puste miejsce nie musi być białe. ¦ Szeroka biała przestrzeń wokół logo sprawia, że się wyróżnia.
+ur: خالی جگہ (White space) ¦ صفحے پر وہ خالی جگہ جس میں متن یا تصویر نہ ہو۔ یہ لے آؤٹ کو واضح بناتی ہے اور قاری کو اہم چیزیں نوٹس کرنے میں مدد دیتی ہے۔ ¦ عام انگریزی میں: وہی مطلب، لیکن یہاں خالی جگہ کا سفید ہونا ضروری نہیں۔ ¦ لوگو کے گرد کھلی خالی جگہ اسے نمایاں کرتی ہے۔
+ar: المساحة البيضاء (White space) ¦ مساحة فارغة في الصفحة بلا نص أو صور. تجعل التخطيط واضحًا وتساعد القارئ على ملاحظة العناصر المهمة. ¦ في الإنجليزية اليومية: المعنى نفسه، لكن المساحة هنا لا يجب أن تكون بيضاء. ¦ المساحة البيضاء الواسعة حول الشعار تجعله بارزًا.
+uk: Вільний простір (white space) ¦ Порожнє місце на сторінці без тексту й зображень. Робить макет чітким і допомагає читачеві помітити важливе. ¦ У звичайній англійській: те саме, але тут порожній простір не обов'язково білий. ¦ Широкий вільний простір навколо логотипа робить його помітним.
+## Graphic Communication|Window sill
+zh: 窗台 ¦ 窗框底部从墙上伸出来的那块搁板。 ¦ 日常英语中：不是常用短语。 ¦ 这个窗台是用混凝土做的。
+pl: Parapet okienny (window sill) ¦ Półka na dole ramy okna, wystająca ze ściany. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Parapet okienny jest zrobiony z betonu.
+ur: کھڑکی کی چوکھٹ کا نچلا تختہ (Window sill) ¦ کھڑکی کے فریم کے نچلے حصے کا وہ تختہ جو دیوار سے باہر نکلا ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کھڑکی کا یہ تختہ کنکریٹ کا بنا ہے۔
+ar: عتبة النافذة (Window sill) ¦ الرف في أسفل إطار النافذة الذي يبرز من الجدار. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ عتبة النافذة مصنوعة من الخرسانة.
+uk: Підвіконня (window sill) ¦ Полиця внизу віконної рами, що виступає зі стіни. ¦ У звичайній англійській: це не поширена фраза. ¦ Підвіконня зроблене з бетону.
+## Graphic Communication|Work environment
+zh: 工作环境 ¦ 工作室或车间里的条件，例如光线、空气、噪音和温度。 ¦ 日常英语中：与日常含义相同。 ¦ 良好的光线是安全工作环境的一部分。
+pl: Środowisko pracy (work environment) ¦ Warunki w pracowni lub warsztacie, takie jak światło, powietrze, hałas i temperatura. ¦ Tak samo jak w zwykłym angielskim. ¦ Dobre światło jest częścią bezpiecznego środowiska pracy.
+ur: کام کا ماحول (Work environment) ¦ اسٹوڈیو یا ورکشاپ کے حالات، جیسے روشنی، ہوا، شور اور درجۂ حرارت۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ اچھی روشنی محفوظ کام کے ماحول کا حصہ ہے۔
+ar: بيئة العمل (Work environment) ¦ الظروف في الاستوديو أو الورشة، مثل الإضاءة والهواء والضجيج ودرجة الحرارة. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ الإضاءة الجيدة جزء من بيئة عمل آمنة.
+uk: Робоче середовище (work environment) ¦ Умови в студії чи майстерні, такі як світло, повітря, шум і температура. ¦ У звичайній англійській: те саме. ¦ Добре освітлення — частина безпечного робочого середовища.
+## Graphic Communication|Work plane
+zh: 工作平面 ¦ 在 CAD 模型中用来放置草图和特征的平整参考面。 ¦ 日常英语中：plane 是飞机。 ¦ 在底座上方 20 毫米处建立一个工作平面。
+pl: Płaszczyzna robocza (work plane) ¦ Płaska powierzchnia odniesienia, na której umieszcza się szkice i elementy w modelu CAD. ¦ W zwykłym angielskim: „plane” to samolot. ¦ Utwórz płaszczyznę roboczą 20 mm nad podstawą.
+ur: ورک پلین (Work plane) ¦ چپٹی حوالہ سطح جس پر CAD ماڈل میں اسکیچ اور فیچر رکھے جاتے ہیں۔ ¦ عام انگریزی میں: plane کا مطلب ہوائی جہاز۔ ¦ بنیاد سے 20 ملی میٹر اوپر ورک پلین بنائیں۔
+ar: مستوى العمل (Work plane) ¦ سطح مرجعية مستوية تُوضع عليها المخططات والميزات في نموذج CAD. ¦ في الإنجليزية اليومية: «plane» تعني طائرة. ¦ أنشئ مستوى عمل فوق القاعدة بمقدار 20 ملم.
+uk: Робоча площина (work plane) ¦ Плоска опорна поверхня, на якій розміщують ескізи й елементи в моделі CAD. ¦ У звичайній англійській: plane — літак. ¦ Створіть робочу площину на 20 мм над основою.
+## Graphic Communication|Workplace
+zh: 工作场所 ¦ 做设计和制作任务的任何工作室、教室、车间或办公室。 ¦ 日常英语中：与日常含义相同：工作的地方。 ¦ 车间是一个有危险的工作场所。
+pl: Miejsce pracy (workplace) ¦ Każda pracownia, klasa, warsztat lub biuro, gdzie wykonuje się zadania projektowe i wytwórcze. ¦ Tak samo jak w zwykłym angielskim: miejsce pracy. ¦ Warsztat jest miejscem pracy z zagrożeniami.
+ur: کام کی جگہ (Workplace) ¦ کوئی بھی اسٹوڈیو، کلاس روم، ورکشاپ یا دفتر جہاں ڈیزائن اور بنانے کے کام ہوتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: کام کرنے کی جگہ۔ ¦ ورکشاپ ایک کام کی جگہ ہے جہاں خطرات ہوتے ہیں۔
+ar: مكان العمل (Workplace) ¦ أي استوديو أو صف أو ورشة أو مكتب تُنجز فيه مهام التصميم والصنع. ¦ في الإنجليزية اليومية: المعنى نفسه: مكان للعمل. ¦ الورشة مكان عمل فيه مخاطر.
+uk: Робоче місце (workplace) ¦ Будь-яка студія, клас, майстерня чи офіс, де виконують завдання з проєктування й виготовлення. ¦ У звичайній англійській: те саме: місце роботи. ¦ Майстерня — робоче місце, де є небезпеки.
+## Engineering Science|Actuator
+zh: 执行器 ¦ 把信号或能量变成运动的部件，例如电动机或气缸。 ¦ 日常英语中：不是常用词。 ¦ 电动机是使风扇转动的执行器。
+pl: Siłownik / element wykonawczy (actuator) ¦ Część zamieniająca sygnał lub energię w ruch, na przykład silnik lub cylinder. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Silnik jest elementem wykonawczym, który obraca wentylator.
+ur: ایکچویٹر (Actuator) ¦ وہ پرزہ جو سگنل یا توانائی کو حرکت میں بدلتا ہے، جیسے موٹر یا سلنڈر۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ موٹر ایکچویٹر ہے جو پنکھے کو گھماتی ہے۔
+ar: المشغّل (Actuator) ¦ جزء يحوّل إشارة أو طاقة إلى حركة، مثل المحرك أو الأسطوانة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ المحرك مشغّل يدير المروحة.
+uk: Виконавчий пристрій (actuator) ¦ Деталь, що перетворює сигнал чи енергію на рух, наприклад двигун чи циліндр. ¦ У звичайній англійській: це не повсякденне слово. ¦ Двигун — виконавчий пристрій, що обертає вентилятор.

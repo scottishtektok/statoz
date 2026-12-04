@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Metalworking|Hardening",
+"fr": {
+"t": "Trempe",
+"s": "Chauffer l'acier puis le refroidir vite pour le rendre dur.",
+"e": "En anglais courant : « becoming hard » (devenir dur).",
+"x": "La trempe rend le burin dur."
+}
+},
+{
+"k": "Practical Metalworking|Hazard",
+"fr": {
+"t": "Danger",
+"s": "Quelque chose qui peut causer du mal, comme un bord coupant ou une surface chaude.",
+"e": "Comme en anglais courant : « a danger » (un danger).",
+"x": "Les copeaux sont un danger parce qu'ils coupent."
+}
+},
+{
+"k": "Practical Metalworking|Heat treatment",
+"fr": {
+"t": "Traitement thermique",
+"s": "Chauffer et refroidir le métal de façon contrôlée pour changer ses propriétés.",
+"e": "En anglais courant : « a treatment » est un soin médical.",
+"x": "La trempe est un traitement thermique qui rend l'acier plus dur."
+}
+},
+{
+"k": "Practical Metalworking|Heat-affected zone",
+"fr": {
+"t": "Zone affectée thermiquement",
+"s": "La zone de métal près d'une soudure qui a changé à cause de la chaleur, mais qui n'a pas fondu.",
+"e": "Pas une expression courante.",
+"x": "La zone affectée thermiquement peut être plus fragile."
+}
+},
+{
+"k": "Practical Metalworking|High-carbon steel",
+"fr": {
+"t": "Acier à haute teneur en carbone",
+"s": "Acier avec beaucoup de carbone. Il peut devenir très dur.",
+"e": "En anglais courant : « carbon » se trouve dans la mine d'un crayon.",
+"x": "Un burin est fait en acier à haute teneur en carbone."
+}
+},
+{
+"k": "Practical Metalworking|Junior hacksaw",
+"fr": {
+"t": "Petite scie à métaux",
+"s": "Une petite scie à métaux pour couper le métal mince.",
+"e": "En anglais courant : « junior » veut dire plus jeune.",
+"x": "Utiliser une petite scie à métaux pour une tige mince."
+}
+},
+{
+"k": "Practical Metalworking|Knurling",
+"fr": {
+"t": "Moletage",
+"s": "Presser un motif de petites stries sur une surface ronde pour donner de l'adhérence.",
+"e": "Pas un mot courant. Il se prononce « nurling ».",
+"x": "La poignée est moletée pour ne pas glisser."
+}
+},
+{
+"k": "Practical Metalworking|Lathe",
+"fr": {
+"t": "Tour",
+"s": "Une machine qui fait tourner la pièce pendant qu'un outil de coupe lui donne sa forme.",
+"e": "Pas un mot courant.",
+"x": "Tourner la barre ronde sur le tour."
+}
+},
+{
+"k": "Practical Metalworking|Mandrel",
+"fr": {
+"t": "Mandrin (de rivet)",
+"s": "La fine tige que l'on tire à travers un rivet aveugle pour le poser.",
+"e": "Pas un mot courant.",
+"x": "Le mandrin se casse quand le rivet est posé."
+}
+},
+{
+"k": "Practical Metalworking|Marking out",
+"fr": {
+"t": "Traçage",
+"s": "Dessiner des lignes et des repères sur le métal avant de le couper ou de le façonner.",
+"e": "En anglais courant : « marking » veut dire corriger des devoirs.",
+"x": "Faire le traçage avec une pointe à tracer."
+}
+},
+{
+"k": "Practical Metalworking|Micrometer",
+"fr": {
+"t": "Micromètre",
+"s": "Un outil précis qui mesure de très petites dimensions avec une vis.",
+"e": "Pas un mot courant.",
+"x": "Utiliser un micromètre pour mesurer la tige de 5 mm."
+}
+},
+{
+"k": "Practical Metalworking|MIG welding",
+"fr": {
+"t": "Soudage MIG",
+"s": "Soudage qui utilise un fil passant par un pistolet et un gaz de protection.",
+"e": "MIG veut dire « metal inert gas » (gaz inerte avec métal).",
+"x": "Le soudage MIG est rapide pour l'acier."
+}
+},
+{
+"k": "Practical Metalworking|Mild steel",
+"fr": {
+"t": "Acier doux",
+"s": "Un acier courant avec peu de carbone. Il est facile à couper, à plier et à souder.",
+"e": "En anglais courant : « mild » veut dire pas fort.",
+"x": "Le cadre est fait en acier doux."
+}
+},
+{
+"k": "Practical Metalworking|MMA welding",
+"fr": {
+"t": "Soudage MMA",
+"s": "Soudage avec une baguette enrobée (électrode) qui fond. On l'appelle aussi soudage à l'électrode enrobée.",
+"e": "MMA veut dire « manual metal arc » (arc manuel avec métal).",
+"x": "Le soudage MMA s'utilise en extérieur."
+}
+},
+{
+"k": "Practical Metalworking|Non-ferrous metal",
+"fr": {
+"t": "Métal non ferreux",
+"s": "Un métal sans fer, comme le cuivre ou l'aluminium.",
+"e": "Pas un mot courant.",
+"x": "Le cuivre est un métal non ferreux."
+}
+},
+{
+"k": "Practical Metalworking|Normalising",
+"fr": {
+"t": "Recuit de normalisation",
+"s": "Chauffer l'acier et le laisser refroidir à l'air pour rendre sa structure régulière.",
+"e": "Pas un mot courant.",
+"x": "La normalisation enlève les tensions dans l'acier."
+}
+},
+{
+"k": "Practical Metalworking|Odd-leg calipers",
+"fr": {
+"t": "Compas à talon",
+"s": "Un outil de traçage avec une jambe courbée qui trace une ligne parallèle à un bord.",
+"e": "Pas un mot courant.",
+"x": "Utiliser un compas à talon pour tracer une ligne à 10 mm du bord."
+}
+},
+{
+"k": "Practical Metalworking|Parallel turning",
+"fr": {
+"t": "Chariotage",
+"s": "Usiner une barre au tour pour que le diamètre soit le même sur toute la longueur.",
+"e": "En anglais courant : « parallel » lines ne se rencontrent jamais.",
+"x": "Le chariotage donne un cylindre lisse."
+}
+},
+{
+"k": "Practical Metalworking|Parent metal",
+"fr": {
+"t": "Métal de base",
+"s": "Le métal que l'on assemble.",
+"e": "En anglais courant : « a parent » est une mère ou un père.",
+"x": "Le métal de base ne fond pas pendant le brasage."
+}
+},
+{
+"k": "Practical Metalworking|Parting off",
+"fr": {
+"t": "Tronçonnage",
+"s": "Couper la pièce au tour pour séparer la pièce finie.",
+"e": "En anglais courant : « to part » veut dire séparer.",
+"x": "Utiliser le tronçonnage pour couper la pièce de la barre."
+}
+},
+{
+"k": "Practical Metalworking|Personal protective equipment",
+"fr": {
+"t": "Équipement de protection individuelle",
+"s": "Équipement de sécurité comme des lunettes, des gants et des chaussures.",
+"e": "Pas une expression courante.",
+"x": "Porter un équipement de protection individuelle pour utiliser la meuleuse."
+}
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"fr": {
+"t": "Décapage (bain d'acide)",
+"s": "Mettre du métal chaud dans un acide faible pour enlever la calamine et le flux.",
+"e": "En anglais courant : « pickling » veut dire conserver des aliments dans du vinaigre.",
+"x": "Le décapage nettoie le cuivre brasé."
+}
+},
+{
+"k": "Practical Metalworking|Pillar drill",
+"fr": {
+"t": "Perceuse à colonne",
+"s": "Une machine à percer sur une colonne verticale. Elle perce des trous droits et précis.",
+"e": "En anglais courant : « a pillar » est une grande colonne.",
+"x": "Utiliser la perceuse à colonne pour faire le trou."
+}
+},
+{
+"k": "Practical Metalworking|Polishing compound",
+"fr": {
+"t": "Pâte à polir",
+"s": "Une pâte avec un grain très fin, utilisée pour rendre le métal brillant.",
+"e": "En anglais courant : « a compound » est un mélange.",
+"x": "Frotter la pâte à polir sur la brosse de polissage."
+}
+},
+{
+"k": "Practical Metalworking|Pop-rivet gun",
+"fr": {
+"t": "Pince à riveter",
+"s": "Un outil qui tire le mandrin pour poser un rivet aveugle.",
+"e": "En anglais courant : « to pop » veut dire éclater.",
+"x": "Serrer la pince à riveter pour poser le rivet."
+}
+},
+{
+"k": "Practical Metalworking|PPE",
+"fr": {
+"t": "EPI",
+"s": "Équipement de sécurité comme des lunettes et des gants. Cela veut dire équipement de protection individuelle.",
+"e": "Pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "Toujours porter les EPI à l'atelier."
+}
+},
+{
+"k": "Practical Metalworking|Quenching",
+"fr": {
+"t": "Refroidissement rapide",
+"s": "Refroidir vite du métal chaud en le plongeant dans l'eau ou dans l'huile.",
+"e": "Pas un mot courant.",
+"x": "Tremper l'acier dans l'huile après l'avoir chauffé."
+}
+},
+{
+"k": "Practical Metalworking|Reaming",
+"fr": {
+"t": "Alésage à l'alésoir",
+"s": "Rendre un trou percé un peu plus grand et plus lisse avec un alésoir.",
+"e": "Pas un mot courant.",
+"x": "L'alésage à l'alésoir rend le trou précis."
+}
+},
+{
+"k": "Practical Metalworking|Risk assessment",
+"fr": {
+"t": "Évaluation des risques",
+"s": "Chercher les dangers et décider comment rester en sécurité avant le travail.",
+"e": "Pas une expression courante.",
+"x": "L'évaluation des risques dit de porter des lunettes pour percer."
+}
+},
+{
+"k": "Practical Metalworking|Rivet",
+"fr": {
+"t": "Rivet",
+"s": "Une tige en métal utilisée pour assembler des pièces de façon permanente.",
+"e": "Comme en anglais courant.",
+"x": "Assembler les deux plaques avec un rivet."
+}
+},
+{
+"k": "Practical Metalworking|Scriber",
+"fr": {
+"t": "Pointe à tracer",
+"s": "Un outil pointu pour rayer des lignes sur le métal.",
+"e": "Pas un mot courant.",
+"x": "Utiliser une pointe à tracer pour marquer la ligne."
+}
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"fr": {
+"t": "Brasage à l'argent",
+"s": "Assembler des métaux avec un métal d'apport solide à base d'argent, à haute température.",
+"e": "En anglais courant : « silver » est un métal.",
+"x": "Le brasage à l'argent assemble des pièces en laiton."
+}
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"fr": {
+"t": "Rivet à tête ronde",
+"s": "Un rivet plein avec une tête ronde. Sa queue est frappée au marteau pour former un dôme.",
+"e": "En anglais courant : « to snap » veut dire casser.",
+"x": "Utiliser un rivet à tête ronde pour assembler deux plaques."
+}
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"fr": {
+"t": "Brasage tendre",
+"s": "Assembler des métaux avec un alliage à bas point de fusion et un fer à souder.",
+"e": "En anglais courant : « soft » veut dire pas dur.",
+"x": "Le brasage tendre assemble des fils."
+}
+},
+{
+"k": "Practical Metalworking|Soldering",
+"fr": {
+"t": "Brasage tendre",
+"s": "Assembler des métaux avec un métal d'apport fondu qui coule dans le joint.",
+"e": "Pas un mot courant.",
+"x": "Le brasage assemble les tuyaux en cuivre."
+}
+},
+{
+"k": "Practical Metalworking|Spelter",
+"fr": {
+"t": "Baguette de laiton",
+"s": "Une baguette d'apport en laiton utilisée pour le brasage fort.",
+"e": "Pas un mot courant.",
+"x": "Utiliser la baguette de laiton avec du flux pour braser l'acier."
+}
+},
+{
+"k": "Practical Metalworking|Steel rule",
+"fr": {
+"t": "Règle en acier",
+"s": "Une règle en métal pour mesurer et tracer des lignes droites.",
+"e": "En anglais courant : « a rule » est une loi.",
+"x": "Utiliser une règle en acier pour mesurer 100 mm."
+}
+},
+{
+"k": "Practical Metalworking|Step turning",
+"fr": {
+"t": "Chariotage étagé",
+"s": "Usiner une barre au tour pour obtenir deux diamètres ou plus.",
+"e": "En anglais courant : « a step » est une marche d'escalier.",
+"x": "Le chariotage étagé fait un épaulement sur l'arbre."
+}
+},
+{
+"k": "Practical Metalworking|Surface finish",
+"fr": {
+"t": "État de surface",
+"s": "L'aspect et le toucher de la surface d'une pièce en métal, par exemple limée, polie, brossée ou peinte.",
+"e": "En anglais courant : « finish » veut dire la fin.",
+"x": "Polir le support lui donne un bel état de surface brillant."
+}
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"fr": {
+"t": "Marbre de traçage",
+"s": "Un bloc très plat en fonte ou en granit, utilisé comme référence pour le traçage.",
+"e": "En anglais courant : « a plate » sert à manger.",
+"x": "Poser le métal sur le marbre de traçage pour le tracer."
+}
+},
+{
+"k": "Practical Metalworking|Tap",
+"fr": {
+"t": "Taraud",
+"s": "Un outil pour couper un filetage à l'intérieur d'un trou.",
+"e": "En anglais courant : « a tap » donne de l'eau.",
+"x": "Utiliser un taraud pour faire un filetage dans le trou."
+}
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"fr": {
+"t": "Porte-taraud",
+"s": "Une poignée qui tient le taraud et le fait tourner.",
+"e": "En anglais courant : « a wrench » est une clé.",
+"x": "Tenir le taraud dans le porte-taraud."
+}
+},
+{
+"k": "Practical Metalworking|Taper turning",
+"fr": {
+"t": "Tournage conique",
+"s": "Usiner une barre au tour pour qu'une extrémité soit plus fine que l'autre.",
+"e": "En anglais courant : « to taper » veut dire devenir plus fin.",
+"x": "Le tournage conique donne une forme de cône."
+}
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"fr": {
+"t": "Diamètre de perçage avant taraudage",
+"s": "Le diamètre du foret à utiliser avant de couper un filetage. Pour M6, c'est 5 mm.",
+"e": "Pas un mot courant.",
+"x": "Percer un trou de 5 mm avant de tarauder un filetage M6."
+}
+},
+{
+"k": "Practical Metalworking|Tempering",
+"fr": {
+"t": "Revenu",
+"s": "Chauffer doucement l'acier trempé pour le rendre moins cassant.",
+"e": "Pas un mot courant.",
+"x": "Faire le revenu du burin après l'avoir trempé."
+}
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"fr": {
+"t": "Mandrin à trois mors",
+"s": "Un mandrin de tour avec trois mors qui bougent ensemble pour tenir une barre ronde.",
+"e": "En anglais courant : « a jaw » est une partie du visage.",
+"x": "Tenir la barre dans le mandrin à trois mors."
+}
+},
+{
+"k": "Practical Metalworking|TIG welding",
+"fr": {
+"t": "Soudage TIG",
+"s": "Soudage avec une électrode en tungstène qui ne fond pas, et un gaz de protection.",
+"e": "TIG veut dire « tungsten inert gas » (gaz inerte avec tungstène).",
+"x": "Le soudage TIG donne des soudures propres sur l'acier mince."
+}
+},
+{
+"k": "Practical Metalworking|Tin snips",
+"fr": {
+"t": "Cisaille à main",
+"s": "Une cisaille à main pour couper la tôle mince.",
+"e": "Pas un mot courant.",
+"x": "Couper la tôle avec une cisaille à main."
+}
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"fr": {
+"t": "Tolérance",
+"s": "La différence permise par rapport à la dimension exacte.",
+"e": "En anglais courant : « tolerance » veut dire patience.",
+"x": "La tolérance est de plus ou moins 0,2 mm."
+}
+},
+{
+"k": "Practical Metalworking|Tool post",
+"fr": {
+"t": "Porte-outil",
+"s": "La partie du tour qui tient l'outil de coupe.",
+"e": "En anglais courant : « a post » est un poteau, ou le service du courrier.",
+"x": "Serrer l'outil dans le porte-outil."
+}
+},
+{
+"k": "Practical Metalworking|Turning",
+"fr": {
+"t": "Tournage",
+"s": "Usiner au tour une pièce de métal qui tourne pour obtenir une forme ronde.",
+"e": "En anglais courant : « to turn » veut dire changer de direction.",
+"x": "Le tournage réduit le diamètre de la barre."
+}
+},
+{
+"k": "Practical Metalworking|Vernier calipers",
+"fr": {
+"t": "Pied à coulisse",
+"s": "Un outil qui mesure l'extérieur, l'intérieur et la profondeur très précisément.",
+"e": "Pas un mot courant.",
+"x": "Utiliser un pied à coulisse pour mesurer le diamètre."
+}
+},
+{
+"k": "Practical Metalworking|Weld bead",
+"fr": {
+"t": "Cordon de soudure",
+"s": "La ligne de métal faite quand on soude.",
+"e": "En anglais courant : « a bead » est une petite boule ronde.",
+"x": "Le cordon de soudure doit être lisse et régulier."
+}
+},
+{
+"k": "Practical Metalworking|Weld distortion",
+"fr": {
+"t": "Déformation due au soudage",
+"s": "Quand une pièce change de forme à cause de la chaleur du soudage.",
+"e": "En anglais courant : « distortion » veut dire un changement de forme.",
+"x": "Les points de soudure aident à réduire la déformation due au soudage."
+}
+},
+{
+"k": "Practical Metalworking|Weld penetration",
+"fr": {
+"t": "Pénétration de la soudure",
+"s": "La profondeur à laquelle la soudure entre dans le métal.",
+"e": "En anglais courant : « to penetrate » veut dire entrer dans.",
+"x": "Une bonne pénétration de la soudure donne un assemblage solide."
+}
+},
+{
+"k": "Practical Metalworking|Welding",
+"fr": {
+"t": "Soudage",
+"s": "Assembler des métaux en les faisant fondre ensemble, souvent avec un métal d'apport.",
+"e": "En anglais courant : « joining » (assembler).",
+"x": "Le soudage assemble deux plaques d'acier."
+}
+},
+{
+"k": "Practical Metalworking|Wet-and-dry paper",
+"fr": {
+"t": "Papier abrasif à l'eau",
+"s": "Un papier de verre imperméable que l'on peut utiliser avec de l'eau.",
+"e": "En anglais courant : « wet » veut dire avec de l'eau et « dry » veut dire sans.",
+"x": "Utiliser du papier abrasif à l'eau pour lisser le métal."
+}
+},
+{
+"k": "Practical Metalworking|Work holding",
+"fr": {
+"t": "Maintien de la pièce",
+"s": "Tenir la pièce fermement pour qu'elle ne bouge pas pendant le travail.",
+"e": "En anglais courant : « work » veut dire un travail.",
+"x": "Le maintien de la pièce dans un étau est plus sûr."
+}
+},
+{
+"k": "Practical Metalworking|Working drawing",
+"fr": {
+"t": "Dessin de fabrication",
+"s": "Un dessin technique avec des dimensions qui explique comment fabriquer la pièce.",
+"e": "En anglais courant : « working » veut dire faire un travail.",
+"x": "Le dessin de fabrication montre les dimensions des trous."
+}
+},
+{
+"k": "Practical Woodworking|Abrasion",
+"fr": {
+"t": "Abrasion",
+"s": "Frotter une surface avec quelque chose de rugueux, comme du papier de verre, pour la lisser.",
+"e": "En anglais courant : « a scrape » sur la peau, une égratignure.",
+"x": "L'abrasion enlève les marques laissées par le rabot."
+}
+},
+{
+"k": "Practical Woodworking|Adjusting lever",
+"fr": {
+"t": "Levier de réglage",
+"s": "La partie d'un rabot qui déplace le fer sur le côté pour mettre la lame à niveau.",
+"e": "En anglais courant : « a lever » est une barre que l'on pousse pour déplacer quelque chose.",
+"x": "Bouger le levier de réglage pour rendre la coupe régulière."
+}
+},
+{
+"k": "Practical Woodworking|Band saw",
+"fr": {
+"t": "Scie à ruban",
+"s": "Une scie électrique avec une longue boucle d'acier denté qui tourne sur deux roues. Elle coupe des courbes.",
+"e": "En anglais courant : « a band » est aussi un groupe de musiciens.",
+"x": "Utiliser la scie à ruban pour couper une courbe dans la planche."
+}
+},
+{
+"k": "Practical Woodworking|Belt sander",
+"fr": {
+"t": "Ponceuse à bande",
+"s": "Une machine avec une boucle mobile de papier abrasif qui lisse vite le bois.",
+"e": "En anglais courant : « a belt » tient un pantalon.",
+"x": "La ponceuse à bande lisse le plateau de la table."
+}
+},
+{
+"k": "Practical Woodworking|Bench hook",
+"fr": {
+"t": "Crochet d'établi",
+"s": "Une planche plate qui s'accroche au bord de l'établi. Elle tient le bois en place pendant qu'on le scie.",
+"e": "Pas une expression courante.",
+"x": "Mettre le bois contre le crochet d'établi et scier."
+}
+},
+{
+"k": "Practical Woodworking|Bench vice",
+"fr": {
+"t": "Étau d'établi",
+"s": "Un outil fixé à l'établi. Ses mors serrent fort le bois.",
+"e": "En anglais courant : « a vice » est un mauvais penchant.",
+"x": "Tenir le bois dans l'étau d'établi."
+}
+},
+{
+"k": "Practical Woodworking|Between-centres turning",
+"fr": {
+"t": "Tournage entre pointes",
+"s": "Tourner du bois sur un tour avec le bois tenu entre deux pointes, la poupée fixe et la contre-pointe.",
+"e": "Pas une expression courante.",
+"x": "Les pieds de table sont faits par tournage entre pointes."
+}
+},
+{
+"k": "Practical Woodworking|Bevel-edged chisel",
+"fr": {
+"t": "Ciseau à bois à bords biseautés",
+"s": "Un ciseau à bois avec des côtés en pente pour atteindre les angles.",
+"e": "En anglais courant : « a chisel » est un outil pour sculpter la pierre.",
+"x": "Utiliser un ciseau à bois à bords biseautés pour nettoyer un angle."
+}
+},
+{
+"k": "Practical Woodworking|Biscuit joint",
+"fr": {
+"t": "Assemblage à lamelles",
+"s": "Un assemblage où une pièce de bois plate et ovale (la lamelle) entre dans des rainures de deux planches. La colle la fait gonfler et tenir.",
+"e": "En anglais courant : « a biscuit » est quelque chose que l'on mange.",
+"x": "Utiliser des assemblages à lamelles pour joindre deux planches chant à chant."
+}
+},
+{
+"k": "Practical Woodworking|Block plane",
+"fr": {
+"t": "Rabot à main (block plane)",
+"s": "Un petit rabot utilisé pour le bois de bout, les chants et les petites surfaces.",
+"e": "En anglais courant : « a plane » est aussi un avion.",
+"x": "Utiliser un rabot à main pour raccourcir le bout de la planche."
+}
+},
+{
+"k": "Practical Woodworking|Blockboard",
+"fr": {
+"t": "Panneau latté",
+"s": "Un panneau épais avec des lattes de bois au milieu et du bois mince à l'extérieur.",
+"e": "Pas un mot courant.",
+"x": "Le panneau latté sert pour une étagère solide."
+}
+},
+{
+"k": "Practical Woodworking|Bradawl",
+"fr": {
+"t": "Poinçon",
+"s": "Un petit outil pointu qui fait un avant-trou pour une vis.",
+"e": "Pas un mot courant.",
+"x": "Faire un trou avec le poinçon avant de visser."
+}
+},
+{
+"k": "Practical Woodworking|Bridle joint",
+"fr": {
+"t": "Assemblage à enfourchement",
+"s": "Un assemblage où une fente dans une pièce reçoit un tenon au bout d'une autre pièce.",
+"e": "En anglais courant : « a bridle » fait partie du harnais d'un cheval.",
+"x": "Un assemblage à enfourchement sert pour l'angle d'un cadre."
+}
+},
+{
+"k": "Practical Woodworking|Bull-nose plane",
+"fr": {
+"t": "Rabot à nez de taureau",
+"s": "Un rabot court avec la lame près de l'avant. Il peut raboter tout près d'un angle.",
+"e": "En anglais courant : « a bull » est un taureau.",
+"x": "Utiliser un rabot à nez de taureau pour nettoyer l'intérieur d'une feuillure."
+}
+},
+{
+"k": "Practical Woodworking|Cap iron",
+"fr": {
+"t": "Contre-fer",
+"s": "Une pièce en métal posée sur la lame d'un rabot. Elle contrôle le copeau.",
+"e": "En anglais courant : « a cap » est un chapeau ou un bouchon.",
+"x": "Placer le contre-fer près du tranchant de la lame."
+}
+},
+{
+"k": "Practical Woodworking|Carcase construction",
+"fr": {
+"t": "Construction en caisson",
+"s": "Fabriquer une forme de boîte avec des panneaux assemblés, comme une armoire.",
+"e": "En anglais courant : « a carcass » est le corps d'un animal mort.",
+"x": "Un bloc de tiroirs utilise une construction en caisson."
+}
+},
+{
+"k": "Practical Woodworking|Cedar",
+"fr": {
+"t": "Cèdre",
+"s": "Un bois résineux qui sent bon et dure longtemps dehors.",
+"e": "Pas un mot courant.",
+"x": "Le cèdre sert pour les abris de jardin."
+}
+},
+{
+"k": "Practical Woodworking|Chipboard",
+"fr": {
+"t": "Panneau de particules",
+"s": "Un panneau fait de petits copeaux de bois collés et pressés.",
+"e": "En anglais courant : « a chip » est un petit morceau, ou une frite.",
+"x": "Les meubles bon marché en kit sont faits en panneau de particules."
+}
+},
+{
+"k": "Practical Woodworking|Combination plane",
+"fr": {
+"t": "Rabot combiné",
+"s": "Un rabot avec beaucoup de fers différents, utilisé pour faire des rainures et des formes.",
+"e": "En anglais courant : « a combination » est un mélange.",
+"x": "Utiliser un rabot combiné pour faire une moulure."
+}
+},
+{
+"k": "Practical Woodworking|Coping saw",
+"fr": {
+"t": "Scie à chantourner",
+"s": "Une scie avec une lame fine dans un cadre. Elle coupe des courbes.",
+"e": "Pas un mot courant.",
+"x": "Utiliser une scie à chantourner pour couper une courbe."
+}
+},
+{
+"k": "Practical Woodworking|Corner rebate joint",
+"fr": {
+"t": "Assemblage d'angle à feuillure",
+"s": "Un assemblage d'angle où une pièce a un cran coupé dans le bord pour recevoir l'autre pièce.",
+"e": "En anglais courant : « a rebate » est un remboursement d'argent.",
+"x": "Le fond d'un tiroir peut utiliser un assemblage d'angle à feuillure."
+}
+},
+{
+"k": "Practical Woodworking|Countersink bit",
+"fr": {
+"t": "Fraise conique à noyer",
+"s": "Un foret qui fait un trou en forme de cône pour que la tête de vis soit à fleur.",
+"e": "Pas un mot courant.",
+"x": "Utiliser une fraise conique à noyer pour que la tête de vis soit plate."
+}
+},
+{
+"k": "Practical Woodworking|Cramping blocks (Scrap blocks)",
+"fr": {
+"t": "Cales de serrage",
+"s": "De petits morceaux de bois de chute entre le serre-joint et la pièce. Ils empêchent le serre-joint de marquer la surface.",
+"e": "En anglais courant : « a block » est un morceau de bois.",
+"x": "Mettre des cales de serrage sous le serre-joint en G pour éviter les marques."
+}
+},
+{
+"k": "Practical Woodworking|Cross halving joint",
+"fr": {
+"t": "Assemblage à mi-bois en croix",
+"s": "Un assemblage où deux pièces se croisent. La moitié de l'épaisseur est enlevée sur chaque pièce pour qu'elles soient à plat.",
+"e": "En anglais courant : « halving » veut dire diviser par deux.",
+"x": "Un assemblage à mi-bois en croix sert dans un treillis."
+}
+},
+{
+"k": "Practical Woodworking|Cross-cut saw",
+"fr": {
+"t": "Scie à tronçonner",
+"s": "Une scie avec des dents pour couper en travers du fil.",
+"e": "En anglais courant : « a cross » est un X, ou une personne en colère.",
+"x": "Utiliser une scie à tronçonner pour couper la planche à longueur."
+}
+},
+{
+"k": "Practical Woodworking|Cupping / Warping",
+"fr": {
+"t": "Cintrage / Gauchissement",
+"s": "Quand une planche se déforme parce qu'elle sèche de façon inégale. Le cintrage est une courbure dans la largeur.",
+"e": "En anglais courant : « a cup » sert à boire.",
+"x": "La planche est cintrée, donc elle n'est pas plate."
+}
+},
+{
+"k": "Practical Woodworking|Cutting gauge",
+"fr": {
+"t": "Trusquin à lame",
+"s": "Un outil avec une petite lame de couteau. Il trace une ligne dans le sens du fil ou en travers.",
+"e": "En anglais courant : « a gauge » est un outil de mesure.",
+"x": "Utiliser un trusquin à lame pour tracer une ligne en travers du fil."
+}
+},
+{
+"k": "Practical Woodworking|Cutting iron",
+"fr": {
+"t": "Fer de rabot",
+"s": "La lame tranchante d'un rabot qui coupe de minces copeaux.",
+"e": "En anglais courant : « iron » est un métal, ou un appareil pour repasser les vêtements.",
+"x": "Affûter le fer de rabot sur une pierre."
+}
+},
+{
+"k": "Practical Woodworking|Cutting list",
+"fr": {
+"t": "Liste de débit",
+"s": "Une liste de toutes les pièces nécessaires, avec leurs dimensions et leur nombre.",
+"e": "En anglais courant : « a list » de choses.",
+"x": "La liste de débit indique quatre pieds de 400 mm de long."
+}
+},
+{
+"k": "Practical Woodworking|Danish oil",
+"fr": {
+"t": "Huile danoise",
+"s": "Une huile fluide qui pénètre dans le bois. Elle le protège et fait ressortir le fil.",
+"e": "Pas une expression courante.",
+"x": "Passer de l'huile danoise sur la table avec un chiffon."
+}
+},
+{
+"k": "Practical Woodworking|Diametric dimension",
+"fr": {
+"t": "Cote de diamètre",
+"s": "Une mesure sur un dessin qui indique le diamètre d'un cercle.",
+"e": "Pas une expression courante.",
+"x": "La cote de diamètre du tourillon est de 10 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dip coating",
+"fr": {
+"t": "Trempage",
+"s": "Une finition où un objet est plongé dans un revêtement liquide puis sorti.",
+"e": "En anglais courant : « to dip » veut dire plonger vite quelque chose dans un liquide.",
+"x": "Une poignée d'outil peut être finie par trempage."
+}
+},
+{
+"k": "Practical Woodworking|Disc sander",
+"fr": {
+"t": "Ponceuse à disque",
+"s": "Une machine avec un disque rond de papier abrasif qui tourne.",
+"e": "En anglais courant : « a disc » est un cercle plat.",
+"x": "Utiliser une ponceuse à disque pour lisser un bord courbe."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail halving",
+"fr": {
+"t": "Assemblage à mi-bois en queue d'aronde",
+"s": "Un assemblage à mi-bois avec des côtés en angle qui empêche les deux pièces de se séparer.",
+"e": "Pas une expression courante.",
+"x": "Un assemblage à mi-bois en queue d'aronde tient un cadre."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail joint",
+"fr": {
+"t": "Assemblage à queues d'aronde",
+"s": "Un assemblage solide avec des queues et des tenons en forme de coin qui se verrouillent.",
+"e": "Pas un mot courant.",
+"x": "Les tiroirs ont souvent des assemblages à queues d'aronde."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail template",
+"fr": {
+"t": "Gabarit de queue d'aronde",
+"s": "Un guide pour tracer l'angle d'une queue d'aronde.",
+"e": "Pas une expression courante.",
+"x": "Utiliser le gabarit de queue d'aronde pour tracer les queues."
+}
+},
+{
+"k": "Practical Woodworking|Dowel",
+"fr": {
+"t": "Tourillon",
+"s": "Une courte cheville ronde en bois qui aligne et renforce un assemblage.",
+"e": "Pas un mot courant.",
+"x": "Enfoncer un tourillon dans le trou avec de la colle."
+}
+},
+{
+"k": "Practical Woodworking|Dowel joint",
+"fr": {
+"t": "Assemblage par tourillons",
+"s": "Un assemblage où des chevilles rondes en bois entrent dans des trous des deux pièces.",
+"e": "Pas une expression courante.",
+"x": "Un assemblage par tourillons joint la traverse au pied."
+}
+},
+{
+"k": "Practical Woodworking|Dowel rod",
+"fr": {
+"t": "Tourillon en barre",
+"s": "Un long bâton rond en bois que l'on coupe en tourillons.",
+"e": "Pas une expression courante.",
+"x": "Couper le tourillon en barre en longueurs de 30 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dry cramping",
+"fr": {
+"t": "Assemblage à blanc",
+"s": "Assembler le joint avec des serre-joints et sans colle pour vérifier qu'il s'ajuste.",
+"e": "En anglais courant : « dry » veut dire pas mouillé.",
+"x": "Faire un assemblage à blanc avant de coller."
+}
+},
+{
+"k": "Practical Woodworking|Epoxy resin",
+"fr": {
+"t": "Résine époxy",
+"s": "Une colle forte à deux composants. On mélange deux liquides et elle durcit.",
+"e": "Pas un mot courant.",
+"x": "Mélanger la résine époxy et l'étaler sur le joint."
+}
+}
+]

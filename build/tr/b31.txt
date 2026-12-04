@@ -1,0 +1,240 @@
+## Design & Manufacture|Design/make/test
+zh: 设计/制作/测试 ¦ 一个循环：设计方案，做模型，测试并改进。 ¦ 日常英语中：不是常用短语。 ¦ 学生们用设计/制作/测试来改进这座桥。
+pl: Projektuj/wykonaj/testuj (design/make/test) ¦ Cykl: zaprojektuj rozwiązanie, zrób model, przetestuj go i ulepsz. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Uczniowie użyli cyklu projektuj/wykonaj/testuj, aby ulepszyć most.
+ur: ڈیزائن/بنائیں/جانچیں (Design/make/test) ¦ ایک چکر: حل ڈیزائن کریں، ماڈل بنائیں، اسے جانچیں اور بہتر کریں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ طلبہ نے پل کو بہتر بنانے کے لیے ڈیزائن/بنائیں/جانچیں کا چکر استعمال کیا۔
+ar: صمّم/اصنع/اختبر (Design/make/test) ¦ دورة: صمّم حلًّا، اصنع نموذجًا، اختبره وحسّنه. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ استخدم الطلاب دورة صمّم/اصنع/اختبر لتحسين الجسر.
+uk: Проєктуй/виготов/перевір (design/make/test) ¦ Цикл: спроєктуйте рішення, зробіть модель, перевірте її й покращте. ¦ У звичайній англійській: це не поширена фраза. ¦ Учні використали цикл проєктуй/виготов/перевір, щоб покращити міст.
+## Design & Manufacture|Die casting
+zh: 压铸 ¦ 在压力下把熔化的金属压入钢制铸型（模具）来制造金属零件的方法。 ¦ 日常英语中：die 的意思是死亡。 ¦ 玩具小汽车是用压铸做的。
+pl: Odlewanie ciśnieniowe (die casting) ¦ Sposób wytwarzania części metalowych przez wtłaczanie stopionego metalu pod ciśnieniem do stalowej formy (matrycy). ¦ W zwykłym angielskim: „die” znaczy umrzeć. ¦ Samochodziki-zabawki są robione przez odlewanie ciśnieniowe.
+ur: ڈائی کاسٹنگ (Die casting) ¦ دھات کے پرزے بنانے کا طریقہ جس میں پگھلی دھات کو دباؤ کے ساتھ فولادی سانچے (ڈائی) میں دھکیلا جاتا ہے۔ ¦ عام انگریزی میں: die کا مطلب مرنا۔ ¦ کھلونا گاڑیاں ڈائی کاسٹنگ سے بنتی ہیں۔
+ar: الصب بالقالب الضغطي (Die casting) ¦ طريقة لصنع أجزاء معدنية بدفع معدن منصهر تحت ضغط إلى قالب فولاذي (die). ¦ في الإنجليزية اليومية: «die» تعني يموت. ¦ تُصنع السيارات اللعبة بالصب بالقالب الضغطي.
+uk: Лиття під тиском (die casting) ¦ Спосіб виготовлення металевих деталей, коли розплавлений метал під тиском вдавлюють у сталеву форму (прес-форму). ¦ У звичайній англійській: die означає померти. ¦ Іграшкові машинки виготовляють литтям під тиском.
+## Design & Manufacture|Disassembly
+zh: 拆卸 ¦ 把产品拆开，看它是怎么做的。 ¦ 日常英语中：装配（assembly）的反义词。 ¦ 拆卸手电筒就能看到里面的零件。
+pl: Demontaż (disassembly) ¦ Rozbieranie produktu na części, aby zobaczyć, jak jest zrobiony. ¦ W zwykłym angielskim: przeciwieństwo montażu. ¦ Demontaż latarki pokazuje części w środku.
+ur: کھولنا / ڈس اسمبلی (Disassembly) ¦ مصنوعہ کو الگ الگ کر کے دیکھنا کہ یہ کیسے بنا ہے۔ ¦ عام انگریزی میں: اسمبلی (جوڑنے) کا الٹ۔ ¦ ٹارچ کو کھولنے سے اندر کے پرزے نظر آتے ہیں۔
+ar: التفكيك (Disassembly) ¦ فكّ منتج لرؤية كيف صُنع. ¦ في الإنجليزية اليومية: عكس التجميع. ¦ تفكيك المصباح اليدوي يُظهر الأجزاء بداخله.
+uk: Розбирання (disassembly) ¦ Розбирання виробу, щоб побачити, як він зроблений. ¦ У звичайній англійській: протилежність складанню. ¦ Розбирання ліхтарика показує деталі всередині.
+## Design & Manufacture|Evaluation
+zh: 评价（评估） ¦ 对照设计任务书和规格书来评判成品。 ¦ 日常英语中：与日常含义相同：判断某物有多好。 ¦ 评价说这个产品太重了。
+pl: Ocena (evaluation) ¦ Ocenianie gotowego produktu w odniesieniu do zadania projektowego i specyfikacji. ¦ Tak samo jak w zwykłym angielskim: ocenianie, jak dobra jest jakaś rzecz. ¦ Ocena mówi, że produkt jest za ciężki.
+ur: جائزہ / تشخیص (Evaluation) ¦ تیار مصنوعہ کو ڈیزائن بریف اور تصریح کے مقابل جانچنا۔ ¦ عام انگریزی میں: وہی مطلب: کسی چیز کے اچھے ہونے کا اندازہ لگانا۔ ¦ جائزہ کہتا ہے کہ مصنوعہ بہت بھاری ہے۔
+ar: التقييم (Evaluation) ¦ الحكم على منتج نهائي مقابل موجز التصميم والمواصفات. ¦ في الإنجليزية اليومية: المعنى نفسه: الحكم على مدى جودة شيء. ¦ يقول التقييم إن المنتج ثقيل جدًا.
+uk: Оцінювання (evaluation) ¦ Судження про готовий виріб порівняно із завданням на проєкт і специфікацією. ¦ У звичайній англійській: те саме: оцінювання, наскільки щось добре. ¦ Оцінювання каже, що виріб занадто важкий.
+## Design & Manufacture|Fitness for purpose
+zh: 适用性（适合用途） ¦ 产品完成它被制造出来要做的事情的程度。 ¦ 日常英语中：不是常用短语。 ¦ 锋利的刀具有很好的适用性。
+pl: Przydatność do celu (fitness for purpose) ¦ Jak dobrze produkt wykonuje zadanie, do którego został stworzony. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Ostry nóż ma dobrą przydatność do celu.
+ur: مقصد کے لیے موزونیت (Fitness for purpose) ¦ مصنوعہ اپنا مقررہ کام کتنی اچھی طرح کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ تیز چاقو مقصد کے لیے بہت موزوں ہوتا ہے۔
+ar: الملاءمة للغرض (Fitness for purpose) ¦ مدى جودة أداء المنتج للعمل الذي صُنع من أجله. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ السكين الحادة ملائمة جدًا لغرضها.
+uk: Придатність до призначення (fitness for purpose) ¦ Наскільки добре виріб виконує завдання, для якого його створено. ¦ У звичайній англійській: це не поширена фраза. ¦ Гострий ніж має добру придатність до призначення.
+## Design & Manufacture|Flexi-ply
+zh: 柔性胶合板 ¦ 一种能绕曲线弯曲的薄胶合板。 ¦ 日常英语中：不是常用词。 ¦ 柔性胶合板用来做弧形座椅。
+pl: Sklejka giętka (flexi-ply) ¦ Cienka sklejka, którą można wyginać wokół krzywizn. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Sklejki giętkiej używa się do zakrzywionego siedziska.
+ur: لچکدار پلائی ووڈ (Flexi-ply) ¦ پتلی پلائی ووڈ جو خم کے گرد مڑ سکتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ خمدار نشست بنانے کے لیے لچکدار پلائی ووڈ استعمال ہوتی ہے۔
+ar: الخشب الرقائقي المرن (Flexi-ply) ¦ خشب رقائقي رقيق يمكنه الانحناء حول المنحنيات. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم الخشب الرقائقي المرن لصنع مقعد منحنٍ.
+uk: Гнучка фанера (flexi-ply) ¦ Тонка фанера, що може гнутися навколо вигинів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Гнучку фанеру використовують для виготовлення вигнутого сидіння.
+## Design & Manufacture|High-carbon steel
+zh: 高碳钢 ¦ 含碳量比低碳钢高的钢。可以做得很硬。 ¦ 日常英语中：carbon 在铅笔芯里。 ¦ 凿子是用高碳钢做的。
+pl: Stal wysokowęglowa (high-carbon steel) ¦ Stal z większą ilością węgla niż stal miękka. Można ją zahartować na bardzo twardą. ¦ W zwykłym angielskim: węgiel jest w grafitowym wkładzie ołówka. ¦ Dłuta są robione ze stali wysokowęglowej.
+ur: زیادہ کاربن والا اسٹیل (High-carbon steel) ¦ ایسا اسٹیل جس میں ہلکے اسٹیل (mild steel) سے زیادہ کاربن ہو۔ اسے بہت سخت بنایا جا سکتا ہے۔ ¦ عام انگریزی میں: carbon پنسل کی نوک میں ہوتا ہے۔ ¦ چھینیاں زیادہ کاربن والے اسٹیل سے بنتی ہیں۔
+ar: الفولاذ عالي الكربون (High-carbon steel) ¦ فولاذ فيه كربون أكثر من الفولاذ الطري. يمكن جعله صلبًا جدًا. ¦ في الإنجليزية اليومية: الكربون موجود في رصاص القلم. ¦ تُصنع الأزاميل من الفولاذ عالي الكربون.
+uk: Високовуглецева сталь (high-carbon steel) ¦ Сталь з більшим вмістом вуглецю, ніж м'яка. Її можна зробити дуже твердою. ¦ У звичайній англійській: вуглець є в грифелі олівця. ¦ Стамески роблять із високовуглецевої сталі.
+## Design & Manufacture|Inclusive design
+zh: 包容性设计 ¦ 设计产品时让许多人都能使用，包括能力不同的人。 ¦ 日常英语中：inclusive 的意思是包括所有人。 ¦ 开口宽的门是包容性设计。
+pl: Projektowanie inkluzywne (inclusive design) ¦ Projektowanie produktu tak, aby mogło z niego korzystać wiele osób, także o różnych możliwościach. ¦ W zwykłym angielskim: „inclusive” znaczy obejmujący wszystkich. ¦ Drzwi z szerokim otworem to projekt inkluzywny.
+ur: سب کو شامل کرنے والا ڈیزائن (Inclusive design) ¦ مصنوعہ کو یوں ڈیزائن کرنا کہ بہت سے لوگ اسے استعمال کر سکیں، بشمول مختلف صلاحیتوں والے لوگ۔ ¦ عام انگریزی میں: inclusive کا مطلب سب کو شامل کرنا۔ ¦ چوڑے کھلنے والا دروازہ سب کو شامل کرنے والا ڈیزائن ہے۔
+ar: التصميم الشامل (Inclusive design) ¦ تصميم منتج بحيث يستطيع كثيرون استخدامه، بمن فيهم أصحاب القدرات المختلفة. ¦ في الإنجليزية اليومية: «inclusive» تعني شاملًا للجميع. ¦ الباب ذو الفتحة الواسعة تصميم شامل.
+uk: Інклюзивний дизайн (inclusive design) ¦ Проєктування виробу так, щоб ним могли користуватися багато людей, зокрема з різними можливостями. ¦ У звичайній англійській: inclusive означає такий, що включає всіх. ¦ Двері з широким отвором — інклюзивний дизайн.
+## Design & Manufacture|Iterative design
+zh: 迭代设计 ¦ 通过重复来设计：一次又一次地开发、测试、改进。 ¦ 日常英语中：不是常用词。 ¦ 迭代设计把样机改进了五次。
+pl: Projektowanie iteracyjne (iterative design) ¦ Projektowanie przez powtarzanie: rozwijaj, testuj i ulepszaj raz za razem. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Projektowanie iteracyjne ulepszyło prototyp pięć razy.
+ur: بار بار دہرایا جانے والا ڈیزائن (Iterative design) ¦ دہرا کر ڈیزائن کرنا: بار بار تیار کریں، جانچیں اور بہتر کریں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اس طریقے نے پروٹوٹائپ کو پانچ بار بہتر کیا۔
+ar: التصميم التكراري (Iterative design) ¦ التصميم بالتكرار: طوّر واختبر وحسّن مرة بعد مرة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ حسّن التصميم التكراري النموذج الأولي خمس مرات.
+uk: Ітераційне проєктування (iterative design) ¦ Проєктування через повторення: розробляйте, перевіряйте й покращуйте знову і знову. ¦ У звичайній англійській: це не повсякденне слово. ¦ Ітераційне проєктування покращило прототип п'ять разів.
+## Design & Manufacture|Knock-down fitting
+zh: 拆装连接件 ¦ 能让你多次组装和拆开家具的连接件，用于平板包装家具。 ¦ 日常英语中：knock down 的意思是推倒、毁坏。 ¦ 偏心连接杆螺栓是一种拆装连接件。
+pl: Złączka rozbieralna (knock-down fitting) ¦ Złączka, dzięki której można wiele razy składać i rozbierać meble, stosowana w meblach do samodzielnego montażu. ¦ W zwykłym angielskim: „knock down” znaczy zniszczyć. ¦ Śruba mimośrodowa jest złączką rozbieralną.
+ur: ناک ڈاؤن فٹنگ (Knock-down fitting) ¦ ایسی فٹنگ جس سے فرنیچر کو بار بار جوڑا اور کھولا جا سکتا ہے، فلیٹ پیک فرنیچر میں استعمال ہوتی ہے۔ ¦ عام انگریزی میں: knock down کا مطلب توڑ دینا۔ ¦ کیم بولٹ ناک ڈاؤن فٹنگ ہے۔
+ar: وصلة قابلة للفك (Knock-down fitting) ¦ وصلة تتيح تركيب الأثاث وفكه مرات كثيرة، تُستخدم في الأثاث المسطّح التعبئة. ¦ في الإنجليزية اليومية: «knock down» تعني يهدم. ¦ مسمار الكامة وصلة قابلة للفك.
+uk: Роз'ємне кріплення (knock-down fitting) ¦ Кріплення, що дає змогу багато разів збирати й розбирати меблі, використовується в меблях у плоскій упаковці. ¦ У звичайній англійській: knock down означає зруйнувати. ¦ Ексцентриковий болт — роз'ємне кріплення.
+## Design & Manufacture|Laser cutter
+zh: 激光切割机 ¦ 利用激光束，根据数字文件切割或雕刻材料的机器。 ¦ 日常英语中：laser 是一种强光束。 ¦ 激光切割机把亚克力切成钥匙扣的形状。
+pl: Wycinarka laserowa (laser cutter) ¦ Maszyna, która używa wiązki lasera do cięcia lub grawerowania materiału według pliku cyfrowego. ¦ W zwykłym angielskim: „laser” to silna wiązka światła. ¦ Wycinarka laserowa wycina z akrylu kształt breloka.
+ur: لیزر کٹر (Laser cutter) ¦ مشین جو ڈیجیٹل فائل کے مطابق لیزر شعاع سے مواد کو کاٹتی یا اس پر نقش کرتی ہے۔ ¦ عام انگریزی میں: laser روشنی کی تیز شعاع ہے۔ ¦ لیزر کٹر ایکریلک کو چابی کے چھلے کی شکل میں کاٹتا ہے۔
+ar: قاطع الليزر (Laser cutter) ¦ آلة تستخدم شعاع ليزر لقطع مادة أو نقشها اعتمادًا على ملف رقمي. ¦ في الإنجليزية اليومية: «laser» شعاع ضوء قوية. ¦ يقطع قاطع الليزر الأكريليك على شكل ميدالية مفاتيح.
+uk: Лазерний різак (laser cutter) ¦ Верстат, що використовує лазерний промінь для різання чи гравіювання матеріалу за цифровим файлом. ¦ У звичайній англійській: laser — потужний промінь світла. ¦ Лазерний різак вирізає з акрилу форму брелока.
+## Design & Manufacture|Life-cycle analysis
+zh: 生命周期分析 ¦ 研究一件产品在所有阶段的影响：材料、制造、使用和处置。 ¦ 日常英语中：cycle 是自行车，或者重复出现的模式。 ¦ 生命周期分析显示，大部分能量是在制造产品时用掉的。
+pl: Analiza cyklu życia (life-cycle analysis) ¦ Badanie wpływu produktu we wszystkich jego etapach: materiały, wytwarzanie, użytkowanie i utylizacja. ¦ W zwykłym angielskim: „cycle” to rower albo powtarzający się wzór. ¦ Analiza cyklu życia pokazuje, że najwięcej energii zużywa się przy wytwarzaniu produktu.
+ur: زندگی کے چکر کا تجزیہ (Life-cycle analysis) ¦ مصنوعہ کے تمام مراحل پر اس کے اثر کو دیکھنا: مواد، تیاری، استعمال اور تلفی۔ ¦ عام انگریزی میں: cycle سائیکل یا دہرایا جانے والا نمونہ ہے۔ ¦ زندگی کے چکر کا تجزیہ دکھاتا ہے کہ زیادہ تر توانائی مصنوعہ بنانے میں استعمال ہوتی ہے۔
+ar: تحليل دورة الحياة (Life-cycle analysis) ¦ دراسة تأثير منتج في كل مراحله: المواد والتصنيع والاستخدام والتخلص. ¦ في الإنجليزية اليومية: «cycle» دراجة أو نمط متكرر. ¦ يُظهر تحليل دورة الحياة أن معظم الطاقة تُستخدم عند صنع المنتج.
+uk: Аналіз життєвого циклу (life-cycle analysis) ¦ Вивчення впливу виробу на всіх етапах: матеріали, виготовлення, використання й утилізація. ¦ У звичайній англійській: cycle — велосипед або повторюваний візерунок. ¦ Аналіз життєвого циклу показує, що найбільше енергії витрачається під час виготовлення виробу.
+## Design & Manufacture|Life-cycle assessment
+zh: 生命周期评估 ¦ 研究产品从原材料到处置对环境的影响。 ¦ 日常英语中：assessment 是测试。 ¦ 生命周期评估比较了纸袋和塑料袋。
+pl: Ocena cyklu życia (life-cycle assessment) ¦ Badanie wpływu produktu na środowisko od surowca do utylizacji. ¦ W zwykłym angielskim: „assessment” to sprawdzian. ¦ Ocena cyklu życia porównuje torby papierowe i plastikowe.
+ur: زندگی کے چکر کی جانچ (Life-cycle assessment) ¦ مطالعہ کہ مصنوعہ خام مال سے تلفی تک ماحول پر کیسے اثر ڈالتا ہے۔ ¦ عام انگریزی میں: assessment ایک امتحان یا جانچ ہے۔ ¦ زندگی کے چکر کی جانچ کاغذی اور پلاسٹک تھیلوں کا موازنہ کرتی ہے۔
+ar: تقييم دورة الحياة (Life-cycle assessment) ¦ دراسة لتأثير منتج في البيئة من المادة الخام حتى التخلص. ¦ في الإنجليزية اليومية: «assessment» اختبار. ¦ يقارن تقييم دورة الحياة بين أكياس الورق والبلاستيك.
+uk: Оцінка життєвого циклу (life-cycle assessment) ¦ Дослідження того, як виріб впливає на довкілля від сировини до утилізації. ¦ У звичайній англійській: assessment — тест. ¦ Оцінка життєвого циклу порівнює паперові й пластикові пакети.
+## Design & Manufacture|Mahogany
+zh: 桃花心木 ¦ 一种红棕色硬木，用于做家具。 ¦ 日常英语中：不是常用词。 ¦ 桃花心木用来做高品质的桌子。
+pl: Mahoń (mahogany) ¦ Czerwonobrązowe drewno liściaste używane do mebli. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Mahoń jest używany do wysokiej jakości stołu.
+ur: مہوگنی (Mahogany) ¦ سرخی مائل بھوری سخت لکڑی جو فرنیچر میں استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ اعلیٰ معیار کی میز کے لیے مہوگنی استعمال ہوتی ہے۔
+ar: خشب الماهوغني (Mahogany) ¦ خشب صلب أحمر بني يُستخدم للأثاث. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم الماهوغني لطاولة عالية الجودة.
+uk: Червоне дерево / махагоні (mahogany) ¦ Червонувато-коричнева листяна деревина, що використовується для меблів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Махагоні використовують для високоякісного столу.
+## Design & Manufacture|Maintenance
+zh: 维护（保养） ¦ 为使产品安全地继续工作而做的工作。 ¦ 日常英语中：与日常含义相同：让某物保持良好状态。 ¦ 给链条上油是维护的一部分。
+pl: Konserwacja (maintenance) ¦ Prace wykonywane, aby produkt nadal działał bezpiecznie. ¦ Tak samo jak w zwykłym angielskim: utrzymywanie czegoś w dobrym stanie. ¦ Naoliwienie łańcucha jest częścią konserwacji.
+ur: دیکھ بھال (Maintenance) ¦ وہ کام جو مصنوعہ کو محفوظ طریقے سے چلتا رکھنے کے لیے کیے جاتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: کسی چیز کو اچھی حالت میں رکھنا۔ ¦ زنجیر پر تیل لگانا دیکھ بھال کا حصہ ہے۔
+ar: الصيانة (Maintenance) ¦ عمل يُنجَز لإبقاء المنتج يعمل بأمان. ¦ في الإنجليزية اليومية: المعنى نفسه: إبقاء شيء بحالة جيدة. ¦ تزييت السلسلة جزء من الصيانة.
+uk: Технічне обслуговування (maintenance) ¦ Робота, що виконується, щоб виріб продовжував безпечно працювати. ¦ У звичайній англійській: те саме: підтримання чогось у хорошому стані. ¦ Змащення ланцюга — частина обслуговування.
+## Design & Manufacture|Market pull
+zh: 市场拉动 ¦ 顾客的需求推动产生新产品。 ¦ 日常英语中：pull 的意思是向自己这边拉。 ¦ 顾客想要更轻的笔记本电脑，所以市场拉动产生了新设计。
+pl: Ciągnięcie rynku (market pull) ¦ Sytuacja, gdy zapotrzebowanie klientów prowadzi do powstania nowego produktu. ¦ W zwykłym angielskim: „pull” to ciągnąć ku sobie. ¦ Klienci chcieli lżejszego laptopa, więc ciągnięcie rynku stworzyło nowy projekt.
+ur: مارکیٹ کی کھینچ (Market pull) ¦ جب گاہکوں کی مانگ نئے مصنوعہ کا سبب بنے۔ ¦ عام انگریزی میں: pull کا مطلب اپنی طرف کھینچنا۔ ¦ گاہک ہلکا لیپ ٹاپ چاہتے تھے، اس لیے مارکیٹ کی کھینچ نے نیا ڈیزائن بنایا۔
+ar: سحب السوق (Market pull) ¦ عندما يؤدي طلب الزبائن إلى منتج جديد. ¦ في الإنجليزية اليومية: «pull» تعني يسحب نحوك. ¦ أراد الزبائن حاسوبًا محمولًا أخف، فأنتج سحب السوق تصميمًا جديدًا.
+uk: Тяга ринку (market pull) ¦ Коли попит покупців призводить до нового виробу. ¦ У звичайній англійській: pull означає тягнути до себе. ¦ Покупці хотіли легший ноутбук, тож тяга ринку створила новий проєкт.
+## Design & Manufacture|Market research
+zh: 市场调研 ¦ 了解顾客想要什么，以及市场上有哪些其他产品。 ¦ 日常英语中：market 是买东西的地方（市场）。 ¦ 市场调研显示人们想要更小的音箱。
+pl: Badanie rynku (market research) ¦ Ustalanie, czego chcą klienci i jakie inne produkty są dostępne. ¦ W zwykłym angielskim: „market” to miejsce, gdzie się coś kupuje (targ). ¦ Badanie rynku pokazuje, że ludzie chcą mniejszego głośnika.
+ur: مارکیٹ ریسرچ (Market research) ¦ معلوم کرنا کہ گاہک کیا چاہتے ہیں اور دوسرے کون سے مصنوعات دستیاب ہیں۔ ¦ عام انگریزی میں: market چیزیں خریدنے کی جگہ (بازار) ہے۔ ¦ مارکیٹ ریسرچ دکھاتی ہے کہ لوگ چھوٹا اسپیکر چاہتے ہیں۔
+ar: بحوث السوق (Market research) ¦ معرفة ما يريده الزبائن وما المنتجات الأخرى المتوفرة. ¦ في الإنجليزية اليومية: «market» مكان لشراء الأشياء (سوق). ¦ تُظهر بحوث السوق أن الناس يريدون مكبّر صوت أصغر.
+uk: Дослідження ринку (market research) ¦ З'ясування того, чого хочуть покупці й які ще вироби доступні. ¦ У звичайній англійській: market — місце, де купують речі (ринок). ¦ Дослідження ринку показує, що люди хочуть меншу колонку.
+## Design & Manufacture|Mass production
+zh: 大批量生产 ¦ 制造极大数量的相同产品，常常在生产线上进行。 ¦ 日常英语中：mass 的意思是很多。 ¦ 汽车是大批量生产出来的。
+pl: Produkcja masowa (mass production) ¦ Wytwarzanie bardzo dużej liczby takich samych produktów, często na linii produkcyjnej. ¦ W zwykłym angielskim: „mass” znaczy dużo. ¦ Samochody są produkowane masowo.
+ur: بڑے پیمانے کی پیداوار (Mass production) ¦ ایک ہی مصنوعہ کی بہت بڑی تعداد بنانا، اکثر پروڈکشن لائن پر۔ ¦ عام انگریزی میں: mass کا مطلب بہت زیادہ۔ ¦ گاڑیاں بڑے پیمانے کی پیداوار سے بنتی ہیں۔
+ar: الإنتاج الكمي (Mass production) ¦ صنع عدد كبير جدًا من المنتج نفسه، غالبًا على خط إنتاج. ¦ في الإنجليزية اليومية: «mass» تعني كثيرًا. ¦ تُصنع السيارات بالإنتاج الكمي.
+uk: Масове виробництво (mass production) ¦ Виготовлення дуже великої кількості однакових виробів, часто на конвеєрі. ¦ У звичайній англійській: mass означає багато. ¦ Автомобілі виробляють масовим виробництвом.
+## Design & Manufacture|Melamine formaldehyde
+zh: 三聚氰胺甲醛 ¦ 一种坚硬的热固性塑料，用于厨房台面和盘子。 ¦ 日常英语中：不是常用词。 ¦ 有些野餐盘是用三聚氰胺甲醛做的。
+pl: Melamina z formaldehydem (melamine formaldehyde) ¦ Twarde tworzywo termoutwardzalne używane do blatów kuchennych i talerzy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Niektóre talerze piknikowe są zrobione z melaminy z formaldehydem.
+ur: میلامین فارمل ڈیہائیڈ (Melamine formaldehyde) ¦ سخت تھرموسیٹنگ پلاسٹک جو باورچی خانے کی سطحوں اور پلیٹوں کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کچھ پکنک پلیٹیں میلامین فارمل ڈیہائیڈ سے بنتی ہیں۔
+ar: ميلامين فورمالدهيد (Melamine formaldehyde) ¦ بلاستيك صلب حراري التصلّب يُستخدم لأسطح المطابخ والصحون. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ بعض أطباق النزهات مصنوعة من ميلامين فورمالدهيد.
+uk: Меламін-формальдегід (melamine formaldehyde) ¦ Твердий термореактивний пластик, що використовується для кухонних стільниць і тарілок. ¦ У звичайній англійській: це не повсякденне слово. ¦ Деякі тарілки для пікніка зроблені з меламін-формальдегіду.
+## Design & Manufacture|Mild steel
+zh: 低碳钢 ¦ 含碳量低的常见钢。容易弯曲、切割和焊接。 ¦ 日常英语中：mild 的意思是不强烈。 ¦ 汽车车身是用低碳钢做的。
+pl: Stal miękka (mild steel) ¦ Powszechna stal o niskiej zawartości węgla. Łatwo ją giąć, ciąć i spawać. ¦ W zwykłym angielskim: „mild” znaczy łagodny, niemocny. ¦ Nadwozie samochodu jest zrobione ze stali miękkiej.
+ur: ہلکا اسٹیل (Mild steel) ¦ عام اسٹیل جس میں کاربن کم ہوتا ہے۔ اسے موڑنا، کاٹنا اور ویلڈ کرنا آسان ہے۔ ¦ عام انگریزی میں: mild کا مطلب تیز نہیں (نرم)۔ ¦ گاڑی کی باڈی ہلکے اسٹیل سے بنتی ہے۔
+ar: الفولاذ الطري (Mild steel) ¦ فولاذ شائع منخفض الكربون. يسهل ثنيه وقطعه ولحامه. ¦ في الإنجليزية اليومية: «mild» تعني غير قوي (معتدل). ¦ هيكل السيارة مصنوع من الفولاذ الطري.
+uk: М'яка сталь (mild steel) ¦ Поширена сталь з низьким вмістом вуглецю. Її легко гнути, різати й зварювати. ¦ У звичайній англійській: mild означає не сильний (м'який). ¦ Кузов автомобіля зроблений із м'якої сталі.
+## Design & Manufacture|Modular design
+zh: 模块化设计 ¦ 用标准零件（模块）来设计产品，这些模块可以单独更换或替换。 ¦ 日常英语中：modular 的意思是由几部分制成。 ¦ 模块化手机让你可以更换摄像头。
+pl: Projektowanie modułowe (modular design) ¦ Projektowanie produktu ze standardowych części (modułów), które można osobno zmieniać lub wymieniać. ¦ W zwykłym angielskim: „modular” znaczy zbudowany z części. ¦ Telefon modułowy pozwala wymienić aparat.
+ur: ماڈیولر ڈیزائن (Modular design) ¦ مصنوعہ کو معیاری پرزوں (ماڈیولز) سے ڈیزائن کرنا جنہیں الگ الگ بدلا یا تبدیل کیا جا سکے۔ ¦ عام انگریزی میں: modular کا مطلب حصوں سے بنا۔ ¦ ماڈیولر فون میں آپ کیمرہ بدل سکتے ہیں۔
+ar: التصميم النمطي (Modular design) ¦ تصميم منتج من أجزاء قياسية (وحدات) يمكن تغييرها أو استبدالها بشكل منفصل. ¦ في الإنجليزية اليومية: «modular» تعني مصنوعًا من أجزاء. ¦ يتيح لك الهاتف النمطي استبدال الكاميرا.
+uk: Модульне проєктування (modular design) ¦ Проєктування виробу зі стандартних частин (модулів), які можна окремо змінювати чи замінювати. ¦ У звичайній англійській: modular означає зроблений із частин. ¦ Модульний телефон дає змогу замінити камеру.
+## Design & Manufacture|Morphological analysis
+zh: 形态分析 ¦ 一种产生想法的方法：列出主要特征，再把每个特征的不同选项组合起来。 ¦ 日常英语中：不是常用词。 ¦ 形态分析把三种手柄和三种材料组合起来。
+pl: Analiza morfologiczna (morphological analysis) ¦ Metoda tworzenia pomysłów: wypisz główne cechy, a potem łącz różne opcje dla każdej z nich. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Analiza morfologiczna połączyła trzy rodzaje uchwytów z trzema materiałami.
+ur: مورفولوجیکل تجزیہ (Morphological analysis) ¦ خیالات پیدا کرنے کا طریقہ: اہم خصوصیات کی فہرست بنائیں، پھر ہر ایک کے مختلف انتخابات کو ملائیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مورفولوجیکل تجزیے نے تین قسم کے ہینڈل کو تین مواد کے ساتھ ملایا۔
+ar: التحليل المورفولوجي (Morphological analysis) ¦ طريقة لتوليد الأفكار: اذكر الخصائص الرئيسية ثم اجمع خيارات مختلفة لكل منها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ جمع التحليل المورفولوجي ثلاثة أنواع من المقابض مع ثلاث مواد.
+uk: Морфологічний аналіз (morphological analysis) ¦ Метод генерації ідей: випишіть основні ознаки, а потім поєднуйте різні варіанти для кожної. ¦ У звичайній англійській: це не повсякденне слово. ¦ Морфологічний аналіз поєднав три типи ручок із трьома матеріалами.
+## Design & Manufacture|One-off production
+zh: 单件生产 ¦ 只制造一件产品，常常按顾客自己的需要来做。 ¦ 日常英语中：one-off 的意思是只有一次。 ¦ 婚纱是单件生产。
+pl: Produkcja jednostkowa (one-off production) ¦ Wytwarzanie tylko jednego produktu, często według potrzeb klienta. ¦ W zwykłym angielskim: „one-off” znaczy jednorazowy. ¦ Suknia ślubna to produkcja jednostkowa.
+ur: واحد پیداوار (One-off production) ¦ صرف ایک مصنوعہ بنانا، اکثر گاہک کی اپنی ضرورت کے مطابق۔ ¦ عام انگریزی میں: one-off کا مطلب صرف ایک بار۔ ¦ شادی کا جوڑا واحد پیداوار ہے۔
+ar: الإنتاج الفردي (One-off production) ¦ صنع منتج واحد فقط، غالبًا حسب حاجة الزبون. ¦ في الإنجليزية اليومية: «one-off» تعني مرة واحدة فقط. ¦ فستان الزفاف إنتاج فردي.
+uk: Одиничне виробництво (one-off production) ¦ Виготовлення лише одного виробу, часто за потребами замовника. ¦ У звичайній англійській: one-off означає лише один раз. ¦ Весільна сукня — одиничне виробництво.
+## Design & Manufacture|Polypropylene
+zh: 聚丙烯 ¦ 一种轻而易弯的热塑性塑料，用于容器和包装。 ¦ 日常英语中：不是常用词。 ¦ 食品盒常常用聚丙烯做。
+pl: Polipropylen (polypropylene) ¦ Lekkie i giętkie tworzywo termoplastyczne używane do pojemników i opakowań. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Pudełka na jedzenie często są z polipropylenu.
+ur: پولی پروپیلین (Polypropylene) ¦ ہلکا اور مڑنے والا تھرموپلاسٹک جو ڈبوں اور پیکنگ میں استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کھانے کے ڈبے اکثر پولی پروپیلین سے بنتے ہیں۔
+ar: البولي بروبيلين (Polypropylene) ¦ بلاستيك حراري خفيف ومرن يُستخدم للحاويات والتغليف. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ علب الطعام كثيرًا ما تُصنع من البولي بروبيلين.
+uk: Поліпропілен (polypropylene) ¦ Легкий і гнучкий термопластик, що використовується для контейнерів і пакування. ¦ У звичайній англійській: це не повсякденне слово. ¦ Контейнери для їжі часто роблять із поліпропілену.
+## Design & Manufacture|Polystyrene
+zh: 聚苯乙烯 ¦ 一种塑料，有固体的，也有泡沫的。用于包装。 ¦ 日常英语中：不是常用词。 ¦ 发泡聚苯乙烯在箱子里保护电视机。
+pl: Polistyren (polystyrene) ¦ Tworzywo sprzedawane jako lite lub jako piana. Używane w opakowaniach. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Styropian (spieniony polistyren) chroni telewizor w pudełku.
+ur: پولی اسٹائرین (Polystyrene) ¦ پلاسٹک جو ٹھوس یا جھاگ کی صورت میں ملتا ہے۔ یہ پیکنگ میں استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پھیلایا ہوا پولی اسٹائرین ڈبے میں ٹی وی کی حفاظت کرتا ہے۔
+ar: البوليستيرين (Polystyrene) ¦ بلاستيك يُباع صلبًا أو رغوة. يُستخدم في التغليف. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يحمي البوليستيرين الموسَّع التلفاز في صندوقه.
+uk: Полістирол (polystyrene) ¦ Пластик, що продається як твердий або як піна. Використовується в пакуванні. ¦ У звичайній англійській: це не повсякденне слово. ¦ Спінений полістирол захищає телевізор у коробці.
+## Design & Manufacture|Primary function
+zh: 主要功能 ¦ 产品的主要作用。 ¦ 日常英语中：primary 的意思是第一。 ¦ 手电筒的主要功能是发光。
+pl: Funkcja podstawowa (primary function) ¦ Główne zadanie produktu. ¦ W zwykłym angielskim: „primary” znaczy pierwszy. ¦ Podstawową funkcją latarki jest dawanie światła.
+ur: بنیادی کام (Primary function) ¦ مصنوعہ کا اصل کام۔ ¦ عام انگریزی میں: primary کا مطلب پہلا۔ ¦ ٹارچ کا بنیادی کام روشنی دینا ہے۔
+ar: الوظيفة الأساسية (Primary function) ¦ العمل الرئيسي للمنتج. ¦ في الإنجليزية اليومية: «primary» تعني أول. ¦ الوظيفة الأساسية للمصباح اليدوي إعطاء الضوء.
+uk: Основна функція (primary function) ¦ Головне завдання виробу. ¦ У звичайній англійській: primary означає перший. ¦ Основна функція ліхтарика — давати світло.
+## Design & Manufacture|Product analysis
+zh: 产品分析 ¦ 观察现有产品，了解它的零件、材料和工作得好不好。 ¦ 日常英语中：不是常用短语。 ¦ 对订书机的产品分析显示它用了弹簧。
+pl: Analiza produktu (product analysis) ¦ Przyglądanie się istniejącemu produktowi, aby zrozumieć jego części, materiały i to, jak dobrze działa. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Analiza zszywacza pokazuje, że używa sprężyny.
+ur: مصنوعہ کا تجزیہ (Product analysis) ¦ موجودہ مصنوعہ کو دیکھنا تاکہ اس کے پرزے، مواد اور کارکردگی سمجھ آئے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ اسٹیپلر کا مصنوعہ تجزیہ دکھاتا ہے کہ اس میں اسپرنگ ہے۔
+ar: تحليل المنتج (Product analysis) ¦ فحص منتج موجود لفهم أجزائه ومواده ومدى جودة عمله. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يُظهر تحليل الدباسة أنها تستخدم نابضًا.
+uk: Аналіз виробу (product analysis) ¦ Вивчення наявного виробу, щоб зрозуміти його частини, матеріали й наскільки добре він працює. ¦ У звичайній англійській: це не поширена фраза. ¦ Аналіз степлера показує, що в ньому є пружина.
+## Design & Manufacture|Product life expectancy
+zh: 产品预期寿命 ¦ 产品预计能用多久。 ¦ 日常英语中：不是常用短语。 ¦ 手机的预期寿命是三年。
+pl: Przewidywana trwałość produktu (product life expectancy) ¦ Jak długo produkt ma wytrzymać. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Telefon komórkowy ma przewidywaną trwałość trzech lat.
+ur: مصنوعہ کی متوقع عمر (Product life expectancy) ¦ مصنوعہ سے کتنی دیر چلنے کی توقع ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ موبائل فون کی متوقع عمر تین سال ہے۔
+ar: العمر المتوقع للمنتج (Product life expectancy) ¦ المدة التي يُتوقع أن يدوم فيها المنتج. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ العمر المتوقع للهاتف المحمول ثلاث سنوات.
+uk: Очікуваний термін служби виробу (product life expectancy) ¦ Як довго, як очікується, прослужить виріб. ¦ У звичайній англійській: це не поширена фраза. ¦ Очікуваний термін служби мобільного телефона — три роки.
+## Design & Manufacture|Quality assurance
+zh: 质量保证 ¦ 制造过程中有计划的步骤，在问题发生之前就加以预防。 ¦ 日常英语中：assurance 的意思是承诺。 ¦ 质量保证包括培训工人。
+pl: Zapewnienie jakości (quality assurance) ¦ Zaplanowane kroki w trakcie wytwarzania, które zapobiegają wadom, zanim wystąpią. ¦ W zwykłym angielskim: „assurance” znaczy obietnica, zapewnienie. ¦ Zapewnienie jakości obejmuje szkolenie pracowników.
+ur: معیار کی یقین دہانی (Quality assurance) ¦ بنانے کے دوران منصوبہ بند اقدامات جو خرابیوں کو ہونے سے پہلے روکتے ہیں۔ ¦ عام انگریزی میں: assurance کا مطلب وعدہ یا یقین دہانی۔ ¦ معیار کی یقین دہانی میں کارکنوں کی تربیت شامل ہے۔
+ar: ضمان الجودة (Quality assurance) ¦ خطوات مخططة أثناء الصنع تمنع العيوب قبل حدوثها. ¦ في الإنجليزية اليومية: «assurance» تعني وعدًا. ¦ يشمل ضمان الجودة تدريب العمال.
+uk: Забезпечення якості (quality assurance) ¦ Заплановані кроки під час виготовлення, що запобігають дефектам, поки вони не виникли. ¦ У звичайній англійській: assurance означає обіцянку, запевнення. ¦ Забезпечення якості включає навчання працівників.
+## Design & Manufacture|Quality control
+zh: 质量控制（质检） ¦ 检查产品，找出有缺陷或超出公差的产品。 ¦ 日常英语中：control 的意思是掌管。 ¦ 质量控制用量规测量每个零件。
+pl: Kontrola jakości (quality control) ¦ Sprawdzanie produktów, aby znaleźć wady lub wyroby poza tolerancją. ¦ W zwykłym angielskim: „control” znaczy kierowanie, panowanie nad czymś. ¦ Kontrola jakości mierzy każdą część sprawdzianem.
+ur: معیار کی جانچ (Quality control) ¦ مصنوعات کو جانچنا تاکہ خرابیاں یا رواداری (tolerance) سے باہر مصنوعات ملیں۔ ¦ عام انگریزی میں: control کا مطلب قابو رکھنا۔ ¦ معیار کی جانچ ہر پرزے کو گیج سے ناپتی ہے۔
+ar: مراقبة الجودة (Quality control) ¦ فحص المنتجات لإيجاد العيوب أو المنتجات الخارجة عن التفاوت المسموح. ¦ في الإنجليزية اليومية: «control» تعني التحكم. ¦ تقيس مراقبة الجودة كل جزء بمقياس.
+uk: Контроль якості (quality control) ¦ Перевірка виробів, щоб знайти дефекти чи вироби поза допуском. ¦ У звичайній англійській: control означає керувати. ¦ Контроль якості вимірює кожну деталь калібром.
+## Design & Manufacture|Questionnaire
+zh: 问卷 ¦ 一组用来了解人们想法的问题。 ¦ 日常英语中：与日常含义相同。 ¦ 给 20 位用户发一份问卷。
+pl: Kwestionariusz (questionnaire) ¦ Zestaw pytań służący do poznania opinii ludzi. ¦ Tak samo jak w zwykłym angielskim. ¦ Daj kwestionariusz 20 użytkownikom.
+ur: سوالنامہ (Questionnaire) ¦ سوالات کا مجموعہ جس سے لوگوں کی رائے معلوم کی جاتی ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ 20 صارفین کو سوالنامہ دیں۔
+ar: الاستبيان (Questionnaire) ¦ مجموعة أسئلة لمعرفة ما يفكر فيه الناس. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ أعطِ استبيانًا لـ 20 مستخدمًا.
+uk: Анкета (questionnaire) ¦ Набір запитань, щоб дізнатися, що люди думають. ¦ У звичайній англійській: те саме. ¦ Дайте анкету 20 користувачам.
+## Design & Manufacture|Red pine
+zh: 红松 ¦ 一种软木，用于建筑和细木工。 ¦ 日常英语中：pine 是一种树（松树）。 ¦ 红松用来做门框。
+pl: Sosna czerwona (red pine) ¦ Drewno iglaste używane w budownictwie i stolarce. ¦ W zwykłym angielskim: „pine” to drzewo (sosna). ¦ Sosna czerwona jest używana do futryn drzwi.
+ur: ریڈ پائن (Red pine) ¦ نرم لکڑی جو تعمیرات اور بڑھئی کے کام میں استعمال ہوتی ہے۔ ¦ عام انگریزی میں: pine ایک درخت (صنوبر) ہے۔ ¦ دروازے کے چوکھٹوں کے لیے ریڈ پائن استعمال ہوتی ہے۔
+ar: الصنوبر الأحمر (Red pine) ¦ خشب لين يُستخدم في البناء والنجارة. ¦ في الإنجليزية اليومية: «pine» شجرة (صنوبر). ¦ يُستخدم الصنوبر الأحمر لأطر الأبواب.
+uk: Червона сосна (red pine) ¦ Хвойна деревина, що використовується в будівництві й столярній справі. ¦ У звичайній англійській: pine — дерево (сосна). ¦ Червону сосну використовують для дверних коробок.
+## Design & Manufacture|Retailer
+zh: 零售商 ¦ 在商店里或网上把产品卖给顾客的商家。 ¦ 日常英语中：不是常用词。 ¦ 商店是零售商。
+pl: Sprzedawca detaliczny (retailer) ¦ Firma sprzedająca produkty klientom w sklepach lub przez internet. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Sklep jest sprzedawcą detalicznym.
+ur: پرچون فروش (Retailer) ¦ کاروبار جو دکانوں میں یا آن لائن گاہکوں کو مصنوعات بیچتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ دکان ایک پرچون فروش ہے۔
+ar: تاجر التجزئة (Retailer) ¦ نشاط تجاري يبيع المنتجات للزبائن في المتاجر أو عبر الإنترنت. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ المتجر تاجر تجزئة.
+uk: Роздрібний продавець (retailer) ¦ Бізнес, що продає вироби покупцям у магазинах чи онлайн. ¦ У звичайній англійській: це не повсякденне слово. ¦ Магазин — роздрібний продавець.
+## Design & Manufacture|Rotational moulding
+zh: 滚塑成型 ¦ 把塑料放在向各个方向转动的模具里加热，制成空心塑料产品。 ¦ 日常英语中：rotational 的意思是转动的。 ¦ 塑料水箱是用滚塑成型做的。
+pl: Formowanie rotacyjne (rotational moulding) ¦ Wytwarzanie pustych wyrobów z plastiku przez ogrzewanie tworzywa w formie obracającej się we wszystkich kierunkach. ¦ W zwykłym angielskim: „rotational” znaczy obrotowy. ¦ Plastikowy zbiornik na wodę jest robiony przez formowanie rotacyjne.
+ur: گردشی ڈھلائی (Rotational moulding) ¦ کھوکھلی پلاسٹک مصنوعات بنانے کا طریقہ جس میں پلاسٹک کو ہر سمت میں گھومتے سانچے کے اندر گرم کیا جاتا ہے۔ ¦ عام انگریزی میں: rotational کا مطلب گھومنے والا۔ ¦ پلاسٹک کی پانی کی ٹنکی گردشی ڈھلائی سے بنتی ہے۔
+ar: القولبة الدورانية (Rotational moulding) ¦ صنع منتجات بلاستيكية مجوّفة بتسخين البلاستيك داخل قالب يدور في كل الاتجاهات. ¦ في الإنجليزية اليومية: «rotational» تعني دورانيًا. ¦ يُصنع خزان الماء البلاستيكي بالقولبة الدورانية.
+uk: Ротаційне формування (rotational moulding) ¦ Виготовлення порожнистих пластикових виробів нагріванням пластику всередині форми, що обертається в усіх напрямках. ¦ У звичайній англійській: rotational означає обертальний. ¦ Пластиковий бак для води виготовляють ротаційним формуванням.
+## Design & Manufacture|Sand casting
+zh: 砂型铸造 ¦ 把熔化的金属倒入砂做的铸型中来制造金属零件的方法。 ¦ 日常英语中：sand 是海滩上的沙子。 ¦ 大型发动机零件可以用砂型铸造制造。
+pl: Odlewanie w formach piaskowych (sand casting) ¦ Sposób wytwarzania części metalowych przez wlewanie stopionego metalu do formy z piasku. ¦ W zwykłym angielskim: „sand” to piasek na plaży. ¦ Duże części silników można wytwarzać odlewaniem w formach piaskowych.
+ur: ریت کی ڈھلائی (Sand casting) ¦ دھات کے پرزے بنانے کا طریقہ جس میں پگھلی دھات کو ریت کے بنے سانچے میں ڈالا جاتا ہے۔ ¦ عام انگریزی میں: sand ساحل کی ریت ہے۔ ¦ انجن کے بڑے پرزے ریت کی ڈھلائی سے بن سکتے ہیں۔
+ar: الصب في قوالب رملية (Sand casting) ¦ طريقة لصنع أجزاء معدنية بصبّ معدن منصهر في قالب مصنوع من الرمل. ¦ في الإنجليزية اليومية: «sand» رمل الشاطئ. ¦ يمكن صنع أجزاء المحركات الكبيرة بالصب في قوالب رملية.
+uk: Лиття в піщані форми (sand casting) ¦ Спосіб виготовлення металевих деталей заливанням розплавленого металу у форму з піску. ¦ У звичайній англійській: sand — пісок на пляжі. ¦ Великі деталі двигунів можна виготовляти литтям у піщані форми.
+## Design & Manufacture|Secondary function
+zh: 次要功能 ¦ 产品除了主要作用之外所具有的额外作用。 ¦ 日常英语中：secondary 的意思是第二。 ¦ 手机有手电筒作为次要功能。
+pl: Funkcja drugorzędna (secondary function) ¦ Dodatkowe zadanie produktu oprócz głównego. ¦ W zwykłym angielskim: „secondary” znaczy drugi. ¦ Telefon ma latarkę jako funkcję drugorzędną.
+ur: ثانوی کام (Secondary function) ¦ اضافی کام جو مصنوعہ اصل کام کے ساتھ ساتھ کرتا ہے۔ ¦ عام انگریزی میں: secondary کا مطلب دوسرا۔ ¦ فون میں ٹارچ ثانوی کام ہے۔
+ar: الوظيفة الثانوية (Secondary function) ¦ عمل إضافي يؤديه المنتج إلى جانب عمله الرئيسي. ¦ في الإنجليزية اليومية: «secondary» تعني ثانيًا. ¦ للهاتف مصباح يدوي كوظيفة ثانوية.
+uk: Другорядна функція (secondary function) ¦ Додаткове завдання, яке виріб виконує на додачу до основного. ¦ У звичайній англійській: secondary означає другий. ¦ Телефон має ліхтарик як другорядну функцію.
+## Design & Manufacture|Sketch model
+zh: 草模（草图模型） ¦ 在设计早期用来测试形状和想法的快速、简单的模型。 ¦ 日常英语中：sketch 是快速画的画。 ¦ 纸板草模显示支架的形状。
+pl: Model szkicowy (sketch model) ¦ Szybki, prosty model do wczesnego sprawdzania kształtu i pomysłów w projekcie. ¦ W zwykłym angielskim: „sketch” to szybki rysunek. ¦ Kartonowy model szkicowy pokazuje kształt stojaka.
+ur: اسکیچ ماڈل (Sketch model) ¦ فوری اور سادہ ماڈل جو ڈیزائن کے شروع میں شکل اور خیالات جانچنے کے لیے ہو۔ ¦ عام انگریزی میں: sketch تیزی سے بنائی گئی ڈرائنگ ہے۔ ¦ گتے کا اسکیچ ماڈل اسٹینڈ کی شکل دکھاتا ہے۔
+ar: النموذج التخطيطي (Sketch model) ¦ نموذج سريع وبسيط لاختبار الشكل والأفكار مبكرًا في التصميم. ¦ في الإنجليزية اليومية: «sketch» رسم سريع. ¦ يُظهر نموذج الكرتون التخطيطي شكل الحامل.
+uk: Ескізна модель (sketch model) ¦ Швидка проста модель для перевірки форми й ідей на ранньому етапі проєктування. ¦ У звичайній англійській: sketch — швидкий малюнок. ¦ Картонна ескізна модель показує форму підставки.
+## Design & Manufacture|Smart material
+zh: 智能材料 ¦ 当周围的某种条件（例如热或光）改变时，其某种性质也随之改变的材料。 ¦ 日常英语中：smart 的意思是聪明。 ¦ 热致变色油墨是一种智能材料，遇热会变色。
+pl: Materiał inteligentny (smart material) ¦ Materiał, który zmienia pewną właściwość, gdy zmienia się coś wokół niego, na przykład ciepło lub światło. ¦ W zwykłym angielskim: „smart” znaczy mądry. ¦ Tusz termochromowy to materiał inteligentny, który zmienia kolor pod wpływem ciepła.
+ur: اسمارٹ مادّہ (Smart material) ¦ ایسا مادّہ جو اپنے گرد کسی چیز، جیسے حرارت یا روشنی، کے بدلنے پر اپنی کوئی خاصیت بدل لے۔ ¦ عام انگریزی میں: smart کا مطلب ہوشیار۔ ¦ تھرموکرومک سیاہی اسمارٹ مادّہ ہے جو حرارت سے رنگ بدلتی ہے۔
+ar: المادة الذكية (Smart material) ¦ مادة تغيّر خاصية فيها عندما يتغير شيء حولها، مثل الحرارة أو الضوء. ¦ في الإنجليزية اليومية: «smart» تعني ذكيًا. ¦ الحبر الحراري اللون مادة ذكية تغيّر لونها بالحرارة.
+uk: Розумний матеріал (smart material) ¦ Матеріал, що змінює певну властивість, коли змінюється щось навколо нього, наприклад тепло чи світло. ¦ У звичайній англійській: smart означає розумний. ¦ Термохромне чорнило — розумний матеріал, що змінює колір від тепла.
+## Design & Manufacture|Spruce
+zh: 云杉 ¦ 一种软木，用于建筑和细木工。按重量算很结实。 ¦ 日常英语中：整洁利落的，或者一种树。 ¦ 云杉用来做屋架。
+pl: Świerk (spruce) ¦ Drewno iglaste używane w budownictwie i stolarce. Jest mocne jak na swoją wagę. ¦ W zwykłym angielskim: schludny i elegancki, albo drzewo. ¦ Świerk jest używany do więźby dachowej.
+ur: اسپروس (Spruce) ¦ نرم لکڑی جو تعمیرات اور بڑھئی کے کام میں استعمال ہوتی ہے۔ اپنے وزن کے لحاظ سے مضبوط ہے۔ ¦ عام انگریزی میں: صاف ستھرا اور سلیقے والا، یا ایک درخت۔ ¦ چھت کے ڈھانچوں کے لیے اسپروس استعمال ہوتی ہے۔
+ar: التنوب (Spruce) ¦ خشب لين يُستخدم في البناء والنجارة. قوي بالنسبة لوزنه. ¦ في الإنجليزية اليومية: أنيق ومرتّب، أو شجرة. ¦ يُستخدم التنوب لهياكل الأسقف.
+uk: Ялина (spruce) ¦ Хвойна деревина, що використовується в будівництві й столярній справі. Міцна відносно своєї ваги. ¦ У звичайній англійській: охайний і акуратний, або дерево. ¦ Ялину використовують для крокв даху.
+## Design & Manufacture|Stainless steel
+zh: 不锈钢 ¦ 含铬的钢，不容易生锈。 ¦ 日常英语中：stain 是难以去除的污渍。 ¦ 厨房水槽是用不锈钢做的。
+pl: Stal nierdzewna (stainless steel) ¦ Stal z chromem, która nie rdzewieje łatwo. ¦ W zwykłym angielskim: „stain” to trudna do usunięcia plama. ¦ Zlewy kuchenne są zrobione ze stali nierdzewnej.
+ur: اسٹین لیس اسٹیل (Stainless steel) ¦ کرومیم والا اسٹیل جسے آسانی سے زنگ نہیں لگتا۔ ¦ عام انگریزی میں: stain وہ داغ ہے جو مشکل سے ہٹتا ہے۔ ¦ باورچی خانے کے سنک اسٹین لیس اسٹیل سے بنتے ہیں۔
+ar: الفولاذ المقاوم للصدأ (Stainless steel) ¦ فولاذ يحتوي على الكروم ولا يصدأ بسهولة. ¦ في الإنجليزية اليومية: «stain» بقعة يصعب إزالتها. ¦ تُصنع أحواض المطبخ من الفولاذ المقاوم للصدأ.
+uk: Нержавійка (stainless steel) ¦ Сталь із хромом, що нелегко іржавіє. ¦ У звичайній англійській: stain — пляма, яку важко відчистити. ¦ Кухонні мийки роблять із нержавійки.

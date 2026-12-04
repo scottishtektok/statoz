@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Crop",
+"term": "Crop",
+"simple": "To remove the parts of a picture that you do not want, so that only the part you want is left.",
+"everyday": "In everyday English: a plant that a farmer grows.",
+"example": "Crop the photograph to show only the person's face."
+},
+{
+"k": "Graphic Communication|Curvature continuity (G2)",
+"term": "Curvature continuity (G2)",
+"simple": "A very smooth join between two surfaces. They have the same direction and the same amount of curve at the join.",
+"everyday": "Not an everyday phrase.",
+"example": "G2 continuity makes the join between the two surfaces look smooth in a reflection."
+},
+{
+"k": "Graphic Communication|Cutting plane",
+"term": "Cutting plane",
+"simple": "An imaginary flat surface that cuts through an object to make a sectional view. A line on the drawing shows where it is.",
+"everyday": "In everyday English: a plane is also an aeroplane.",
+"example": "The cutting plane A-A goes through the middle of the hole."
+},
+{
+"k": "Graphic Communication|DPC (Damp Proof Course)",
+"term": "DPC (Damp Proof Course)",
+"simple": "A layer in a wall that stops water from the ground rising up the wall.",
+"everyday": "Not an everyday phrase. It is said by saying each letter.",
+"example": "The DPC is laid in the brick wall above the ground."
+},
+{
+"k": "Graphic Communication|DPM (Damp Proof Membrane)",
+"term": "DPM (Damp Proof Membrane)",
+"simple": "A plastic sheet under a concrete floor that stops damp coming up from the ground.",
+"everyday": "Not an everyday phrase. It is said by saying each letter.",
+"example": "The DPM is laid under the concrete floor."
+},
+{
+"k": "Graphic Communication|Datum",
+"term": "Datum",
+"simple": "A reference plane, axis or point used to position or build model shapes.",
+"everyday": "In everyday English: a single piece of information. It is the singular of \"data\".",
+"example": "Use the front plane as the datum for the first sketch."
+},
+{
+"k": "Graphic Communication|Degrees of freedom (DOF)",
+"term": "Degrees of freedom (DOF)",
+"simple": "The six ways a part can move in space: three movements in a straight line and three turns. Constraints take these away.",
+"everyday": "Not an everyday phrase.",
+"example": "A mate constraint removes some degrees of freedom."
+},
+{
+"k": "Graphic Communication|Densitometer bar",
+"term": "Densitometer bar",
+"simple": "A strip of coloured blocks printed outside the trimmed area. The printer measures it to check that the ink strength is correct.",
+"everyday": "Not an everyday phrase.",
+"example": "The densitometer bar is trimmed off after printing."
+},
+{
+"k": "Graphic Communication|Depth of field (DoF)",
+"term": "Depth of field (DoF)",
+"simple": "An effect in a picture where objects at one distance are sharp and the objects closer or further away look blurred.",
+"everyday": "Not an everyday phrase.",
+"example": "A shallow depth of field blurs the background."
+},
+{
+"k": "Graphic Communication|Descender",
+"term": "Descender",
+"simple": "The part of a lowercase letter that hangs below the baseline, such as in g, j, p, q and y.",
+"everyday": "Not an everyday word.",
+"example": "The letter p has a descender."
+},
+{
+"k": "Graphic Communication|Development",
+"term": "Development",
+"simple": "A flat pattern of all the surfaces of a 3D shape, laid out as if it had been unfolded.",
+"everyday": "In everyday English: growth or a new event.",
+"example": "The development of a cylinder is a rectangle."
+},
+{
+"k": "Graphic Communication|Dominance",
+"term": "Dominance",
+"simple": "Making one item stronger than the others so that it attracts the most attention.",
+"everyday": "In everyday English: having power or control over others.",
+"example": "The large photograph is the dominant item on the poster."
+},
+{
+"k": "Graphic Communication|Draft angle",
+"term": "Draft angle",
+"simple": "A small slope on the walls of a moulded part. It helps the part come out of the mould easily.",
+"everyday": "In everyday English: a draft is a first version of writing, or cold air in a room.",
+"example": "Add a draft angle to the walls of the injection moulded case."
+},
+{
+"k": "Graphic Communication|Draft angle analysis",
+"term": "Draft angle analysis",
+"simple": "A CAD check that colours the faces of a model. It shows whether the walls have enough slope to leave the mould.",
+"everyday": "Not an everyday phrase.",
+"example": "The draft angle analysis shows red on a wall that has no slope."
+},
+{
+"k": "Graphic Communication|Drainage run",
+"term": "Drainage run",
+"simple": "The route of a drain pipe that carries waste water and rain water away on a site plan.",
+"everyday": "In everyday English: a run can mean running.",
+"example": "The drainage run goes from the house to the manhole."
+},
+{
+"k": "Graphic Communication|Drop cap",
+"term": "Drop cap",
+"simple": "A large first letter at the start of a paragraph. It drops down to fill two or more lines of text.",
+"everyday": "Not an everyday phrase. \"Cap\" is short for \"capital letter\".",
+"example": "The article starts with a drop cap that is three lines tall."
+},
+{
+"k": "Graphic Communication|Elevation",
+"term": "Elevation",
+"simple": "A flat view of the front of an object or building, seen straight on at eye level. It shows height and width, but not depth.",
+"everyday": "In everyday English: how high a place is above the sea.",
+"example": "The front elevation of a house shows the door, the windows and the roof from the front."
+},
+{
+"k": "Graphic Communication|End elevation",
+"term": "End elevation",
+"simple": "A flat view of the side or end of an object, placed next to the elevation.",
+"everyday": "Not an everyday phrase.",
+"example": "The end elevation shows the right side of the building."
+},
+{
+"k": "Graphic Communication|Extrude along a path",
+"term": "Extrude along a path",
+"simple": "Moving a closed shape along a line or curve to make a 3D form. It is another name for sweep.",
+"everyday": "Not an everyday phrase.",
+"example": "Extrude a circle along a curved path to make a pipe."
+},
+{
+"k": "Graphic Communication|FEA stress mesh",
+"term": "FEA stress mesh",
+"simple": "A network of small shapes added to a 3D model so FEA software can calculate stress in each one.",
+"everyday": "Not an everyday phrase.",
+"example": "A finer stress mesh gives more accurate results."
+},
+{
+"k": "Graphic Communication|Facia board (Fascia)",
+"term": "Facia board (Fascia)",
+"simple": "The board fixed to the ends of the roof beams, at the edge of the roof. The gutter is attached to it.",
+"everyday": "In everyday English: the front panel in a car or shop.",
+"example": "The gutter is fixed to the facia board."
+},
+{
+"k": "Graphic Communication|Factor of safety (FoS)",
+"term": "Factor of safety (FoS)",
+"simple": "A number that compares the strength of the material with the greatest stress in the part. A value above 1 means the part should not fail.",
+"everyday": "Not an everyday phrase.",
+"example": "A factor of safety of 2 means the part is twice as strong as it needs to be."
+},
+{
+"k": "Graphic Communication|Fair dealing",
+"term": "Fair dealing",
+"simple": "A rule in UK copyright law that lets you use a small part of a work for reasons such as study or criticism.",
+"everyday": "Not an everyday phrase.",
+"example": "Fair dealing allows a student to quote a small part of a book in an essay."
+},
+{
+"k": "Graphic Communication|Fillet",
+"term": "Fillet",
+"simple": "A rounded edge between two surfaces.",
+"everyday": "In everyday English: a boneless cut of meat, chicken or fish.",
+"example": "Add a 3 mm fillet to the edge of the block."
+},
+{
+"k": "Graphic Communication|Finite element analysis (FEA)",
+"term": "Finite element analysis (FEA)",
+"simple": "A computer method that splits a 3D model into many small parts to calculate how it reacts to forces, heat or other loads.",
+"everyday": "Not an everyday word.",
+"example": "FEA shows where the bracket might bend or break."
+},
+{
+"k": "Graphic Communication|Flatness tolerance",
+"term": "Flatness tolerance",
+"simple": "A tolerance that says how flat a surface must be. The surface must be between two parallel planes.",
+"everyday": "Not an everyday phrase.",
+"example": "The flatness tolerance is 0.02 mm."
+},
+{
+"k": "Graphic Communication|Floating item",
+"term": "Floating item",
+"simple": "A picture or pull quote placed outside the column grid on purpose. It makes the layout less regular and draws attention.",
+"everyday": "In everyday English: something that stays on the top of water.",
+"example": "The floating photograph overlaps two columns."
+},
+{
+"k": "Graphic Communication|Folio",
+"term": "Folio",
+"simple": "A printed page number in a publication.",
+"everyday": "In everyday English: a large book, or a folder for papers.",
+"example": "The folio is at the bottom of each page."
+},
+{
+"k": "Graphic Communication|Font",
+"term": "Font",
+"simple": "A set of letters, numbers and symbols in one style and one size, such as Arial 12 pt. On a computer you choose a font from a menu.",
+"everyday": "Not a common everyday word outside computers.",
+"example": "Choose a bold font for the heading and a plain font for the body text."
+},
+{
+"k": "Graphic Communication|Fresnel effect",
+"term": "Fresnel effect",
+"simple": "In a render, glass or water reflects more light when you look at it from a low angle.",
+"everyday": "Not an everyday phrase. It is said \"fray-nel\".",
+"example": "The Fresnel effect makes the edge of the glass look more reflective."
+}
+]

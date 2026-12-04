@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Bitmap",
+"fr": {
+"t": "Bitmap",
+"s": "BMP est l'un des cinq formats de fichier matriciels. Il enregistre une image sous forme de grille de pixels. C'est un format matriciel, pas un format vectoriel.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un fichier .bmp est un bitmap. C'est une image matricielle, pas une image vectorielle."
+}
+},
+{
+"k": "Graphic Communication|Bleed",
+"fr": {
+"t": "Fond perdu",
+"s": "Partie du graphisme qui dépasse du bord de la page. Après l'impression, le papier est coupé au niveau des traits de coupe et la partie en trop est retirée. Cela évite les fins bords blancs.",
+"e": "En anglais courant : « to bleed » veut dire perdre du sang.",
+"x": "Une affiche a un fond bleu. Le bleu dépasse de 3 mm des traits de coupe, donc il n'y a pas de bord blanc après la découpe du papier."
+}
+},
+{
+"k": "Graphic Communication|Blind hole",
+"fr": {
+"t": "Trou borgne",
+"s": "Un trou qui ne traverse pas tout le matériau.",
+"e": "En anglais courant : « blind » veut dire qui ne peut pas voir.",
+"x": "Percer un trou borgne de 10 mm de profondeur."
+}
+},
+{
+"k": "Graphic Communication|BMP",
+"fr": {
+"t": "BMP",
+"s": "Un type de fichier (.bmp) qui enregistre chaque pixel sans compression. Les fichiers sont très lourds.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "Un fichier BMP est beaucoup plus lourd qu'un JPEG de la même image."
+}
+},
+{
+"k": "Graphic Communication|Boolean intersection",
+"fr": {
+"t": "Intersection booléenne",
+"s": "Une opération de CAO qui garde seulement la partie où deux solides ou plus se chevauchent.",
+"e": "Ce n'est pas une expression courante. « Boolean » (booléen) est un type de mathématiques avec l'union, la soustraction et l'intersection.",
+"x": "Utiliser une intersection booléenne pour garder seulement la partie commune des deux formes."
+}
+},
+{
+"k": "Graphic Communication|Boolean subtraction",
+"fr": {
+"t": "Soustraction booléenne",
+"s": "Une opération de CAO qui retire le volume d'un solide d'un autre solide.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Utiliser une soustraction booléenne pour percer un trou dans le bloc."
+}
+},
+{
+"k": "Graphic Communication|Boolean union",
+"fr": {
+"t": "Union booléenne",
+"s": "Une opération de CAO qui assemble deux solides ou plus en un seul corps.",
+"e": "En anglais courant : « union » peut être un groupe de travailleurs (un syndicat).",
+"x": "Utiliser une union booléenne pour joindre la poignée à la tasse."
+}
+},
+{
+"k": "Graphic Communication|Boss",
+"fr": {
+"t": "Bossage",
+"s": "Une partie ronde en relief sur une surface, comme un pilier qui reçoit une vis.",
+"e": "En anglais courant : « boss » est la personne qui dirige un lieu de travail.",
+"x": "Le boîtier a quatre bossages pour les vis."
+}
+},
+{
+"k": "Graphic Communication|Bottom-up modelling",
+"fr": {
+"t": "Modélisation ascendante",
+"s": "Fabriquer d'abord chaque pièce séparément, puis assembler les pièces dans un assemblage.",
+"e": "Ce n'est pas une expression courante.",
+"x": "En modélisation ascendante, la vis et l'écrou sont modélisés séparément, puis assemblés."
+}
+},
+{
+"k": "Graphic Communication|Bounce line",
+"fr": {
+"t": "Ligne de rappel à 45°",
+"s": "Une ligne de construction à 45 degrés utilisée pour reporter une projection de la vue de dessus vers la vue de côté.",
+"e": "En anglais courant : « to bounce » veut dire rebondir après avoir touché quelque chose.",
+"x": "Tracer la ligne de rappel à 45 degrés pour reporter les lignes de projection."
+}
+},
+{
+"k": "Graphic Communication|Box array",
+"fr": {
+"t": "Réseau rectangulaire",
+"s": "Un motif de CAO qui répète un élément dans deux directions droites ou plus, pour faire une grille.",
+"e": "En anglais courant : « array » est un groupe de choses.",
+"x": "Faire un réseau rectangulaire de trous, avec 4 lignes et 5 colonnes."
+}
+},
+{
+"k": "Graphic Communication|Branch pipe",
+"fr": {
+"t": "Tuyau de piquage",
+"s": "Le tuyau plus petit qui rejoint un autre tuyau dans une intersection ou un développement de tôlerie.",
+"e": "En anglais courant : « branch » est une partie d'un arbre, ou une agence locale d'une banque.",
+"x": "Le tuyau de piquage rencontre le tuyau principal à 90 degrés."
+}
+},
+{
+"k": "Graphic Communication|Break line",
+"fr": {
+"t": "Trait de rupture",
+"s": "Un trait fin ondulé ou en zigzag qui montre qu'une partie d'un long objet n'est pas dessinée.",
+"e": "En anglais courant : « break » est une pause dans le travail, ou un espace vide.",
+"x": "Utiliser un trait de rupture pour raccourcir le long arbre sur le dessin."
+}
+},
+{
+"k": "Graphic Communication|Brief",
+"fr": {
+"t": "Énoncé du besoin",
+"s": "Un document écrit qui indique ce dont un projet a besoin, comme le public visé et les limites.",
+"e": "En anglais courant : « brief » veut dire court.",
+"x": "Le cahier des charges dit que l'affiche doit être en A3."
+}
+},
+{
+"k": "Graphic Communication|BS 8888",
+"fr": {
+"t": "BS 8888",
+"s": "La norme britannique pour les dessins techniques. Elle fixe les règles sur les types de traits, la projection, la cotation et les tolérances.",
+"e": "Ce n'est pas un mot courant. On le dit « B S eight-eight-eight-eight ».",
+"x": "Le dessin suit la norme BS 8888."
+}
+},
+{
+"k": "Graphic Communication|Building construction",
+"fr": {
+"t": "Construction de bâtiments",
+"s": "Les méthodes et les matériaux utilisés pour construire un bâtiment, comme les fondations, les murs creux, les linteaux et les toits.",
+"e": "Comme en anglais courant : construire une maison.",
+"x": "La coupe montre la construction du mur du bâtiment."
+}
+},
+{
+"k": "Graphic Communication|Building standards",
+"fr": {
+"t": "Normes de construction",
+"s": "Des règles de l'État qui disent quel niveau de sécurité et de solidité un bâtiment doit avoir.",
+"e": "En anglais courant : « standards » peut vouloir dire la qualité de quelque chose.",
+"x": "Le dessin doit respecter les normes de construction."
+}
+},
+{
+"k": "Graphic Communication|Bump map",
+"fr": {
+"t": "Carte de relief",
+"s": "Une image en gris qui donne un aspect bosselé à une surface dans un rendu, sans changer la forme du modèle.",
+"e": "En anglais courant : « bump » est une petite bosse sur une route ou sur la tête.",
+"x": "Une carte de relief donne un aspect rugueux au cuir."
+}
+},
+{
+"k": "Graphic Communication|Bush (Bushing)",
+"fr": {
+"t": "Bague",
+"s": "Un manchon rond amovible monté dans un trou pour réduire l'usure ou pour guider un arbre.",
+"e": "En anglais courant : « bush » est une petite plante touffue.",
+"x": "Une bague dans la poulie permet à l'arbre de tourner sans à-coups."
+}
+},
+{
+"k": "Graphic Communication|Cabinet projection",
+"fr": {
+"t": "Perspective cabinet",
+"s": "Un dessin oblique où les lignes de profondeur sont tracées à la moitié de leur taille, ce qui paraît plus naturel.",
+"e": "En anglais courant : « cabinet » est un placard.",
+"x": "En perspective cabinet, une profondeur de 40 mm est dessinée à 20 mm."
+}
+},
+{
+"k": "Graphic Communication|CAD",
+"fr": {
+"t": "CAO",
+"s": "Utiliser un logiciel informatique pour créer et modifier des dessins techniques ou des modèles 3D. CAO veut dire conception assistée par ordinateur.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "Utiliser la CAO pour dessiner le support avant sa fabrication."
+}
+},
+{
+"k": "Graphic Communication|CAD library",
+"fr": {
+"t": "Bibliothèque CAO",
+"s": "Une collection de pièces, de symboles ou d'éléments de modèle déjà prêts qu'il est possible d'insérer dans une conception.",
+"e": "En anglais courant : « library » est un bâtiment où l'on emprunte des livres.",
+"x": "Insérer le boulon depuis la bibliothèque CAO."
+}
+},
+{
+"k": "Graphic Communication|CAD/CAM",
+"fr": {
+"t": "CAO/FAO",
+"s": "Utiliser un seul modèle numérique pour concevoir (CAO) et pour fabriquer (FAO). Le modèle sert à commander la machine qui fabrique la pièce.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le système CAO/FAO envoie le modèle 3D à la machine CNC."
+}
+},
+{
+"k": "Graphic Communication|CAG",
+"fr": {
+"t": "CAG",
+"s": "Le graphisme assisté par ordinateur : utiliser des outils numériques pour créer et partager des graphismes.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "La CAG sert à créer l'affiche."
+}
+},
+{
+"k": "Graphic Communication|CAM",
+"fr": {
+"t": "FAO",
+"s": "Utiliser des systèmes informatiques pour planifier ou commander la fabrication. FAO veut dire fabrication assistée par ordinateur.",
+"e": "En anglais courant : « cam » est aussi une pièce de moteur qui transforme une rotation en poussée.",
+"x": "La FAO transforme le modèle CAO en instructions pour la machine."
+}
+},
+{
+"k": "Graphic Communication|CAM bolt",
+"fr": {
+"t": "Boulon à came",
+"s": "Une fixation pour les meubles en kit. La tête a un trou sur un côté, donc elle rapproche les pièces quand on la tourne.",
+"e": "En anglais courant : « cam » est aussi une caméra.",
+"x": "Le boulon à came rapproche les panneaux."
+}
+},
+{
+"k": "Graphic Communication|Cap height",
+"fr": {
+"t": "Hauteur de capitale",
+"s": "La hauteur des lettres majuscules d'une police, mesurée depuis la ligne de base.",
+"e": "Ce n'est pas une expression courante. « Cap » est l'abréviation de « capital letter » (lettre majuscule).",
+"x": "La hauteur de capitale de la lettre H est plus grande que la hauteur d'x."
+}
+},
+{
+"k": "Graphic Communication|Caption",
+"fr": {
+"t": "Légende",
+"s": "Le texte qui décrit une image ou une illustration. Il est placé à côté de l'image.",
+"e": "Ce n'est pas un mot courant en anglais.",
+"x": "La légende sous la photographie dit où elle a été prise."
+}
+},
+{
+"k": "Graphic Communication|Cast shadow",
+"fr": {
+"t": "Ombre projetée",
+"s": "Une forme sombre sur le sol ou sur une surface proche, là où un objet bloque la lumière.",
+"e": "En anglais courant : « to cast » veut dire lancer.",
+"x": "L'ombre portée de la bouteille montre d'où vient la lumière."
+}
+},
+{
+"k": "Graphic Communication|Cavalier projection",
+"fr": {
+"t": "Perspective cavalière",
+"s": "Un dessin oblique où les lignes de profondeur sont tracées à leur taille réelle.",
+"e": "En anglais courant : « cavalier » est un soldat à cheval, ou une personne qui n'est pas soigneuse.",
+"x": "En perspective cavalière, une profondeur de 40 mm est dessinée à 40 mm."
+}
+},
+{
+"k": "Graphic Communication|Cavity wall",
+"fr": {
+"t": "Mur creux",
+"s": "Un mur construit avec deux couches de brique ou de bloc et un espace vide entre elles.",
+"e": "En anglais courant : « cavity » peut être un trou dans une dent.",
+"x": "Le mur creux a de l'isolant dans l'espace vide."
+}
+},
+{
+"k": "Graphic Communication|Centre axis",
+"fr": {
+"t": "Axe central",
+"s": "La ligne imaginaire qui passe par le centre d'un cylindre ou d'une pièce symétrique.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Utiliser l'axe central pour aligner l'arbre avec le trou."
+}
+},
+{
+"k": "Graphic Communication|Centre line",
+"fr": {
+"t": "Trait d'axe",
+"s": "Un trait mixte fin qui marque le centre d'un cercle ou le milieu d'une pièce symétrique.",
+"e": "Comme en anglais courant : une ligne qui passe par le milieu.",
+"x": "Tracer un trait d'axe au milieu du trou."
+}
+},
+{
+"k": "Graphic Communication|Centre-axis constraint",
+"fr": {
+"t": "Contrainte d'axe central",
+"s": "Une relation d'assemblage qui aligne les axes de pièces rondes, comme un boulon et un trou.",
+"e": "En anglais courant : « constraint » veut dire une limite.",
+"x": "Utiliser une contrainte d'axe central pour mettre le boulon dans le trou."
+}
+},
+{
+"k": "Graphic Communication|CFD",
+"fr": {
+"t": "CFD",
+"s": "La mécanique des fluides numérique : un logiciel qui montre comment l'air ou un liquide s'écoule.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "La CFD montre comment l'air s'écoule autour de la voiture."
+}
+},
+{
+"k": "Graphic Communication|Chamfer",
+"fr": {
+"t": "Chanfrein",
+"s": "Un bord en pente fait en enlevant de la matière en biais sur un coin ou une arête.",
+"e": "Ce n'est pas un mot courant. On le dit « sham-fer ».",
+"x": "Ajouter un chanfrein de 2 mm sur le bord de la plaque."
+}
+},
+{
+"k": "Graphic Communication|Circle",
+"fr": {
+"t": "Cercle",
+"s": "Une forme ronde. Chaque point de la ligne est à la même distance du centre.",
+"e": "Comme en anglais courant.",
+"x": "Dessiner un cercle de 20 mm de diamètre."
+}
+},
+{
+"k": "Graphic Communication|Clearance fit",
+"fr": {
+"t": "Ajustement avec jeu",
+"s": "Un ajustement où le trou est toujours plus grand que l'arbre, donc les pièces peuvent bouger facilement.",
+"e": "En anglais courant : « clearance » peut vouloir dire un espace libre.",
+"x": "Un arbre qui tourne librement dans une bague est un ajustement avec jeu."
+}
+},
+{
+"k": "Graphic Communication|Client group",
+"fr": {
+"t": "Groupe de clients",
+"s": "Les personnes ou l'entreprise pour qui un graphisme est créé.",
+"e": "En anglais courant : « client » est un client.",
+"x": "Le groupe de clients veut un dépliant pour les visiteurs."
+}
+},
+{
+"k": "Graphic Communication|Cloud computing",
+"fr": {
+"t": "Informatique en nuage",
+"s": "Utiliser des ordinateurs et des services sur internet au lieu de seulement ceux de son propre appareil.",
+"e": "En anglais courant : « cloud » est une forme blanche ou grise dans le ciel.",
+"x": "L'informatique en nuage permet à deux concepteurs de travailler sur un même modèle."
+}
+},
+{
+"k": "Graphic Communication|Cloud storage",
+"fr": {
+"t": "Stockage en nuage",
+"s": "Enregistrer des fichiers sur internet pour pouvoir les ouvrir depuis différents appareils.",
+"e": "En anglais courant : « cloud » est une forme blanche ou grise dans le ciel.",
+"x": "Enregistrer le fichier dans le stockage en nuage pour pouvoir l'ouvrir à la maison."
+}
+},
+{
+"k": "Graphic Communication|CMYK",
+"fr": {
+"t": "CMJN",
+"s": "Les quatre encres utilisées en impression : cyan, magenta, jaune et noir (N). Le mélange des encres donne d'autres couleurs.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "Convertir l'affiche en CMJN avant l'impression."
+}
+},
+{
+"k": "Graphic Communication|Colour",
+"fr": {
+"t": "Couleur",
+"s": "Ce que l'on voit quand la lumière se reflète sur une surface ou vient d'un écran. La teinte, la saturation et la valeur décrivent une couleur.",
+"e": "Comme en anglais courant.",
+"x": "Décrire la couleur avec sa teinte, sa saturation et sa valeur."
+}
+},
+{
+"k": "Graphic Communication|Colour contrast",
+"fr": {
+"t": "Contraste de couleurs",
+"s": "Utiliser des couleurs très différentes, comme des couleurs complémentaires ou un texte clair sur un fond sombre, pour que les éléments ressortent.",
+"e": "Comme en anglais courant : une différence bien visible.",
+"x": "Un texte jaune sur un fond noir a un fort contraste de couleurs."
+}
+},
+{
+"k": "Graphic Communication|Colour fill",
+"fr": {
+"t": "Remplissage de couleur",
+"s": "Une seule couleur unie à l'intérieur d'une forme fermée, d'un cadre ou d'un fond.",
+"e": "En anglais courant : « to fill » veut dire rendre quelque chose plein.",
+"x": "Appliquer un remplissage de couleur rouge au cercle."
+}
+},
+{
+"k": "Graphic Communication|Colour harmony",
+"fr": {
+"t": "Harmonie des couleurs",
+"s": "Utiliser des couleurs qui vont bien ensemble, comme des couleurs analogues. La mise en page paraît agréable et unifiée.",
+"e": "En anglais courant : « harmony » est aussi quand des notes de musique sonnent bien ensemble.",
+"x": "L'affiche utilise une harmonie de bleus et de verts."
+}
+},
+{
+"k": "Graphic Communication|Colour picker",
+"fr": {
+"t": "Sélecteur de couleur",
+"s": "Un outil logiciel qui copie une couleur exacte à partir d'une image. On l'appelle aussi une pipette.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Utiliser le sélecteur de couleur pour copier le bleu du logo."
+}
+},
+{
+"k": "Graphic Communication|Colour theory",
+"fr": {
+"t": "Théorie des couleurs",
+"s": "Les règles sur la façon dont les couleurs se mélangent, vont ensemble et font ressentir des émotions.",
+"e": "Ce n'est pas une expression courante.",
+"x": "La théorie des couleurs dit que le bleu et l'orange sont des couleurs complémentaires."
+}
+},
+{
+"k": "Graphic Communication|Coloured pencil",
+"fr": {
+"t": "Crayon de couleur",
+"s": "Un crayon avec une mine de cire ou d'huile colorée. Il sert à ajouter de la couleur et des tons à un dessin.",
+"e": "Comme en anglais courant.",
+"x": "Utiliser un crayon de couleur pour ajouter des tons au cylindre."
+}
+},
+{
+"k": "Graphic Communication|Column",
+"fr": {
+"t": "Colonne",
+"s": "Une bande verticale sur une page où le texte est placé.",
+"e": "En anglais courant : « column » est un grand pilier en pierre, ou un article de journal écrit par une seule personne.",
+"x": "La page a trois colonnes de texte."
+}
+},
+{
+"k": "Graphic Communication|Column rule",
+"fr": {
+"t": "Filet de colonne",
+"s": "Un trait fin placé entre deux colonnes de texte.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un filet de colonne sépare les deux colonnes de l'article."
+}
+},
+{
+"k": "Graphic Communication|Communication",
+"fr": {
+"t": "Communication",
+"s": "Donner des informations clairement à un public avec des dessins, des mots ou des images.",
+"e": "Comme en anglais courant : partager des informations.",
+"x": "Le dessin est une communication claire des dimensions."
+}
+},
+{
+"k": "Graphic Communication|Compass",
+"fr": {
+"t": "Compas",
+"s": "Un outil de dessin à deux branches pour tracer des cercles et des arcs.",
+"e": "En anglais courant : « compass » est un instrument qui montre le nord.",
+"x": "Utiliser un compas pour tracer un cercle de 30 mm de rayon."
+}
+},
+{
+"k": "Graphic Communication|Complementary colours",
+"fr": {
+"t": "Couleurs complémentaires",
+"s": "Des couleurs opposées sur le cercle chromatique, comme le rouge et le vert. Ensemble, elles font un fort contraste.",
+"e": "En anglais courant : « complementary » veut dire qui va bien avec autre chose. Ne pas confondre avec « complimentary », qui veut dire qui fait des compliments ou gratuit.",
+"x": "Un texte orange sur un fond bleu utilise des couleurs complémentaires."
+}
+},
+{
+"k": "Graphic Communication|Component",
+"fr": {
+"t": "Composant",
+"s": "Une pièce séparée dans un assemblage de CAO.",
+"e": "Comme en anglais courant : une partie de quelque chose.",
+"x": "La charnière est un composant de l'assemblage."
+}
+},
+{
+"k": "Graphic Communication|Composition",
+"fr": {
+"t": "Composition",
+"s": "La façon dont le texte, les images, les formes et les espaces blancs sont disposés dans une mise en page ou une illustration.",
+"e": "En anglais courant : « composition » est un morceau de musique ou un texte écrit.",
+"x": "La composition place le logo en haut à gauche et le texte à droite."
+}
+},
+{
+"k": "Graphic Communication|Computational fluid dynamics (CFD)",
+"fr": {
+"t": "Mécanique des fluides numérique (CFD)",
+"s": "Un logiciel qui montre comment l'air ou un liquide s'écoule autour d'un modèle, par exemple l'air autour d'une voiture.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La CFD montre comment l'air s'écoule sur le casque de vélo."
+}
+},
+{
+"k": "Graphic Communication|Computer numeric control (CNC)",
+"fr": {
+"t": "Commande numérique par calculateur (CNC)",
+"s": "Des machines comme les fraiseuses, les tours, les défonceuses et les découpeuses laser, commandées par un programme informatique.",
+"e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+"x": "La défonceuse CNC découpe la forme à partir du fichier CAO."
+}
+},
+{
+"k": "Graphic Communication|Computer system",
+"fr": {
+"t": "Système informatique",
+"s": "Le matériel (écran, processeur, périphériques d'entrée et de sortie) et les logiciels utilisés pour créer et modifier des graphismes.",
+"e": "Comme en anglais courant : un ordinateur et ses éléments.",
+"x": "Un système informatique avec un grand écran est utilisé pour la CAO."
+}
+},
+{
+"k": "Graphic Communication|Computer-aided design (CAD)",
+"fr": {
+"t": "Conception assistée par ordinateur (CAO)",
+"s": "Utiliser un logiciel informatique pour créer, modifier et vérifier des dessins 2D et des modèles 3D précis.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le concepteur utilise la conception assistée par ordinateur pour modéliser la chaise."
+}
+},
+{
+"k": "Graphic Communication|Computer-aided drawing",
+"fr": {
+"t": "Dessin assisté par ordinateur (DAO)",
+"s": "Faire des dessins techniques précis sur un ordinateur au lieu d'une planche à dessin.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un dessin assisté par ordinateur de la vue de face est imprimé sur du papier A3."
+}
+},
+{
+"k": "Graphic Communication|Concentric",
+"fr": {
+"t": "Concentrique",
+"s": "Deux cercles ou arcs, ou plus, qui ont le même centre.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le trou et le lamage sont concentriques."
+}
+},
+{
+"k": "Graphic Communication|Concentric constraint",
+"fr": {
+"t": "Contrainte de concentricité",
+"s": "Une règle d'esquisse qui fait partager le même centre à deux cercles ou arcs, ou plus.",
+"e": "En anglais courant : « constraint » veut dire une limite.",
+"x": "Appliquer une contrainte de concentricité aux deux cercles."
+}
+},
+{
+"k": "Graphic Communication|Cone",
+"fr": {
+"t": "Cône",
+"s": "Un solide avec une base ronde et un côté courbe qui se rétrécit en pointe vers le haut.",
+"e": "Comme en anglais courant : un cornet de glace ou un cône de signalisation.",
+"x": "Un chapeau de fête a la forme d'un cône."
+}
+},
+{
+"k": "Graphic Communication|Conic section",
+"fr": {
+"t": "Section conique",
+"s": "Une courbe obtenue quand un plan coupe un cône, comme un cercle, une ellipse, une parabole ou une hyperbole.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un plan qui coupe un cône en biais donne une ellipse."
+}
+},
+{
+"k": "Graphic Communication|Connecting arc",
+"fr": {
+"t": "Arc de raccordement",
+"s": "Un arc de rayon donné qui joint deux lignes ou courbes en douceur dans une construction de tangentes.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un arc de raccordement de 20 mm de rayon joint les deux lignes."
+}
+},
+{
+"k": "Graphic Communication|Consistency",
+"fr": {
+"t": "Cohérence",
+"s": "Répéter les mêmes polices, couleurs, marges et alignements sur chaque page pour que la publication paraisse unifiée.",
+"e": "En anglais courant : « consistency » veut dire toujours agir de la même façon.",
+"x": "Utiliser le même style de titre sur chaque page pour la cohérence."
+}
+},
+{
+"k": "Graphic Communication|Construction line",
+"fr": {
+"t": "Ligne de construction",
+"s": "Une ligne guide fine et claire utilisée pour trouver la géométrie. Elle n'est pas faite pour rester sur le dessin final.",
+"e": "En anglais courant : « construction » veut dire bâtir.",
+"x": "Tracer une ligne de construction, puis l'utiliser pour trouver le centre."
+}
+},
+{
+"k": "Graphic Communication|Context",
+"fr": {
+"t": "Contexte",
+"s": "Le lieu ou l'arrière-plan montré autour d'un produit sur une image. Il montre comment le produit est utilisé.",
+"e": "En anglais courant : « context » est la situation dans laquelle quelque chose se passe.",
+"x": "Montrer la chaise dans un salon pour lui donner un contexte."
+}
+},
+{
+"k": "Graphic Communication|Contours",
+"fr": {
+"t": "Courbes de niveau",
+"s": "Une ligne sur une carte qui joint les points situés à la même hauteur au-dessus du niveau de la mer.",
+"e": "Ce n'est pas un mot courant. On le dit « con-tour ».",
+"x": "Des courbes de niveau très rapprochées montrent une pente raide."
+}
+},
+{
+"k": "Graphic Communication|Contrast",
+"fr": {
+"t": "Contraste",
+"s": "Placer des opposés ensemble, comme grand et petit, sombre et clair, ou gras et fin. Cela crée de l'intérêt et montre ce qui est important.",
+"e": "Comme en anglais courant : une différence bien visible entre deux choses.",
+"x": "Un grand texte blanc sur un fond sombre a un fort contraste."
+}
+},
+{
+"k": "Graphic Communication|Convention",
+"fr": {
+"t": "Convention",
+"s": "Une façon standard convenue de montrer quelque chose, comme les types de traits de la norme BS 8888.",
+"e": "En anglais courant : « convention » est une grande réunion de personnes.",
+"x": "Un trait interrompu est une convention pour les détails cachés."
+}
+},
+{
+"k": "Graphic Communication|Cool colour",
+"fr": {
+"t": "Couleur froide",
+"s": "Une couleur du côté bleu, vert et violet du cercle chromatique. Elle paraît calme et semble reculer.",
+"e": "Comme en anglais courant : « cool » veut dire un peu froid.",
+"x": "Utiliser des couleurs froides pour un dépliant sur une piscine."
+}
+},
+{
+"k": "Graphic Communication|Coordinate system",
+"fr": {
+"t": "Système de coordonnées",
+"s": "Un ensemble d'axes et un point de départ utilisés pour dire exactement où se trouve quelque chose dans un modèle.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le système de coordonnées a son origine au coin de la pièce."
+}
+},
+{
+"k": "Graphic Communication|Copy",
+"fr": {
+"t": "Texte",
+"s": "En PAO, le texte écrit d'une publication. Cela peut aussi vouloir dire dupliquer quelque chose.",
+"e": "En anglais courant : « to copy » veut dire faire une deuxième version de quelque chose.",
+"x": "Le texte du dépliant est écrit par le client."
+}
+},
+{
+"k": "Graphic Communication|Copyright",
+"fr": {
+"t": "Droit d'auteur",
+"s": "Le droit légal de la personne qui a créé une œuvre originale. Les autres personnes doivent demander avant de la copier.",
+"e": "En anglais courant : « right » peut aussi vouloir dire correct.",
+"x": "Il faut avoir la permission d'utiliser une photographie protégée par le droit d'auteur."
+}
+},
+{
+"k": "Graphic Communication|Cosmetic thread",
+"fr": {
+"t": "Filetage cosmétique",
+"s": "Un dessin ou modèle simple d'un filetage de vis. Il montre qu'il y a un filetage sans modéliser chaque tour.",
+"e": "En anglais courant : « cosmetic » veut dire qui concerne l'apparence, comme le maquillage.",
+"x": "Ajouter un filetage cosmétique au bout du boulon."
+}
+},
+{
+"k": "Graphic Communication|Creativity",
+"fr": {
+"t": "Créativité",
+"s": "Avoir des idées visuelles nouvelles, imaginatives et utiles en réponse à un cahier des charges.",
+"e": "Comme en anglais courant.",
+"x": "L'affiche montre de la créativité dans sa mise en page."
+}
+},
+{
+"k": "Graphic Communication|Crop",
+"fr": {
+"t": "Recadrer",
+"s": "Enlever les parties d'une image qu'on ne veut pas, pour ne garder que la partie voulue.",
+"e": "En anglais courant : « crop » est une plante cultivée par un agriculteur.",
+"x": "Recadrer la photographie pour montrer seulement le visage de la personne."
+}
+},
+{
+"k": "Graphic Communication|Crop mark",
+"fr": {
+"t": "Trait de coupe",
+"s": "Des traits fins imprimés aux coins de la page. Ils montrent où le papier est coupé.",
+"e": "En anglais courant : « crop » est une plante cultivée par un agriculteur.",
+"x": "Les traits de coupe montrent où couper l'affiche."
+}
+},
+{
+"k": "Graphic Communication|Crop marks",
+"fr": {
+"t": "Traits de coupe",
+"s": "Des traits fins imprimés aux coins de la page. Ils montrent où le papier est coupé.",
+"e": "En anglais courant : « crop » est une plante cultivée par un agriculteur.",
+"x": "Les traits de coupe montrent où couper l'affiche."
+}
+},
+{
+"k": "Graphic Communication|Cross-section",
+"fr": {
+"t": "Coupe transversale",
+"s": "Une vue qui montre la forme intérieure d'un objet comme s'il était coupé net en deux.",
+"e": "En anglais courant : « cross-section » est un groupe typique de personnes.",
+"x": "La coupe transversale du tuyau est un anneau."
+}
+},
+{
+"k": "Graphic Communication|Curved surface",
+"fr": {
+"t": "Surface courbe",
+"s": "Une surface qui se plie en douceur, comme le côté d'un cylindre.",
+"e": "Comme en anglais courant.",
+"x": "Le côté d'une boîte de conserve est une surface courbe."
+}
+},
+{
+"k": "Graphic Communication|Cut-away",
+"fr": {
+"t": "Écorché",
+"s": "Un dessin 3D où une partie de l'extérieur est enlevée pour montrer les pièces à l'intérieur.",
+"e": "En anglais courant : « cut-away » est une scène montrée dans un film.",
+"x": "Le dessin écorché montre le moteur à l'intérieur du boîtier."
+}
+},
+{
+"k": "Graphic Communication|Cutting plane",
+"fr": {
+"t": "Plan de coupe",
+"s": "Une surface plane imaginaire qui traverse un objet pour faire une vue en coupe. Un trait sur le dessin montre où elle se trouve.",
+"e": "En anglais courant : « plane » est aussi un avion.",
+"x": "Le plan de coupe A-A passe par le milieu du trou."
+}
+},
+{
+"k": "Graphic Communication|Cylinder",
+"fr": {
+"t": "Cylindre",
+"s": "Une forme 3D avec deux extrémités rondes égales et un côté courbe.",
+"e": "Comme en anglais courant : une forme de tube rond.",
+"x": "Une boîte de conserve est un cylindre."
+}
+},
+{
+"k": "Graphic Communication|Datum",
+"fr": {
+"t": "Référence",
+"s": "Un plan, un axe ou un point de référence utilisé pour positionner ou construire les formes d'un modèle.",
+"e": "En anglais courant : « datum » est une seule information. C'est le singulier de « data ».",
+"x": "Utiliser le plan de face comme référence pour la première esquisse."
+}
+},
+{
+"k": "Graphic Communication|Decal",
+"fr": {
+"t": "Décalcomanie",
+"s": "Une image placée sur la surface d'un modèle 3D, comme une étiquette ou un logo.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Placer une décalcomanie du logo sur le devant de la bouteille."
+}
+},
+{
+"k": "Graphic Communication|Densitometer bar",
+"fr": {
+"t": "Barre densitométrique",
+"s": "Une bande de blocs colorés imprimée en dehors de la zone coupée. L'imprimeur la mesure pour vérifier que la force de l'encre est correcte.",
+"e": "Ce n'est pas une expression courante.",
+"x": "La barre densitométrique est coupée après l'impression."
+}
+},
+{
+"k": "Graphic Communication|Depth",
+"fr": {
+"t": "Profondeur",
+"s": "Une façon de faire paraître une image plate comme si elle avait de la distance, avec des choses devant et des choses derrière.",
+"e": "En anglais courant : « depth » veut dire la profondeur de quelque chose.",
+"x": "Une ombre portée et des formes qui se chevauchent ajoutent de la profondeur."
+}
+},
+{
+"k": "Graphic Communication|Depth of field (DoF)",
+"fr": {
+"t": "Profondeur de champ",
+"s": "Un effet dans une image où les objets à une certaine distance sont nets et les objets plus proches ou plus éloignés paraissent flous.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Une faible profondeur de champ rend l'arrière-plan flou."
+}
+},
+{
+"k": "Graphic Communication|Descender",
+"fr": {
+"t": "Descendante",
+"s": "La partie d'une lettre minuscule qui descend sous la ligne de base, comme dans g, j, p, q et y.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La lettre p a une descendante."
+}
+},
+{
+"k": "Graphic Communication|Design element",
+"fr": {
+"t": "Élément de design",
+"s": "Un élément de base d'un design, comme une ligne, une forme, un volume, une couleur, une texture ou un espace.",
+"e": "En anglais courant : « element » est une partie de quelque chose.",
+"x": "La ligne est un élément de design."
+}
+},
+{
+"k": "Graphic Communication|Design principle",
+"fr": {
+"t": "Principe de design",
+"s": "Une règle pour bien organiser les éléments de design, comme l'équilibre, l'alignement, le contraste ou la proximité.",
+"e": "En anglais courant : « principle » est une croyance sur ce qui est juste.",
+"x": "L'équilibre est un principe de design."
+}
+},
+{
+"k": "Graphic Communication|Desktop publishing",
+"fr": {
+"t": "Publication assistée par ordinateur",
+"s": "Utiliser un ordinateur pour créer une publication entière, comme une affiche ou un magazine, et la préparer pour l'impression.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Créer le dépliant avec un logiciel de publication assistée par ordinateur."
+}
+},
+{
+"k": "Graphic Communication|Desktop publishing (DTP)",
+"fr": {
+"t": "PAO",
+"s": "Utiliser un ordinateur pour créer une publication entière, comme une affiche ou un magazine, et la préparer pour l'impression. PAO est la forme courte de publication assistée par ordinateur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Réaliser le dépliant avec un logiciel de PAO."
+}
+},
+{
+"k": "Graphic Communication|Detail",
+"fr": {
+"t": "Détail",
+"s": "Un dessin agrandi, en gros plan, d'une petite pièce ou d'une pièce complexe, comme un assemblage.",
+"e": "En anglais courant : « detail » est une petite information.",
+"x": "Un détail montre comment le cadre de la fenêtre se joint au mur."
+}
+},
+{
+"k": "Graphic Communication|Detail view",
+"fr": {
+"t": "Vue de détail",
+"s": "Une vue agrandie d'une petite zone d'un dessin pour que les éléments soient plus clairs.",
+"e": "En anglais courant : « detail » veut dire regarder de près quelque chose de petit.",
+"x": "La vue de détail est dessinée à l'échelle 5:1."
+}
+},
+{
+"k": "Graphic Communication|Device",
+"fr": {
+"t": "Périphérique",
+"s": "Un élément matériel comme un scanner, une tablette graphique, une table traçante ou une imprimante 3D.",
+"e": "Comme en anglais courant : une petite machine.",
+"x": "Une tablette graphique est un périphérique d'entrée."
+}
+},
+{
+"k": "Graphic Communication|Diameter",
+"fr": {
+"t": "Diamètre",
+"s": "La distance en ligne droite à travers un cercle en passant par le centre.",
+"e": "Comme en anglais courant.",
+"x": "Le diamètre du trou est de 12 mm."
+}
+}
+]

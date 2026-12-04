@@ -1,0 +1,272 @@
+[
+{
+"k": "Graphic Communication|Hidden detail line",
+"gd": {
+"t": "Loidhne mion-fhiosrachaidh fhalaichte (hidden detail line)",
+"s": "Loidhne bhriste a sheallas oir no feart nach fhaic thu san t-sealladh sin.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an loidhne mion-fhiosrachaidh fhalaichte bhriste a’ sealltainn an tuill a-staigh."
+}
+},
+{
+"k": "Graphic Communication|Hierarchy",
+"gd": {
+"t": "Rangachd (hierarchy)",
+"s": "A’ rèiteachadh nithean a rèir meud, cuideam, dath is suidheachadh gus am bi am fear-coimhid a’ leughadh an nì as cudromaiche an toiseach.",
+"e": "Anns a’ Bheurla làitheil: liosta de dhaoine no de rudan bhon fheadhainn as cudromaiche chun an fheadhainn as lugha.",
+"x": "Tha an ceann-sgrìobhaidh mòr aig mullach na rangachd."
+}
+},
+{
+"k": "Graphic Communication|Highlight",
+"gd": {
+"t": "Soillseachadh (highlight)",
+"s": "An t-àite as soilleire air uachdar lìomhte, far a bheil solas a’ tilleadh dhan fhear-choimhid.",
+"e": "Anns a’ Bheurla làitheil: teacsa a chomharrachadh le peann dathte, no an cuid as fheàrr de thachartas.",
+"x": "Cuir soillseachadh geal air mullach a’ bhotail."
+}
+},
+{
+"k": "Graphic Communication|Horizon line",
+"gd": {
+"t": "Loidhne na fàire (horizon line)",
+"s": "Ìre sùla an fhir-choimhid ann an dealbh sealladh. Tha na puingean-fuadain air.",
+"e": "Mar a tha sa Bheurla làitheil: an loidhne far a bheil an speur a’ coinneachadh ris an talamh.",
+"x": "Tarraing loidhne na fàire, agus an uair sin comharraich a’ phuing-fhuadain."
+}
+},
+{
+"k": "Graphic Communication|Housekeeping",
+"gd": {
+"t": "Cumail an àite-obrach glan is sgiobalta (housekeeping)",
+"s": "A’ cumail deasgaichean, bhùird agus ùrlaran sgiobalta gus nach tachair tubaist.",
+"e": "Anns a’ Bheurla làitheil: a’ glanadh agus a’ coimhead às dèidh taigh.",
+"x": "Cumaidh deagh chumail-taigh càblaichean far an ùrlair."
+}
+},
+{
+"k": "Graphic Communication|Hue",
+"gd": {
+"t": "Hue",
+"s": "Fìor ainm dath, leithid dearg, gorm no uaine. Tha hue ag innse dè an teaghlach dath a th’ ann, chan ann dè cho aotrom no soilleir ’s a tha e.",
+"e": "Chan e facal cumanta làitheil a th’ ann. Mar as trice their daoine “dath”.",
+"x": "Tha an aon hue (gorm) aig gorm aotrom is gorm dorcha, ach diofar value."
+}
+},
+{
+"k": "Graphic Communication|Hyperbola",
+"gd": {
+"t": "Hyperbola",
+"s": "Lùb a thig nuair a ghearras plèana an dà leth de dhà-chòn.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Nuair a ghearras plèana dà-chòn, bidh e a’ dèanamh hyperbola."
+}
+},
+{
+"k": "Graphic Communication|IGES",
+"gd": {
+"t": "IGES",
+"s": "Seòrsa faidhle neodrach airson cumaidhean CAD 2D agus 3D a ghluasad eadar diofar phrògraman.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “eye-jess”.",
+"x": "Às-phort am modail mar fhaidhle IGES airson a’ chompanaidh eile."
+}
+},
+{
+"k": "Graphic Communication|Illustration",
+"gd": {
+"t": "Dealbh-mhìneachaidh (illustration)",
+"s": "Dealbh tarraingte no didseatach a mhìnicheas, a sgeadaicheas no a bhrosnaicheas toradh no beachd.",
+"e": "Anns a’ Bheurla làitheil: dealbh ann an leabhar.",
+"x": "Tha an dealbh-mhìneachaidh a’ sealltainn phàirtean an toraidh."
+}
+},
+{
+"k": "Graphic Communication|Image resolution",
+"gd": {
+"t": "Rùn ìomhaigh (image resolution)",
+"s": "An uiread de mhion-fhiosrachadh ann an dealbh, air a shealltainn mar phioxelan gach òirleach no pioxelan iomlan.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha rèiteachadh dealbh de 300 pioxel gach òirleach math airson clò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Import",
+"gd": {
+"t": "Ion-phortadh (import)",
+"s": "A’ toirt faidhle no modail o phrògram eile a-steach dhan phrògram a tha thu a’ cleachdadh.",
+"e": "Anns a’ Bheurla làitheil: bathar a thoirt a-steach do dhùthaich.",
+"x": "Ion-phort an suaicheantas dhan rèiteachadh."
+}
+},
+{
+"k": "Graphic Communication|Improvement",
+"gd": {
+"t": "Leasachadh (improvement)",
+"s": "Atharrachadh a thèid a dhèanamh às dèidh measaidh gus am freagair e am brath nas fheàrr.",
+"e": "Mar a tha sa Bheurla làitheil: a’ dèanamh rudeigin nas fheàrr.",
+"x": "Is e aon leasachadh an ceann-sgrìobhaidh a dhèanamh nas motha."
+}
+},
+{
+"k": "Graphic Communication|Industry",
+"gd": {
+"t": "Gnìomhachas (industry)",
+"s": "Seòrsa de ghnìomhachas no obair, leithid ailtearachd, innleadaireachd no clò-bhualadh.",
+"e": "Anns a’ Bheurla làitheil: obair chruaidh.",
+"x": "Tha gnìomhachas nan grafaigean a’ gabhail a-steach foillseachadh is sanasachd."
+}
+},
+{
+"k": "Graphic Communication|Infographics",
+"gd": {
+"t": "Infografaigean (infographics)",
+"s": "Dealbh a chleachdas cairtean, samhlaidhean is beagan teacsa gus fiosrachadh a shealltainn gu luath agus gu soilleir.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha infografaig a’ sealltainn dè an uiread de dh’uisge a chleachdas gach neach gach latha."
+}
+},
+{
+"k": "Graphic Communication|Information",
+"gd": {
+"t": "Fiosrachadh (information)",
+"s": "Fiosrachadh, meudan, stiùireadh no dàta a thathar a’ sealltainn gu soilleir ann an dealbhan, cairtean no teacsa.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Tha an dealbh a’ toirt fiosrachadh mu na meudan."
+}
+},
+{
+"k": "Graphic Communication|Informational graphic",
+"gd": {
+"t": "Grafaig fiosrachaidh (informational graphic)",
+"s": "Grafaig a chaidh a dhèanamh gus fiosrachadh, stiùireadh no dàta a thoirt gu soilleir do luchd-èisteachd.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e grafaig fiosrachaidh a th’ ann am mapa."
+}
+},
+{
+"k": "Graphic Communication|Input",
+"gd": {
+"t": "Cur-a-steach (input)",
+"s": "Dàta, òrdughan no dealbhan a thèid a-steach do choimpiutair, mar eisimpleir o luchag, meur-chlàr no scanair.",
+"e": "Mar a tha sa Bheurla làitheil: na chuireas tu a-steach.",
+"x": "Thathar a’ cleachdadh an scanair airson cuir-a-steach."
+}
+},
+{
+"k": "Graphic Communication|Input device",
+"gd": {
+"t": "Inneal cuir-a-steach (input device)",
+"s": "Crua-bhathar a chuireas fiosrachadh no òrdughan a-steach do choimpiutair, leithid luchag, meur-chlàr, scanair no bòrd-grafaigeachd.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e inneal cuir-a-steach a th’ ann am bòrd-grafaigeachd."
+}
+},
+{
+"k": "Graphic Communication|Internal radius",
+"gd": {
+"t": "Radius a-staigh (internal radius)",
+"s": "Oisean cruinn a-staigh far a bheil dà uachdar a’ coinneachadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an radius a-staigh a’ dèanamh oisean a-staigh a’ bhracaid cruinn."
+}
+},
+{
+"k": "Graphic Communication|Internal tangency",
+"gd": {
+"t": "Suathadh a-staigh (internal tangency)",
+"s": "Aon chearcall a shuathas ri fear eile bhon taobh a-staigh aig aon phuing a-mhàin.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha cearcall beag am broinn cearcaill mhòir a shuathas aig aon phuing a’ sealltainn suathadh a-staigh."
+}
+},
+{
+"k": "Graphic Communication|International communication",
+"gd": {
+"t": "Conaltradh eadar-nàiseanta (international communication)",
+"s": "A’ co-roinn dhealbhan is ghrafaigean eadar dùthchannan gun duilgheadasan cànain, le bhith a’ cleachdadh shamhlaidhean is ghnàthachasan àbhaisteach.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Faodaidh innleadairean ann an diofar dhùthchannan dealbh BS 8888 a leughadh."
+}
+},
+{
+"k": "Graphic Communication|Intersect",
+"gd": {
+"t": "Trasnaich (intersect)",
+"s": "A bhith a’ dol tarsainn no a’ còmhdachadh. Ann an CAD 3D, tha e a’ cumail dìreach a’ chuibhreann cho-roinnte far a bheil dà sholid a’ còmhdachadh a chèile.",
+"e": "Mar a tha sa Bheurla làitheil: a dhol tarsainn.",
+"x": "Trasnaich an dà shiolandair gus dìreach am meud co-roinnte a chumail."
+}
+},
+{
+"k": "Graphic Communication|Intersect operation",
+"gd": {
+"t": "Obrachadh trasnaidh (intersect operation)",
+"s": "Obrachadh Boolean a chumas dìreach am meud a tha còmhla aig solids a tha a’ còmhdachadh a chèile.",
+"e": "Mar a tha sa Bheurla làitheil: a dhol tarsainn.",
+"x": "Cleachd an obrachadh trasnaidh gus dìreach a’ phàirt a tha a’ còmhdachadh a chumail."
+}
+},
+{
+"k": "Graphic Communication|Intersecting surfaces",
+"gd": {
+"t": "Uachdaran a tha a’ trasnadh (intersecting surfaces)",
+"s": "Dà uachdar no solid a thèid a-steach do chèile agus a nì loidhne far a bheil iad a’ coinneachadh.",
+"e": "Mar a tha sa Bheurla làitheil: uachdaran a thèid tarsainn.",
+"x": "Bidh dà phìob a’ trasnadh a’ dèanamh loidhne trasnaidh."
+}
+},
+{
+"k": "Graphic Communication|Intersection",
+"gd": {
+"t": "Trasnadh (intersection)",
+"s": "A’ phuing no an loidhne far a bheil dà loidhne, uachdar no solid a’ coinneachadh.",
+"e": "Anns a’ Bheurla làitheil: àite far a bheil dà rathad a’ trasnadh.",
+"x": "Is e loidhne an trasnaidh far a bheil an dà phìob a’ coinneachadh."
+}
+},
+{
+"k": "Graphic Communication|Investigation",
+"gd": {
+"t": "Sgrùdadh (investigation)",
+"s": "A’ rannsachadh thoraidhean, luchd-cleachdaidh, margaidhean agus chuingealachaidhean aig toiseach pròiseict.",
+"e": "Anns a’ Bheurla làitheil: rannsachadh poileis.",
+"x": "Lorg an sgrùdadh gu bheil luchd-cleachdaidh ag iarraidh cèis nas lugha."
+}
+},
+{
+"k": "Graphic Communication|Involute",
+"gd": {
+"t": "Lùb involute (involute)",
+"s": "Lùb a thig bho cheann sreang teann a thathar a’ fuasgladh o chearcall. Thathar ga chleachdadh airson cumadh fhiaclan gèar.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha cumadh involute aig fiaclan gèar."
+}
+},
+{
+"k": "Graphic Communication|Irregular chamfer",
+"gd": {
+"t": "Oir-chlaon neo-cho-ionann (irregular chamfer)",
+"s": "Oir gheàrrte aig a bheil an leud ag atharrachadh air fhad.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an oir-chlaon neo-cho-ionann leathann aig aon cheann den oir agus caol aig a’ cheann eile."
+}
+},
+{
+"k": "Graphic Communication|Irregular fillet",
+"gd": {
+"t": "Oir-chruinn le radius caochlaideach (irregular fillet)",
+"s": "Oir chruinn aig a bheil radius ag atharrachadh gu rèidh air fhad.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an oir-chruinn neo-cho-ionann nas motha aig aon cheann den oir."
+}
+},
+{
+"k": "Graphic Communication|Isometric axis",
+"gd": {
+"t": "Axis isometric (isometric axis)",
+"s": "Aon de thrì loidhnichean ann an dealbh isometric. Tha iad 120 ceum bho chèile: aon dìreach agus dhà aig 30 ceum.",
+"e": "Anns a’ Bheurla làitheil: cumhachdan an Axis san Dàrna Cogadh.",
+"x": "Tarraing na trì axes isometric bhon oisean."
+}
+}
+]

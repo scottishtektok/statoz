@@ -1,0 +1,272 @@
+[
+{
+"k": "Design & Manufacture|Press forming",
+"gd": {
+"t": "Cumadh le brùthadh (press forming)",
+"s": "A’ cumadh meatailt-siota eadar dà phàirt a tha a’ freagairt dha chèile (punch agus die) fo fheachd mhòr.",
+"e": "Anns a’ Bheurla làitheil: tha press a’ ciallachadh putadh.",
+"x": "Thèid dorsan chàraichean a dhèanamh le cumadh le brùthadh."
+}
+},
+{
+"k": "Design & Manufacture|Prototype",
+"gd": {
+"t": "Prototype (ro-shamhla)",
+"s": "Dreach tràth de thoradh a chaidh a dhèanamh gus an dealbhadh a dheuchainn.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bhris ro-shamhla na cathrach, agus mar sin rinn sinn nas làidire i."
+}
+},
+{
+"k": "Design & Manufacture|Psychology (Design)",
+"gd": {
+"t": "Saidhceòlas (dealbhadh) (psychology, design)",
+"s": "Mar a smaoinicheas agus a mhothaicheas luchd-cleachdaidh nuair a chleachdas iad toradh, leithid mar a bhios dathan is fuaimean gam fàgail a’ faireachdainn.",
+"e": "Anns a’ Bheurla làitheil: sgrùdadh na h-inntinn.",
+"x": "Tha putan dearg a’ ciallachadh stad. Tha seo a’ cleachdadh saidhceòlas."
+}
+},
+{
+"k": "Design & Manufacture|Registered design",
+"gd": {
+"t": "Dealbhadh clàraichte (registered design)",
+"s": "Dìon laghail airson coltas toraidh, leithid a chumadh no a phàtran.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh dealbhadh clàraichte a’ stad dhaoine eile bho bhith a’ lethbhreacadh cumadh a’ bhotail."
+}
+},
+{
+"k": "Design & Manufacture|Specification",
+"gd": {
+"t": "Sònrachadh (specification)",
+"s": "Liosta de riatanasan so-thomhaiste a dh’fheumas an toradh a choileanadh.",
+"e": "Anns a’ Bheurla làitheil: tuairisgeul mionaideach.",
+"x": "Tha an sònrachadh ag ràdh gum feum am meud a bhith 200 mm."
+}
+},
+{
+"k": "Design & Manufacture|Tensile strength",
+"gd": {
+"t": "Neart tarraingeach (tensile strength)",
+"s": "An fheachd tharraing as motha as urrainn do stuth a ghiùlan mus bris e.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha neart tarraingeach àrd aig stàilinn."
+}
+},
+{
+"k": "Design & Manufacture|Thermoplastic",
+"gd": {
+"t": "Teirmeaplastaig (thermoplastic)",
+"s": "Plastaig a bhios a’ fàs bog nuair a thèid a theasachadh agus a ghabhas ath-chumadh a-rithist.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha acrylic na theirmeaplastaig. Faodar a theasachadh agus a lùbadh."
+}
+},
+{
+"k": "Design & Manufacture|Tolerance",
+"gd": {
+"t": "Fulangas (tolerance)",
+"s": "An diofar a tha ceadaichte on mheud cheart.",
+"e": "Anns a’ Bheurla làitheil: foighidinn, no an comas rudeigin a ghabhail.",
+"x": "Tha an toll 10 mm le fulangas de plus no minus 0.1 mm."
+}
+},
+{
+"k": "Design & Manufacture|Toughness",
+"gd": {
+"t": "Seasmhachd ri buille (toughness)",
+"s": "Dè cho math ’s a ghabhas stuth buille chruaidh gun bhriseadh.",
+"e": "Anns a’ Bheurla làitheil: làidir, no duilich dèiligeadh ris.",
+"x": "Feumaidh ceann òrd cruadalachd."
+}
+},
+{
+"k": "Design & Manufacture|Ultrasonic welding",
+"gd": {
+"t": "Tàthadh ultrasonaigeach (ultrasonic welding)",
+"s": "A’ ceangal phàirtean plastaig le crathaidhean luath a bhios a’ dèanamh teas aig a’ cheangal.",
+"e": "Anns a’ Bheurla làitheil: tha ultrasonic a’ ciallachadh fuaim ro àrd airson cluinntinn.",
+"x": "Bidh tàthadh ultrasonaigeach a’ ceangal dà leth de chèis phlastaig."
+}
+},
+{
+"k": "Design & Manufacture|Vacuum forming",
+"gd": {
+"t": "Cumadh falamhaidh (vacuum forming)",
+"s": "Dòigh air siota plastaig teth a chumadh. Thèid èadhar a shùghadh a-mach gus am bi am plastaig air a tharraing teann air mùld.",
+"e": "Anns a’ Bheurla làitheil: bidh glanadair falamhaidh a’ sùghadh suas salchar.",
+"x": "Faodar poit iogairt a dhèanamh le cumadh falamhaidh."
+}
+},
+{
+"k": "Practical Woodworking|Band saw",
+"gd": {
+"t": "Sàbh-bann (band saw)",
+"s": "Sàbh innealach le lùb fhada de stàilinn fhiaclach a ruitheas timcheall dà chuibhle. Bidh e a’ gearradh lùban.",
+"e": "Anns a’ Bheurla làitheil: is e buidheann de luchd-ciùil a th’ ann an band cuideachd.",
+"x": "Cleachd an sàbh-bann gus lùb a ghearradh sa bhòrd."
+}
+},
+{
+"k": "Practical Woodworking|Biscuit joint",
+"gd": {
+"t": "Co-cheangal briosgaid (biscuit joint)",
+"s": "Co-cheangal far a bheil pìos fiodha còmhnard ugh-chumte (briosgaid) a’ freagairt ann an slocan ann an dà bhòrd. Bidh glaodh ga fhàgail a’ at agus a’ cumail.",
+"e": "Anns a’ Bheurla làitheil: is e rudeigin a dh’ithear a th’ ann am briosgaid.",
+"x": "Cleachd co-cheanglaichean briosgaid gus dà bhòrd a cheangal oir ri oir."
+}
+},
+{
+"k": "Practical Woodworking|Blockboard",
+"gd": {
+"t": "Bòrd-bloc (blockboard)",
+"s": "Bòrd tiugh le stiallan fiodha sa mheadhan agus fiodh tana air an taobh a-muigh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Thathar a’ cleachdadh bòrd-bloc airson sgeilp làidir."
+}
+},
+{
+"k": "Practical Woodworking|Bradawl",
+"gd": {
+"t": "Bradawl",
+"s": "Inneal beag biorach a nì toll tòiseachaidh airson sgriubha.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Dèan toll le bradawl mus sgriubh thu."
+}
+},
+{
+"k": "Practical Woodworking|Cheek (tenon cheek)",
+"gd": {
+"t": "Gruaidh (tenon cheek)",
+"s": "An taobh còmhnard farsaing de tenon.",
+"e": "Anns a’ Bheurla làitheil: taobh d’ aodainn.",
+"x": "Gearr gruaidh an tenon còmhla ris a’ ghràinne."
+}
+},
+{
+"k": "Practical Woodworking|Chipboard",
+"gd": {
+"t": "Bòrd-sliseag (chipboard)",
+"s": "Bòrd air a dhèanamh à sliseagan beaga fiodha air an ceangal le glaodh agus air am brùthadh.",
+"e": "Anns a’ Bheurla làitheil: is e pìos beag a th’ ann an chip, no sliseag buntàta.",
+"x": "Thèid àirneis flat-pack shaor a dhèanamh à bòrd-sliseag."
+}
+},
+{
+"k": "Practical Woodworking|Chopping (mortise chopping)",
+"gd": {
+"t": "Gearradh (mortise chopping)",
+"s": "A’ gearradh sloc domhainn le bhith a’ bualadh gilb mortise le òrd fiodha.",
+"e": "Anns a’ Bheurla làitheil: tha chop a’ ciallachadh gearradh le tuagh.",
+"x": "Bidh gearradh a’ toirt air falbh an sgudail às a’ mortise."
+}
+},
+{
+"k": "Practical Woodworking|Cramping blocks (Scrap blocks)",
+"gd": {
+"t": "Blocaichean-cramp (cramping blocks, scrap blocks)",
+"s": "Pìosan beaga de dh’fhiodh sgudail eadar an cramp agus an obair agad. Bidh iad a’ stad a’ cramp bho bhith a’ comharrachadh an uachdair.",
+"e": "Anns a’ Bheurla làitheil: is e pìos fiodha a th’ ann am bloc.",
+"x": "Cuir blocaichean-cramp fon G-cramp gus bearraidhean a sheachnadh."
+}
+},
+{
+"k": "Practical Woodworking|Cupping / Warping",
+"gd": {
+"t": "Cupadh / lùbadh (cupping / warping)",
+"s": "Nuair a lùbas bòrd air sgàth ’s gu bheil e a’ tiormachadh gu neo-chothromach. Is e cupadh lùbadh tarsainn an leòid.",
+"e": "Anns a’ Bheurla làitheil: is e cup airson deoch.",
+"x": "Tha cupadh air a’ bhòrd, agus mar sin chan eil e còmhnard."
+}
+},
+{
+"k": "Practical Woodworking|Denibbing",
+"gd": {
+"t": "Denibbing (toirt air falbh cnapan le pàipear-gainmhich mìn)",
+"s": "A’ gainmheachadh sreath tioram de lacar gu aotrom le pàipear mìn gus cnapan duslach a thoirt air falbh.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh denibbing a’ fàgail an uachdair rèidh mus tèid an ath chòta a chur air."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail joint",
+"gd": {
+"t": "Co-cheangal earbaill-chalmain (dovetail joint)",
+"s": "Co-cheangal làidir le earbaill agus prìneachan ann an cumadh geòidh a bhios a’ glasadh còmhla.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Gu tric tha co-cheanglaichean earbaill-chalmain air drathraichean."
+}
+},
+{
+"k": "Practical Woodworking|Face side and face edge",
+"gd": {
+"t": "Aghaidh-taobh agus oir-aghaidh (face side and face edge)",
+"s": "An dà uachdar còmhnard, dìreach ri taobh a chèile aig 90 ceum. Bidh a h-uile tomhas a’ tòiseachadh bhuapa.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Comharraich an aghaidh-taobh agus an oir-aghaidh le peansail."
+}
+},
+{
+"k": "Practical Woodworking|Finishing",
+"gd": {
+"t": "Crìochnachadh (finishing)",
+"s": "A’ cur còta air uachdar an fhiodha gus a dhìon agus a dhèanamh a’ coimhead math.",
+"e": "Anns a’ Bheurla làitheil: a’ cur crìoch air rudeigin.",
+"x": "Tha crìochnachadh a’ gabhail a-steach gainmheachadh agus lacarachadh."
+}
+},
+{
+"k": "Practical Woodworking|G-cramp",
+"gd": {
+"t": "G-cramp",
+"s": "Clamp ann an cumadh na litreach G. Bidh sgriubha ga theannachadh gus an obair a chumail.",
+"e": "Anns a’ Bheurla làitheil: tha cramp a’ ciallachadh pian bho dhìth àite.",
+"x": "Cleachd G-cramp gus am fiodh a chumail ris a’ bheinge."
+}
+},
+{
+"k": "Practical Woodworking|Glasspaper (Abrasive paper)",
+"gd": {
+"t": "Pàipear-glainne (glasspaper, abrasive paper)",
+"s": "Pàipear le grìtheach gharbh air a ghlaodhadh air, air a chleachdadh gus fiodh a dhèanamh rèidh.",
+"e": "Anns a’ Bheurla làitheil: is e glainne an stuth às a bheil uinneag air a dhèanamh.",
+"x": "Suath le pàipear-glainne còmhla ris a’ ghràinne."
+}
+},
+{
+"k": "Practical Woodworking|Gouge (woodturning gouge)",
+"gd": {
+"t": "Gilb lùbte (gilb lùbte)",
+"s": "Gilb lùbte a thathar a’ cleachdadh air lathe no airson snaidheadh.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh “gowj”.",
+"x": "Cleachd gouge gus bobhla a ghrod-chumadh."
+}
+},
+{
+"k": "Practical Woodworking|Grain",
+"gd": {
+"t": "Gràinne (grain)",
+"s": "Na loidhnichean san fhiodh bho stiùireadh nam fìobraichean.",
+"e": "Anns a’ Bheurla làitheil: sìol, leithid cruithneachd no rus.",
+"x": "Cleachd locair (plane) san taobh a tha an gràinne a’ dol."
+}
+},
+{
+"k": "Practical Woodworking|Hardboard",
+"gd": {
+"t": "Bòrd cruaidh (hardboard)",
+"s": "Bòrd tana, cruaidh air a dhèanamh à fìobraichean fiodha air am brùthadh.",
+"e": "Anns a’ Bheurla làitheil: tha hard a’ ciallachadh nach eil e bog.",
+"x": "Tha cùl a’ chaibineit air a dhèanamh à bòrd cruaidh."
+}
+},
+{
+"k": "Practical Woodworking|Hardwood",
+"gd": {
+"t": "Fiodh cruaidh (hardwood)",
+"s": "Fiodh o chraobhan le duilleagan leathann, leithid darach no beithe. Mar as trice tha e cruaidh agus trom.",
+"e": "Anns a’ Bheurla làitheil: fiodh cruaidh, ach chan eil e an-còmhnaidh duilich a ghearradh.",
+"x": "Gu tric thèid cathair a dhèanamh à fiodh cruaidh."
+}
+}
+]

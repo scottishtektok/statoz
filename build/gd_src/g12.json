@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Align constraint",
+"term": "Align constraint",
+"simple": "An assembly relationship that lines up chosen axes, faces or edges.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Use an align constraint to line up the two faces."
+},
+{
+"k": "Graphic Communication|Alpha channel",
+"term": "Alpha channel",
+"simple": "A part of an image file that stores which areas are transparent.",
+"everyday": "In everyday English: alpha is the first letter of the Greek alphabet.",
+"example": "The alpha channel makes the background of the logo transparent."
+},
+{
+"k": "Graphic Communication|Analogous colours",
+"term": "Analogous colours",
+"simple": "Colours that are next to each other on the colour wheel, such as blue, blue-green and green. They look related.",
+"everyday": "Not an everyday word.",
+"example": "A layout using blue, blue-green and green uses analogous colours."
+},
+{
+"k": "Graphic Communication|Angular dimension",
+"term": "Angular dimension",
+"simple": "A dimension that shows the angle between two lines, edges or surfaces.",
+"everyday": "In everyday English: angular can mean thin and bony, or bad-tempered.",
+"example": "The angular dimension is 45 degrees."
+},
+{
+"k": "Graphic Communication|Annotation",
+"term": "Annotation",
+"simple": "Short notes added to a sketch, drawing or layout to explain sizes, materials or design decisions.",
+"everyday": "Not an everyday word. To annotate means to add notes.",
+"example": "The annotation says the handle is made from aluminium."
+},
+{
+"k": "Graphic Communication|Appropriate scale",
+"term": "Appropriate scale",
+"simple": "A scale chosen so the object fits on the sheet and all the detail is clear.",
+"everyday": "Same as everyday English: suitable.",
+"example": "Choose an appropriate scale of 1:2 so the part fits on the A3 sheet."
+},
+{
+"k": "Graphic Communication|Arc of contact",
+"term": "Arc of contact",
+"simple": "The curved part of a circle between the two points where a tangent touches. It is used to join curves smoothly.",
+"everyday": "Not an everyday phrase.",
+"example": "The arc of contact joins the belt to the pulley."
+},
+{
+"k": "Graphic Communication|Aspect ratio",
+"term": "Aspect ratio",
+"simple": "The relationship between the width and the height of an image, such as 16:9.",
+"everyday": "In everyday English: an aspect is one part of a situation.",
+"example": "Keep the aspect ratio so the picture is not stretched."
+},
+{
+"k": "Graphic Communication|Assembly drawing",
+"term": "Assembly drawing",
+"simple": "A drawing that shows how separate parts fit together to make the whole product.",
+"everyday": "In everyday English: assembly can be a meeting of the whole school.",
+"example": "The assembly drawing shows the lid, the box and the screws."
+},
+{
+"k": "Graphic Communication|Audience",
+"term": "Audience",
+"simple": "The group of people a graphic is made for, defined by age, interests or needs.",
+"everyday": "In everyday English: the people watching a show.",
+"example": "The audience for the poster is teenagers."
+},
+{
+"k": "Graphic Communication|Axis",
+"term": "Axis",
+"simple": "An imaginary straight line that a feature turns around, or is mirrored or lined up with.",
+"everyday": "In everyday English: the Axis powers in the Second World War.",
+"example": "Revolve the profile around the vertical axis to make a cone."
+},
+{
+"k": "Graphic Communication|BMP",
+"term": "BMP",
+"simple": "A file type (.bmp) that stores every pixel without compression. The files are very large.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "A BMP file is much larger than a JPEG of the same picture."
+},
+{
+"k": "Graphic Communication|BS 8888",
+"term": "BS 8888",
+"simple": "The British Standard for technical drawings. It sets the rules for line types, projection, dimensions and tolerances.",
+"everyday": "Not an everyday word. It is said \"B S eight-eight-eight-eight\".",
+"example": "The drawing follows BS 8888."
+},
+{
+"k": "Graphic Communication|Balance",
+"term": "Balance",
+"simple": "How visual weight is spread across a layout. It can be symmetrical (the same on both sides) or asymmetrical (different on each side).",
+"everyday": "In everyday English: staying upright without falling, or the amount of money in a bank account.",
+"example": "The layout is balanced because the heavy photograph on the left is matched by dark text on the right."
+},
+{
+"k": "Graphic Communication|Baseline",
+"term": "Baseline",
+"simple": "The line that the letters sit on.",
+"everyday": "In everyday English: a starting level used to compare other results.",
+"example": "The letters g and y hang below the baseline."
+},
+{
+"k": "Graphic Communication|Bitmap",
+"term": "Bitmap",
+"simple": "BMP is one of the five raster file formats. It stores an image as a grid of pixels. It is a raster format, not a vector format.",
+"everyday": "Not an everyday word.",
+"example": "A .bmp file is a bitmap. It is a raster image, not a vector image."
+},
+{
+"k": "Graphic Communication|Boolean intersection",
+"term": "Boolean intersection",
+"simple": "A CAD operation that keeps only the part where two or more solids overlap.",
+"everyday": "Not an everyday phrase. \"Boolean\" is a type of maths with join, subtract and intersect.",
+"example": "Use a Boolean intersection to keep only the shared part of the two shapes."
+},
+{
+"k": "Graphic Communication|Boolean subtraction",
+"term": "Boolean subtraction",
+"simple": "A CAD operation that removes the volume of one solid from another solid.",
+"everyday": "Not an everyday phrase.",
+"example": "Use a Boolean subtraction to cut a hole through the block."
+},
+{
+"k": "Graphic Communication|Boolean union",
+"term": "Boolean union",
+"simple": "A CAD operation that joins two or more solids into one body.",
+"everyday": "In everyday English: a union can be a group of workers.",
+"example": "Use a Boolean union to join the handle to the cup."
+},
+{
+"k": "Graphic Communication|Bottom-up modelling",
+"term": "Bottom-up modelling",
+"simple": "Making each part by itself first and then putting the parts together in an assembly.",
+"everyday": "Not an everyday phrase.",
+"example": "In bottom-up modelling, the screw and the nut are modelled separately, then assembled."
+},
+{
+"k": "Graphic Communication|Box array",
+"term": "Box array",
+"simple": "A CAD pattern that repeats a feature in two or more straight directions, to make a grid.",
+"everyday": "In everyday English: an array is a group of things.",
+"example": "Make a box array of holes, with 4 rows and 5 columns."
+},
+{
+"k": "Graphic Communication|Branch pipe",
+"term": "Branch pipe",
+"simple": "The smaller pipe that joins another pipe in an intersection or a sheet metal development.",
+"everyday": "In everyday English: a branch is part of a tree, or a local office of a bank.",
+"example": "The branch pipe meets the main pipe at 90 degrees."
+},
+{
+"k": "Graphic Communication|Break line",
+"term": "Break line",
+"simple": "A thin wavy or zigzag line used to show that part of a long object has been left out of the drawing.",
+"everyday": "In everyday English: a rest from work, or a gap.",
+"example": "Use a break line to shorten the long shaft in the drawing."
+},
+{
+"k": "Graphic Communication|Building construction",
+"term": "Building construction",
+"simple": "The methods and materials used to build a building, such as foundations, cavity walls, lintels and roofs.",
+"everyday": "Same as everyday English: building a house.",
+"example": "The section shows the building construction of the wall."
+},
+{
+"k": "Graphic Communication|Building standards",
+"term": "Building standards",
+"simple": "Rules from the government that say how safe and strong a building must be.",
+"everyday": "In everyday English: standards can mean how good something is.",
+"example": "The drawing must follow the building standards."
+},
+{
+"k": "Graphic Communication|CAD",
+"term": "CAD",
+"simple": "Using computer software to make and change technical drawings or 3D models. CAD stands for computer-aided design.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Use CAD to draw the bracket before it is made."
+},
+{
+"k": "Graphic Communication|CAD library",
+"term": "CAD library",
+"simple": "A collection of ready-made parts, symbols or model pieces that you can insert into your design.",
+"everyday": "In everyday English: a building where you borrow books.",
+"example": "Insert the bolt from the CAD library."
+},
+{
+"k": "Graphic Communication|CAG",
+"term": "CAG",
+"simple": "Computer-aided graphics: using digital tools to create and share graphics.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "CAG is used to create the poster."
+},
+{
+"k": "Graphic Communication|CAM",
+"term": "CAM",
+"simple": "Using computer systems to plan or control making things. CAM stands for computer-aided manufacture.",
+"everyday": "In everyday English: a cam is also a part of an engine that turns a rotation into a push.",
+"example": "CAM turns the CAD model into instructions for the machine."
+},
+{
+"k": "Graphic Communication|CFD",
+"term": "CFD",
+"simple": "Computational fluid dynamics: computer software that shows how air or liquid flows.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "CFD shows how air flows around the car."
+}
+]

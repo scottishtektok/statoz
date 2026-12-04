@@ -1,0 +1,144 @@
+## Graphic Communication|Cavity wall
+zh: 空心墙（夹层墙） ¦ 用两层砖或砌块砌成的墙，两层之间留有空隙。 ¦ 日常英语中：cavity 也可以指牙齿上的蛀洞。 ¦ 空心墙的空隙里有保温材料。
+pl: Mur szczelinowy (z pustką powietrzną) ¦ Ściana z dwóch warstw cegły lub bloczków z przerwą między nimi. ¦ W zwykłym angielskim: cavity to także dziura w zębie. ¦ W szczelinie muru jest izolacja.
+ur: کیویٹی وال (Cavity wall) — دوہری دیوار ¦ اینٹوں یا بلاکوں کی دو تہوں سے بنی دیوار جس کے درمیان خالی جگہ ہوتی ہے۔ ¦ عام انگریزی میں: cavity دانت میں سوراخ کو بھی کہتے ہیں۔ ¦ کیویٹی وال کے خالی حصے میں انسولیشن لگی ہے۔
+ar: الجدار المجوّف (Cavity wall) ¦ جدار مبني من طبقتين من الطوب أو الكتل بينهما فراغ. ¦ في الإنجليزية اليومية: cavity قد تعني تسوّسًا (حفرة) في السن. ¦ في فراغ الجدار المجوّف مادة عازلة.
+uk: Колодязна (пустотіла) стіна (cavity wall) ¦ Стіна з двох шарів цегли або блоків із проміжком між ними. ¦ У звичайній англійській: cavity — це також дірка в зубі. ¦ У проміжку стіни є утеплювач.
+## Graphic Communication|Chamfer
+zh: 倒角（斜边） ¦ 把角或边按一定角度去掉一些材料，形成的斜边。 ¦ 日常英语中：不是常用词，读作“sham-fer”。 ¦ 给板的边缘做一个 2 毫米的倒角。
+pl: Ścięcie krawędzi (fazka) ¦ Skośna krawędź powstała przez zdjęcie materiału pod kątem z narożnika lub krawędzi. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „szamfer”. ¦ Zrób fazkę 2 mm na krawędzi płyty.
+ur: چیمفر (Chamfer) — ترچھا کنارہ ¦ ایسا ترچھا کنارہ جو کونے یا کنارے سے مواد کو ایک زاویے پر ہٹا کر بنایا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "شیم فر" پڑھا جاتا ہے۔ ¦ پلیٹ کے کنارے پر 2 ملی میٹر کا چیمفر لگائیں۔
+ar: الشطب (Chamfer) ¦ حافة مائلة تنتج عن إزالة مادة بزاوية من ركن أو حافة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «شام-فر». ¦ اصنع شطبًا بعرض 2 ملم على حافة اللوح.
+uk: Фаска (chamfer) ¦ Похила кромка, яку роблять, знімаючи матеріал під кутом із кута або краю. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «шем-фер». ¦ Зробіть фаску 2 мм на краю пластини.
+## Graphic Communication|Clearance fit
+zh: 间隙配合 ¦ 孔总是比轴大的配合，所以零件可以轻松活动。 ¦ 日常英语中：clearance 可以指空出来的空间。 ¦ 轴承里的轴是间隙配合。
+pl: Pasowanie luźne (z luzem) ¦ Pasowanie, w którym otwór jest zawsze większy od wałka, więc części mogą się swobodnie poruszać. ¦ W zwykłym angielskim: clearance może znaczyć wolne miejsce. ¦ Wał w łożysku jest pasowany luźno.
+ur: کلیئرنس فٹ (Clearance fit) — ڈھیلا جوڑ ¦ ایسا جوڑ جس میں سوراخ ہمیشہ شافٹ سے بڑا ہوتا ہے، اس لیے پرزے آسانی سے حرکت کر سکتے ہیں۔ ¦ عام انگریزی میں: clearance کا مطلب خالی جگہ ہو سکتا ہے۔ ¦ بیئرنگ میں شافٹ کلیئرنس فٹ ہوتی ہے۔
+ar: التوافق بخلوص (Clearance fit) ¦ تركيب يكون فيه الثقب دائمًا أكبر من العمود، فتتحرك القطع بسهولة. ¦ في الإنجليزية اليومية: clearance قد تعني مساحة فارغة. ¦ العمود داخل المحمل تركيبٌ بخلوص.
+uk: Посадка із зазором (clearance fit) ¦ Посадка, за якої отвір завжди більший за вал, тому деталі можуть легко рухатися. ¦ У звичайній англійській: clearance може означати вільний простір. ¦ Вал у підшипнику — це посадка із зазором.
+## Graphic Communication|Collation
+zh: 配页（按顺序整理） ¦ 在装订之前，把印好的纸张或印张按正确的顺序排好。 ¦  ¦ 配页把书中印好的各个印张按顺序排好。
+pl: Kompletowanie (zbieranie składek) ¦ Układanie wydrukowanych arkuszy lub składek we właściwej kolejności przed oprawą. ¦  ¦ Kompletowanie ustawia wydrukowane składki książki w kolejności.
+ur: کولیشن (Collation) — صفحات کو ترتیب دینا ¦ جلد بندی سے پہلے چھپے ہوئے ورقوں یا حصوں کو صحیح ترتیب میں رکھنا۔ ¦  ¦ کولیشن کتاب کے چھپے ہوئے حصوں کو ترتیب سے لگاتی ہے۔
+ar: التجميع والترتيب (Collation) ¦ وضع الأوراق أو الملازم المطبوعة بالترتيب الصحيح قبل التجليد. ¦  ¦ يرتّب التجميع ملازم الكتاب المطبوعة بالتسلسل.
+uk: Підбір (колація, collation) ¦ Розкладання надрукованих аркушів або зошитів у правильному порядку перед палітуркою. ¦  ¦ Підбір розкладає надруковані зошити книги по порядку.
+## Graphic Communication|Computational fluid dynamics (CFD)
+zh: 计算流体力学（CFD） ¦ 一种计算机软件，显示空气或液体如何在模型周围流动，例如空气绕过汽车。 ¦  ¦ CFD 显示空气如何流过自行车头盔。
+pl: Obliczeniowa mechanika płynów (CFD) ¦ Oprogramowanie komputerowe, które pokazuje, jak powietrze lub ciecz opływa model, na przykład powietrze wokół samochodu. ¦  ¦ CFD pokazuje, jak powietrze opływa kask rowerowy.
+ur: کمپیوٹیشنل فلوئڈ ڈائنامکس (CFD) ¦ کمپیوٹر سافٹ ویئر جو دکھاتا ہے کہ ہوا یا مائع کسی ماڈل کے گرد کیسے بہتا ہے، مثلاً کار کے گرد ہوا۔ ¦  ¦ CFD دکھاتا ہے کہ سائیکل کے ہیلمٹ پر ہوا کیسے بہتی ہے۔
+ar: ديناميكا الموائع الحسابية (CFD) ¦ برنامج حاسوب يُظهر كيف يتدفق الهواء أو السائل حول نموذج، مثل الهواء حول سيارة. ¦  ¦ يُظهر CFD كيف يتدفق الهواء فوق خوذة الدراجة.
+uk: Обчислювальна гідродинаміка (CFD) ¦ Комп'ютерна програма, що показує, як повітря або рідина обтікає модель, наприклад повітря навколо автомобіля. ¦  ¦ CFD показує, як повітря обтікає велосипедний шолом.
+## Graphic Communication|Computer numeric control (CNC)
+zh: 计算机数控（CNC） ¦ 由计算机程序控制的机器，例如铣床、车床、雕刻机和激光切割机。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 数控雕刻机根据 CAD 文件切出形状。
+pl: Sterowanie numeryczne komputerowe (CNC) ¦ Maszyny, takie jak frezarki, tokarki, frezarki-wycinarki i wycinarki laserowe, sterowane programem komputerowym. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się je literami: C-N-C. ¦ Frezarka CNC wycina kształt z pliku CAD.
+ur: کمپیوٹر نیومیرک کنٹرول (CNC) ¦ مشینیں جیسے ملنگ مشین، خراد (لیتھ)، راؤٹر اور لیزر کٹر جنہیں کمپیوٹر پروگرام چلاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے حرف بہ حرف پڑھا جاتا ہے۔ ¦ CNC راؤٹر CAD فائل سے شکل کاٹتا ہے۔
+ar: التحكم الرقمي بالحاسوب (CNC) ¦ آلات مثل الفرايز والمخارط والراوترات وقاطعات الليزر يتحكم فيها برنامج حاسوب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف. ¦ يقطع راوتر CNC الشكل من ملف CAD.
+uk: Числове програмне керування (CNC, ЧПК) ¦ Верстати, як-от фрезерні, токарні, фрезери-різаки й лазерні різаки, якими керує комп'ютерна програма. ¦ У звичайній англійській: це не повсякденне слово. Його вимовляють по літерах. ¦ Фрезер із ЧПК вирізає форму з файлу CAD.
+## Graphic Communication|Concentricity tolerance
+zh: 同心度公差 ¦ 规定两个圆形特征的中心必须有多接近的公差。 ¦  ¦ 同心度公差让轴和孔保持在同一个中心上。
+pl: Tolerancja współosiowości ¦ Tolerancja, która określa, jak dokładnie dwa okrągłe elementy muszą mieć wspólny środek. ¦  ¦ Tolerancja współosiowości utrzymuje wał i otwór na tym samym środku.
+ur: ہم مرکزی رواداری (Concentricity tolerance) ¦ ایک ٹالرنس جو بتاتی ہے کہ دو گول حصوں کا مرکز ایک دوسرے کے کتنا قریب ہونا چاہیے۔ ¦  ¦ ہم مرکزی ٹالرنس شافٹ اور سوراخ کو ایک ہی مرکز پر رکھتی ہے۔
+ar: تفاوت التمركز المشترك (Concentricity tolerance) ¦ تفاوت يحدد مدى تطابق مركزَي عنصرين دائريين. ¦  ¦ يُبقي تفاوت التمركز العمود والثقب على المركز نفسه.
+uk: Допуск співвісності (concentricity tolerance) ¦ Допуск, що показує, наскільки точно два круглі елементи мають мати спільний центр. ¦  ¦ Допуск співвісності тримає вал і отвір на одному центрі.
+## Graphic Communication|Constraint fixing point
+zh: 约束固定点 ¦ 在 FEA（有限元分析）测试中，零件被固定不动的位置，例如一个面或一个螺栓孔。 ¦ 日常英语中：constraint 是限制。 ¦ 螺栓孔是约束固定点。
+pl: Punkt zamocowania (utwierdzenia) ¦ Miejsce w badaniu MES (FEA), w którym część jest trzymana nieruchomo, na przykład ściana lub otwór na śrubę. ¦ W zwykłym angielskim: constraint to ograniczenie. ¦ Otwory na śruby są punktami zamocowania.
+ur: پابندی والا مقررہ نقطہ (Constraint fixing point) ¦ FEA ٹیسٹ میں وہ جگہ جہاں پرزے کو ساکن رکھا جاتا ہے، جیسے کوئی رخ یا بولٹ کا سوراخ۔ ¦ عام انگریزی میں: constraint کا مطلب حد یا پابندی ہے۔ ¦ بولٹ کے سوراخ پابندی والے مقررہ نقطے ہیں۔
+ar: نقطة التثبيت المقيِّدة (Constraint fixing point) ¦ مكان في اختبار FEA (التحليل بالعناصر المحدودة) تُثبَّت فيه القطعة، مثل وجه أو ثقب مسمار لولبي. ¦ في الإنجليزية اليومية: constraint تعني قيدًا. ¦ ثقوب المسامير هي نقاط التثبيت المقيِّدة.
+uk: Точка закріплення (constraint fixing point) ¦ Місце в тесті FEA (метод скінченних елементів), де деталь утримується нерухомо, наприклад грань або отвір під болт. ¦ У звичайній англійській: constraint — це обмеження. ¦ Отвори під болти — це точки закріплення.
+## Graphic Communication|Crop
+zh: 裁剪 ¦ 去掉图片中不需要的部分，只留下你想要的部分。 ¦ 日常英语中：农民种的农作物。 ¦ 裁剪照片，只显示这个人的脸。
+pl: Kadrowanie (przycinanie) ¦ Usuwanie niepotrzebnych części obrazu, aby została tylko ta część, której chcesz. ¦ W zwykłym angielskim: roślina uprawiana przez rolnika (plon). ¦ Przytnij zdjęcie, żeby pokazywało tylko twarz osoby.
+ur: کراپ کرنا (Crop) — تصویر کاٹنا ¦ تصویر کے ان حصوں کو ہٹانا جو آپ نہیں چاہتے، تاکہ صرف مطلوبہ حصہ رہ جائے۔ ¦ عام انگریزی میں: کسان کی اگائی ہوئی فصل۔ ¦ تصویر کو کراپ کریں تاکہ صرف شخص کا چہرہ نظر آئے۔
+ar: القصّ (Crop) ¦ إزالة الأجزاء غير المرغوبة من الصورة بحيث يبقى الجزء الذي تريده فقط. ¦ في الإنجليزية اليومية: محصول يزرعه المزارع. ¦ قصَّ الصورة بحيث تُظهر وجه الشخص فقط.
+uk: Обрізати, кадрувати (crop) ¦ Прибрати непотрібні частини зображення, щоб залишилася лише потрібна. ¦ У звичайній англійській: культура, яку вирощує фермер (урожай). ¦ Обріжте фотографію так, щоб було видно тільки обличчя людини.
+## Graphic Communication|Curvature continuity (G2)
+zh: 曲率连续（G2） ¦ 两个曲面之间非常平滑的连接。它们在连接处方向相同，弯曲程度也相同。 ¦  ¦ G2 连续让两个曲面的连接处在反光中看起来很平滑。
+pl: Ciągłość krzywizny (G2) ¦ Bardzo gładkie połączenie dwóch powierzchni. W miejscu połączenia mają ten sam kierunek i to samo zakrzywienie. ¦  ¦ Ciągłość G2 sprawia, że połączenie dwóch powierzchni wygląda gładko w odbiciu.
+ur: خمیدگی کا تسلسل (G2) ¦ دو سطحوں کے درمیان بہت ہموار جوڑ۔ جوڑ پر ان کی سمت اور خم کی مقدار ایک جیسی ہوتی ہے۔ ¦  ¦ G2 تسلسل دونوں سطحوں کے جوڑ کو عکس میں ہموار دکھاتا ہے۔
+ar: استمرارية الانحناء (G2) ¦ وصلة ناعمة جدًا بين سطحين. لهما الاتجاه نفسه ومقدار الانحناء نفسه عند الوصلة. ¦  ¦ تجعل استمرارية G2 الوصلة بين السطحين تبدو ناعمة في الانعكاس.
+uk: Неперервність кривини (G2) ¦ Дуже плавне з'єднання двох поверхонь. У місці з'єднання вони мають однаковий напрям і однакову кривину. ¦  ¦ Неперервність G2 робить з'єднання двох поверхонь плавним у відбитті.
+## Graphic Communication|Cutting plane
+zh: 剖切面 ¦ 一个想象中的平面，切过物体以得到剖视图。图上有一条线表示它的位置。 ¦ 日常英语中：plane 也可以指飞机。 ¦ 剖切面 A-A 穿过孔的中间。
+pl: Płaszczyzna przekroju ¦ Wyobrażona płaska powierzchnia, która przecina przedmiot, aby otrzymać widok w przekroju. Linia na rysunku pokazuje, gdzie ona przebiega. ¦ W zwykłym angielskim: plane to także samolot. ¦ Płaszczyzna przekroju A-A przechodzi przez środek otworu.
+ur: کٹنگ پلین (Cutting plane) — کاٹنے والی سطح ¦ ایک فرضی سیدھی سطح جو کسی چیز کو کاٹ کر سیکشنل منظر بناتی ہے۔ ڈرائنگ پر ایک لکیر دکھاتی ہے کہ وہ کہاں ہے۔ ¦ عام انگریزی میں: plane کا مطلب ہوائی جہاز بھی ہے۔ ¦ کٹنگ پلین A-A سوراخ کے بیچ سے گزرتی ہے۔
+ar: مستوى القطع (Cutting plane) ¦ سطح مستوية متخيَّلة تقطع الجسم للحصول على منظر مقطعي. يشير خط على الرسم إلى موضعها. ¦ في الإنجليزية اليومية: plane تعني أيضًا طائرة. ¦ يمرّ مستوى القطع A-A عبر منتصف الثقب.
+uk: Січна площина (cutting plane) ¦ Уявна пласка поверхня, що перерізає предмет для створення розрізу. Лінія на кресленні показує, де вона проходить. ¦ У звичайній англійській: plane також означає літак. ¦ Січна площина A-A проходить через середину отвору.
+## Graphic Communication|DPC (Damp Proof Course)
+zh: 防潮层（DPC） ¦ 墙里的一层材料，防止地面的水分顺着墙往上爬。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 防潮层铺在地面以上的砖墙里。
+pl: Izolacja przeciwwilgociowa pozioma (DPC) ¦ Warstwa w murze, która zapobiega podciąganiu wody z gruntu w górę ściany. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się je literami. ¦ Izolacja DPC jest ułożona w murze z cegły nad poziomem gruntu.
+ur: ڈی پی سی (DPC) — نمی روکنے والی تہ ¦ دیوار میں ایک تہ جو زمین کا پانی دیوار میں اوپر چڑھنے سے روکتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے حرف بہ حرف پڑھا جاتا ہے۔ ¦ ڈی پی سی زمین سے اوپر اینٹوں کی دیوار میں بچھائی جاتی ہے۔
+ar: الطبقة العازلة للرطوبة (DPC) ¦ طبقة في الجدار تمنع ماء الأرض من الصعود في الجدار. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف. ¦ تُوضع الطبقة العازلة للرطوبة في جدار الطوب فوق مستوى الأرض.
+uk: Гідроізоляційний шар у стіні (DPC) ¦ Шар у стіні, який не дає воді з ґрунту підніматися вгору по стіні. ¦ У звичайній англійській: це не повсякденне слово. Його вимовляють по літерах. ¦ Шар DPC кладуть у цегляну стіну над рівнем землі.
+## Graphic Communication|DPM (Damp Proof Membrane)
+zh: 防潮膜（DPM） ¦ 铺在混凝土地面下的塑料薄膜，防止地面的潮气向上渗。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 防潮膜铺在混凝土地面下面。
+pl: Folia przeciwwilgociowa (DPM) ¦ Plastikowa folia pod betonową posadzką, która zatrzymuje wilgoć z gruntu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się je literami. ¦ Folia DPM jest ułożona pod betonową posadzką.
+ur: ڈی پی ایم (DPM) — نمی روکنے والی جھلی ¦ کنکریٹ کے فرش کے نیچے پلاسٹک کی شیٹ جو زمین سے آنے والی نمی کو روکتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے حرف بہ حرف پڑھا جاتا ہے۔ ¦ ڈی پی ایم کنکریٹ کے فرش کے نیچے بچھائی جاتی ہے۔
+ar: غشاء عازل للرطوبة (DPM) ¦ رقاقة بلاستيكية تحت أرضية الخرسانة تمنع الرطوبة من الصعود من الأرض. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف. ¦ يوضع الغشاء العازل للرطوبة تحت أرضية الخرسانة.
+uk: Гідроізоляційна мембрана (DPM) ¦ Пластикова плівка під бетонною підлогою, що не пропускає вологу з ґрунту. ¦ У звичайній англійській: це не повсякденне слово. Його вимовляють по літерах. ¦ Мембрану DPM кладуть під бетонну підлогу.
+## Graphic Communication|Datum
+zh: 基准（参考面、轴或点） ¦ 用来定位或建立模型形状的参考平面、参考轴或参考点。 ¦ 日常英语中：一条单独的信息，是“data（数据）”的单数。 ¦ 把前视基准面作为第一个草图的基准。
+pl: Baza odniesienia (datum) ¦ Płaszczyzna, oś lub punkt odniesienia, używany do ustawiania lub budowania kształtów modelu. ¦ W zwykłym angielskim: pojedyncza informacja; to liczba pojedyncza od „data”. ¦ Użyj płaszczyzny przedniej jako bazy odniesienia dla pierwszego szkicu.
+ur: ڈیٹم (Datum) — حوالہ جاتی سطح، محور یا نقطہ ¦ حوالے کی سطح، محور یا نقطہ جو ماڈل کی شکلوں کو رکھنے یا بنانے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: معلومات کا ایک ٹکڑا؛ یہ "data" کا واحد ہے۔ ¦ پہلے اسکیچ کے لیے سامنے والی سطح کو ڈیٹم بنائیں۔
+ar: المرجع (Datum) ¦ مستوى أو محور أو نقطة مرجعية تُستخدم لتحديد موضع أشكال النموذج أو بنائها. ¦ في الإنجليزية اليومية: معلومة واحدة؛ وهي مفرد كلمة data. ¦ استخدم المستوى الأمامي مرجعًا للرسم التخطيطي الأول.
+uk: База відліку (datum) ¦ Площина, вісь або точка відліку, за якою розташовують або будують форми моделі. ¦ У звичайній англійській: один елемент інформації; це однина слова data. ¦ Використайте фронтальну площину як базу відліку для першого ескіза.
+## Graphic Communication|Degrees of freedom (DOF)
+zh: 自由度（DOF） ¦ 零件在空间里可以运动的六种方式：三种直线移动和三种转动。约束会取消其中一些。 ¦  ¦ 配合约束会取消一些自由度。
+pl: Stopnie swobody (DOF) ¦ Sześć sposobów, w jakie część może poruszać się w przestrzeni: trzy ruchy po prostej i trzy obroty. Więzy odbierają część z nich. ¦  ¦ Więzy połączenia odbierają część stopni swobody.
+ur: آزادی کے درجات (DOF) ¦ خلا میں کسی پرزے کے حرکت کرنے کے چھ طریقے: تین سیدھی حرکتیں اور تین گھماؤ۔ پابندیاں ان میں سے کچھ ختم کر دیتی ہیں۔ ¦  ¦ میٹ کی پابندی کچھ درجاتِ آزادی ختم کر دیتی ہے۔
+ar: درجات الحرية (DOF) ¦ الطرق الست التي يمكن أن تتحرك بها قطعة في الفراغ: ثلاث حركات في خط مستقيم وثلاث دورانات. تزيل القيود بعضها. ¦  ¦ يزيل قيد التوافق بعض درجات الحرية.
+uk: Ступені свободи (DOF) ¦ Шість способів, якими деталь може рухатися в просторі: три рухи по прямій і три обертання. Зв'язки забирають частину з них. ¦  ¦ Зв'язок «сполучення» забирає частину ступенів свободи.
+## Graphic Communication|Densitometer bar
+zh: 密度测控条 ¦ 印在裁切区域之外的一条彩色小块。印刷工人测量它，检查油墨浓度是否正确。 ¦  ¦ 密度测控条在印刷后会被裁掉。
+pl: Pasek densytometryczny ¦ Pasek kolorowych pól wydrukowany poza przyciętym obszarem. Drukarz mierzy go, aby sprawdzić, czy intensywność farby jest właściwa. ¦  ¦ Pasek densytometryczny jest odcinany po wydruku.
+ur: ڈینسیٹومیٹر بار (Densitometer bar) ¦ رنگین خانوں کی ایک پٹی جو کٹائی کے علاقے سے باہر چھاپی جاتی ہے۔ پرنٹر اسے ناپ کر دیکھتا ہے کہ سیاہی کی شدت درست ہے یا نہیں۔ ¦  ¦ ڈینسیٹومیٹر بار چھپائی کے بعد کاٹ کر ہٹا دی جاتی ہے۔
+ar: شريط مقياس الكثافة (Densitometer bar) ¦ شريط من المربعات الملونة يُطبع خارج المنطقة المقصوصة. يقيسه الطابع للتأكد من أن قوة الحبر صحيحة. ¦  ¦ يُقصّ شريط مقياس الكثافة بعد الطباعة.
+uk: Денситометрична смуга (densitometer bar) ¦ Смуга кольорових полів, надрукована за межами обрізаної зони. Друкар вимірює її, щоб перевірити, чи правильна насиченість фарби. ¦  ¦ Денситометричну смугу обрізають після друку.
+## Graphic Communication|Depth of field (DoF)
+zh: 景深（DoF） ¦ 图片中的一种效果：某一距离上的物体清晰，更近或更远的物体看起来模糊。 ¦  ¦ 浅景深会让背景变模糊。
+pl: Głębia ostrości (DoF) ¦ Efekt na obrazie, w którym przedmioty w jednej odległości są ostre, a przedmioty bliżej lub dalej wyglądają na rozmyte. ¦  ¦ Mała głębia ostrości rozmywa tło.
+ur: گہرائی کا میدان (Depth of field) ¦ تصویر میں ایک اثر جس میں ایک فاصلے کی چیزیں صاف ہوتی ہیں اور قریب یا دور کی چیزیں دھندلی لگتی ہیں۔ ¦  ¦ کم ڈیپتھ آف فیلڈ پس منظر کو دھندلا کر دیتی ہے۔
+ar: عمق المجال (DoF) ¦ تأثير في الصورة تكون فيه الأجسام عند مسافة واحدة واضحة، وتبدو الأجسام الأقرب أو الأبعد ضبابية. ¦  ¦ عمق المجال الضحل يجعل الخلفية ضبابية.
+uk: Глибина різкості (DoF) ¦ Ефект на зображенні, коли предмети на одній відстані чіткі, а ближчі або дальші виглядають розмитими. ¦  ¦ Мала глибина різкості розмиває тло.
+## Graphic Communication|Descender
+zh: 下伸部分（下降笔画） ¦ 小写字母中悬在基线下面的下半部分，例如 g、j、p、q 和 y。 ¦  ¦ 字母 p 有下伸部分。
+pl: Wydłużenie dolne (descender) ¦ Dolna część małej litery, która zwisa poniżej linii bazowej, na przykład w g, j, p, q i y. ¦  ¦ Litera p ma wydłużenie dolne.
+ur: حرف کا نیچے لٹکا ہوا حصہ (Descender) ¦ چھوٹے انگریزی حرف کا وہ نچلا حصہ جو بیس لائن سے نیچے لٹکتا ہے، جیسے g، j، p، q اور y میں۔ ¦  ¦ حرف p میں نیچے لٹکا ہوا حصہ ہوتا ہے۔
+ar: الجزء الهابط من الحرف (Descender) ¦ الجزء السفلي من الحرف الصغير الذي ينزل تحت خط الأساس، مثل g وj وp وq وy. ¦  ¦ الحرف p له جزء هابط.
+uk: Нижній виносний елемент (descender) ¦ Нижня частина малої літери, що звисає нижче базової лінії, наприклад у g, j, p, q і y. ¦  ¦ Літера p має нижній виносний елемент.
+## Graphic Communication|Development
+zh: 展开图 ¦ 把立体形状的所有表面像展开一样摊平画出的平面图案。 ¦ 日常英语中：成长，或新发生的事情。 ¦ 圆柱体的展开图是一个长方形。
+pl: Rozwinięcie (siatka) ¦ Płaski wzór wszystkich powierzchni bryły 3D, rozłożony tak, jakby został rozwinięty. ¦ W zwykłym angielskim: rozwój albo nowe wydarzenie. ¦ Rozwinięcie walca jest prostokątem.
+ur: ڈیولپمنٹ (Development) — کھلی ہوئی شکل ¦ کسی تین ابعادی شکل کی تمام سطحوں کا چپٹا نمونہ، جیسے اسے کھول کر پھیلا دیا گیا ہو۔ ¦ عام انگریزی میں: ترقی یا کوئی نئی بات۔ ¦ بیلن کی ڈیولپمنٹ ایک مستطیل ہوتی ہے۔
+ar: النشر (Development) ¦ نمط مسطّح لجميع أسطح شكل ثلاثي الأبعاد، موضوع كأنه فُتح وفُرد. ¦ في الإنجليزية اليومية: النمو أو حدث جديد. ¦ نشر الأسطوانة مستطيل.
+uk: Розгортка (development) ¦ Плоский візерунок усіх поверхонь об'ємної фігури, розкладений так, ніби її розгорнули. ¦ У звичайній англійській: розвиток або нова подія. ¦ Розгортка циліндра — це прямокутник.
+## Graphic Communication|Dominance
+zh: 主导（视觉主导） ¦ 让某一项比其他项更突出，从而最吸引注意力。 ¦ 日常英语中：对他人拥有权力或控制。 ¦ 大照片是海报上占主导地位的元素。
+pl: Dominacja (element dominujący) ¦ Uczynienie jednego elementu mocniejszym od innych, aby przyciągał najwięcej uwagi. ¦ W zwykłym angielskim: posiadanie władzy lub kontroli nad innymi. ¦ Duże zdjęcie jest elementem dominującym na plakacie.
+ur: غلبہ (Dominance) ¦ کسی ایک چیز کو دوسروں سے زیادہ نمایاں کرنا تاکہ وہ سب سے زیادہ توجہ کھینچے۔ ¦ عام انگریزی میں: دوسروں پر طاقت یا قابو رکھنا۔ ¦ بڑی تصویر پوسٹر پر غالب چیز ہے۔
+ar: الهيمنة البصرية (Dominance) ¦ جعل عنصر واحد أقوى من غيره ليجذب أكبر قدر من الانتباه. ¦ في الإنجليزية اليومية: امتلاك القوة أو السيطرة على الآخرين. ¦ الصورة الكبيرة هي العنصر المهيمن على الملصق.
+uk: Домінування (dominance) ¦ Робота, коли один елемент робиться сильнішим за інші, щоб привертати найбільше уваги. ¦ У звичайній англійській: мати владу або контроль над іншими. ¦ Велика фотографія — домінантний елемент плаката.
+## Graphic Communication|Draft angle
+zh: 拔模斜度 ¦ 模塑零件壁面上的一个小斜度（通常是 1 到 3 度），帮助零件容易从模具中取出。 ¦ 日常英语中：draft 是文章的初稿，也可以指房间里的冷风。 ¦ 给注塑外壳的壁面加 2 度拔模斜度。
+pl: Kąt pochylenia ścianek (skos wyjmowania) ¦ Niewielkie nachylenie (zwykle 1 do 3 stopni) ścianek formowanej części. Pomaga ono łatwo wyjąć część z formy. ¦ W zwykłym angielskim: draft to pierwsza wersja tekstu albo zimny przeciąg w pokoju. ¦ Dodaj skos 2 stopnie do ścianek obudowy wtryskowej.
+ur: ڈرافٹ اینگل (Draft angle) — ڈھلان کا زاویہ ¦ ڈھالے ہوئے پرزے کی دیواروں پر ایک ہلکی ڈھلان (عموماً 1 سے 3 ڈگری)۔ یہ پرزے کو سانچے سے آسانی سے نکلنے میں مدد دیتی ہے۔ ¦ عام انگریزی میں: draft تحریر کا پہلا مسودہ ہوتا ہے، یا کمرے میں ٹھنڈی ہوا کا جھونکا۔ ¦ انجیکشن مولڈنگ والے ڈبے کی دیواروں پر 2 ڈگری ڈرافٹ اینگل لگائیں۔
+ar: زاوية السحب (Draft angle) ¦ ميل صغير (عادةً من 1 إلى 3 درجات) على جدران القطعة المقولبة. يساعد القطعة على الخروج بسهولة من القالب. ¦ في الإنجليزية اليومية: draft تعني مسودة أولى لنص، أو تيار هواء بارد في غرفة. ¦ أضف زاوية سحب 2 درجة إلى جدران العلبة المصنوعة بالحقن.
+uk: Кут нахилу стінок (draft angle, ухил формування) ¦ Невеликий нахил (зазвичай від 1 до 3 градусів) стінок формованої деталі. Він допомагає легко вийняти деталь із форми. ¦ У звичайній англійській: draft — це чернетка тексту або протяг у кімнаті. ¦ Додайте нахил 2 градуси до стінок литого корпусу.
+## Graphic Communication|Draft angle analysis
+zh: 拔模斜度分析 ¦ 一种 CAD 检查，给模型的各个面上色，显示壁面的斜度是否足够让零件脱模。 ¦  ¦ 拔模斜度分析把没有斜度的壁面显示为红色。
+pl: Analiza kąta pochylenia ścianek ¦ Sprawdzenie w CAD, które koloruje ściany modelu. Pokazuje, czy ścianki mają wystarczające nachylenie, aby część wyszła z formy. ¦  ¦ Analiza pochylenia pokazuje na czerwono ścianę, która nie ma nachylenia.
+ur: ڈرافٹ اینگل تجزیہ (Draft angle analysis) ¦ ایک CAD جانچ جو ماڈل کے رخوں کو رنگ دیتی ہے۔ یہ دکھاتی ہے کہ دیواروں میں اتنی ڈھلان ہے یا نہیں کہ پرزہ سانچے سے نکل سکے۔ ¦  ¦ ڈرافٹ اینگل تجزیہ اس دیوار کو سرخ دکھاتا ہے جس میں ڈھلان نہیں ہے۔
+ar: تحليل زاوية السحب (Draft angle analysis) ¦ فحص في برنامج CAD يلوّن أوجه النموذج. يُظهر هل في الجدران ميل كافٍ لتخرج القطعة من القالب. ¦  ¦ يُظهر تحليل زاوية السحب باللون الأحمر الجدار الذي لا ميل فيه.
+uk: Аналіз кута нахилу стінок (draft angle analysis) ¦ Перевірка в CAD, яка розфарбовує грані моделі. Вона показує, чи достатній нахил стінок, щоб деталь вийшла з форми. ¦  ¦ Аналіз нахилу показує червоним стіну, яка не має нахилу.
+## Graphic Communication|Drainage run
+zh: 排水管线（排水路径） ¦ 在总平面图上，排水管把污水和雨水排走的路线。 ¦ 日常英语中：run 可以指跑步。 ¦ 排水管线从房子通到检查井。
+pl: Przebieg kanalizacji (trasa odpływu) ¦ Na planie zagospodarowania działki: trasa rury odpływowej, która odprowadza ścieki i wodę deszczową. ¦ W zwykłym angielskim: run może znaczyć bieganie. ¦ Przebieg kanalizacji prowadzi od domu do studzienki.
+ur: ڈرینیج رن (Drainage run) — نکاسی کا راستہ ¦ سائٹ پلان پر نکاسی کے پائپ کا راستہ جو گندا پانی اور بارش کا پانی دور لے جاتا ہے۔ ¦ عام انگریزی میں: run کا مطلب دوڑنا ہو سکتا ہے۔ ¦ ڈرینیج رن گھر سے مین ہول تک جاتا ہے۔
+ar: مسار الصرف (Drainage run) ¦ مسار أنبوب الصرف الذي يحمل مياه الصرف ومياه الأمطار بعيدًا، كما يظهر على مخطط الموقع. ¦ في الإنجليزية اليومية: run قد تعني الجري. ¦ يمتد مسار الصرف من البيت إلى غرفة التفتيش.
+uk: Траса відведення стоків (drainage run) ¦ На плані ділянки: маршрут каналізаційної труби, що відводить стічні та дощові води. ¦ У звичайній англійській: run може означати біг. ¦ Траса стоків іде від будинку до оглядового колодязя.
+## Graphic Communication|Drop cap
+zh: 首字下沉 ¦ 段落开头的一个大字母，向下占满两行或更多行文字。 ¦ 日常英语中：不是常用词。“cap”是“capital letter（大写字母）”的缩写。 ¦ 这篇文章以一个三行高的首字下沉开头。
+pl: Inicjał (drop cap) ¦ Duża pierwsza litera na początku akapitu. Opada w dół i zajmuje dwa lub więcej wierszy tekstu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. „Cap” to skrót od „capital letter” (wielka litera). ¦ Artykuł zaczyna się inicjałem o wysokości trzech wierszy.
+ur: ڈراپ کیپ (Drop cap) — بڑا ابتدائی حرف ¦ پیراگراف کے شروع میں ایک بڑا پہلا حرف جو نیچے آ کر دو یا زیادہ سطروں کی جگہ لیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ "Cap" لفظ "capital letter" (بڑا حرف) کا مخفف ہے۔ ¦ مضمون تین سطر اونچے ڈراپ کیپ سے شروع ہوتا ہے۔
+ar: الحرف الاستهلالي الكبير (Drop cap) ¦ حرف أول كبير في بداية الفقرة. ينزل ليملأ سطرين أو أكثر من النص. ¦ في الإنجليزية اليومية: ليست كلمة يومية. كلمة cap اختصار لـ capital letter (حرف كبير). ¦ يبدأ المقال بحرف استهلالي كبير بارتفاع ثلاثة أسطر.
+uk: Буквиця (drop cap) ¦ Велика перша літера на початку абзацу. Вона опускається вниз і займає два або більше рядків тексту. ¦ У звичайній англійській: це не повсякденне слово. «Cap» — скорочення від «capital letter» (велика літера). ¦ Стаття починається з буквиці заввишки три рядки.

@@ -1,0 +1,140 @@
+## Graphic Communication
+Paper ¦ 佩珀 ¦ pejper ¦ پیپر ¦ بيبر ¦ пейпер
+Paperless office ¦ 佩珀莱斯 奥菲斯 ¦ pejperles ofis ¦ پیپر لیس آفس ¦ بيبرلس أوفيس ¦ пейперлес офіс
+Parabola ¦ 帕拉博拉 ¦ parabola ¦ پیرابولا ¦ باربولا ¦ парабола
+Parallel ¦ 帕拉雷尔 ¦ paralel ¦ پیرالل ¦ باراليل ¦ паралел
+Parallel dimensioning ¦ 帕拉雷尔 迪门申宁 ¦ paralel dajmenszyning ¦ پیرالل ڈائمینشننگ ¦ باراليل دايمنشنينغ ¦ паралел даймеошнінг
+Parametric modelling ¦ 帕拉梅特里克 莫德陵 ¦ parametryk modeling ¦ پیرامیٹرک ماڈلنگ ¦ باراميتريك مودلينغ ¦ параметрік моделінг
+Parametric surface patching ¦ 帕拉梅特里克 瑟费斯 帕钦 ¦ parametryk serfys peczing ¦ پیرامیٹرک سرفیس پیچنگ ¦ باراميتريك سيرفس باتشينغ ¦ параметрік серфіс печінг
+Part section ¦ 帕特 塞克申 ¦ part sekszyn ¦ پارٹ سیکشن ¦ بارت سكشن ¦ парт секшн
+Partial cut ¦ 帕肖尔 卡特 ¦ parszal kat ¦ پارشل کٹ ¦ بارشال كات ¦ паршл кат
+Partial section ¦ 帕肖尔 塞克申 ¦ parszal sekszyn ¦ پارشل سیکشن ¦ بارشال سكشن ¦ паршл секшн
+Paste ¦ 佩斯特 ¦ pejst ¦ پیسٹ ¦ بيست ¦ пейст
+Pencil ¦ 彭索 ¦ pensl ¦ پنسل ¦ بنسل ¦ пенсл
+Perpendicular ¦ 珀彭迪丘勒 ¦ perpendykjuler ¦ پرپینڈیکیولر ¦ بيربنديكيولار ¦ перпендикюлар
+Perpendicular constraint ¦ 珀彭迪丘勒 肯斯特雷恩特 ¦ perpendykjuler konstrejnt ¦ پرپینڈیکیولر کنسٹرینٹ ¦ بيربنديكيولار كونسترينت ¦ перпендикюлар констрейнт
+Perpendicularity tolerance ¦ 珀彭迪丘拉里提 托勒伦斯 ¦ perpendykjularyti tolerans ¦ پرپینڈیکیولیریٹی ٹالرنس ¦ بيربنديكيولاريتي تولرنس ¦ перпендикюларіті толеранс
+Perspective ¦ 珀斯佩克提夫 ¦ perspektyw ¦ پرسپیکٹو ¦ بيرسبكتيف ¦ перспектів
+Perspective convergence ¦ 珀斯佩克提夫 肯弗金斯 ¦ perspektyw konwerdżens ¦ پرسپیکٹو کنورجنس ¦ بيرسبكتيف كونفرجنس ¦ перспектів конверджінс
+Perspective drawing ¦ 珀斯佩克提夫 卓因 ¦ perspektyw drołing ¦ پرسپیکٹو ڈرائنگ ¦ بيرسبكتيف دراوينغ ¦ перспектів дроїнг
+Pictorial view ¦ 皮克托里亚尔 维尤 ¦ piktorial wju ¦ پکٹوریل ویو ¦ بيكتوريال فيو ¦ пікторіал в'ю
+Pivot window ¦ 皮沃特 温多 ¦ piwot łindoł ¦ پیوٹ ونڈو ¦ بيفوت ويندو ¦ півот віндоу
+Pixel ¦ 皮克塞尔 ¦ piksel ¦ پکسل ¦ بكسل ¦ піксель
+Pixel density (PPI) ¦ 皮克塞尔 登西提（皮皮艾） ¦ piksel densiti pi pi aj ¦ پکسل ڈینسٹی (پی پی آئی) ¦ بكسل دنسيتي (بي بي آي) ¦ піксель денсіті (пі пі ай)
+Placeholder text ¦ 普雷斯霍尔德 泰克斯特 ¦ plejshołder tekst ¦ پلیس ہولڈر ٹیکسٹ ¦ بليسهولدر تكست ¦ плейсхолдер текст
+Plan ¦ 普兰 ¦ plen ¦ پلان ¦ بلان ¦ плен
+Plan view ¦ 普兰 维尤 ¦ plen wju ¦ پلان ویو ¦ بلان فيو ¦ плен в'ю
+Plane ¦ 普雷恩 ¦ plejn ¦ پلین ¦ بلين ¦ плейн
+Plane surface ¦ 普雷恩 瑟费斯 ¦ plejn serfys ¦ پلین سرفیس ¦ بلين سيرفس ¦ плейн серфіс
+Planning department ¦ 普兰宁 迪帕特门特 ¦ planing department ¦ پلاننگ ڈیپارٹمنٹ ¦ بلانينغ ديبارتمنت ¦ пленінг департмент
+Planometric drawing ¦ 普拉诺梅特里克 卓因 ¦ planometryk drołing ¦ پلانومیٹرک ڈرائنگ ¦ بلانوميتريك دراوينغ ¦ планометрік дроїнг
+Planometric projection ¦ 普拉诺梅特里克 普罗杰克申 ¦ planometryk prodżekszyn ¦ پلانومیٹرک پروجیکشن ¦ بلانوميتريك بروجكشن ¦ планометрік проджекшн
+Planometric view ¦ 普拉诺梅特里克 维尤 ¦ planometryk wju ¦ پلانومیٹرک ویو ¦ بلانوميتريك فيو ¦ планометрік в'ю
+Plotter ¦ 普洛特 ¦ ploter ¦ پلاٹر ¦ بلوتر ¦ плотер
+Point of sale (POS) ¦ 波因特 奥夫 赛尔（皮奥艾斯） ¦ pojnt of sejl pi o es ¦ پوائنٹ آف سیل (پی او ایس) ¦ بوينت أوف سيل (بي أو إس) ¦ пойнт оф сейл (пі оу ес)
+Portrait ¦ 波特雷特 ¦ portrejt ¦ پورٹریٹ ¦ بورتريه ¦ портрет
+Pre-flight ¦ 普里 弗莱特 ¦ pri flajt ¦ پری فلائٹ ¦ بري فلايت ¦ прі флайт
+Pre-flighting ¦ 普里 弗莱廷 ¦ pri flajting ¦ پری فلائٹنگ ¦ بري فلايتينغ ¦ прі флайтінг
+Pre-press ¦ 普里 普雷斯 ¦ pri pres ¦ پری پریس ¦ بري بريس ¦ прі прес
+Pre-press colour management ¦ 普里 普雷斯 卡勒 马纳吉门特 ¦ pri pres kalor menedżment ¦ پری پریس کلر مینیجمنٹ ¦ بري بريس كالر مانجمنت ¦ прі прес калер менеджмент
+Pre-press proof ¦ 普里 普雷斯 普鲁夫 ¦ pri pres pruf ¦ پری پریس پروف ¦ بري بريس بروف ¦ прі прес пруф
+Preliminary graphic ¦ 普利利米纳里 格拉菲克 ¦ prelyminari grafik ¦ پریلیمنری گرافک ¦ بريليميناري غرافيك ¦ преліміларі графік
+Preliminary graphics ¦ 普利利米纳里 格拉菲克斯 ¦ prelyminari grafiks ¦ پریلیمنری گرافکس ¦ بريليميناري غرافيكس ¦ преліміларі графікс
+Presentation ¦ 普雷森特申 ¦ prezentejszyn ¦ پریزنٹیشن ¦ بريزنتيشن ¦ презентейшн
+Primitive ¦ 普里米提夫 ¦ prymytyw ¦ پرمیٹو ¦ بريميتيف ¦ прімітів
+Print production workflow ¦ 普林特 普罗达克申 沃克弗洛 ¦ print prodakszyn łerkflou ¦ پرنٹ پروڈکشن ورک فلو ¦ برنت برودكشن وركفلو ¦ прінт продакшн воркфлоу
+Printer ¦ 普林特 ¦ printer ¦ پرنٹر ¦ برنتر ¦ прінтер
+Prism ¦ 普里兹姆 ¦ pryzm ¦ پرزم ¦ بريزم ¦ прізм
+Product ¦ 普罗达克特 ¦ prodakt ¦ پروڈکٹ ¦ برودكت ¦ продакт
+Production graphic ¦ 普罗达克申 格拉菲克 ¦ prodakszyn grafik ¦ پروڈکشن گرافک ¦ برودكشن غرافيك ¦ продакшн графік
+Production graphics ¦ 普罗达克申 格拉菲克斯 ¦ prodakszyn grafiks ¦ پروڈکشن گرافکس ¦ برودكشن غرافيكس ¦ продакшн графікс
+Profile ¦ 普罗法伊尔 ¦ profajl ¦ پروفائل ¦ بروفايل ¦ профайл
+Project edge ¦ 普罗杰克特 埃奇 ¦ prodżekt edż ¦ پروجیکٹ ایج ¦ بروجكت إيدج ¦ проджект едж
+Projected geometry ¦ 普罗杰克提德 杰奥梅特里 ¦ prodżektyd dżeometri ¦ پروجیکٹڈ جیومیٹری ¦ بروجكتد جيومتري ¦ проджектід джеометрі
+Projection ¦ 普罗杰克申 ¦ prodżekszyn ¦ پروجیکشن ¦ بروجكشن ¦ проджекшн
+Projection symbol ¦ 普罗杰克申 辛博尔 ¦ prodżekszyn symbol ¦ پروجیکشن سمبل ¦ بروجكشن سيمبول ¦ проджекшн сімбол
+Projector ¦ 普罗杰克特 ¦ prodżektor ¦ پروجیکٹر ¦ بروجكتور ¦ проджектор
+Promotional activity ¦ 普罗莫申纳尔 阿克提维提 ¦ promouszynal aktywiti ¦ پروموشنل ایکٹیوٹی ¦ بروموشنال أكتيفيتي ¦ промоушнл актівіті
+Promotional display ¦ 普罗莫申纳尔 迪斯普雷 ¦ promouszynal displej ¦ پروموشنل ڈسپلے ¦ بروموشنال ديسبلاي ¦ промоушнл дісплей
+Promotional graphic ¦ 普罗莫申纳尔 格拉菲克 ¦ promouszynal grafik ¦ پروموشنل گرافک ¦ بروموشنال غرافيك ¦ промоушнл графік
+Promotional graphics ¦ 普罗莫申纳尔 格拉菲克斯 ¦ promouszynal grafiks ¦ پروموشنل گرافکس ¦ بروموشنال غرافيكس ¦ промоушнл графікс
+Proof ¦ 普鲁夫 ¦ pruf ¦ پروف ¦ بروف ¦ пруф
+Proportion ¦ 普罗波申 ¦ proporszyn ¦ پروپورشن ¦ بروبورشن ¦ пропоршн
+Proposal ¦ 普罗波泽尔 ¦ propozal ¦ پروپوزل ¦ بروبوزال ¦ пропоузл
+Protocol ¦ 普罗托科尔 ¦ protokol ¦ پروٹوکول ¦ بروتوكول ¦ протокол
+Protractor ¦ 普罗特拉克特 ¦ protraktor ¦ پروٹریکٹر ¦ بروتراكتور ¦ протрактор
+Proximity ¦ 普罗克西米提 ¦ proksymiti ¦ پراکسیمیٹی ¦ بروكسيميتي ¦ проксиміті
+Publication ¦ 帕布利凯申 ¦ pablikejszyn ¦ پبلیکیشن ¦ بابليكيشن ¦ паблікейшн
+Pull quote ¦ 普尔 夸特 ¦ pul kłot ¦ پل کوٹ ¦ بول كوت ¦ пул квот
+Purpose ¦ 珀珀斯 ¦ perpes ¦ پرپس ¦ بيربس ¦ пьорпес
+Pyramid ¦ 皮拉米德 ¦ pyramid ¦ پیرامڈ ¦ بيراميد ¦ піраміда
+RGB ¦ 阿尔吉比 ¦ ar dżi bi ¦ آر جی بی ¦ آر جي بي ¦ ар джі бі
+Radial array ¦ 雷迪亚尔 阿雷 ¦ rejdial arej ¦ ریڈیئل ارے ¦ راديال أري ¦ рейдіал арей
+Radial dimension ¦ 雷迪亚尔 迪门申 ¦ rejdial dajmenszyn ¦ ریڈیئل ڈائمینشن ¦ راديال دايمنشن ¦ рейдіал даймеошн
+Radius ¦ 雷迪亚斯 ¦ rejdjus ¦ ریڈیئس ¦ راديوس ¦ рейдіус
+Radius constraint ¦ 雷迪亚斯 肯斯特雷恩特 ¦ rejdjus konstrejnt ¦ ریڈیئس کنسٹرینٹ ¦ راديوس كونسترينت ¦ рейдіус констрейнт
+Rapid prototyping ¦ 拉皮德 普罗托泰平 ¦ rapid prototajping ¦ ریپڈ پروٹوٹائپنگ ¦ رابيد بروتوتايبينغ ¦ репід прототайпінг
+Raster graphic ¦ 拉斯特 格拉菲克 ¦ raster grafik ¦ ریسٹر گرافک ¦ راستر غرافيك ¦ растер графік
+Raster image ¦ 拉斯特 伊梅奇 ¦ raster imydż ¦ ریسٹر امیج ¦ راستر إيميج ¦ растер імідж
+Receding colour ¦ 里西丁 卡勒 ¦ risiding kalor ¦ ریسیڈنگ کلر ¦ ريسيدينغ كالر ¦ рісідінг калер
+Rectangle ¦ 莱克坦格尔 ¦ rektengl ¦ ریکٹینگل ¦ ركتانغل ¦ ректенґл
+Recycled material ¦ 里赛克尔德 马蒂里亚尔 ¦ risajkld matirial ¦ ری سائیکلڈ میٹیریل ¦ ريسايكلد ماتيريال ¦ рісайклд матіріал
+Reduction ¦ 里达克申 ¦ ridakszyn ¦ ریڈکشن ¦ ريداكشن ¦ рідакшн
+Reduction scale ¦ 里达克申 斯凯尔 ¦ ridakszyn skejl ¦ ریڈکشن اسکیل ¦ ريداكشن سكيل ¦ рідакшн скейл
+Reflection ¦ 里弗莱克申 ¦ riflekszyn ¦ ریفلیکشن ¦ ريفلكشن ¦ рефлекшн
+Registration mark ¦ 雷吉斯特雷申 马克 ¦ redżystrejszyn mark ¦ رجسٹریشن مارک ¦ ريجستريشن مارك ¦ реджістрейшн марк
+Regular chamfer ¦ 雷古勒 尚弗 ¦ regjuler szamfer ¦ ریگولر چیمفر ¦ ريغيولار شامفر ¦ регюлар чемфер
+Regular fillet ¦ 雷古勒 菲利特 ¦ regjuler filit ¦ ریگولر فلیٹ ¦ ريغيولار فيليت ¦ регюлар філіт
+Related orthographic views ¦ 里莱蒂德 奥索格拉菲克 维尤斯 ¦ rilejtyd ortografik wjuz ¦ ریلیٹڈ آرتھوگرافک ویوز ¦ ريليتد أورثوغرافيك فيوز ¦ рілейтід ортоґрафік в'юз
+Remote working ¦ 里莫特 沃金 ¦ rimout łerking ¦ ریموٹ ورکنگ ¦ ريموت ووركينغ ¦ рімоут воркінг
+Render ¦ 伦德 ¦ render ¦ رینڈر ¦ رندر ¦ рендер
+Rendering ¦ 伦德陵 ¦ renderyng ¦ رینڈرنگ ¦ رندرينغ ¦ рендерінг
+Rendering marker ¦ 伦德陵 马克 ¦ renderyng marker ¦ رینڈرنگ مارکر ¦ رندرينغ ماركر ¦ рендерінг маркер
+Repetitive strain injury (RSI) ¦ 里佩提提夫 斯特雷恩 因朱里（阿尔艾斯艾） ¦ repetytyw strejn indżuri ar es aj ¦ ریپیٹیٹو اسٹرین انجری (آر ایس آئی) ¦ ريبيتيتيف ستراين إنجري (آر إس آي) ¦ репетітів стрейн інджері (ар ес ай)
+Research ¦ 里瑟奇 ¦ risercz ¦ ریسرچ ¦ ريسيرتش ¦ рісерч
+Resolution ¦ 雷佐卢申 ¦ rezolusyn ¦ ریزولیوشن ¦ ريزوليوشن ¦ резолюшн
+Resolution independence ¦ 雷佐卢申 因迪彭登斯 ¦ rezolusyn independens ¦ ریزولیوشن انڈیپینڈنس ¦ ريزوليوشن إندبندنس ¦ резолюшн індипендінс
+Reverse text ¦ 里弗斯 泰克斯特 ¦ riwers tekst ¦ ریورس ٹیکسٹ ¦ ريفيرس تكست ¦ рівёрс текст
+Reversed type ¦ 里弗斯德 泰普 ¦ riwersd tajp ¦ ریورسڈ ٹائپ ¦ ريفيرسد تايب ¦ рівёрсд тайп
+Review ¦ 里维尤 ¦ riwju ¦ ریویو ¦ ريفيو ¦ рів'ю
+Revolution feature ¦ 雷沃卢申 菲彻 ¦ rewolusyn ficzer ¦ ریولیوشن فیچر ¦ ريفوليوشن فيتشر ¦ револьюшн фічер
+Revolve ¦ 里沃尔夫 ¦ riwolw ¦ ریوالو ¦ ريفولف ¦ рівольв
+Revolved section ¦ 里沃尔夫德 塞克申 ¦ riwolwd sekszyn ¦ ریوالوڈ سیکشن ¦ ريفولفد سكشن ¦ рівольвд секшн
+Revolved surface ¦ 里沃尔夫德 瑟费斯 ¦ riwolwd serfys ¦ ریوالوڈ سرفیس ¦ ريفولفد سيرفس ¦ рівольвд серфіс
+Rhythm ¦ 里兹姆 ¦ rytm ¦ رِدم ¦ ريذم ¦ рітм
+Right prism ¦ 莱特 普里兹姆 ¦ rajt pryzm ¦ رائٹ پرزم ¦ رايت بريزم ¦ райт пріз'м
+Risk ¦ 里斯克 ¦ rysk ¦ رسک ¦ ريسك ¦ ріск
+Risk assessment ¦ 里斯克 阿塞斯门特 ¦ rysk asesment ¦ رسک اسیسمنٹ ¦ ريسك أسسمنت ¦ ріск асесмент
+Rotate ¦ 罗泰特 ¦ routejt ¦ روٹیٹ ¦ روتيت ¦ роутейт
+Rotational constraint ¦ 罗泰申纳尔 肯斯特雷恩特 ¦ routejszynal konstrejnt ¦ روٹیشنل کنسٹرینٹ ¦ روتيشنال كونسترينت ¦ роутейшнл констрейнт
+Rule ¦ 鲁尔 ¦ rul ¦ رول ¦ رول ¦ рул
+Rule of thirds ¦ 鲁尔 奥夫 瑟兹 ¦ rul of serdz ¦ رول آف تھرڈز ¦ رول أوف ثيردز ¦ рул оф сьордз
+Ruled surface ¦ 鲁尔德 瑟费斯 ¦ ruld serfys ¦ رولڈ سرفیس ¦ رولد سيرفس ¦ рулд серфіс
+Ruler ¦ 鲁勒 ¦ ruler ¦ رولر ¦ رولر ¦ рулер
+Running dimensioning ¦ 兰宁 迪门申宁 ¦ raning dajmenszyning ¦ رننگ ڈائمینشننگ ¦ رانينغ دايمنشنينغ ¦ ранінг даймеошнінг
+Running headline ¦ 兰宁 黑德莱因 ¦ raning hedlajn ¦ رننگ ہیڈ لائن ¦ رانينغ هيدلاين ¦ ранінг гедлайн
+STEP ¦ 斯特普 ¦ step ¦ اسٹیپ ¦ ستيب ¦ степ
+STL file ¦ 艾斯提艾尔 法伊尔 ¦ es ti el fajl ¦ ایس ٹی ایل فائل ¦ إس تي إل فايل ¦ ес ті ел файл
+SVG ¦ 艾斯维吉 ¦ es wi dżi ¦ ایس وی جی ¦ إس في جي ¦ ес ві джі
+Safe working ¦ 赛弗 沃金 ¦ sejf łerking ¦ سیف ورکنگ ¦ سيف ووركينغ ¦ сейф воркінг
+Safe working practice ¦ 赛弗 沃金 普拉克提斯 ¦ sejf łerking praktys ¦ سیف ورکنگ پریکٹس ¦ سيف ووركينغ براكتيس ¦ сейф воркінг практіс
+Sans serif ¦ 桑斯 塞里夫 ¦ sans serif ¦ سینس سیرف ¦ سانس سيريف ¦ санс сериф
+Sans serif font ¦ 桑斯 塞里夫 方特 ¦ sans serif font ¦ سینس سیرف فونٹ ¦ سانس سيريف فونت ¦ санс сериф фонт
+Sans serif type ¦ 桑斯 塞里夫 泰普 ¦ sans serif tajp ¦ سینس سیرف ٹائپ ¦ سانس سيريف تايب ¦ санс сериф тайп
+Saturation ¦ 萨丘雷申 ¦ saczurejszyn ¦ سیچوریشن ¦ ساتشوريشن ¦ сечурейшн
+Scale ¦ 斯凯尔 ¦ skejl ¦ اسکیل ¦ سكيل ¦ скейл
+Scale rule ¦ 斯凯尔 鲁尔 ¦ skejl rul ¦ اسکیل رول ¦ سكيل رول ¦ скейл рул
+Scanner ¦ 斯坎纳 ¦ skaner ¦ اسکینر ¦ سكانر ¦ сканер
+Scene ¦ 西恩 ¦ sin ¦ سین ¦ سين ¦ сін
+Script font ¦ 斯克里普特 方特 ¦ skrypt font ¦ اسکرپٹ فونٹ ¦ سكريبت فونت ¦ скрипт фонт
+Section ¦ 塞克申 ¦ sekszyn ¦ سیکشن ¦ سكشن ¦ секшн
+Section hatching ¦ 塞克申 哈钦 ¦ sekszyn heczing ¦ سیکشن ہیچنگ ¦ سكشن هاتشينغ ¦ секшн гечінг
+Section symbol ¦ 塞克申 辛博尔 ¦ sekszyn symbol ¦ سیکشن سمبل ¦ سكشن سيمبول ¦ секшн сімбол
+Sectional shape ¦ 塞克肖纳尔 谢普 ¦ sekszynal szejp ¦ سیکشنل شیپ ¦ سكشنال شيب ¦ секшнл шейп
+Sectional view ¦ 塞克肖纳尔 维尤 ¦ sekszynal wju ¦ سیکشنل ویو ¦ سكشنال فيو ¦ секшнл в'ю
+Sectioned exploded view ¦ 塞克肖纳德 伊克斯普洛德 维尤 ¦ sekszynd iksploudyd wju ¦ سیکشنڈ ایکسپلوڈڈ ویو ¦ سكشند إكسبلوديد فيو ¦ секшнд іксплоудід в'ю
+Serif ¦ 塞里夫 ¦ serif ¦ سیرف ¦ سيريف ¦ сериф
+Serif font ¦ 塞里夫 方特 ¦ serif font ¦ سیرف فونٹ ¦ سيريف فونت ¦ сериф фонт
+Serif type ¦ 塞里夫 泰普 ¦ serif tajp ¦ سیرف ٹائپ ¦ سيريف تايب ¦ сериф тайп
+Set square ¦ 赛特 斯奎尔 ¦ set skłer ¦ سیٹ اسکوائر ¦ ست سكوير ¦ сет сквер
+Shade ¦ 谢德 ¦ szejd ¦ شیڈ ¦ شيد ¦ шейд

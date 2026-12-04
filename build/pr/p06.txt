@@ -1,0 +1,87 @@
+## Engineering Science
+Flexible coupling ¦ 弗莱克希博尔 卡普林 ¦ fleksybl kapling ¦ فلیکسیبل کپلنگ ¦ فليكسيبل كابلينغ ¦ флексібл каплінг
+Flowchart ¦ 弗洛查特 ¦ floucart ¦ فلو چارٹ ¦ فلوتشارت ¦ флоучарт
+Free-body diagram ¦ 弗里 博迪 戴亚格拉姆 ¦ fri bodi dajagram ¦ فری باڈی ڈائیاگرام ¦ فري بودي دايغرام ¦ фрі боді дайаґрем
+Gear ratio ¦ 吉尔 雷肖 ¦ gir rejszjo ¦ گیئر ریشیو ¦ غير ريشيو ¦ гір рейшіо
+Gravitational potential energy ¦ 格拉维塔申纳尔 波滕肖 埃纳吉 ¦ grawitejszynal potenszal energi ¦ گریویٹیشنل پوٹینشل انرجی ¦ غرافيتيشنال بوتنشال إنرجي ¦ гравітейшнл потеншл енерджі
+Hydraulic system ¦ 海德罗利克 西斯特姆 ¦ hajdrolik system ¦ ہائیڈرولک سسٹم ¦ هيدروليك سيستم ¦ гайдролік сістем
+Idler gear ¦ 艾德勒 吉尔 ¦ ajdler gir ¦ آئیڈلر گیئر ¦ آيدلر غير ¦ айдлер гір
+Infinite loop ¦ 因菲尼特 卢普 ¦ infinit lup ¦ انفینٹ لوپ ¦ إنفينيت لوب ¦ інфініт луп
+Input ¦ 因普特 ¦ input ¦ ان پٹ ¦ إنبوت ¦ інпут
+Input-process-output ¦ 因普特 普罗塞斯 奥特普特 ¦ input proces autput ¦ ان پٹ پروسیس آؤٹ پٹ ¦ إنبوت بروسس أوتبوت ¦ інпут процес аутпут
+Inverting amplifier ¦ 因弗廷 安普利法耶 ¦ inwerting amplifajer ¦ انورٹنگ ایمپلیفائر ¦ إنفرتينغ أمبليفاير ¦ інвертінг емпліфайєр
+Journal bearing ¦ 乔纳尔 贝陵 ¦ dżernal bering ¦ جرنل بیئرنگ ¦ جورنال بيرينغ ¦ джернал беарінг
+Kinetic energy ¦ 基内提克 埃纳吉 ¦ kinetyk energi ¦ کائنیٹک انرجی ¦ كينيتيك إنرجي ¦ кінетік енерджі
+Light-dependent resistor (LDR) ¦ 莱特 迪彭登特 里西斯特 ¦ lajt dipendent rezystor el di ar ¦ لائٹ ڈیپنڈنٹ ریزسٹر (ایل ڈی آر) ¦ لايت ديبندنت ريزستور (إل دي آر) ¦ лайт дипендент резистор (ел ді ар)
+Light-emitting diode (LED) ¦ 莱特 伊米廷 戴奥德 ¦ lajt imiting dajod el i di ¦ لائٹ ایمٹنگ ڈائیوڈ (ایل ای ڈی) ¦ لايت إميتينغ دايود (إل إي دي) ¦ лайт імітінг даюд (ел і ді)
+Logic gate ¦ 洛吉克 盖特 ¦ lodżik gejt ¦ لاجک گیٹ ¦ لوجيك غيت ¦ лоджік гейт
+MOSFET ¦ 莫斯费特 ¦ mosfet ¦ ماس فیٹ ¦ موسفيت ¦ мосфет
+Mechanical advantage ¦ 梅卡尼卡尔 阿德万提奇 ¦ mekanikal edwantydż ¦ میکینیکل ایڈوانٹیج ¦ ميكانيكال أدفانتيج ¦ механікл едвантідж
+Member force ¦ 门伯 福斯 ¦ member fors ¦ ممبر فورس ¦ ممبر فورس ¦ мембер форс
+Microcontroller ¦ 麦克罗肯特罗勒 ¦ mikrokontroler ¦ مائیکرو کنٹرولر ¦ ميكروكونترولر ¦ мікроконтролер
+Moment ¦ 莫门特 ¦ moment ¦ مومنٹ ¦ مومنت ¦ моумент
+N-channel enhancement MOSFET ¦ 恩 钱奈尔 因汉斯门特 莫斯费特 ¦ en czenel enhansment mosfet ¦ این چینل انہانسمنٹ ماس فیٹ ¦ إن تشانل إنهانسمنت موسفيت ¦ ен ченел енгенсмент мосфет
+NAND equivalent ¦ 南德 伊奎瓦伦特 ¦ nand ikłiwalent ¦ نینڈ ایکوئی ویلنٹ ¦ ناند إكويفالنت ¦ нанд іквівалент
+NAND gate ¦ 南德 盖特 ¦ nand gejt ¦ نینڈ گیٹ ¦ ناند غيت ¦ нанд гейт
+Negative feedback ¦ 内加提夫 菲德巴克 ¦ negatyw fidbak ¦ نیگیٹو فیڈ بیک ¦ نيغاتيف فيدباك ¦ неґатів фідбек
+Neutral axis ¦ 纽特拉尔 阿克西斯 ¦ njutral aksys ¦ نیوٹرل ایکسس ¦ نيوترال أكسيس ¦ ньютрал ексіс
+Nodal analysis ¦ 诺达尔 阿纳利西斯 ¦ noudal analysys ¦ نوڈل اینالیسس ¦ نودال أناليسيس ¦ ноудл аналісіс
+Non-inverting amplifier ¦ 农 因弗廷 安普利法耶 ¦ non inwerting amplifajer ¦ نان انورٹنگ ایمپلیفائر ¦ نون إنفرتينغ أمبليفاير ¦ нон інвертінг емпліфайєр
+Npn transistor ¦ 恩皮恩 特兰西斯特 ¦ en pi en tranzystor ¦ این پی این ٹرانزسٹر ¦ إن بي إن ترانزستور ¦ ен пі ен транзистор
+Open-loop control ¦ 奥彭 卢普 肯特罗尔 ¦ open lup kontrol ¦ اوپن لوپ کنٹرول ¦ أوبن لوب كونترول ¦ оупен луп контрол
+Operational amplifier ¦ 奥普雷申纳尔 安普利法耶 ¦ operejszynal amplifajer ¦ آپریشنل ایمپلیفائر ¦ أوبريشنال أمبليفاير ¦ оперейшнл емпліфайєр
+Output ¦ 奥特普特 ¦ autput ¦ آؤٹ پٹ ¦ أوتبوت ¦ аутпут
+Pawl and ratchet ¦ 保尔 安德 拉切特 ¦ pol end raczet ¦ پال اینڈ ریچٹ ¦ بول أند راتشت ¦ пол енд рачет
+Pin-jointed framework ¦ 品 乔因蒂德 弗雷姆沃克 ¦ pin dżojntyd frejmłerk ¦ پن جوائنٹڈ فریم ورک ¦ بن جوينتد فريموورك ¦ пін джойнтід фреймворк
+Pneumatic system ¦ 纽马蒂克 西斯特姆 ¦ njumatyk system ¦ نیومیٹک سسٹم ¦ نيوماتيك سيستم ¦ ньюматік сістем
+Point load ¦ 波因特 洛德 ¦ pojnt loud ¦ پوائنٹ لوڈ ¦ بوينت لود ¦ пойнт лоуд
+Power ¦ 鲍尔 ¦ pałer ¦ پاور ¦ باور ¦ пауер
+Process ¦ 普罗塞斯 ¦ proces ¦ پروسیس ¦ بروسس ¦ процес
+Proportional control ¦ 普罗波肖纳尔 肯特罗尔 ¦ proporszynal kontrol ¦ پروپورشنل کنٹرول ¦ بروبورشنال كونترول ¦ пропоршнл контрол
+Pulse-width modulation (PWM) ¦ 帕尔斯 维德斯 莫杜莱申（皮达布留艾姆） ¦ pals łidf modulejszyn pi dabliu em ¦ پلس وڈتھ ماڈیولیشن (پی ڈبلیو ایم) ¦ بلس ويدث موديوليشن (بي دبليو إم) ¦ палс відс модулейшн (пі даблю ем)
+Rack and pinion ¦ 拉克 安德 皮尼恩 ¦ rak end pinion ¦ ریک اینڈ پنین ¦ راك أند بينيون ¦ рек енд піньйон
+Radial bearing ¦ 雷迪亚尔 贝陵 ¦ rejdial bering ¦ ریڈیئل بیئرنگ ¦ راديال بيرينغ ¦ рейдіал беарінг
+Reaction force ¦ 里阿克申 福斯 ¦ riakszyn fors ¦ ری ایکشن فورس ¦ ريأكشن فورس ¦ ріакшн форс
+Relay ¦ 里蕾 ¦ rilej ¦ ریلے ¦ ريلاي ¦ ріле
+Resistance ¦ 里西斯坦斯 ¦ rezystans ¦ ریزسٹنس ¦ ريزستانس ¦ резістенс
+Resultant force ¦ 里祖尔坦特 福斯 ¦ rizaltant fors ¦ ریزلٹنٹ فورس ¦ ريزولتانت فورس ¦ різалтант форс
+Rigid coupling ¦ 里吉德 卡普林 ¦ rydżyd kapling ¦ رجڈ کپلنگ ¦ ريجيد كابلينغ ¦ ріджід каплінг
+Sankey diagram ¦ 桑基 戴亚格拉姆 ¦ senki dajagram ¦ سینکی ڈائیاگرام ¦ سانكي دايغرام ¦ сенкі дайаґрем
+Saturation (Transistor / Op-amp) ¦ 萨丘雷申 ¦ saczurejszyn ¦ سیچوریشن (ٹرانزسٹر / اوپ ایمپ) ¦ ساتشوريشن (ترانزستور / أوب أمب) ¦ сечурейшн (транзистор / оп-амп)
+Second moment of area ¦ 塞肯德 莫门特 奥夫 埃里亚 ¦ sekend moment of eria ¦ سیکنڈ مومنٹ آف ایریا ¦ سيكند مومنت أوف إيريا ¦ секенд моумент оф еріа
+Sensor ¦ 森瑟 ¦ senser ¦ سینسر ¦ سنسور ¦ сенсор
+Shear force ¦ 希尔 福斯 ¦ szir fors ¦ شیئر فورس ¦ شير فورس ¦ шир форс
+Shear stress ¦ 希尔 斯特雷斯 ¦ szir stres ¦ شیئر اسٹریس ¦ شير ستريس ¦ шир стрес
+Shuttle valve (OR gate) ¦ 沙特尔 阀（奥尔 盖特） ¦ szatl walw or gejt ¦ شٹل والو (آر گیٹ) ¦ شاتل فالف (أور غيت) ¦ шатл вейлв (ор гейт)
+Single-acting cylinder ¦ 辛格尔 阿克廷 西林德 ¦ syngl akting sylinder ¦ سنگل ایکٹنگ سلنڈر ¦ سينغل أكتينغ سيليندر ¦ сінґл актінг сіліндер
+Solenoid valve ¦ 索莱诺伊德 阀 ¦ solenojd walw ¦ سولینائیڈ والو ¦ سولينويد فالف ¦ соленойд вейлв
+Specific heat capacity ¦ 斯佩西菲克 希特 卡帕西提 ¦ spesyfik hit kapasiti ¦ اسپیسیفک ہیٹ کیپیسٹی ¦ سبيسيفيك هيت كاباسيتي ¦ спесифік гіт капесіті
+Strain ¦ 斯特雷恩 ¦ strejn ¦ اسٹرین ¦ ستراين ¦ стрейн
+Stress ¦ 斯特雷斯 ¦ stres ¦ اسٹریس ¦ ستريس ¦ стрес
+Subroutine ¦ 萨布鲁廷 ¦ sabrutyn ¦ سب روٹین ¦ ساب روتين ¦ сабрутін
+Subsystem ¦ 萨布西斯特姆 ¦ sabsystem ¦ سب سسٹم ¦ ساب سيستم ¦ сабсістем
+Summing amplifier ¦ 萨明 安普利法耶 ¦ saming amplifajer ¦ سمنگ ایمپلیفائر ¦ سامينغ أمبليفاير ¦ саммінг емпліфайєр
+System ¦ 西斯特姆 ¦ system ¦ سسٹم ¦ سيستم ¦ сістем
+Tensile member ¦ 坦赛尔 门伯 ¦ tensajl member ¦ ٹینسائل ممبر ¦ تنسايل ممبر ¦ тенсайл мембер
+Tension ¦ 坦申 ¦ tenszyn ¦ ٹینشن ¦ تنشن ¦ теншн
+Thermistor ¦ 瑟米斯特 ¦ sermistor ¦ تھرمسٹر ¦ ثيرمستور ¦ термістор
+Thrust bearing ¦ 斯拉斯特 贝陵 ¦ srast bering ¦ تھرسٹ بیئرنگ ¦ ثراست بيرينغ ¦ траст беарінг
+Time delay ¦ 泰姆 迪雷 ¦ tajm dilej ¦ ٹائم ڈیلے ¦ تايم ديلاي ¦ тайм ділей
+Torque ¦ 托克 ¦ tork ¦ ٹارک ¦ تورك ¦ торк
+Transducer ¦ 特兰斯杜塞 ¦ transdjuser ¦ ٹرانسڈیوسر ¦ ترانسديوسر ¦ трансдьюсер
+Truth table ¦ 特鲁斯 特贝尔 ¦ truf tejbl ¦ ٹروتھ ٹیبل ¦ ترووث تيبل ¦ трус тейбл
+Two-state feedback ¦ 图 斯泰特 菲德巴克 ¦ tu stejt fidbak ¦ ٹو اسٹیٹ فیڈ بیک ¦ تو ستيت فيدباك ¦ ту стейт фідбек
+Ultimate tensile strength (UTS) ¦ 阿尔提米特 坦赛尔 斯特伦斯 ¦ altymat tensajl strenf ju ti es ¦ الٹیمیٹ ٹینسائل اسٹرینتھ (یو ٹی ایس) ¦ ألتيميت تنسايل سترينث (يو تي إس) ¦ алтімет тенсайл стренс (ю ті ес)
+Unidirectional restrictor ¦ 尤尼戴雷克肖纳尔 里斯特里克特 ¦ junidajrekszynal ristryktor ¦ یونی ڈائریکشنل ریسٹرکٹر ¦ يونيديركشنال ريستريكتور ¦ юнідайрекшнл рестріктор
+Uniformly distributed load ¦ 尤尼福姆利 迪斯特里比尤提德 洛德 ¦ juniformli dystrybjutyd loud ¦ یونیفارملی ڈسٹری بیوٹڈ لوڈ ¦ يونيفورملي ديستريبيوتد لود ¦ юніформлі дістрібьютід лоуд
+Useful energy output ¦ 尤斯福尔 埃纳吉 奥特普特 ¦ jusful energi autput ¦ یوزفل انرجی آؤٹ پٹ ¦ يوسفل إنرجي أوتبوت ¦ юзфул енерджі аутпут
+Variable resistor ¦ 维里亚博尔 里西斯特 ¦ werjabl rezystor ¦ ویری ایبل ریزسٹر ¦ فارياببل ريزستور ¦ веріабл резистор
+Velocity ratio ¦ 维洛西提 雷肖 ¦ welositi rejszjo ¦ ویلاسٹی ریشیو ¦ فيلوسيتي ريشيو ¦ велосіті рейшіо
+Voltage ¦ 沃尔特奇 ¦ woltydż ¦ وولٹیج ¦ فولتيج ¦ вольтідж
+Voltage divider ¦ 沃尔特奇 迪外德 ¦ woltydż dywajder ¦ وولٹیج ڈیوائیڈر ¦ فولتيج ديفايدر ¦ вольтідж дівайдер
+Voltage follower ¦ 沃尔特奇 弗洛尔 ¦ woltydż folołer ¦ وولٹیج فالوور ¦ فولتيج فولور ¦ вольтідж фолоуер
+Work done ¦ 沃克 当 ¦ łerk dan ¦ ورک ڈن ¦ وورك دان ¦ ворк дан
+Worm and nut ¦ 沃姆 安德 纳特 ¦ łorm end nat ¦ ورم اینڈ نٹ ¦ وورم أند نات ¦ ворм енд нат
+Worm and wheel ¦ 沃姆 安德 惠尔 ¦ łorm end łil ¦ ورم اینڈ وہیل ¦ وورم أند ويل ¦ ворм енд віл
+Yield stress ¦ 耶尔德 斯特雷斯 ¦ jild stres ¦ ییلڈ اسٹریس ¦ ييلد ستريس ¦ їлд стрес
+Young's modulus ¦ 扬斯 莫杜勒斯 ¦ jangs modulus ¦ ینگز موڈیولس ¦ يانغز موديولس ¦ янґз модулус

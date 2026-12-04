@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Radial dimension",
+"fr": {
+"t": "Cote de rayon",
+"s": "Une cote qui indique le rayon d'un arc ou d'un cercle.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La cote de rayon est R10."
+}
+},
+{
+"k": "Graphic Communication|Radius",
+"fr": {
+"t": "Rayon",
+"s": "La distance entre le centre d'un cercle et son bord. C'est la moitié du diamètre.",
+"e": "En anglais courant : même sens.",
+"x": "Le rayon du cercle est de 15 mm."
+}
+},
+{
+"k": "Graphic Communication|Radius constraint",
+"fr": {
+"t": "Contrainte de rayon",
+"s": "Une dimension d'esquisse qui fixe le rayon d'un arc ou d'un cercle.",
+"e": "En anglais courant : « constraint » veut dire une limite.",
+"x": "Appliquer une contrainte de rayon de 10 mm à l'arc."
+}
+},
+{
+"k": "Graphic Communication|Rapid prototyping",
+"fr": {
+"t": "Prototypage rapide",
+"s": "Fabrication rapide d'un prototype physique directement à partir d'un modèle CAO 3D, le plus souvent par impression 3D.",
+"e": "En anglais courant : ce n'est pas une expression courante. Un « prototype » est un premier modèle d'essai.",
+"x": "Utiliser le prototypage rapide pour imprimer un modèle de la poignée."
+}
+},
+{
+"k": "Graphic Communication|Raster graphic",
+"fr": {
+"t": "Graphique matriciel",
+"s": "Une image formée d'une grille de pixels. Elle peut paraître en blocs si elle est trop agrandie.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Une photographie est un graphique matriciel."
+}
+},
+{
+"k": "Graphic Communication|Raster image",
+"fr": {
+"t": "Image matricielle",
+"s": "Une image formée d'une grille de petits carrés appelés pixels. Elle devient floue si elle est trop agrandie.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Une photographie est une image matricielle."
+}
+},
+{
+"k": "Graphic Communication|Receding colour",
+"fr": {
+"t": "Couleur reculante",
+"s": "Une couleur froide, comme le bleu, qui semble s'éloigner de l'observateur.",
+"e": "En anglais courant : « to recede » veut dire reculer ou s'éloigner.",
+"x": "Les collines bleues paraissent lointaines parce que le bleu est une couleur reculante."
+}
+},
+{
+"k": "Graphic Communication|Rectangle",
+"fr": {
+"t": "Rectangle",
+"s": "Une forme à quatre côtés avec quatre angles droits. Les côtés opposés ont la même longueur.",
+"e": "En anglais courant : même sens.",
+"x": "Dessiner un rectangle de 40 mm de large et de 20 mm de haut."
+}
+},
+{
+"k": "Graphic Communication|Recycled material",
+"fr": {
+"t": "Matériau recyclé",
+"s": "Du papier, du carton ou du plastique fabriqué à partir de déchets qui ont été retraités.",
+"e": "En anglais courant : même sens.",
+"x": "L'emballage est fait de carton recyclé."
+}
+},
+{
+"k": "Graphic Communication|Reduction",
+"fr": {
+"t": "Réduction",
+"s": "Dessiner un grand objet plus petit que sa taille réelle, par exemple à l'échelle 1:50.",
+"e": "En anglais courant : « reduction » veut dire rendre quelque chose plus petit.",
+"x": "La maison est dessinée en réduction à l'échelle 1:100."
+}
+},
+{
+"k": "Graphic Communication|Reduction scale",
+"fr": {
+"t": "Échelle de réduction",
+"s": "Une échelle qui montre l'objet plus petit que sa taille réelle, comme 1:50.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Une échelle de 1:50 est une échelle de réduction."
+}
+},
+{
+"k": "Graphic Communication|Reflection",
+"fr": {
+"t": "Reflet",
+"s": "La lumière qui rebondit sur une surface brillante, ce qui permet de voir les objets autour.",
+"e": "En anglais courant : « reflection » veut dire une image dans un miroir, ou une réflexion sérieuse.",
+"x": "Le reflet de la fenêtre est visible sur la surface du métal."
+}
+},
+{
+"k": "Graphic Communication|Registration mark",
+"fr": {
+"t": "Croix de repérage",
+"s": "Une petite cible en forme de croix imprimée en dehors de la zone de la page. L'imprimeur s'en sert pour aligner exactement chaque couleur. Elle disparaît quand le papier est rogné.",
+"e": "En anglais courant : « registration » veut dire une inscription, par exemple à une école ou pour une voiture.",
+"x": "Les croix de repérage aident l'imprimeur à aligner les quatre couleurs."
+}
+},
+{
+"k": "Graphic Communication|Regular chamfer",
+"fr": {
+"t": "Chanfrein régulier",
+"s": "Un bord incliné standard à 45 degrés, de même dimension des deux côtés.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un chanfrein régulier de 2 mm est appliqué sur l'arête."
+}
+},
+{
+"k": "Graphic Communication|Regular fillet",
+"fr": {
+"t": "Congé régulier",
+"s": "Un bord arrondi avec le même rayon sur toute sa longueur.",
+"e": "En anglais courant : « fillet » veut dire un morceau de poisson ou de viande sans os.",
+"x": "Le congé régulier a un rayon constant de 4 mm."
+}
+},
+{
+"k": "Graphic Communication|Related orthographic views",
+"fr": {
+"t": "Vues orthogonales associées",
+"s": "Deux vues ou plus, comme l'élévation, le plan et l'élévation latérale, alignées entre elles.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "L'élévation et le plan sont des vues orthogonales associées."
+}
+},
+{
+"k": "Graphic Communication|Remote working",
+"fr": {
+"t": "Travail à distance",
+"s": "Travailler sur un projet depuis un autre lieu, avec le stockage en ligne et la communication en ligne.",
+"e": "En anglais courant : « remote » peut vouloir dire loin.",
+"x": "Le travail à distance permet à deux dessinateurs de partager un fichier CAO."
+}
+},
+{
+"k": "Graphic Communication|Render",
+"fr": {
+"t": "Rendu 3D",
+"s": "Une image réaliste créée par l'ordinateur à partir d'un modèle 3D. Le logiciel ajoute la couleur, les matières, la lumière et les ombres pour que l'image ressemble à une photo.",
+"e": "En anglais courant : « to render » veut dire faire devenir quelque chose d'une certaine façon, ou recouvrir un mur de ciment.",
+"x": "Le dessinateur fait le rendu 3D du modèle de la chaise avec une matière bois et la lumière d'une fenêtre pour le montrer à un client."
+}
+},
+{
+"k": "Graphic Communication|Rendering",
+"fr": {
+"t": "Rendu",
+"s": "Ajouter des tons, de la couleur, des reflets et des ombres à un dessin pour montrer la forme, la matière ou la surface.",
+"e": "En anglais courant : « to render » veut dire donner, ou recouvrir un mur de ciment.",
+"x": "Le rendu donne au cylindre un aspect arrondi."
+}
+},
+{
+"k": "Graphic Communication|Rendering marker",
+"fr": {
+"t": "Marqueur de rendu",
+"s": "Un stylo professionnel, souvent à base d'alcool, qui sert à faire des couches de couleur et de ton bien lisses.",
+"e": "En anglais courant : « to render » veut dire donner, ou recouvrir un mur.",
+"x": "Utiliser un marqueur de rendu pour colorier le côté de la bouteille."
+}
+},
+{
+"k": "Graphic Communication|Repetitive strain injury (RSI)",
+"fr": {
+"t": "Troubles musculosquelettiques (TMS)",
+"s": "Une douleur ou une lésion des mains, des poignets ou des bras causée par le même mouvement répété de nombreuses fois, par exemple en utilisant une souris.",
+"e": "En anglais courant : même sens : un problème de santé dû à un mouvement répété. En anglais, on dit « RSI ».",
+"x": "Faire des pauses régulières pour éviter les troubles musculosquelettiques."
+}
+},
+{
+"k": "Graphic Communication|Research",
+"fr": {
+"t": "Recherche",
+"s": "Trouver des faits sur les utilisateurs, l'ergonomie, les matériaux et des graphiques semblables pour aider la conception.",
+"e": "En anglais courant : même sens.",
+"x": "La recherche a montré que les utilisateurs préfèrent les gros caractères."
+}
+},
+{
+"k": "Graphic Communication|Resolution",
+"fr": {
+"t": "Résolution",
+"s": "La quantité de détails d'une image. Elle se mesure en pixels, ou en pixels par pouce.",
+"e": "En anglais courant : « resolution » veut dire une décision, ou la solution d'un problème.",
+"x": "Une image à haute résolution est nette quand elle est imprimée."
+}
+},
+{
+"k": "Graphic Communication|Resolution independence",
+"fr": {
+"t": "Indépendance de la résolution",
+"s": "La capacité d'un dessin vectoriel à être agrandi ou réduit sans paraître en blocs.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un logo a l'indépendance de la résolution parce que c'est un graphique vectoriel."
+}
+},
+{
+"k": "Graphic Communication|Reverse text",
+"fr": {
+"t": "Texte inversé",
+"s": "Un texte blanc ou clair sur un fond sombre, au lieu d'un texte sombre sur un fond clair. Les blancs et les noirs sont échangés.",
+"e": "En anglais courant : « reverse » veut dire aller en arrière.",
+"x": "Utiliser un texte inversé pour le titre sur le panneau bleu foncé."
+}
+},
+{
+"k": "Graphic Communication|Reversed type",
+"fr": {
+"t": "Caractères inversés",
+"s": "Des caractères blancs ou clairs sur un fond sombre, au lieu de caractères sombres sur un fond clair. Les blancs et les noirs sont échangés.",
+"e": "En anglais courant : « reversed » veut dire aller en arrière.",
+"x": "Le titre est en réserve dans la bannière noire, donc les lettres sont blanches."
+}
+},
+{
+"k": "Graphic Communication|Review",
+"fr": {
+"t": "Révision",
+"s": "Vérifier un dessin ou une mise en page pendant le travail pour trouver les erreurs et contrôler que le cahier des charges est respecté.",
+"e": "En anglais courant : même sens : regarder de nouveau.",
+"x": "Réviser la mise en page et vérifier que chaque élément du cahier des charges est présent."
+}
+},
+{
+"k": "Graphic Communication|Revolution feature",
+"fr": {
+"t": "Fonction de révolution",
+"s": "Une fonction CAO créée en faisant tourner un profil autour d'un axe pour obtenir un solide ou une surface.",
+"e": "En anglais courant : ce n'est pas une expression courante. « revolution » peut vouloir dire un grand changement ou un tour complet.",
+"x": "Utiliser une fonction de révolution pour créer une bouteille ronde à partir d'un profil."
+}
+},
+{
+"k": "Graphic Communication|Revolve",
+"fr": {
+"t": "Révolution",
+"s": "Une opération CAO qui fait tourner un profil autour d'un axe pour créer une forme 3D.",
+"e": "En anglais courant : « to revolve » veut dire tourner en rond.",
+"x": "Faire une révolution du demi-profil de 360 degrés pour créer un bol."
+}
+},
+{
+"k": "Graphic Communication|Revolved section",
+"fr": {
+"t": "Section rabattue",
+"s": "Une coupe où la forme coupée est tournée de 90 degrés dans le plan du dessin, et dessinée sur la vue.",
+"e": "En anglais courant : « to revolve » veut dire tourner en rond.",
+"x": "Une section rabattue montre la forme du rayon de la roue."
+}
+},
+{
+"k": "Graphic Communication|Revolved surface",
+"fr": {
+"t": "Surface de révolution",
+"s": "Une surface créée en faisant tourner une courbe autour d'un axe.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Un vase a une surface de révolution."
+}
+},
+{
+"k": "Graphic Communication|RGB",
+"fr": {
+"t": "RVB",
+"s": "La lumière rouge, verte et bleue utilisée sur les écrans. Le mélange des trois lumières donne du blanc.",
+"e": "En anglais courant : ce n'est pas un mot courant. On le prononce en disant chaque lettre en anglais (RGB).",
+"x": "Utiliser le RVB pour un site web et le CMJN pour l'impression."
+}
+},
+{
+"k": "Graphic Communication|Rhythm",
+"fr": {
+"t": "Rythme",
+"s": "La répétition d'éléments, comme des lignes, des formes ou des couleurs, selon un motif régulier ou changeant. Elle guide le regard sur la page.",
+"e": "En anglais courant : « rhythm » veut dire le rythme en musique.",
+"x": "Répéter le même cercle sur une ligne crée un rythme."
+}
+},
+{
+"k": "Graphic Communication|Right prism",
+"fr": {
+"t": "Prisme droit",
+"s": "Un prisme dont les côtés sont à 90 degrés par rapport à ses faces du haut et du bas.",
+"e": "En anglais courant : « right » peut aussi vouloir dire correct.",
+"x": "Une boîte est un prisme droit."
+}
+},
+{
+"k": "Graphic Communication|Risk",
+"fr": {
+"t": "Risque",
+"s": "La probabilité qu'un danger cause un dommage, et la gravité de ce dommage.",
+"e": "En anglais courant : même sens : une chance que quelque chose de mauvais arrive.",
+"x": "Le risque de trébucher sur le câble est élevé."
+}
+},
+{
+"k": "Graphic Communication|Risk assessment",
+"fr": {
+"t": "Évaluation des risques",
+"s": "Chercher les dangers, décider de l'importance du risque et décider comment le réduire avant de commencer le travail.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "L'évaluation des risques indique de porter des lunettes de protection pour couper."
+}
+},
+{
+"k": "Graphic Communication|Rotate",
+"fr": {
+"t": "Faire pivoter",
+"s": "Tourner un objet, un modèle ou une vue autour d'un point central ou d'un axe selon un angle.",
+"e": "En anglais courant : même sens : tourner.",
+"x": "Faire pivoter la forme de 90 degrés."
+}
+},
+{
+"k": "Graphic Communication|Rule",
+"fr": {
+"t": "Filet",
+"s": "Une ligne ajoutée à une page. Son épaisseur se mesure en points.",
+"e": "En anglais courant : « rule » veut dire une consigne sur ce qu'on doit faire ou ne pas faire.",
+"x": "Ajouter un filet de 1 pt sous le titre."
+}
+},
+{
+"k": "Graphic Communication|Rule of thirds",
+"fr": {
+"t": "Règle des tiers",
+"s": "Diviser une mise en page en neuf parties égales avec deux lignes horizontales et deux lignes verticales. Les éléments importants se placent aux croisements des lignes.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Placer le sujet principal de la photographie à l'endroit où deux lignes des tiers se croisent."
+}
+},
+{
+"k": "Graphic Communication|Ruled surface",
+"fr": {
+"t": "Surface réglée",
+"s": "Une surface créée par des lignes droites qui relient des points correspondants de deux courbes ou de deux arêtes.",
+"e": "En anglais courant : ce n'est pas une expression courante. En anglais, « ruled » ne veut pas dire tracé à la règle ici.",
+"x": "Une surface réglée relie la courbe du haut à la courbe du bas avec des lignes droites."
+}
+},
+{
+"k": "Graphic Communication|Ruler",
+"fr": {
+"t": "Règle",
+"s": "Un outil de mesure droit, gradué en millimètres, qui sert à mesurer des longueurs et à tracer des lignes droites.",
+"e": "En anglais courant : « ruler » veut dire un roi ou une reine.",
+"x": "Utiliser une règle pour mesurer la ligne."
+}
+},
+{
+"k": "Graphic Communication|Running dimensioning",
+"fr": {
+"t": "Cotation cumulée",
+"s": "Une façon courte de coter où toutes les mesures partent d'un même point de départ et sont écrites sur une seule ligne.",
+"e": "En anglais courant : « running » veut dire courir.",
+"x": "La cotation cumulée économise de la place sur le dessin."
+}
+},
+{
+"k": "Graphic Communication|Running headline",
+"fr": {
+"t": "Titre courant",
+"s": "Une ligne de texte répétée dans la marge du haut de chaque page, ou d'une page sur deux.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le titre courant indique le nom du livre en haut de chaque page."
+}
+},
+{
+"k": "Graphic Communication|Safe working",
+"fr": {
+"t": "Travail en sécurité",
+"s": "Suivre les règles de sécurité dans un studio ou un atelier pour éviter les accidents ou les blessures.",
+"e": "En anglais courant : même sens.",
+"x": "Travailler en sécurité, c'est aussi régler son siège et faire des pauses loin de l'écran."
+}
+},
+{
+"k": "Graphic Communication|Safe working practice",
+"fr": {
+"t": "Bonnes pratiques de sécurité au travail",
+"s": "Des habitudes de sécurité, comme régler la hauteur de l'écran, faire des pauses et utiliser une règle de sécurité pour couper.",
+"e": "En anglais courant : même sens.",
+"x": "Couper le papier sur un tapis pour respecter les bonnes pratiques de sécurité au travail."
+}
+},
+{
+"k": "Graphic Communication|Sans serif",
+"fr": {
+"t": "Sans empattement",
+"s": "Des caractères sans empattements, donc les extrémités des lettres sont simples. Arial et Helvetica sont des polices sans empattement.",
+"e": "En anglais courant : « sans » n'est pas un mot anglais. Il vient du français et veut dire « sans ».",
+"x": "Utiliser une police sans empattement pour le titre parce qu'elle est claire et simple."
+}
+},
+{
+"k": "Graphic Communication|Sans serif font",
+"fr": {
+"t": "Police sans empattement",
+"s": "Une police sans empattements, donc les extrémités des lettres sont simples. Arial est une police sans empattement.",
+"e": "En anglais courant : « sans » n'est pas un mot anglais. Il vient du français et veut dire « sans ».",
+"x": "Utiliser une police sans empattement pour le titre."
+}
+},
+{
+"k": "Graphic Communication|Sans serif type",
+"fr": {
+"t": "Caractères sans empattement",
+"s": "Des caractères sans empattements, donc les extrémités des lettres sont simples. Arial et Helvetica sont des polices sans empattement.",
+"e": "En anglais courant : « sans » n'est pas un mot anglais. Il vient du français et veut dire « sans ».",
+"x": "Les caractères sans empattement sont faciles à lire sur un écran."
+}
+},
+{
+"k": "Graphic Communication|Saturation",
+"fr": {
+"t": "Saturation",
+"s": "L'intensité et l'éclat d'une couleur. Une couleur très saturée est vive et pure. Une couleur peu saturée paraît terne et grise.",
+"e": "En anglais courant : « saturated » veut dire complètement mouillé.",
+"x": "Un panneau routier rouge a une forte saturation. Une brique rouge délavée a une faible saturation."
+}
+},
+{
+"k": "Graphic Communication|Scale",
+"fr": {
+"t": "Échelle",
+"s": "Un rapport qui indique la taille du dessin par rapport à l'objet réel. Une échelle de 1:2 veut dire que le dessin est la moitié de la taille réelle.",
+"e": "En anglais courant : « scale » veut dire une balance pour peser, ou la peau d'un poisson.",
+"x": "Une pièce mesure 100 mm de long dans la réalité. Elle est dessinée avec 50 mm de long, donc l'échelle est de 1:2."
+}
+},
+{
+"k": "Graphic Communication|Scale rule",
+"fr": {
+"t": "Règle à échelles",
+"s": "Une règle spéciale avec plusieurs échelles, comme 1:20 ou 1:50, pour mesurer des dessins à ces échelles.",
+"e": "En anglais courant : « scale » peut vouloir dire la peau d'un poisson.",
+"x": "Utiliser une règle à échelles pour mesurer le plan à 1:50."
+}
+},
+{
+"k": "Graphic Communication|Scanner",
+"fr": {
+"t": "Scanner",
+"s": "Un appareil qui transforme un dessin sur papier, un croquis ou une photographie en fichier numérique.",
+"e": "En anglais courant : même sens.",
+"x": "Utiliser un scanner pour mettre le dessin à la main sur l'ordinateur."
+}
+},
+{
+"k": "Graphic Communication|Scene",
+"fr": {
+"t": "Scène",
+"s": "Tout l'environnement 3D d'un rendu, avec le modèle, le sol, l'arrière-plan, les matières, les lumières et la caméra.",
+"e": "En anglais courant : « scene » veut dire une partie d'un film ou d'une pièce de théâtre, ou un lieu où quelque chose s'est passé.",
+"x": "Placer le modèle dans une scène avec un arrière-plan blanc uni."
+}
+},
+{
+"k": "Graphic Communication|Script font",
+"fr": {
+"t": "Police script",
+"s": "Une police qui ressemble à de l'écriture à la main avec les lettres liées.",
+"e": "En anglais courant : « script » veut dire le texte écrit d'une pièce de théâtre ou d'un film.",
+"x": "Une police script sur une invitation est élégante, mais elle est difficile à lire dans de longs paragraphes."
+}
+},
+{
+"k": "Graphic Communication|Section",
+"fr": {
+"t": "Coupe",
+"s": "Un dessin qui montre l'intérieur d'un objet, comme si un plan de coupe l'avait traversé. Une ligne sur la vue principale indique où se trouve le plan de coupe.",
+"e": "En anglais courant : « section » veut dire une partie de quelque chose de plus grand, comme une section d'un livre.",
+"x": "Une coupe d'une tasse montre l'épaisseur des parois et le vide à l'intérieur."
+}
+},
+{
+"k": "Graphic Communication|Section hatching",
+"fr": {
+"t": "Hachures de coupe",
+"s": "De fines lignes tracées à 45 degrés sur une coupe. Elles montrent la matière que le plan de coupe a traversée.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Les hachures de coupe remplissent la surface coupée."
+}
+},
+{
+"k": "Graphic Communication|Section symbol",
+"fr": {
+"t": "Symbole de coupe",
+"s": "Les flèches et les lettres, comme A-A, aux extrémités d'une ligne de plan de coupe. Elles indiquent où se trouve la coupe et dans quelle direction regarder.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le symbole de coupe A-A indique où se trouve le plan de coupe."
+}
+},
+{
+"k": "Graphic Communication|Sectional view",
+"fr": {
+"t": "Vue en coupe",
+"s": "Une vue qui montre l'intérieur d'un objet comme s'il avait été coupé par un plan de coupe.",
+"e": "En anglais courant : « section » veut dire une partie de quelque chose.",
+"x": "La vue en coupe montre l'épaisseur des parois."
+}
+},
+{
+"k": "Graphic Communication|Sectioned exploded view",
+"fr": {
+"t": "Vue éclatée en coupe",
+"s": "Une vue éclatée dont une partie de l'extérieur est enlevée pour montrer à la fois l'ordre des pièces et l'intérieur.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "La vue éclatée en coupe montre les pièces à l'intérieur du boîtier."
+}
+},
+{
+"k": "Graphic Communication|Serif",
+"fr": {
+"t": "Empattement",
+"s": "Le petit trait à l'extrémité du trait principal d'une lettre. Times New Roman est une police avec des empattements.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Les lettres d'un journal ont souvent des empattements aux extrémités de leurs traits."
+}
+},
+{
+"k": "Graphic Communication|Serif font",
+"fr": {
+"t": "Police à empattement",
+"s": "Une police qui a des empattements, c'est-à-dire de petits traits aux extrémités des lettres. Times New Roman est une police à empattement.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Utiliser une police à empattement pour le texte principal du rapport."
+}
+},
+{
+"k": "Graphic Communication|Serif type",
+"fr": {
+"t": "Caractères à empattement",
+"s": "Des caractères qui ont des empattements, c'est-à-dire de petits traits aux extrémités des lettres. Times New Roman est une police à empattement.",
+"e": "En anglais courant : ce n'est pas un mot courant.",
+"x": "Les caractères à empattement sont souvent utilisés pour les longs passages de texte dans les livres."
+}
+},
+{
+"k": "Graphic Communication|Set square",
+"fr": {
+"t": "Équerre",
+"s": "Un outil de dessin en forme de triangle avec un angle droit, qui sert à tracer des lignes à 90, 45, 30 ou 60 degrés.",
+"e": "En anglais courant : « square » peut être une forme, ou une place ouverte dans une ville.",
+"x": "Utiliser une équerre à 30-60 pour tracer les axes isométriques."
+}
+},
+{
+"k": "Graphic Communication|Shade",
+"fr": {
+"t": "Ton foncé",
+"s": "Une couleur à laquelle du noir est ajouté. La couleur devient plus sombre. (Une couleur à laquelle du blanc est ajouté s'appelle un ton clair.)",
+"e": "En anglais courant : « shade » veut dire un endroit à l'abri du soleil.",
+"x": "Ajouter du noir à un bleu vif pour obtenir un bleu marine foncé. C'est un ton foncé de bleu."
+}
+},
+{
+"k": "Graphic Communication|Shadow",
+"fr": {
+"t": "Ombre",
+"s": "Une zone sombre où un objet bloque la lumière. Elle ajoute de la profondeur et du réalisme.",
+"e": "En anglais courant : même sens.",
+"x": "Ajouter une ombre sous le produit pour qu'il ait l'air de ne pas flotter."
+}
+},
+{
+"k": "Graphic Communication|Shape",
+"fr": {
+"t": "Forme géométrique",
+"s": "Une zone plate et fermée, créée par des lignes ou des courbes, comme un cercle ou un carré.",
+"e": "En anglais courant : même sens.",
+"x": "Un cercle est une forme."
+}
+},
+{
+"k": "Graphic Communication|Shell",
+"fr": {
+"t": "Coque",
+"s": "Une fonction CAO qui évide un solide à une épaisseur de paroi donnée, souvent en enlevant une face.",
+"e": "En anglais courant : « shell » veut dire une enveloppe dure, comme une coquille d'œuf ou un coquillage.",
+"x": "Utiliser l'outil coque pour évider la boîte avec des parois de 2 mm."
+}
+},
+{
+"k": "Graphic Communication|Shell feature",
+"fr": {
+"t": "Fonction coque",
+"s": "Une opération CAO qui évide un solide en laissant des parois d'une épaisseur donnée. Une face peut être enlevée pour l'ouvrir.",
+"e": "En anglais courant : « shell » veut dire une enveloppe dure, comme une coquille d'œuf.",
+"x": "Utiliser une fonction coque pour évider la boîte avec des parois de 2 mm."
+}
+},
+{
+"k": "Graphic Communication|Side view",
+"fr": {
+"t": "Vue de côté",
+"s": "Un autre nom de l'élévation latérale : la vue du côté d'un objet. Dans le cours, utiliser les mots « élévation latérale ».",
+"e": "En anglais courant : même sens.",
+"x": "La vue de côté s'appelle aussi l'élévation latérale."
+}
+},
+{
+"k": "Graphic Communication|Single-page format",
+"fr": {
+"t": "Format d'une seule page",
+"s": "Une mise en page conçue sur une seule page, comme une affiche, un prospectus ou une publicité.",
+"e": "En anglais courant : même sens : une seule page.",
+"x": "Un prospectus est un format d'une seule page."
+}
+},
+{
+"k": "Graphic Communication|Single-point perspective",
+"fr": {
+"t": "Perspective à un point de fuite",
+"s": "Un dessin en perspective où une face est parallèle au tableau. Toutes les lignes qui s'éloignent se rejoignent en un seul point de fuite.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Une perspective à un point de fuite d'un couloir a un seul point de fuite."
+}
+},
+{
+"k": "Graphic Communication|Site plan (Block plan)",
+"fr": {
+"t": "Plan de masse (plan de situation)",
+"s": "Un dessin qui montre la position d'un bâtiment sur son terrain.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le plan de masse montre la maison, le jardin et la route."
+}
+},
+{
+"k": "Graphic Communication|Sketch",
+"fr": {
+"t": "Esquisse",
+"s": "Une forme 2D ou un ensemble de lignes qui sert de point de départ à une fonction CAO.",
+"e": "En anglais courant : « sketch » veut dire un dessin rapide, ou une courte scène comique.",
+"x": "Dessiner une esquisse du profil, puis l'extruder."
+}
+},
+{
+"k": "Graphic Communication|Sketch plane",
+"fr": {
+"t": "Plan d'esquisse",
+"s": "La surface plane choisie en CAO 3D pour dessiner une nouvelle esquisse 2D.",
+"e": "En anglais courant : « plane » veut dire un avion.",
+"x": "Sélectionner la face avant comme plan d'esquisse."
+}
+},
+{
+"k": "Graphic Communication|Snap",
+"fr": {
+"t": "Accrochage",
+"s": "En CAO, une aide au dessin qui fait sauter le curseur sur un point exact, comme une extrémité ou un milieu.",
+"e": "En anglais courant : « snap » veut dire casser d'un coup, ou une photographie rapide.",
+"x": "Activer l'accrochage pour que la ligne commence exactement au coin."
+}
+},
+{
+"k": "Graphic Communication|Society",
+"fr": {
+"t": "Société",
+"s": "La communauté élargie de personnes qui sont touchées par les graphiques, la publicité et la facilité d'utilisation des choses.",
+"e": "En anglais courant : « society » veut dire un groupe de personnes qui partagent un intérêt, ou les gens en général.",
+"x": "La publicité peut influencer la société en orientant ce que les gens achètent."
+}
+},
+{
+"k": "Graphic Communication|Software",
+"fr": {
+"t": "Logiciel",
+"s": "Des programmes d'ordinateur, comme les logiciels de CAO, de PAO et de retouche d'images.",
+"e": "En anglais courant : même sens : des programmes, pas des pièces physiques.",
+"x": "Le logiciel de CAO sert à modéliser le produit."
+}
+},
+{
+"k": "Graphic Communication|Solid model",
+"fr": {
+"t": "Modèle volumique",
+"s": "Un modèle 3D qui a un volume intérieur en plus de l'extérieur. C'est un objet solide complet.",
+"e": "En anglais courant : « solid » veut dire non creux, et non liquide.",
+"x": "Un modèle volumique permet de calculer la masse de la pièce."
+}
+},
+{
+"k": "Graphic Communication|Spatial awareness",
+"fr": {
+"t": "Vision dans l'espace",
+"s": "La capacité d'imaginer des objets 3D, de les tourner dans sa tête et de comprendre comment les pièces s'assemblent.",
+"e": "En anglais courant : « spatial » veut dire qui concerne l'espace.",
+"x": "La vision dans l'espace aide à imaginer le plan à partir de l'élévation."
+}
+},
+{
+"k": "Graphic Communication|Sphere",
+"fr": {
+"t": "Sphère",
+"s": "Une forme 3D parfaitement ronde. Chaque point de la surface est à la même distance du centre.",
+"e": "En anglais courant : même sens : la forme d'une balle.",
+"x": "Un ballon de football est une sphère."
+}
+},
+{
+"k": "Graphic Communication|Spiral",
+"fr": {
+"t": "Spirale",
+"s": "Une courbe plate qui s'enroule autour d'un point et s'en éloigne de plus en plus. Un ressort en 3D s'appelle une hélice, pas une spirale.",
+"e": "En anglais courant : même sens : une forme qui tourne et tourne en s'enroulant.",
+"x": "Le ressort d'une montre est une spirale plate. Un ressort hélicoïdal est une hélice."
+}
+},
+{
+"k": "Graphic Communication|Square crop",
+"fr": {
+"t": "Recadrage carré",
+"s": "Recadrer une image en carré, avec des côtés égaux (1:1).",
+"e": "En anglais courant : « crop » veut dire une plante cultivée par un agriculteur.",
+"x": "Utiliser un recadrage carré pour l'image des réseaux sociaux."
+}
+},
+{
+"k": "Graphic Communication|STEP",
+"fr": {
+"t": "STEP",
+"s": "Un type de fichier neutre pour échanger des modèles de produits 3D entre différents systèmes de CAO.",
+"e": "En anglais courant : « step » veut dire un mouvement du pied, ou une étape d'un processus.",
+"x": "Enregistrer le modèle en fichier STEP pour l'envoyer au fabricant."
+}
+},
+{
+"k": "Graphic Communication|Stepped section",
+"fr": {
+"t": "Coupe à plans parallèles",
+"s": "Une coupe où le plan de coupe change de direction par paliers pour passer par plusieurs éléments.",
+"e": "En anglais courant : « step » veut dire un mouvement du pied.",
+"x": "La coupe à plans parallèles passe par deux trous de profondeurs différentes."
+}
+},
+{
+"k": "Graphic Communication|STL file",
+"fr": {
+"t": "Fichier STL",
+"s": "Un type de fichier 3D (.stl) utilisé pour l'impression 3D. Il enregistre la forme du modèle sous la forme de nombreux petits triangles.",
+"e": "En anglais courant : ce n'est pas un mot courant. On le prononce en disant chaque lettre en anglais.",
+"x": "Exporter le modèle en fichier STL pour l'envoyer à l'imprimante 3D."
+}
+},
+{
+"k": "Graphic Communication|Stock component",
+"fr": {
+"t": "Composant normalisé",
+"s": "Une pièce standard qui est achetée, comme une vis, un roulement ou une charnière. Elle s'insère depuis une bibliothèque au lieu d'être modélisée.",
+"e": "En anglais courant : « stock » veut dire des marchandises gardées pour la vente.",
+"x": "Utiliser un composant normalisé pour la charnière."
+}
+},
+{
+"k": "Graphic Communication|Stock model",
+"fr": {
+"t": "Modèle de catalogue",
+"s": "Un modèle 3D tout fait qui sert de base ou de référence dans un assemblage.",
+"e": "En anglais courant : « stock » veut dire des marchandises gardées pour la vente.",
+"x": "Insérer un modèle de catalogue d'une vis dans l'assemblage."
+}
+},
+{
+"k": "Graphic Communication|Storyboard",
+"fr": {
+"t": "Storyboard",
+"s": "Une suite de petits dessins dans l'ordre qui montrent les scènes prévues d'une animation ou d'une vidéo.",
+"e": "En anglais courant : « storyboard » veut dire le plan d'une histoire montré en images.",
+"x": "Dessiner un storyboard de six images pour l'animation."
+}
+},
+{
+"k": "Graphic Communication|Studio",
+"fr": {
+"t": "Studio",
+"s": "Une salle de travail pour la conception, avec des tables à dessin, des ordinateurs, des imprimantes et d'autres outils.",
+"e": "En anglais courant : « studio » veut dire un endroit où l'on fait des films, de la musique ou de l'art.",
+"x": "Le studio de conception a dix ordinateurs."
+}
+},
+{
+"k": "Graphic Communication|Sub-assembly",
+"fr": {
+"t": "Sous-ensemble",
+"s": "Un petit groupe de pièces qui fait lui-même partie d'un assemblage plus grand.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le moteur et la boîte de vitesses forment un sous-ensemble de la machine."
+}
+},
+{
+"k": "Graphic Communication|Subtract",
+"fr": {
+"t": "Soustraire",
+"s": "Une opération booléenne qui enlève une forme d'une autre, par exemple pour percer un trou ou découper une rainure.",
+"e": "En anglais courant : même sens : enlever.",
+"x": "Soustraire le cylindre du bloc pour créer un trou."
+}
+},
+{
+"k": "Graphic Communication|Subtract operation",
+"fr": {
+"t": "Opération de soustraction",
+"s": "Une opération booléenne qui enlève le volume d'un solide à un autre.",
+"e": "En anglais courant : même sens : enlever.",
+"x": "Utiliser l'opération de soustraction pour découper une rainure dans le bloc."
+}
+},
+{
+"k": "Graphic Communication|Subtractive colour",
+"fr": {
+"t": "Couleur soustractive",
+"s": "La couleur obtenue quand des encres ou des peintures absorbent (retiennent) une partie de la lumière. Plus on mélange d'encres, plus la couleur est sombre.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "L'impression utilise la couleur soustractive avec des encres cyan, magenta, jaune et noire."
+}
+},
+{
+"k": "Graphic Communication|Suppress",
+"fr": {
+"t": "Désactiver",
+"s": "Éteindre pour l'instant une fonction dans l'historique du modèle. Elle est conservée pour pouvoir la réactiver.",
+"e": "En anglais courant : « to suppress » veut dire arrêter quelque chose par la force.",
+"x": "Désactiver le congé pour voir le modèle sans lui."
+}
+},
+{
+"k": "Graphic Communication|Surface",
+"fr": {
+"t": "Surface",
+"s": "La peau extérieure d'un objet 3D. Elle peut être plate ou courbe.",
+"e": "En anglais courant : « surface » veut dire le dessus de l'eau ou d'une table.",
+"x": "La surface du dessus du bloc est plate."
+}
+},
+{
+"k": "Graphic Communication|Surface development",
+"fr": {
+"t": "Développement de surface",
+"s": "Un patron plat des surfaces d'une forme 3D, disposé comme si elle était dépliée, souvent pour la fabrication.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Le développement de surface de la boîte est un patron."
+}
+},
+{
+"k": "Graphic Communication|Surface finish",
+"fr": {
+"t": "État de surface",
+"s": "L'aspect et le toucher d'une surface, comme brillant, mat, métal brossé ou plastique texturé.",
+"e": "En anglais courant : « finish » veut dire la fin de quelque chose.",
+"x": "Choisir un état de surface mat pour le boîtier."
+}
+},
+{
+"k": "Graphic Communication|Surface generator",
+"fr": {
+"t": "Génératrice",
+"s": "Une ligne sur une surface courbe qui sert à trouver des points pour faire un développement ou une intersection.",
+"e": "En anglais courant : ce n'est pas une expression courante.",
+"x": "Tracer des génératrices sur le cône pour construire l'intersection."
+}
+},
+{
+"k": "Graphic Communication|Surface model",
+"fr": {
+"t": "Modèle surfacique",
+"s": "Un modèle numérique qui n'est que la surface extérieure d'un objet. Il peut ne pas avoir d'intérieur plein.",
+"e": "En anglais courant : « surface » veut dire la couche du dessus de quelque chose.",
+"x": "Un modèle surfacique de la carrosserie de la voiture montre bien les courbes."
+}
+},
+{
+"k": "Graphic Communication|SVG",
+"fr": {
+"t": "SVG",
+"s": "Un type de fichier vectoriel (.svg). Il reste net à toutes les tailles et il est utilisé sur les sites web et les découpeuses laser.",
+"e": "En anglais courant : ce n'est pas un mot courant. On le prononce en disant chaque lettre en anglais.",
+"x": "Enregistrer le logo en SVG pour pouvoir l'agrandir sans perdre en qualité."
+}
+}
+]

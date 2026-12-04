@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Shape",
+"term": "Shape",
+"simple": "A flat, closed area made by lines or curves, such as a circle or a square.",
+"everyday": "Same as everyday English.",
+"example": "A circle is a shape."
+},
+{
+"k": "Graphic Communication|Shell feature",
+"term": "Shell feature",
+"simple": "A CAD operation that hollows out a solid, leaving walls of a set thickness. You can remove a face to make it open.",
+"everyday": "In everyday English: a hard outside covering, such as an egg shell.",
+"example": "Use a shell feature to make the box hollow with 2 mm walls."
+},
+{
+"k": "Graphic Communication|Single-page format",
+"term": "Single-page format",
+"simple": "A layout designed on one page, such as a poster, a flyer or an advert.",
+"everyday": "Same as everyday English: one page.",
+"example": "A flyer is a single-page format."
+},
+{
+"k": "Graphic Communication|Single-point perspective",
+"term": "Single-point perspective",
+"simple": "A perspective drawing where one face is parallel to the picture. All the lines going away meet at one vanishing point.",
+"everyday": "Not an everyday phrase.",
+"example": "A single-point perspective of a corridor has one vanishing point."
+},
+{
+"k": "Graphic Communication|Site plan (Block plan)",
+"term": "Site plan (Block plan)",
+"simple": "A drawing that shows the position of a building on its land.",
+"everyday": "Not an everyday phrase.",
+"example": "The site plan shows the house, the garden and the road."
+},
+{
+"k": "Graphic Communication|Sketch",
+"term": "Sketch",
+"simple": "A 2D shape or set of lines that is the starting point for a CAD feature.",
+"everyday": "In everyday English: a quick drawing, or a short comedy scene.",
+"example": "Draw a sketch of the profile and then extrude it."
+},
+{
+"k": "Graphic Communication|Sketch plane",
+"term": "Sketch plane",
+"simple": "The flat surface chosen in 3D CAD for drawing a new 2D sketch.",
+"everyday": "In everyday English: a plane is an aeroplane.",
+"example": "Select the front face as the sketch plane."
+},
+{
+"k": "Graphic Communication|Society",
+"term": "Society",
+"simple": "The wider community of people who are affected by graphics, advertising and how easy things are to use.",
+"everyday": "In everyday English: a group of people who share an interest, or people in general.",
+"example": "Advertising can affect society by shaping what people buy."
+},
+{
+"k": "Graphic Communication|Software",
+"term": "Software",
+"simple": "Computer programs, such as CAD, DTP and image editing programs.",
+"everyday": "Same as everyday English: programs, not physical parts.",
+"example": "CAD software is used to model the product."
+},
+{
+"k": "Graphic Communication|Solid model",
+"term": "Solid model",
+"simple": "A 3D model that has an inside volume as well as an outside. It is a complete solid object.",
+"everyday": "Same as everyday English: not hollow, not a liquid.",
+"example": "A solid model can be used to calculate the mass of the part."
+},
+{
+"k": "Graphic Communication|Spatial awareness",
+"term": "Spatial awareness",
+"simple": "The ability to picture 3D objects, turn them in your mind and understand how parts fit together.",
+"everyday": "In everyday English: spatial means to do with space.",
+"example": "Spatial awareness helps you imagine the plan from the elevation."
+},
+{
+"k": "Graphic Communication|Sphere",
+"term": "Sphere",
+"simple": "A perfectly round 3D shape. Every point on the surface is the same distance from the centre.",
+"everyday": "Same as everyday English: a ball shape.",
+"example": "A football is a sphere."
+},
+{
+"k": "Graphic Communication|Spiral",
+"term": "Spiral",
+"simple": "A flat curve that winds round a point and gets further away from it. A 3D spring shape is called a helix, not a spiral.",
+"everyday": "Same as everyday English: a shape that winds round and round.",
+"example": "A watch spring is a flat spiral. A coil spring is a helix."
+},
+{
+"k": "Graphic Communication|Square crop",
+"term": "Square crop",
+"simple": "Cropping a picture into a square with equal sides (1:1).",
+"everyday": "In everyday English: a crop is a plant that a farmer grows.",
+"example": "Use a square crop for the social media image."
+},
+{
+"k": "Graphic Communication|Station point",
+"term": "Station point",
+"simple": "The position of the viewer's eye used to construct a perspective drawing.",
+"everyday": "In everyday English: a station is a railway or bus stop.",
+"example": "Mark the station point below the plan."
+},
+{
+"k": "Graphic Communication|Stepped section",
+"term": "Stepped section",
+"simple": "A section where the cutting plane changes direction in steps to pass through several features.",
+"everyday": "In everyday English: a step is a movement of the foot.",
+"example": "The stepped section passes through two holes of different depths."
+},
+{
+"k": "Graphic Communication|Stock component",
+"term": "Stock component",
+"simple": "A standard part that is bought in, such as a screw, a bearing or a hinge. You insert it from a library instead of modelling it.",
+"everyday": "In everyday English: stock means goods kept for sale.",
+"example": "Use a stock component for the hinge."
+},
+{
+"k": "Graphic Communication|Stock model",
+"term": "Stock model",
+"simple": "A ready-made 3D model that is used as a base or as a reference in an assembly.",
+"everyday": "In everyday English: stock means goods kept for sale.",
+"example": "Insert a stock model of a screw into the assembly."
+},
+{
+"k": "Graphic Communication|Storyboard",
+"term": "Storyboard",
+"simple": "A set of small drawings in order that show the planned scenes of an animation or video.",
+"everyday": "In everyday English: the plan of a story shown in pictures.",
+"example": "Draw a storyboard of six frames for the animation."
+},
+{
+"k": "Graphic Communication|Studio",
+"term": "Studio",
+"simple": "A work room for design, with drawing boards, computers, printers and other tools.",
+"everyday": "In everyday English: a place where films, music or art are made.",
+"example": "The design studio has ten computers."
+},
+{
+"k": "Graphic Communication|Sub-assembly",
+"term": "Sub-assembly",
+"simple": "A smaller group of parts that is itself part of a larger assembly.",
+"everyday": "Not an everyday phrase.",
+"example": "The motor and gearbox are a sub-assembly of the machine."
+},
+{
+"k": "Graphic Communication|Subtract",
+"term": "Subtract",
+"simple": "A Boolean operation that removes one shape from another, for example to cut a hole or slot.",
+"everyday": "Same as everyday English: to take away.",
+"example": "Subtract the cylinder from the block to make a hole."
+},
+{
+"k": "Graphic Communication|Subtract operation",
+"term": "Subtract operation",
+"simple": "A Boolean operation that removes the volume of one solid from another.",
+"everyday": "Same as everyday English: to take away.",
+"example": "Use the subtract operation to cut a slot in the block."
+},
+{
+"k": "Graphic Communication|Subtractive colour",
+"term": "Subtractive colour",
+"simple": "Colour made when inks or paints absorb (take in) some of the light. The more inks you mix, the darker the colour.",
+"everyday": "Not an everyday phrase.",
+"example": "Printing uses subtractive colour with cyan, magenta, yellow and black inks."
+},
+{
+"k": "Graphic Communication|Surface",
+"term": "Surface",
+"simple": "The outside skin of a 3D object. It can be flat or curved.",
+"everyday": "In everyday English: the top part of water or a table.",
+"example": "The top surface of the block is flat."
+},
+{
+"k": "Graphic Communication|Surface development",
+"term": "Surface development",
+"simple": "A flat pattern of the surfaces of a 3D shape, laid out as if it was unfolded, often for manufacture.",
+"everyday": "Not an everyday phrase.",
+"example": "The surface development of the box is a net."
+},
+{
+"k": "Graphic Communication|Surface finish",
+"term": "Surface finish",
+"simple": "The look and feel of a surface, such as gloss, matt, brushed metal or textured plastic.",
+"everyday": "In everyday English: finish means the end of something.",
+"example": "Choose a matt surface finish for the case."
+},
+{
+"k": "Graphic Communication|Surface model",
+"term": "Surface model",
+"simple": "A digital model that is only the outside surface of an object. It may not have a solid inside.",
+"everyday": "In everyday English: the top layer of something.",
+"example": "A surface model of the car body shows the curves clearly."
+},
+{
+"k": "Graphic Communication|Sweep along a path",
+"term": "Sweep along a path",
+"simple": "A 3D CAD feature that moves a 2D shape along a curved or straight path to make a 3D form.",
+"everyday": "In everyday English: to clean the floor with a brush.",
+"example": "Sweep a circle along a curved path to model a pipe."
+},
+{
+"k": "Graphic Communication|Symbol",
+"term": "Symbol",
+"simple": "A simple picture or sign with an agreed meaning, such as the projection symbol on a drawing.",
+"everyday": "In everyday English: a sign that stands for something.",
+"example": "The projection symbol shows third-angle projection."
+}
+]

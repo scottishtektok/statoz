@@ -1,0 +1,272 @@
+[
+{
+"k": "Graphic Communication|Pull quote",
+"gd": {
+"t": "Luaidh-tharraing (pull quote)",
+"s": "Seantans goirid, cudromach a chaidh a thogail às an artaigil agus a chlò-bhualadh ann an clò mòr gus aire an leughadair a tharraing.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha luaidh-tharraing ann an clò eadailteach mòr eadar an dà cholbh."
+}
+},
+{
+"k": "Graphic Communication|Rapid prototyping",
+"gd": {
+"t": "Prototaipeadh luath (rapid prototyping)",
+"s": "A’ dèanamh prototype corporra gu luath dìreach bho mhodail CAD 3D, mar as trice le clò-bhualadh 3D.",
+"e": "Chan e abairt làitheil a th’ ann. Is e prototype a’ chiad mhodail deuchainn.",
+"x": "Cleachd prototaipeadh luath gus modail den làmh a chlò-bhualadh."
+}
+},
+{
+"k": "Graphic Communication|Raster image",
+"gd": {
+"t": "Dealbh raster (raster image)",
+"s": "Dealbh a tha air a dhèanamh à cliath de cheàrnagan beaga ris an canar pioxelan. Bidh e a’ coimhead doilleir ma mheudaicheas tu cus e.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e dealbh raster a th’ ann an dealbh-camara."
+}
+},
+{
+"k": "Graphic Communication|Receding colour",
+"gd": {
+"t": "Dath a’ gluasad air ais (receding colour)",
+"s": "Dath fuar, leithid gorm, a tha coltach ri bhith a’ gluasad air falbh bhon neach-coimhid.",
+"e": "Anns a’ Bheurla làitheil: a bhith a’ gluasad air ais no air falbh.",
+"x": "Tha na beanntan gorma a’ coimhead fada air falbh oir tha gorm na dhath a’ gluasad air ais."
+}
+},
+{
+"k": "Graphic Communication|Registration mark",
+"gd": {
+"t": "Comharra clàraidh (registration mark)",
+"s": "Targaid bheag croise a thèid a chlò-bhualadh taobh a-muigh raon na duilleige. Bidh an clò-bhualadair ga chleachdadh gus gach dath a cho-thaobhadh dìreach. Thèid a thoirt air falbh nuair a thèid am pàipear a thrimeadh.",
+"e": "Anns a’ Bheurla làitheil: tha registration a’ ciallachadh a bhith a’ clàradh, mar eisimpleir airson sgoil no càr.",
+"x": "Bidh na comharran clàraidh a’ cuideachadh a’ chlò-bhualadair gus na ceithir dathan a cho-thaobhadh."
+}
+},
+{
+"k": "Graphic Communication|Rendering",
+"gd": {
+"t": "Renderadh (rendering)",
+"s": "A’ cur tòna, dath, solais is sgàilean ri dealbh gus cumadh, stuth no uachdar a shealltainn.",
+"e": "Anns a’ Bheurla làitheil: a thoirt seachad, no balla a chòmhdachadh le saimeant.",
+"x": "Bidh renderadh a’ toirt air an t-siolandair coimhead cruinn."
+}
+},
+{
+"k": "Graphic Communication|Reverse text",
+"gd": {
+"t": "Teacsa air an ais (reverse text)",
+"s": "Teacsa a tha geal no aotrom air cùl dorcha, an àite dorcha air cùl aotrom. Bidh na gheal is na dhubh ag atharrachadh àite.",
+"e": "Anns a’ Bheurla làitheil: a dhol air ais.",
+"x": "Cleachd teacsa air an ais airson a’ cheann-sgrìobhaidh air a’ phanal ghorm dhorcha."
+}
+},
+{
+"k": "Graphic Communication|Rhythm",
+"gd": {
+"t": "Ruitheam (rhythm)",
+"s": "Eileamaidean a’ dol a-rithist, leithid loidhnichean, cumaidhean no dathan, ann am pàtran cunbhalach no a tha ag atharrachadh. Bidh e a’ treòrachadh sùil an neach-coimhid tarsainn na duilleige.",
+"e": "Anns a’ Bheurla làitheil: am buille ann an ceòl.",
+"x": "Bidh an aon chearcall air a ath-aithris ann an loidhne a’ cruthachadh ruitheam."
+}
+},
+{
+"k": "Graphic Communication|Rotational constraint",
+"gd": {
+"t": "Cuingealachadh tionndaidh (rotational constraint)",
+"s": "Dàimh co-chruinneachaidh a tha a’ ceangal tionndadh dà phàirt chruinn, leithid gèaraichean.",
+"e": "Anns a’ Bheurla làitheil: is e crìoch a th’ ann an constraint.",
+"x": "Bidh cuingealachadh tionndaidh a’ toirt air an dàrna gèar tionndadh nuair a thionndaidheas a’ chiad ghèar."
+}
+},
+{
+"k": "Graphic Communication|Rule",
+"gd": {
+"t": "Riaghailt (rule)",
+"s": "Loidhne a thèid a chur ri duilleag. Tha a tiughad air a thomhas ann am puingean.",
+"e": "Anns a’ Bheurla làitheil: stiùireadh mu na feumar no nach fheumar a dhèanamh.",
+"x": "Cuir riaghailt 1 pt fon cheann-sgrìobhaidh."
+}
+},
+{
+"k": "Graphic Communication|Rule of thirds",
+"gd": {
+"t": "Riaghailt nan trian (rule of thirds)",
+"s": "A’ roinn cruth-dhealbh ann an naoi pàirtean co-ionann le dà loidhne chòmhnard agus dà loidhne dhìreach. Bidh thu a’ cur nithean cudromach far a bheil na loidhnichean a’ trasnadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Cuir prìomh chuspair an deilbh-chamara far a bheil dà loidhne nan trian a’ trasnadh."
+}
+},
+{
+"k": "Graphic Communication|Running dimensioning",
+"gd": {
+"t": "Tomhas ruithte (running dimensioning)",
+"s": "Dòigh ghoirid air tomhas a chur air dealbh far a bheil a h-uile tomhas a’ ruith bho aon phuing-tòiseachaidh agus air an sgrìobhadh air aon loidhne.",
+"e": "Anns a’ Bheurla làitheil: tha running a’ ciallachadh gluasad luath air chois.",
+"x": "Bidh tomhas ruithte a’ sàbhaladh àite air an dealbh."
+}
+},
+{
+"k": "Graphic Communication|STL file",
+"gd": {
+"t": "Faidhle STL (STL file)",
+"s": "Seòrsa faidhle 3D (.stl) a thathar a’ cleachdadh airson clò-bhualadh 3D. Bidh e a’ stòradh cumadh a’ mhodail mar mhòran thriantanan beaga.",
+"e": "Chan e facal làitheil a th’ ann. Thathar ga ràdh le bhith ag ràdh gach litir.",
+"x": "Às-phort am modail mar fhaidhle STL airson a chur chun a’ chlò-bhualadair 3D."
+}
+},
+{
+"k": "Graphic Communication|Scale",
+"gd": {
+"t": "Sgèile (scale)",
+"s": "Co-mheas a tha ag innse dè cho mòr ’s a tha an dealbh an coimeas ris an nì fhìor. Tha sgèile 1:2 a’ ciallachadh gu bheil an dealbh na leth meud fìor.",
+"e": "Anns a’ Bheurla làitheil: inneal airson cuideam a thomhas, no craiceann èisg.",
+"x": "Tha pàirt 100 mm de dh’fhaid sa bheatha fhìor. Tha i air a tarraing 50 mm de dh’fhaid, agus mar sin tha an sgèile 1:2."
+}
+},
+{
+"k": "Graphic Communication|Shade",
+"gd": {
+"t": "Sgàil-dath (shade)",
+"s": "Dath le dubh air a chur ris. Bidh an dath a’ fàs nas dorcha. (Canar tint ri dath le geal air a chur ris.)",
+"e": "Anns a’ Bheurla làitheil: àite à solas na grèine.",
+"x": "Cuir dubh ri gorm soilleir gus gorm dorcha nèibhidh a dhèanamh. Is e sgàil-dath de ghorm a tha seo."
+}
+},
+{
+"k": "Graphic Communication|Shell",
+"gd": {
+"t": "Slige (shell)",
+"s": "Feart CAD a bhios a’ dèanamh solid falamh gu tiugh balla suidhichte, gu tric le aghaidh a thoirt air falbh.",
+"e": "Anns a’ Bheurla làitheil: còmhdach cruaidh a-muigh, mar slige uighe no slige mara.",
+"x": "Cleachd slige gus am bogsa a dhèanamh falamh le ballachan 2 mm."
+}
+},
+{
+"k": "Graphic Communication|Side view",
+"gd": {
+"t": "Sealladh-taoibh (side view)",
+"s": "Ainm eile air an Àirde-sheallaidh-deiridh (End Elevation): an sealladh de thaobh nì. Cleachd na faclan Àirde-sheallaidh-deiridh sa chùrsa agad.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Canar an Àirde-sheallaidh-deiridh ris an t-sealladh-taoibh."
+}
+},
+{
+"k": "Graphic Communication|Snap",
+"gd": {
+"t": "Snap (greim-puing)",
+"s": "Ann an CAD, cuideachadh tarraing a bheir air a’ chùrsair leum gu puing cheart, leithid ceann no meadhan.",
+"e": "Anns a’ Bheurla làitheil: briseadh gu h-obann, no dealbh-camara luath.",
+"x": "Cuir snap air gus am bi an loidhne a’ tòiseachadh dìreach aig an oisean."
+}
+},
+{
+"k": "Graphic Communication|Spatial path sweeping",
+"gd": {
+"t": "Sguabadh slighe fànais (spatial path sweeping)",
+"s": "A’ gluasad pròifil dhùinte air lùb 3D, leithid helix, gus cumadh mar fhuaran no pìob a dhèanamh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Cleachd sguabadh slighe fànais gus fuaran a mhodaladh."
+}
+},
+{
+"k": "Graphic Communication|Stitch / knit surfaces",
+"gd": {
+"t": "Ceangal uachdaran (stitch / knit surfaces)",
+"s": "Obrachadh CAD a tha a’ ceangal uachdaran faisg air làimh air an oirean co-roinnte gus aon uachdar iomlan no solid a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: fuaigheal no figheadh le snàth.",
+"x": "Fuaigh na h-uachdaran còmhla gus solid a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Suppress",
+"gd": {
+"t": "Cuir à comas (suppress)",
+"s": "A’ cur feart dheth an-dràsta anns an eachdraidh mhodail. Tha e air a chumail gus an urrainn dhut a chur air a-rithist.",
+"e": "Anns a’ Bheurla làitheil: rud a stad le feachd.",
+"x": "Cuir an oir-chruinn à gnìomh gus am modail fhaicinn às aonais."
+}
+},
+{
+"k": "Graphic Communication|Surface generator",
+"gd": {
+"t": "Gineadair uachdair (surface generator)",
+"s": "Loidhne air uachdar lùbte a chleachdas tu gus puingean a lorg nuair a tha thu a’ dèanamh pàtran fosgailte no trasgàineadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tarraing gineadairean air a’ chòn gus an trasgàineadh a phlotadh."
+}
+},
+{
+"k": "Graphic Communication|Surface texture symbol",
+"gd": {
+"t": "Samhla uachdair (surface texture symbol)",
+"s": "Samhla ann an cumadh comharra-ceart air dealbh a tha a’ sealltainn dè cho rèidh ’s a dh’fheumas uachdar innealaichte a bhith.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha an samhla uachdair a’ sealltainn crìoch mhìn."
+}
+},
+{
+"k": "Graphic Communication|Sweep",
+"gd": {
+"t": "Sguab (sweep)",
+"s": "Feart CAD a bhios a’ gluasad pròifil air slighe.",
+"e": "Anns a’ Bheurla làitheil: an làr a ghlanadh le bruis.",
+"x": "Sguab cearcall air an t-slighe gus pìob a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Tangency",
+"gd": {
+"t": "Suathadh ri chèile (tangency)",
+"s": "Coinneachadh rèidh eadar dà lùb, no lùb agus loidhne, aig puing, gun oisean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh suathadh-ceàrnach a’ toirt air an loidhne sruthadh gu rèidh dhan chuairt."
+}
+},
+{
+"k": "Graphic Communication|Tangency continuity (G1)",
+"gd": {
+"t": "Leantalachd suathaidh (tangency continuity, G1)",
+"s": "Ceangal eadar dà uachdar no dà lùb far a bheil iad a’ coinneachadh agus tha an aon stiùireadh aca, gun oisean geur.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh leantalachd G1 a’ toirt air an loidhne sruthadh gu rèidh dhan chuairt."
+}
+},
+{
+"k": "Graphic Communication|Tint",
+"gd": {
+"t": "Tint (dath aotrom le geal)",
+"s": "Dath le geal air a chur ris. Tha an dath a’ coimhead nas aotroime agus nas bàine na an dath fìor.",
+"e": "Anns a’ Bheurla làitheil: beagan dath, mar ghlainne dhathte no falt dathte.",
+"x": "Cuir geal ri dearg fìor gus tint de dhearg a dhèanamh, is e sin pinc."
+}
+},
+{
+"k": "Graphic Communication|Tolerance",
+"gd": {
+"t": "Fulangas (tolerance)",
+"s": "An uiread a tha cead aig tomhas a bhith nas motha no nas lugha na am meud air an dealbh. Chan eil pàirtean taobh a-muigh an raoin seo air an gabhail.",
+"e": "Anns a’ Bheurla làitheil: a bhith foighidneach le rudan no daoine nach eil thu dèidheil orra.",
+"x": "Tha toll 20 mm le fulangas de plus no minus 0.5 mm. Tha gach toll bho 19.5 mm gu 20.5 mm ceart."
+}
+},
+{
+"k": "Graphic Communication|Tone",
+"gd": {
+"t": "Tòna (tone)",
+"s": "Dath le glas air a chur ris. Tha an dath a’ coimhead nas socraiche, nas maoile agus nas lugha soilleir na an dath fìor.",
+"e": "Anns a’ Bheurla làitheil: fuaim guth, no faireachdainn teachdaireachd.",
+"x": "Measgaich dearg fìor le peant glas gus dearg socair, maol a dhèanamh. Is e tòna de dhearg a tha seo."
+}
+},
+{
+"k": "Graphic Communication|Tongue and groove (T&G)",
+"gd": {
+"t": "Teanga is clais (tongue and groove, T&G)",
+"s": "Co-cheangal far a bheil stiall àrdaichte (teanga) a’ freagairt ann an sloc (clais). Thathar ga chleachdadh airson bùird-làir agus panalan balla.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha na bùird-làir a’ cleachdadh co-cheangal teanga is clais."
+}
+}
+]

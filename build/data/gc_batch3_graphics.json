@@ -1,0 +1,1532 @@
+{
+ "Graphic Communication|Advantage": {
+  "simple": "A good point of a method, tool or process compared with another one.",
+  "everyday": "Same as everyday English: a good thing that helps you.",
+  "example": "One advantage of CAD is that you can change the drawing quickly."
+ },
+ "Graphic Communication|Annotation": {
+  "simple": "Short notes added to a sketch, drawing or layout to explain sizes, materials or design decisions.",
+  "everyday": "Not an everyday word. To annotate means to add notes.",
+  "example": "The annotation says the handle is made from aluminium."
+ },
+ "Graphic Communication|Colour picker": {
+  "simple": "A software tool that copies an exact colour from a picture. It is also called an eyedropper.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Use the colour picker to copy the blue from the logo."
+ },
+ "Graphic Communication|Computer system": {
+  "simple": "The hardware (monitor, processor, input and output devices) and the software used to make and edit graphics.",
+  "everyday": "Same as everyday English: a computer and its parts.",
+  "example": "A computer system with a large monitor is used for CAD."
+ },
+ "Graphic Communication|Copyright": {
+  "simple": "The legal right of the person who made an original work. Other people must ask before they copy it.",
+  "everyday": "In everyday English: \"right\" can also mean correct.",
+  "example": "You must have permission to use a photograph that is under copyright."
+ },
+ "Graphic Communication|Digital camera": {
+  "simple": "A device that takes photographs and stores them as digital files made of pixels.",
+  "everyday": "Same as everyday English.",
+  "example": "Use a digital camera to take a photograph for the poster."
+ },
+ "Graphic Communication|Digital input device": {
+  "simple": "Hardware that sends information into a computer, such as a keyboard, mouse, scanner or graphics tablet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A scanner is a digital input device."
+ },
+ "Graphic Communication|Digital output device": {
+  "simple": "Hardware that shows or makes information from a computer file, such as a monitor or a printer.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A laser printer is a digital output device."
+ },
+ "Graphic Communication|Digital rights management": {
+  "simple": "Controls that limit how a digital file can be used or copied.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Digital rights management stops people copying the film."
+ },
+ "Graphic Communication|Environmental impact": {
+  "simple": "The effect of making graphics on the environment, such as paper, inks, energy and waste.",
+  "everyday": "Same as everyday English: how something affects nature.",
+  "example": "Using recycled paper reduces the environmental impact of printing."
+ },
+ "Graphic Communication|Fair dealing": {
+  "simple": "A rule in UK copyright law that lets you use a small part of a work for reasons such as study or criticism.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Fair dealing allows a student to quote a small part of a book in an essay."
+ },
+ "Graphic Communication|Frame rate": {
+  "simple": "The number of pictures (frames) shown each second in a moving image.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A frame rate of 24 frames per second is used for films."
+ },
+ "Graphic Communication|Full crop": {
+  "simple": "Cropping a picture so that it is cut right up to the main subject.",
+  "everyday": "In everyday English: a crop is a plant that a farmer grows.",
+  "example": "A full crop of the face removes the background."
+ },
+ "Graphic Communication|Graphics tablet": {
+  "simple": "A flat pad with a pen. You draw on it and the drawing appears on the screen.",
+  "everyday": "Same as everyday English: a tablet can also be a small computer or a pill.",
+  "example": "Use a graphics tablet to sketch freehand."
+ },
+ "Graphic Communication|Hardware": {
+  "simple": "The physical parts of a computer system, such as the monitor, mouse and scanner.",
+  "everyday": "In everyday English: tools and metal items sold in a shop.",
+  "example": "The mouse and the monitor are hardware."
+ },
+ "Graphic Communication|Industry": {
+  "simple": "A type of business or work, such as architecture, engineering or printing.",
+  "everyday": "In everyday English: hard work.",
+  "example": "The graphics industry includes publishing and advertising."
+ },
+ "Graphic Communication|Input": {
+  "simple": "Data, commands or images that go into a computer, for example from a mouse, keyboard or scanner.",
+  "everyday": "Same as everyday English: what you put in.",
+  "example": "The scanner is used for input."
+ },
+ "Graphic Communication|International communication": {
+  "simple": "Sharing drawings and graphics between countries without language problems, by using standard symbols and conventions.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A BS 8888 drawing can be read by engineers in different countries."
+ },
+ "Graphic Communication|Keyframe": {
+  "simple": "A frame in an animation that sets an important position. The computer makes the frames between keyframes.",
+  "everyday": "In everyday English: key means important.",
+  "example": "Set a keyframe at the start and one at the end of the movement."
+ },
+ "Graphic Communication|Limitation": {
+  "simple": "A weakness or restriction of a tool, file type or process.",
+  "everyday": "Same as everyday English: something that limits you.",
+  "example": "A limitation of a JPEG is that it loses some detail."
+ },
+ "Graphic Communication|Manufacturing industry": {
+  "simple": "Businesses and factories that make physical products, often in large numbers.",
+  "everyday": "Same as everyday English.",
+  "example": "The manufacturing industry uses CAD drawings to make products."
+ },
+ "Graphic Communication|Monitor": {
+  "simple": "A screen used to see CAD models, DTP layouts and colour proofs.",
+  "everyday": "In everyday English: to watch something carefully.",
+  "example": "Calibrate the monitor so the colours are correct."
+ },
+ "Graphic Communication|Network": {
+  "simple": "Computers linked together so people can share files, libraries and storage.",
+  "everyday": "In everyday English: a group of people or things that are connected.",
+  "example": "Save the file on the school network."
+ },
+ "Graphic Communication|Nutritional traffic light label": {
+  "simple": "A label on food packaging that uses green, amber and red to show the levels of fat, sugar and salt.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The red traffic light label shows that the food is high in sugar."
+ },
+ "Graphic Communication|Output": {
+  "simple": "The finished drawing, render, PDF or 3D print that a computer system produces.",
+  "everyday": "Same as everyday English: what is produced.",
+  "example": "The output is a printed A3 drawing."
+ },
+ "Graphic Communication|Paperless office": {
+  "simple": "A way of working where drawings and documents are shared on computers instead of on paper.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A paperless office saves paper and printing."
+ },
+ "Graphic Communication|Plotter": {
+  "simple": "A large printer that prints big drawings, such as A1 and A0 sheets.",
+  "everyday": "Not an everyday word.",
+  "example": "The architect prints the site plan on a plotter."
+ },
+ "Graphic Communication|Point of sale (POS)": {
+  "simple": "The place in a shop where people pay. It is used for displays and packaging designed to be seen there.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A point of sale display is placed next to the till."
+ },
+ "Graphic Communication|Printer": {
+  "simple": "A machine that prints digital text and graphics onto paper or other material.",
+  "everyday": "Same as everyday English.",
+  "example": "A laser printer prints the proof."
+ },
+ "Graphic Communication|Promotional activity": {
+  "simple": "Actions that advertise a product, such as posters, flyers, packaging and vehicle wraps.",
+  "everyday": "Not an everyday phrase. A promotion is advertising or a special offer.",
+  "example": "A poster campaign is a promotional activity."
+ },
+ "Graphic Communication|Recycled material": {
+  "simple": "Paper, card or plastic made from waste that has been processed again.",
+  "everyday": "Same as everyday English.",
+  "example": "The packaging is made from recycled card."
+ },
+ "Graphic Communication|Remote working": {
+  "simple": "Working on a project from a different place, using cloud storage and online communication.",
+  "everyday": "In everyday English: remote can mean far away.",
+  "example": "Remote working lets two designers share a CAD file."
+ },
+ "Graphic Communication|Rotate": {
+  "simple": "To turn an object, a model or a view around a centre point or axis by an angle.",
+  "everyday": "Same as everyday English: to turn around.",
+  "example": "Rotate the shape by 90 degrees."
+ },
+ "Graphic Communication|Scanner": {
+  "simple": "A device that turns a paper drawing, sketch or photograph into a digital file.",
+  "everyday": "Same as everyday English.",
+  "example": "Use a scanner to put the hand drawing on the computer."
+ },
+ "Graphic Communication|Snap": {
+  "simple": "In CAD, a drawing aid that makes the cursor jump to an exact point, such as an end or a midpoint.",
+  "everyday": "In everyday English: to break suddenly, or a quick photograph.",
+  "example": "Turn on snap so the line starts exactly at the corner."
+ },
+ "Graphic Communication|Society": {
+  "simple": "The wider community of people who are affected by graphics, advertising and how easy things are to use.",
+  "everyday": "In everyday English: a group of people who share an interest, or people in general.",
+  "example": "Advertising can affect society by shaping what people buy."
+ },
+ "Graphic Communication|Software": {
+  "simple": "Computer programs, such as CAD, DTP and image editing programs.",
+  "everyday": "Same as everyday English: programs, not physical parts.",
+  "example": "CAD software is used to model the product."
+ },
+ "Graphic Communication|Square crop": {
+  "simple": "Cropping a picture into a square with equal sides (1:1).",
+  "everyday": "In everyday English: a crop is a plant that a farmer grows.",
+  "example": "Use a square crop for the social media image."
+ },
+ "Graphic Communication|Title": {
+  "simple": "The main name of a publication, poster or technical drawing.",
+  "everyday": "In everyday English: a name of a book, or a word like Mr or Dr.",
+  "example": "The title is in the title block of the drawing."
+ },
+ "Graphic Communication|Vehicle wrap": {
+  "simple": "A large graphic printed on vinyl and stuck onto a vehicle to advertise something.",
+  "everyday": "In everyday English: to cover something in paper or cloth.",
+  "example": "The van has a vehicle wrap with the company logo."
+ },
+ "Graphic Communication|Visual": {
+  "simple": "In layout design, a more detailed drawing than a thumbnail. It shows what the final layout will look like.",
+  "everyday": "In everyday English: relating to seeing.",
+  "example": "The client looks at the visual before the final layout is made."
+ },
+ "Graphic Communication|Angular dimension": {
+  "simple": "A dimension that shows the angle between two lines, edges or surfaces.",
+  "everyday": "In everyday English: angular can mean thin and bony, or bad-tempered.",
+  "example": "The angular dimension is 45 degrees."
+ },
+ "Graphic Communication|Blind hole": {
+  "simple": "A hole that does not go all the way through the material.",
+  "everyday": "In everyday English: blind means not able to see.",
+  "example": "Drill a blind hole 10 mm deep."
+ },
+ "Graphic Communication|Boss": {
+  "simple": "A raised round part on a surface, such as a pillar that holds a screw.",
+  "everyday": "In everyday English: the person in charge of a workplace.",
+  "example": "The case has four bosses for the screws."
+ },
+ "Graphic Communication|Break line": {
+  "simple": "A thin wavy or zigzag line used to show that part of a long object has been left out of the drawing.",
+  "everyday": "In everyday English: a rest from work, or a gap.",
+  "example": "Use a break line to shorten the long shaft in the drawing."
+ },
+ "Graphic Communication|Building construction": {
+  "simple": "The methods and materials used to build a building, such as foundations, cavity walls, lintels and roofs.",
+  "everyday": "Same as everyday English: building a house.",
+  "example": "The section shows the building construction of the wall."
+ },
+ "Graphic Communication|Building standards": {
+  "simple": "Rules from the government that say how safe and strong a building must be.",
+  "everyday": "In everyday English: standards can mean how good something is.",
+  "example": "The drawing must follow the building standards."
+ },
+ "Graphic Communication|Bush (Bushing)": {
+  "simple": "A removable round sleeve that is fitted into a hole to reduce wear or to guide a shaft.",
+  "everyday": "In everyday English: a small bushy plant.",
+  "example": "A bush in the pulley lets the shaft turn smoothly."
+ },
+ "Graphic Communication|Cavity wall": {
+  "simple": "A wall built with two layers of brick or block and a gap between them.",
+  "everyday": "In everyday English: a cavity can be a hole in a tooth.",
+  "example": "The cavity wall has insulation in the gap."
+ },
+ "Graphic Communication|Clearance fit": {
+  "simple": "A fit where the hole is always larger than the shaft, so the parts can move easily.",
+  "everyday": "In everyday English: clearance can mean a clear space.",
+  "example": "A shaft that turns freely in a bush is a clearance fit."
+ },
+ "Graphic Communication|Contour line": {
+  "simple": "A line on a map that joins points at the same height above sea level.",
+  "everyday": "Not an everyday word. It is said \"con-tour\".",
+  "example": "Close contour lines show a steep slope."
+ },
+ "Graphic Communication|Detail": {
+  "simple": "A close-up, larger drawing of a small or complex part, such as a joint.",
+  "everyday": "In everyday English: a small piece of information.",
+  "example": "A detail shows how the window frame joins the wall."
+ },
+ "Graphic Communication|Detail view": {
+  "simple": "A larger view of a small area of a drawing so that the features are clearer.",
+  "everyday": "In everyday English: a close look at something small.",
+  "example": "The detail view is drawn at a scale of 5:1."
+ },
+ "Graphic Communication|Diameter": {
+  "simple": "The distance straight across a circle through the centre.",
+  "everyday": "Same as everyday English.",
+  "example": "The diameter of the hole is 12 mm."
+ },
+ "Graphic Communication|Diametric dimension": {
+  "simple": "A dimension that shows the diameter of a circle or a round feature.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The diametric dimension has the symbol Ø."
+ },
+ "Graphic Communication|Dimensioning": {
+  "simple": "Adding sizes, dimension lines, extension lines and symbols to a technical drawing.",
+  "everyday": "Not an everyday word.",
+  "example": "Dimensioning shows the length, the width and the hole size."
+ },
+ "Graphic Communication|DPC (Damp Proof Course)": {
+  "simple": "A layer in a wall that stops water from the ground rising up the wall.",
+  "everyday": "Not an everyday phrase. It is said by saying each letter.",
+  "example": "The DPC is laid in the brick wall above the ground."
+ },
+ "Graphic Communication|DPM (Damp Proof Membrane)": {
+  "simple": "A plastic sheet under a concrete floor that stops damp coming up from the ground.",
+  "everyday": "Not an everyday phrase. It is said by saying each letter.",
+  "example": "The DPM is laid under the concrete floor."
+ },
+ "Graphic Communication|Drainage run": {
+  "simple": "The route of a drain pipe that carries waste water and rain water away on a site plan.",
+  "everyday": "In everyday English: a run can mean running.",
+  "example": "The drainage run goes from the house to the manhole."
+ },
+ "Graphic Communication|Drawing convention": {
+  "simple": "An agreed way of showing features on a drawing, such as hidden lines, centre lines and section lines.",
+  "everyday": "In everyday English: a convention can be a large meeting.",
+  "example": "Hidden detail is a drawing convention."
+ },
+ "Graphic Communication|Drawing protocol": {
+  "simple": "The agreed rules a design team follows when producing drawings, such as templates, layers and standards.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The drawing protocol says each file must have a title block."
+ },
+ "Graphic Communication|Drawing standard": {
+  "simple": "Published national or international rules, such as BS 8888, so that drawings are clear and the same everywhere.",
+  "everyday": "In everyday English: a standard is how good something is.",
+  "example": "BS 8888 is a drawing standard."
+ },
+ "Graphic Communication|Enlargement": {
+  "simple": "Drawing an object or detail bigger than its real size, for example at a scale of 2:1.",
+  "everyday": "In everyday English: making a photograph bigger.",
+  "example": "The small screw is drawn as an enlargement at a scale of 5:1."
+ },
+ "Graphic Communication|Facia board (Fascia)": {
+  "simple": "The board fixed to the ends of the roof beams, at the edge of the roof. The gutter is attached to it.",
+  "everyday": "In everyday English: the front panel in a car or shop.",
+  "example": "The gutter is fixed to the facia board."
+ },
+ "Graphic Communication|Floor plan": {
+  "simple": "A drawing of a building seen from above, as if cut through at window height. It shows rooms, walls, doors and windows.",
+  "everyday": "Same as everyday English: a plan of a floor.",
+  "example": "The floor plan shows the kitchen and the living room."
+ },
+ "Graphic Communication|Fold line": {
+  "simple": "A line that shows where flat sheet material will be folded.",
+  "everyday": "Same as everyday English.",
+  "example": "Draw a chain line for the fold line."
+ },
+ "Graphic Communication|Full size": {
+  "simple": "Drawing an object at its real size, at a scale of 1:1.",
+  "everyday": "Same as everyday English.",
+  "example": "The part is drawn full size."
+ },
+ "Graphic Communication|Interference fit": {
+  "simple": "A fit where the shaft is slightly bigger than the hole, so the parts are forced together and held tight.",
+  "everyday": "In everyday English: interference means getting in the way.",
+  "example": "A pin pressed into a tight hole is an interference fit."
+ },
+ "Graphic Communication|Interrupted view": {
+  "simple": "A view of a long part with the middle left out. Break lines show where it is shortened.",
+  "everyday": "In everyday English: interrupted means stopped for a while.",
+  "example": "The long shelf is drawn as an interrupted view."
+ },
+ "Graphic Communication|Knurling": {
+  "simple": "A pattern of small ridges pressed into a round surface to make it easier to grip.",
+  "everyday": "Not an everyday word. It is said \"nurling\".",
+  "example": "The handle of the tool has knurling for grip."
+ },
+ "Graphic Communication|Limit of size": {
+  "simple": "The largest and smallest sizes allowed for a part after the tolerance is applied.",
+  "everyday": "In everyday English: a limit is a point you cannot go past.",
+  "example": "The limits of size are 19.5 mm and 20.5 mm."
+ },
+ "Graphic Communication|Line of symmetry": {
+  "simple": "A centre line in the drawing. The shape on one side matches the shape on the other side.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The line of symmetry goes through the middle of the bottle."
+ },
+ "Graphic Communication|Line type": {
+  "simple": "A standard style of line, such as thick, dashed or chain, that has a particular meaning in BS 8888.",
+  "everyday": "In everyday English: a type of fishing line, or a type of rope.",
+  "example": "A dashed line type shows hidden detail."
+ },
+ "Graphic Communication|Linear dimension": {
+  "simple": "A dimension that shows a straight-line distance, such as horizontal, vertical or at an angle.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The linear dimension shows that the plate is 80 mm long."
+ },
+ "Graphic Communication|Lintel": {
+  "simple": "A beam above a window or door that carries the weight of the wall above.",
+  "everyday": "Not an everyday word.",
+  "example": "The steel lintel is above the window."
+ },
+ "Graphic Communication|Location plan": {
+  "simple": "A drawing at a small scale, based on a map, that shows where a site is in the town.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The location plan is at 1:1250."
+ },
+ "Graphic Communication|Manhole": {
+  "simple": "A covered hole in a drain that people can open to check or clean the drain.",
+  "everyday": "In everyday English: a hole in the road with a cover.",
+  "example": "The manhole is shown on the site plan."
+ },
+ "Graphic Communication|Nominal size": {
+  "simple": "The basic size on a drawing, such as 6 mm, before the tolerance is added.",
+  "everyday": "In everyday English: nominal can mean very small.",
+  "example": "The nominal size of the hole is 20 mm."
+ },
+ "Graphic Communication|Open web joist": {
+  "simple": "A floor or roof beam made with a frame of wood and diagonal metal struts instead of a solid web.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An open web joist lets pipes pass through it."
+ },
+ "Graphic Communication|Ordnance Survey (OS) map": {
+  "simple": "The official map of Great Britain made by the national mapping agency, called Ordnance Survey.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The site plan is based on an Ordnance Survey map."
+ },
+ "Graphic Communication|Parallel dimensioning": {
+  "simple": "Placing several dimensions side by side. All of them start from the same line.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Parallel dimensioning measures all the holes from the left edge."
+ },
+ "Graphic Communication|Pivot window": {
+  "simple": "A window that opens by turning around a point in the middle of its sides.",
+  "everyday": "In everyday English: to turn around a point.",
+  "example": "The pivot window turns on its centre."
+ },
+ "Graphic Communication|Planning department": {
+  "simple": "The local council office that decides whether a building can be built.",
+  "everyday": "Same as everyday English.",
+  "example": "The planning department checks the site plan."
+ },
+ "Graphic Communication|Radial dimension": {
+  "simple": "A dimension that shows the radius of an arc or a circle.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The radial dimension is R10."
+ },
+ "Graphic Communication|Radius": {
+  "simple": "The distance from the centre of a circle to its edge. It is half the diameter.",
+  "everyday": "Same as everyday English.",
+  "example": "The radius of the circle is 15 mm."
+ },
+ "Graphic Communication|Reduction": {
+  "simple": "Drawing a large object smaller than its real size, for example at a scale of 1:50.",
+  "everyday": "In everyday English: making something less.",
+  "example": "The house is drawn as a reduction at a scale of 1:100."
+ },
+ "Graphic Communication|Running dimensioning": {
+  "simple": "A short way of dimensioning where all measurements run from one starting point and are written along a single line.",
+  "everyday": "In everyday English: running means moving fast on foot.",
+  "example": "Running dimensioning saves space on the drawing."
+ },
+ "Graphic Communication|Section symbol": {
+  "simple": "The arrows and letters, such as A-A, at the ends of a cutting plane line. They show where the cut is and the direction you look.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The section symbol A-A shows where the cutting plane is."
+ },
+ "Graphic Communication|Site plan (Block plan)": {
+  "simple": "A drawing that shows the position of a building on its land.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The site plan shows the house, the garden and the road."
+ },
+ "Graphic Communication|Symbol": {
+  "simple": "A simple picture or sign with an agreed meaning, such as the projection symbol on a drawing.",
+  "everyday": "In everyday English: a sign that stands for something.",
+  "example": "The projection symbol shows third-angle projection."
+ },
+ "Graphic Communication|Tolerance dimension": {
+  "simple": "A dimension that includes the allowed variation, such as 20 ± 0.5 mm.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The tolerance dimension is 20 ± 0.5 mm."
+ },
+ "Graphic Communication|Tongue and groove (T&G)": {
+  "simple": "A joint where a raised strip (tongue) fits into a slot (groove). It is used for floorboards and wall panels.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The floorboards use a tongue and groove joint."
+ },
+ "Graphic Communication|Wall tie": {
+  "simple": "A metal strip or wire that joins the two layers of a cavity wall.",
+  "everyday": "In everyday English: a tie is a piece of clothing, or to fasten something.",
+  "example": "Wall ties hold the inner and outer wall together."
+ },
+ "Graphic Communication|Web (Rib)": {
+  "simple": "A thin strengthening wall on a moulded or cast part.",
+  "everyday": "In everyday English: a spider web, or the internet.",
+  "example": "A rib stops the plastic case from bending."
+ },
+ "Graphic Communication|Window sill": {
+  "simple": "The shelf at the bottom of a window frame that sticks out from the wall.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The window sill is made from concrete."
+ },
+ "Graphic Communication|Geometrical Product Specification (GPS)": {
+  "simple": "An international set of rules for dimensions, limits, fits and tolerances on drawings.",
+  "everyday": "Not an everyday phrase.",
+  "example": "GPS explains how to show tolerances on a drawing."
+ },
+ "Graphic Communication|Geometric tolerancing control frame": {
+  "simple": "A divided box on a drawing. It shows the type of tolerance, the amount and the datum.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The control frame shows a flatness tolerance of 0.1 mm."
+ },
+ "Graphic Communication|Surface texture symbol": {
+  "simple": "A tick-shaped symbol on a drawing that shows how smooth a machined surface must be.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The surface texture symbol shows a fine finish."
+ },
+ "Graphic Communication|Perpendicularity tolerance": {
+  "simple": "A tolerance that says how close to 90 degrees a feature must be to a datum.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The perpendicularity tolerance is 0.05 mm."
+ },
+ "Graphic Communication|Concentricity tolerance": {
+  "simple": "A tolerance that says how closely two round features must share the same centre.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The concentricity tolerance keeps the shaft and the hole on the same centre."
+ },
+ "Graphic Communication|Flatness tolerance": {
+  "simple": "A tolerance that says how flat a surface must be. The surface must be between two parallel planes.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The flatness tolerance is 0.02 mm."
+ },
+ "Graphic Communication|Bill of Materials (BOM)": {
+  "simple": "A table on an assembly drawing that lists the numbered parts, their names, and how many are needed.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The bill of materials lists four bolts and one plate."
+ },
+ "Graphic Communication|Appropriate scale": {
+  "simple": "A scale chosen so the object fits on the sheet and all the detail is clear.",
+  "everyday": "Same as everyday English: suitable.",
+  "example": "Choose an appropriate scale of 1:2 so the part fits on the A3 sheet."
+ },
+ "Graphic Communication|Assembly drawing": {
+  "simple": "A drawing that shows how separate parts fit together to make the whole product.",
+  "everyday": "In everyday English: assembly can be a meeting of the whole school.",
+  "example": "The assembly drawing shows the lid, the box and the screws."
+ },
+ "Graphic Communication|Auxiliary elevation": {
+  "simple": "An extra view projected from the plan onto a sloping plane to show the true shape of a sloping face.",
+  "everyday": "In everyday English: auxiliary means extra.",
+  "example": "The auxiliary elevation shows the true shape of the sloping face."
+ },
+ "Graphic Communication|Auxiliary plan": {
+  "simple": "An extra view projected from the elevation onto a sloping plane to show the true shape of a sloping face.",
+  "everyday": "In everyday English: auxiliary means extra.",
+  "example": "The auxiliary plan shows the true shape of the sloping face."
+ },
+ "Graphic Communication|Bounce line": {
+  "simple": "A 45 degree construction line used to turn a projection from the plan to the end elevation.",
+  "everyday": "In everyday English: to jump back after hitting something.",
+  "example": "Draw the bounce line at 45 degrees to move the projectors across."
+ },
+ "Graphic Communication|Coloured pencil": {
+  "simple": "A pencil with coloured wax or oil lead. It is used to add colour and tone to a drawing.",
+  "everyday": "Same as everyday English.",
+  "example": "Use coloured pencil to add tone to the cylinder."
+ },
+ "Graphic Communication|Compass": {
+  "simple": "A drawing tool with two legs for drawing circles and arcs.",
+  "everyday": "In everyday English: an instrument that shows north.",
+  "example": "Use a compass to draw a circle with a radius of 30 mm."
+ },
+ "Graphic Communication|Cutting plane": {
+  "simple": "An imaginary flat surface that cuts through an object to make a sectional view. A line on the drawing shows where it is.",
+  "everyday": "In everyday English: a plane is also an aeroplane.",
+  "example": "The cutting plane A-A goes through the middle of the hole."
+ },
+ "Graphic Communication|Development": {
+  "simple": "A flat pattern of all the surfaces of a 3D shape, laid out as if it had been unfolded.",
+  "everyday": "In everyday English: growth or a new event.",
+  "example": "The development of a cylinder is a rectangle."
+ },
+ "Graphic Communication|Device": {
+  "simple": "A piece of hardware such as a scanner, graphics tablet, plotter or 3D printer.",
+  "everyday": "Same as everyday English: a small machine.",
+  "example": "A graphics tablet is an input device."
+ },
+ "Graphic Communication|Divider": {
+  "simple": "A drawing tool with two sharp points. It is used to mark equal distances or to copy measurements.",
+  "everyday": "In everyday English: something that separates two areas.",
+  "example": "Use dividers to mark five equal steps along the line."
+ },
+ "Graphic Communication|Drawing board": {
+  "simple": "A flat, smooth board with a straight edge that moves in parallel. It holds paper square for drawing.",
+  "everyday": "Same as everyday English.",
+  "example": "Fix the paper onto the drawing board with tape."
+ },
+ "Graphic Communication|Drawing instrument": {
+  "simple": "A tool for accurate drawing by hand, such as a compass, set square, protractor or scale rule.",
+  "everyday": "In everyday English: an instrument can be a musical instrument.",
+  "example": "A set square is a drawing instrument."
+ },
+ "Graphic Communication|Electronic method": {
+  "simple": "Making, storing or sending graphics using computers and networks instead of paper.",
+  "everyday": "Same as everyday English.",
+  "example": "Using CAD is an electronic method."
+ },
+ "Graphic Communication|Electronic technique": {
+  "simple": "A skill done on a computer, such as digital rendering, photo retouching or vector tracing.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Tracing a logo as vectors is an electronic technique."
+ },
+ "Graphic Communication|End elevation": {
+  "simple": "A flat view of the side or end of an object, placed next to the elevation.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The end elevation shows the building from one end."
+ },
+ "Graphic Communication|Equipment": {
+  "simple": "The tools, machines and hardware used to make graphics by hand or on a computer.",
+  "everyday": "Same as everyday English.",
+  "example": "A drawing board and a set square are equipment."
+ },
+ "Graphic Communication|Ergonomics": {
+  "simple": "Designing workstations, seats, lighting and tools to fit the human body and to avoid pain or injury.",
+  "everyday": "Not an everyday word. It is said \"er-go-nom-ics\".",
+  "example": "Adjust the height of the monitor for good ergonomics."
+ },
+ "Graphic Communication|Exploded view": {
+  "simple": "A 3D drawing that shows parts pulled apart along lines, so you can see how they fit together.",
+  "everyday": "In everyday English: exploded means blew up.",
+  "example": "The exploded view shows the order of assembly."
+ },
+ "Graphic Communication|Front view": {
+  "simple": "Another name for the Elevation: the view looking straight at the front of an object. Use the word Elevation in your course.",
+  "everyday": "Same as everyday English: the view of the front.",
+  "example": "The front view is also called the front elevation."
+ },
+ "Graphic Communication|Full exploded view": {
+  "simple": "An exploded view where every part is pulled apart along its line of assembly.",
+  "everyday": "In everyday English: exploded means blew up.",
+  "example": "A full exploded view shows every screw."
+ },
+ "Graphic Communication|Full section": {
+  "simple": "A sectional view made by a cutting plane that passes all the way through the object.",
+  "everyday": "In everyday English: a section is one part of something.",
+  "example": "The full section cuts through the whole box."
+ },
+ "Graphic Communication|Graphic media": {
+  "simple": "The materials and tools used to make graphics, such as pencils, markers, paper, CAD and DTP.",
+  "everyday": "In everyday English: media means news, television and websites.",
+  "example": "Markers and coloured pencils are graphic media."
+ },
+ "Graphic Communication|Hazard": {
+  "simple": "Something that could hurt you, such as a trailing cable, glare or a sharp craft knife.",
+  "everyday": "Same as everyday English: a danger.",
+  "example": "A trailing cable is a hazard."
+ },
+ "Graphic Communication|Housekeeping": {
+  "simple": "Keeping desks, boards and floors tidy so that nobody has an accident.",
+  "everyday": "In everyday English: cleaning and looking after a home.",
+  "example": "Good housekeeping keeps cables off the floor."
+ },
+ "Graphic Communication|Isometric ellipse": {
+  "simple": "A circle drawn in isometric. It looks like an ellipse and is built using a rhombus.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The hole in the isometric view is drawn as an isometric ellipse."
+ },
+ "Graphic Communication|Isometric view": {
+  "simple": "A 3D drawing with vertical lines upright and the other two axes at 30 degrees to the horizontal.",
+  "everyday": "Not an everyday word.",
+  "example": "The isometric view shows three faces of the cube."
+ },
+ "Graphic Communication|Manual process": {
+  "simple": "Making drawings by hand with tools such as pencils and drawing boards, not on a computer.",
+  "everyday": "In everyday English: done by hand.",
+  "example": "Drawing with a pencil is a manual process."
+ },
+ "Graphic Communication|Manual technique": {
+  "simple": "A hand skill, such as crating, shading or line weight.",
+  "everyday": "Same as everyday English: a skill done by hand.",
+  "example": "Shading with a pencil is a manual technique."
+ },
+ "Graphic Communication|Marker": {
+  "simple": "A felt-tip pen used to add colour quickly to drawings.",
+  "everyday": "In everyday English: a pen for writing on a board.",
+  "example": "Use a marker to colour the product."
+ },
+ "Graphic Communication|Oblique view": {
+  "simple": "A 3D drawing that shows the front face in true shape and the depth lines at 45 degrees.",
+  "everyday": "In everyday English: indirect, not straight.",
+  "example": "The oblique view shows the front of the cabinet with no distortion."
+ },
+ "Graphic Communication|Orthographic projection": {
+  "simple": "A way of showing a 3D object using flat views, drawn at right angles to each other, such as the elevation and the plan.",
+  "everyday": "Not an everyday word.",
+  "example": "Orthographic projection shows the exact shape and sizes of the part."
+ },
+ "Graphic Communication|Orthographic view": {
+  "simple": "A flat view of an object in orthographic projection. In your course the views are called elevation, plan and end elevation.",
+  "everyday": "Not an everyday word.",
+  "example": "The plan is an orthographic view from above."
+ },
+ "Graphic Communication|Paper": {
+  "simple": "Sheets used for drawing or printing, in ISO A sizes and different weights (gsm).",
+  "everyday": "Same as everyday English.",
+  "example": "Print the drawing on A3 paper."
+ },
+ "Graphic Communication|Part section": {
+  "simple": "A section where only a small area is cut away to show a detail inside.",
+  "everyday": "In everyday English: a part is one piece of something.",
+  "example": "The part section shows the bolt inside the hole."
+ },
+ "Graphic Communication|Pencil": {
+  "simple": "A drawing tool with a lead of different hardnesses, from hard (H) to soft (B).",
+  "everyday": "Same as everyday English.",
+  "example": "Use a hard H pencil for construction lines."
+ },
+ "Graphic Communication|Perspective drawing": {
+  "simple": "A realistic 3D drawing where parallel lines going away seem to meet at a vanishing point.",
+  "everyday": "In everyday English: a point of view or opinion.",
+  "example": "A perspective drawing of the room shows how it looks to a viewer."
+ },
+ "Graphic Communication|Pictorial view": {
+  "simple": "A 3D-style drawing that shows three faces of an object, such as an isometric, oblique, planometric or perspective drawing.",
+  "everyday": "In everyday English: relating to pictures.",
+  "example": "An isometric drawing is a pictorial view."
+ },
+ "Graphic Communication|Plan view": {
+  "simple": "Another name for the Plan: the view looking straight down from above. Use the word Plan in your course.",
+  "everyday": "Same as everyday English.",
+  "example": "The plan view is also called the plan."
+ },
+ "Graphic Communication|Planometric drawing": {
+  "simple": "A 3D drawing made from a plan turned at an angle, with vertical lines projected up from it. It is often used for buildings.",
+  "everyday": "Not an everyday word.",
+  "example": "A planometric drawing shows the rooms of a house from above."
+ },
+ "Graphic Communication|Planometric view": {
+  "simple": "A 3D view made from a plan turned at an angle, with vertical lines projected up from it.",
+  "everyday": "Not an everyday word.",
+  "example": "The planometric view shows the shop layout."
+ },
+ "Graphic Communication|Projection": {
+  "simple": "A method of transferring points and edges from a 3D object onto a flat drawing.",
+  "everyday": "In everyday English: a forecast, or showing a picture on a wall.",
+  "example": "Projection lines join the elevation to the plan."
+ },
+ "Graphic Communication|Projector": {
+  "simple": "A thin construction line that joins matching points in two views.",
+  "everyday": "In everyday English: a machine that shows pictures on a wall.",
+  "example": "Draw a projector from the top of the elevation across to the end elevation."
+ },
+ "Graphic Communication|Protractor": {
+  "simple": "A half-circle tool marked in degrees. It is used to measure and draw angles.",
+  "everyday": "Not an everyday word.",
+  "example": "Use a protractor to draw an angle of 60 degrees."
+ },
+ "Graphic Communication|Related orthographic views": {
+  "simple": "Two or more views, such as elevation, plan and end elevation, lined up with each other.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The elevation and plan are related orthographic views."
+ },
+ "Graphic Communication|Rendering marker": {
+  "simple": "A professional pen, often alcohol-based, used for smooth layers of colour and tone.",
+  "everyday": "In everyday English: to render means to give, or to cover a wall.",
+  "example": "Use a rendering marker to colour the side of the bottle."
+ },
+ "Graphic Communication|Risk": {
+  "simple": "How likely it is that a hazard will cause harm, and how serious the harm would be.",
+  "everyday": "Same as everyday English: a chance of something bad.",
+  "example": "The risk of tripping on the cable is high."
+ },
+ "Graphic Communication|Risk assessment": {
+  "simple": "Looking for hazards, deciding how big the risk is and deciding how to reduce it before starting work.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The risk assessment says to wear goggles when cutting."
+ },
+ "Graphic Communication|Ruler": {
+  "simple": "A straight measuring tool, marked in millimetres, used to measure lengths and draw straight lines.",
+  "everyday": "In everyday English: a king or queen.",
+  "example": "Use a ruler to measure the line."
+ },
+ "Graphic Communication|Safe working": {
+  "simple": "Following safety rules in a studio or workshop to avoid accidents or injury.",
+  "everyday": "Same as everyday English.",
+  "example": "Safe working includes adjusting your seat and taking screen breaks."
+ },
+ "Graphic Communication|Safe working practice": {
+  "simple": "Safety routines, such as setting the monitor height, taking breaks and using a safety rule when cutting.",
+  "everyday": "Same as everyday English.",
+  "example": "Cut paper on a mat to follow safe working practice."
+ },
+ "Graphic Communication|Scale rule": {
+  "simple": "A special ruler with several scales, such as 1:20 or 1:50, so you can measure drawings at those scales.",
+  "everyday": "In everyday English: scale can mean the skin of a fish.",
+  "example": "Use a scale rule to measure the plan at 1:50."
+ },
+ "Graphic Communication|Sectional view": {
+  "simple": "A view that shows the inside of an object as if it has been cut by a cutting plane.",
+  "everyday": "In everyday English: a section is one part of something.",
+  "example": "The sectional view shows the thickness of the walls."
+ },
+ "Graphic Communication|Sectioned exploded view": {
+  "simple": "An exploded view with part of the outside cut away to show both the order of the parts and the inside.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The sectioned exploded view shows the parts inside the casing."
+ },
+ "Graphic Communication|Set square": {
+  "simple": "A triangle-shaped drawing tool with a right angle, used to draw lines at 90, 45, 30 or 60 degrees.",
+  "everyday": "In everyday English: a square can be a shape, or an open space in a town.",
+  "example": "Use a 30-60 set square to draw the isometric axes."
+ },
+ "Graphic Communication|Side view": {
+  "simple": "Another name for the End Elevation: the view of the side of an object. Use the words End Elevation in your course.",
+  "everyday": "Same as everyday English.",
+  "example": "The side view is also called the end elevation."
+ },
+ "Graphic Communication|Single-point perspective": {
+  "simple": "A perspective drawing where one face is parallel to the picture. All the lines going away meet at one vanishing point.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A single-point perspective of a corridor has one vanishing point."
+ },
+ "Graphic Communication|Studio": {
+  "simple": "A work room for design, with drawing boards, computers, printers and other tools.",
+  "everyday": "In everyday English: a place where films, music or art are made.",
+  "example": "The design studio has ten computers."
+ },
+ "Graphic Communication|Surface development": {
+  "simple": "A flat pattern of the surfaces of a 3D shape, laid out as if it was unfolded, often for manufacture.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The surface development of the box is a net."
+ },
+ "Graphic Communication|Technical pen": {
+  "simple": "A drawing pen that draws lines of exactly the same width, such as 0.25 mm or 0.5 mm.",
+  "everyday": "Same as everyday English.",
+  "example": "Use a 0.5 mm technical pen to draw the outline."
+ },
+ "Graphic Communication|Tracing paper": {
+  "simple": "Thin see-through paper placed over a drawing so you can trace or develop it.",
+  "everyday": "Same as everyday English.",
+  "example": "Place tracing paper over the sketch and draw a new version."
+ },
+ "Graphic Communication|Viewing direction": {
+  "simple": "The direction you look at an object from to make a particular view.",
+  "everyday": "Same as everyday English.",
+  "example": "The arrow shows the viewing direction for the end elevation."
+ },
+ "Graphic Communication|Work environment": {
+  "simple": "The conditions in a studio or workshop, such as light, air, noise and temperature.",
+  "everyday": "Same as everyday English.",
+  "example": "Good light is part of a safe work environment."
+ },
+ "Graphic Communication|Workplace": {
+  "simple": "Any studio, classroom, workshop or office where design and making tasks are done.",
+  "everyday": "Same as everyday English: a place of work.",
+  "example": "The workshop is a workplace with hazards."
+ },
+ "Graphic Communication|Arc of contact": {
+  "simple": "The curved part of a circle between the two points where a tangent touches. It is used to join curves smoothly.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The arc of contact is the part of the pulley that the belt touches."
+ },
+ "Graphic Communication|External tangency": {
+  "simple": "Two circles or curves that touch each other once on the outside.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Two wheels that touch at one point show external tangency."
+ },
+ "Graphic Communication|Internal tangency": {
+  "simple": "One circle that touches another from the inside at one point only.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A small circle inside a large circle touching at one point shows internal tangency."
+ },
+ "Graphic Communication|Locus": {
+  "simple": "The path of points that follows a stated rule, such as a point moving on a wheel.",
+  "everyday": "Not an everyday word.",
+  "example": "The locus of a point on a rolling wheel is a curve."
+ },
+ "Graphic Communication|Branch pipe": {
+  "simple": "The smaller pipe that joins another pipe in an intersection or a sheet metal development.",
+  "everyday": "In everyday English: a branch is part of a tree, or a local office of a bank.",
+  "example": "The branch pipe meets the main pipe at 90 degrees."
+ },
+ "Graphic Communication|Conic section": {
+  "simple": "A curve made when a plane cuts through a cone, such as a circle, an ellipse, a parabola or a hyperbola.",
+  "everyday": "Not an everyday word.",
+  "example": "A plane cutting a cone at an angle makes an ellipse."
+ },
+ "Graphic Communication|Connecting arc": {
+  "simple": "An arc of a set radius that joins two lines or curves smoothly in a tangent construction.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A connecting arc of radius 20 mm joins the two lines."
+ },
+ "Graphic Communication|Cross-section": {
+  "simple": "A view showing the inside shape of an object as if it was sliced straight through.",
+  "everyday": "In everyday English: a typical group of people.",
+  "example": "The cross-section of the pipe is a ring."
+ },
+ "Graphic Communication|Curved surface": {
+  "simple": "A surface that bends smoothly, such as the side of a cylinder.",
+  "everyday": "Same as everyday English.",
+  "example": "The side of a can is a curved surface."
+ },
+ "Graphic Communication|Cut-away": {
+  "simple": "A 3D drawing where part of the outside is removed to show the inside parts.",
+  "everyday": "In everyday English: a cut-away is a scene shown in a film.",
+  "example": "The cut-away drawing shows the motor inside the case."
+ },
+ "Graphic Communication|Cylinder": {
+  "simple": "A 3D shape with two equal round ends and one curved side.",
+  "everyday": "Same as everyday English: a round tube shape.",
+  "example": "A tin can is a cylinder."
+ },
+ "Graphic Communication|External radius": {
+  "simple": "A rounded outside corner or edge of a part.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The external radius rounds the outside corner of the bracket."
+ },
+ "Graphic Communication|Frustum": {
+  "simple": "The part of a cone or pyramid that is left when the top is cut off by a plane parallel to the base.",
+  "everyday": "Not an everyday word. It is said \"frus-tum\".",
+  "example": "A lampshade is the shape of a frustum of a cone."
+ },
+ "Graphic Communication|Geometric form": {
+  "simple": "A 3D solid shape, such as a cube, cylinder, cone, pyramid or sphere.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A cylinder is a geometric form."
+ },
+ "Graphic Communication|Geometric shape": {
+  "simple": "A flat 2D shape, such as a circle, triangle or square.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A triangle is a geometric shape."
+ },
+ "Graphic Communication|Hexagon across corners (A/C)": {
+  "simple": "The size of a hexagon measured from one corner to the opposite corner.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The nut is 17 mm across flats and 19.6 mm across corners."
+ },
+ "Graphic Communication|Hexagon across flats (A/F)": {
+  "simple": "The size of a hexagon measured between two opposite flat sides. It is the size of the spanner.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The nut is 17 mm across flats, so use a 17 mm spanner."
+ },
+ "Graphic Communication|Hyperbola": {
+  "simple": "A curve made when a plane cuts both halves of a double cone.",
+  "everyday": "Not an everyday word.",
+  "example": "A plane cutting a double cone makes a hyperbola."
+ },
+ "Graphic Communication|Internal radius": {
+  "simple": "A rounded inside corner where two surfaces meet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The internal radius rounds the inside corner of the bracket."
+ },
+ "Graphic Communication|Intersecting surfaces": {
+  "simple": "Two surfaces or solids that pass into each other and make a line where they meet.",
+  "everyday": "Same as everyday English: surfaces that cross.",
+  "example": "Two intersecting pipes make a line of intersection."
+ },
+ "Graphic Communication|Intersection": {
+  "simple": "The point or line where two lines, surfaces or solids meet.",
+  "everyday": "In everyday English: a place where two roads cross.",
+  "example": "The line of intersection is where the two pipes meet."
+ },
+ "Graphic Communication|Involute": {
+  "simple": "A curve made by the end of a taut string that is unwound from a circle. It is used for the shape of gear teeth.",
+  "everyday": "Not an everyday word.",
+  "example": "Gear teeth have an involute shape."
+ },
+ "Graphic Communication|Line of intersection": {
+  "simple": "The line or curve where two surfaces or solids meet, drawn in the views.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Plot the line of intersection of the two pipes."
+ },
+ "Graphic Communication|Normal": {
+  "simple": "A line at 90 degrees to a tangent at the point where it touches a curve.",
+  "everyday": "In everyday English: usual or ordinary.",
+  "example": "The normal to the curve passes through the centre of the circle."
+ },
+ "Graphic Communication|Parabola": {
+  "simple": "A curve made when a plane cuts a cone parallel to its sloping side.",
+  "everyday": "Not an everyday word.",
+  "example": "The cross-section of a satellite dish is a parabola."
+ },
+ "Graphic Communication|Partial cut": {
+  "simple": "Removing only part of a model or view to show detail inside while keeping the outside.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A partial cut shows the screw inside the case."
+ },
+ "Graphic Communication|Plane surface": {
+  "simple": "A completely flat surface on a solid.",
+  "everyday": "In everyday English: a plane is an aeroplane.",
+  "example": "The top of a cube is a plane surface."
+ },
+ "Graphic Communication|Profile": {
+  "simple": "A closed 2D outline sketched in CAD, before it is extruded, revolved or swept.",
+  "everyday": "In everyday English: the side view of a face, or a description of a person.",
+  "example": "Draw the profile of the cross-section, then extrude it."
+ },
+ "Graphic Communication|Pyramid": {
+  "simple": "A 3D solid with a flat polygon base and triangle sides that meet at a point at the top.",
+  "everyday": "Same as everyday English: the shape of the Egyptian pyramids.",
+  "example": "A square-based pyramid has four triangle faces and a square base."
+ },
+ "Graphic Communication|Right prism": {
+  "simple": "A prism whose sides are at 90 degrees to its top and bottom faces.",
+  "everyday": "In everyday English: right can also mean correct.",
+  "example": "A box is a right prism."
+ },
+ "Graphic Communication|Sectional shape": {
+  "simple": "The shape of the cut face where a cutting plane passes through a solid.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The sectional shape of the cylinder is a circle."
+ },
+ "Graphic Communication|Sphere": {
+  "simple": "A perfectly round 3D shape. Every point on the surface is the same distance from the centre.",
+  "everyday": "Same as everyday English: a ball shape.",
+  "example": "A football is a sphere."
+ },
+ "Graphic Communication|Spiral": {
+  "simple": "A flat curve that winds round a point and gets further away from it. A 3D spring shape is called a helix, not a spiral.",
+  "everyday": "Same as everyday English: a shape that winds round and round.",
+  "example": "A watch spring is a flat spiral. A coil spring is a helix."
+ },
+ "Graphic Communication|Surface": {
+  "simple": "The outside skin of a 3D object. It can be flat or curved.",
+  "everyday": "In everyday English: the top part of water or a table.",
+  "example": "The top surface of the block is flat."
+ },
+ "Graphic Communication|Surface generator": {
+  "simple": "A line on a curved surface that you use to find points when making a development or an intersection.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Draw generators on the cone to plot the intersection."
+ },
+ "Graphic Communication|Tangency": {
+  "simple": "A smooth meeting of two curves, or a curve and a line, at a point, with no corner.",
+  "everyday": "Not an everyday word.",
+  "example": "Tangency makes the line flow smoothly into the arc."
+ },
+ "Graphic Communication|Tangent": {
+  "simple": "A straight line that touches a curve at one point and has the same direction as the curve there.",
+  "everyday": "In everyday English: going off the main subject when you talk.",
+  "example": "Draw a tangent to the circle at point A."
+ },
+ "Graphic Communication|True length": {
+  "simple": "The real length of a sloping edge, found by using a projection that shows it at its full size.",
+  "everyday": "In everyday English: true means correct.",
+  "example": "An auxiliary view shows the true length of the sloping edge."
+ },
+ "Graphic Communication|Vertices": {
+  "simple": "The corner points where edges meet. It is the plural of vertex.",
+  "everyday": "Not an everyday word.",
+  "example": "A cube has eight vertices."
+ },
+ "Graphic Communication|BS 8888": {
+  "simple": "The British Standard for technical drawings. It sets the rules for line types, projection, dimensions and tolerances.",
+  "everyday": "Not an everyday word. It is said \"B S eight-eight-eight-eight\".",
+  "example": "The drawing follows BS 8888."
+ },
+ "Graphic Communication|Centre line": {
+  "simple": "A chain line that marks the centre of a circle or the middle of a symmetrical part.",
+  "everyday": "Same as everyday English: a line through the middle.",
+  "example": "Draw a centre line through the middle of the hole."
+ },
+ "Graphic Communication|Construction line": {
+  "simple": "A thin, light guide line used to find geometry. It is not meant to stay on the final drawing.",
+  "everyday": "In everyday English: construction means building.",
+  "example": "Draw a construction line, then use it to find the centre."
+ },
+ "Graphic Communication|Hidden detail line": {
+  "simple": "A dashed line that shows an edge or feature that you cannot see in that view.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The dashed hidden detail line shows the hole inside."
+ },
+ "Graphic Communication|Projection symbol": {
+  "simple": "A standard symbol on a drawing that shows whether it is first-angle or third-angle projection.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The projection symbol is in the title block."
+ },
+ "Graphic Communication|Title block": {
+  "simple": "A box on a drawing with the title, the scale, the date, the drawer's name and other information.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The title block shows that the drawing is at 1:2."
+ },
+ "Graphic Communication|Cabinet projection": {
+  "simple": "An oblique drawing where the depth lines are drawn at half size, so it looks more natural.",
+  "everyday": "In everyday English: a cabinet is a cupboard.",
+  "example": "In cabinet projection a depth of 40 mm is drawn as 20 mm."
+ },
+ "Graphic Communication|Cavalier projection": {
+  "simple": "An oblique drawing where the depth lines are drawn at full size.",
+  "everyday": "In everyday English: a cavalier is a soldier on a horse, or careless.",
+  "example": "In cavalier projection a depth of 40 mm is drawn as 40 mm."
+ },
+ "Graphic Communication|Isometric axis": {
+  "simple": "One of three lines in an isometric drawing. They are 120 degrees apart: one vertical and two at 30 degrees.",
+  "everyday": "In everyday English: the Axis powers in the Second World War.",
+  "example": "Draw the three isometric axes from the corner."
+ },
+ "Graphic Communication|Isometric scale": {
+  "simple": "A scale for isometric drawings where lengths along the axes are shorter than the true lengths.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Isometric scale is about 82 percent of true length."
+ },
+ "Graphic Communication|Perspective convergence": {
+  "simple": "Parallel lines that seem to meet at a vanishing point in a perspective drawing.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The railway lines show perspective convergence."
+ },
+ "Graphic Communication|Station point": {
+  "simple": "The position of the viewer's eye used to construct a perspective drawing.",
+  "everyday": "In everyday English: a station is a railway or bus stop.",
+  "example": "Mark the station point below the plan."
+ },
+ "Graphic Communication|CAG": {
+  "simple": "Computer-aided graphics: using digital tools to create and share graphics.",
+  "everyday": "Not an everyday word. It is said by saying each letter.",
+  "example": "CAG is used to create the poster."
+ },
+ "Graphic Communication|Raster graphic": {
+  "simple": "An image made from a grid of pixels. It can look blocky if it is enlarged too much.",
+  "everyday": "Not an everyday word.",
+  "example": "A photograph is a raster graphic."
+ },
+ "Graphic Communication|Cone": {
+  "simple": "A solid with a round base and a curved side that narrows to a point at the top.",
+  "everyday": "Same as everyday English: an ice-cream cone or a traffic cone.",
+  "example": "A party hat has the shape of a cone."
+ },
+ "Graphic Communication|Interpenetration": {
+  "simple": "When two 3D shapes pass into each other. The line where they meet is called the line of intersection. In your course, you usually say intersection.",
+  "everyday": "Not an everyday word.",
+  "example": "Two pipes that pass into each other make an intersection."
+ },
+ "Graphic Communication|Prism": {
+  "simple": "A solid with two matching parallel ends and flat sides that join them.",
+  "everyday": "In everyday English: a glass shape that splits light into colours.",
+  "example": "A triangular prism has two triangle ends."
+ },
+ "Graphic Communication|True shape": {
+  "simple": "The real shape and size of a face, shown with no shortening.",
+  "everyday": "In everyday English: the real shape.",
+  "example": "An auxiliary view shows the true shape of the sloping face."
+ },
+ "Graphic Communication|Design element": {
+  "simple": "A basic building block of a design, such as a line, shape, form, colour, texture or space.",
+  "everyday": "In everyday English: an element is a part of something.",
+  "example": "Line is a design element."
+ },
+ "Graphic Communication|Design principle": {
+  "simple": "A rule for arranging design elements well, such as balance, alignment, contrast or proximity.",
+  "everyday": "In everyday English: a principle is a belief about what is right.",
+  "example": "Balance is a design principle."
+ },
+ "Graphic Communication|Line": {
+  "simple": "A basic design element that joins two points. It is used for outlines and to guide the eye.",
+  "everyday": "In everyday English: a queue of people, or a telephone line.",
+  "example": "The thick line shows the outline of the part."
+ },
+ "Graphic Communication|Shape": {
+  "simple": "A flat, closed area made by lines or curves, such as a circle or a square.",
+  "everyday": "Same as everyday English.",
+  "example": "A circle is a shape."
+ },
+ "Graphic Communication|Dimension line": {
+  "simple": "A thin line with arrowheads that shows the size and direction of a measurement.",
+  "everyday": "In everyday English: a dimension is a size, or a level of reality.",
+  "example": "The dimension line shows that the block is 50 mm wide."
+ },
+ "Graphic Communication|Enlargement scale": {
+  "simple": "A scale that shows the object bigger than its real size, such as 2:1, so detail is clear.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A scale of 5:1 is an enlargement scale."
+ },
+ "Graphic Communication|Extension line": {
+  "simple": "A thin line that goes out from a feature to show where a dimension starts and ends.",
+  "everyday": "In everyday English: an extension can be an extra time or part added to a building.",
+  "example": "The extension lines run from the edges of the part to the dimension line."
+ },
+ "Graphic Communication|Full-size scale": {
+  "simple": "A scale where the drawing is the same size as the real object (1:1).",
+  "everyday": "Same as everyday English.",
+  "example": "A full-size scale is 1:1."
+ },
+ "Graphic Communication|General dimensioning": {
+  "simple": "Using dimension lines, values, symbols and conventions to show the size of a part.",
+  "everyday": "Not an everyday phrase.",
+  "example": "General dimensioning gives the overall sizes of the object."
+ },
+ "Graphic Communication|General tolerance": {
+  "simple": "A stated allowed variation that applies to all dimensions without their own tolerance.",
+  "everyday": "In everyday English: tolerance means patience.",
+  "example": "A general tolerance of ±0.5 mm is in the title block."
+ },
+ "Graphic Communication|Leader line": {
+  "simple": "A thin line that joins a note or symbol to the feature it describes.",
+  "everyday": "In everyday English: a leader is a person who guides a group.",
+  "example": "The leader line points from the note to the hole."
+ },
+ "Graphic Communication|Reduction scale": {
+  "simple": "A scale that shows the object smaller than its real size, such as 1:50.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A scale of 1:50 is a reduction scale."
+ },
+ "Graphic Communication|Transition fit": {
+  "simple": "A fit where the shaft and hole sizes overlap, so the parts may be slightly loose or slightly tight.",
+  "everyday": "In everyday English: a transition is a change.",
+  "example": "A transition fit is used for a gear on a shaft."
+ },
+ "Graphic Communication|Hole basis system": {
+  "simple": "A system of fits where the hole size stays the same, for example H7, and the shaft size is changed.",
+  "everyday": "Not an everyday phrase.",
+  "example": "In the hole basis system, the hole is always H7."
+ },
+ "Graphic Communication|First-angle projection": {
+  "simple": "A way of arranging views where the plan is below the elevation. It is not the UK standard.",
+  "everyday": "In everyday English: an angle is the space between two lines.",
+  "example": "In first-angle projection the plan is drawn below the elevation."
+ },
+ "Graphic Communication|Foreshortening": {
+  "simple": "The way a length looks shorter when it goes away from you or is sloping.",
+  "everyday": "Not an everyday word.",
+  "example": "A road going away from you looks shorter than it really is. This is foreshortening."
+ },
+ "Graphic Communication|Horizon line": {
+  "simple": "The level of the viewer's eye in a perspective drawing. The vanishing points are on it.",
+  "everyday": "Same as everyday English: the line where the sky meets the land.",
+  "example": "Draw the horizon line, then mark the vanishing point."
+ },
+ "Graphic Communication|Isometric projection": {
+  "simple": "A 3D drawing method where the three axes are shortened by the same amount.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An isometric projection is drawn using 30 degree lines."
+ },
+ "Graphic Communication|Measured perspective": {
+  "simple": "A perspective drawing made using measured sizes and a stated viewpoint.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The measured perspective uses a station point and a picture plane."
+ },
+ "Graphic Communication|Oblique projection": {
+  "simple": "A drawing method where the front face is shown in true shape and the depth goes back at an angle.",
+  "everyday": "In everyday English: oblique means not straight.",
+  "example": "An oblique projection shows the front of the cabinet in true shape."
+ },
+ "Graphic Communication|One-point perspective": {
+  "simple": "A perspective drawing where all the lines going away meet at one vanishing point.",
+  "everyday": "In everyday English: a perspective is a point of view.",
+  "example": "A one-point perspective of a corridor shows one vanishing point."
+ },
+ "Graphic Communication|Planometric projection": {
+  "simple": "A drawing method that shows a plan view with vertical lines projected up.",
+  "everyday": "Not an everyday word.",
+  "example": "A planometric projection shows the layout of the rooms in 3D."
+ },
+ "Graphic Communication|Two-point perspective": {
+  "simple": "A perspective drawing where two sets of lines going away meet at two vanishing points.",
+  "everyday": "In everyday English: a perspective is a point of view.",
+  "example": "A two-point perspective shows a building from a corner."
+ },
+ "Graphic Communication|Hidden detail": {
+  "simple": "Dashed lines that show edges or features that you cannot see in that view.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The dashed lines are hidden detail."
+ },
+ "Graphic Communication|Orthographic sketch": {
+  "simple": "A freehand or instrument drawing that shows an object using aligned views.",
+  "everyday": "Not an everyday word.",
+  "example": "Make an orthographic sketch of the plan and the elevation."
+ },
+ "Graphic Communication|Third-angle projection": {
+  "simple": "The standard UK way of arranging orthographic views. The plan is drawn above the elevation and the end elevation is drawn to the right of it.",
+  "everyday": "In everyday English: an angle is the space between two lines.",
+  "example": "The drawing uses third-angle projection, so the plan is above the elevation."
+ },
+ "Graphic Communication|Visible outline": {
+  "simple": "A continuous thick line that shows the edges you can see in a view.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Draw the visible outline with a thick line."
+ },
+ "Graphic Communication|Isometric drawing": {
+  "simple": "A 3D drawing method with vertical lines upright and the other two axes at 30 degrees to the horizontal.",
+  "everyday": "Not an everyday word.",
+  "example": "An isometric drawing of a cube shows three faces."
+ },
+ "Graphic Communication|Oblique drawing": {
+  "simple": "A 3D drawing method that shows the front face in true shape with the depth lines going back at an angle.",
+  "everyday": "In everyday English: oblique means not straight.",
+  "example": "An oblique drawing keeps the circles on the front face as circles."
+ },
+ "Graphic Communication|Perspective": {
+  "simple": "A drawing method that shows depth with lines that go back to one or more vanishing points.",
+  "everyday": "In everyday English: a point of view, or an opinion.",
+  "example": "A perspective drawing makes the street look as if it goes far away."
+ },
+ "Graphic Communication|Preliminary graphics": {
+  "simple": "Early graphics that explore and develop ideas in response to a brief.",
+  "everyday": "In everyday English: preliminary means coming first.",
+  "example": "Thumbnail sketches are preliminary graphics."
+ },
+ "Graphic Communication|Production graphics": {
+  "simple": "Graphics that show the information needed to make or produce a design.",
+  "everyday": "In everyday English: production means making something.",
+  "example": "An orthographic drawing with dimensions is a production graphic."
+ },
+ "Graphic Communication|Promotional graphics": {
+  "simple": "Graphics that promote or present a product, service or idea to an audience.",
+  "everyday": "In everyday English: promotion means advertising.",
+  "example": "A poster is a promotional graphic."
+ },
+ "Graphic Communication|Rendering": {
+  "simple": "Adding tone, colour, highlights and shadows to a drawing to show form, material or surface.",
+  "everyday": "In everyday English: to give, or to cover a wall with cement.",
+  "example": "Rendering makes the cylinder look round."
+ },
+ "Graphic Communication|Audience": {
+  "simple": "The group of people a graphic is made for, defined by age, interests or needs.",
+  "everyday": "In everyday English: the people watching a show.",
+  "example": "The audience for the poster is teenagers."
+ },
+ "Graphic Communication|Barrel nut": {
+  "simple": "A round metal fastener with a threaded hole through its side. A bolt screws into it. It is used in flat-pack furniture.",
+  "everyday": "In everyday English: a barrel is a large round container.",
+  "example": "The bolt screws into the barrel nut."
+ },
+ "Graphic Communication|Brief": {
+  "simple": "A written document that sets out what a project needs, such as the audience and the limits.",
+  "everyday": "In everyday English: short.",
+  "example": "The brief says the poster must be A3."
+ },
+ "Graphic Communication|CAM bolt": {
+  "simple": "A fastener for flat-pack furniture. The head has a hole at one side, so it pulls parts together when turned.",
+  "everyday": "In everyday English: a cam is also a camera.",
+  "example": "The CAM bolt pulls the panels together."
+ },
+ "Graphic Communication|Client group": {
+  "simple": "The people or company a graphic is made for.",
+  "everyday": "In everyday English: a client is a customer.",
+  "example": "The client group wants a leaflet for visitors."
+ },
+ "Graphic Communication|Communication": {
+  "simple": "Giving information clearly to an audience using drawings, words or images.",
+  "everyday": "Same as everyday English: sharing information.",
+  "example": "The drawing is clear communication of the sizes."
+ },
+ "Graphic Communication|Convention": {
+  "simple": "An agreed standard way of showing something, such as BS 8888 line types.",
+  "everyday": "In everyday English: a large meeting of people.",
+  "example": "A dashed line is a convention for hidden detail."
+ },
+ "Graphic Communication|Creativity": {
+  "simple": "Having new, imaginative and useful visual ideas in response to a brief.",
+  "everyday": "Same as everyday English.",
+  "example": "The poster shows creativity in its layout."
+ },
+ "Graphic Communication|Evaluation": {
+  "simple": "Judging a finished graphic against the brief and the specification.",
+  "everyday": "Same as everyday English: judging how good something is.",
+  "example": "The evaluation says the poster meets the brief."
+ },
+ "Graphic Communication|Graphic awareness": {
+  "simple": "Understanding how elements, layout and colour affect the message of a graphic.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Graphic awareness helps you choose a clear colour."
+ },
+ "Graphic Communication|Graphic communication": {
+  "simple": "Using drawings, diagrams, type and digital media to share technical, commercial or creative information.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A map is a form of graphic communication."
+ },
+ "Graphic Communication|Graphic communication standards": {
+  "simple": "Agreed rules, such as BS 8888, that make drawings clear and the same everywhere.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The drawing follows graphic communication standards."
+ },
+ "Graphic Communication|Graphic communication technology": {
+  "simple": "The software, CAD/CAM tools and printing equipment used in graphic communication.",
+  "everyday": "Not an everyday phrase.",
+  "example": "CAD software is graphic communication technology."
+ },
+ "Graphic Communication|Graphic display": {
+  "simple": "A presentation board, poster or screen layout that shows design work.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The graphic display shows the drawings and the rendering."
+ },
+ "Graphic Communication|Graphic form": {
+  "simple": "The style or type chosen to present information, such as an orthographic drawing, a poster or a diagram.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An exploded view is a graphic form."
+ },
+ "Graphic Communication|Graphic item": {
+  "simple": "One visual element on a page, such as a heading, a text frame or a photograph.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The logo is a graphic item."
+ },
+ "Graphic Communication|Graphic type": {
+  "simple": "A category of graphic, such as preliminary, production, promotional or informational.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Three graphic types are promotional, production and preliminary."
+ },
+ "Graphic Communication|Improvement": {
+  "simple": "A change made after evaluation to better meet the brief.",
+  "everyday": "Same as everyday English: making something better.",
+  "example": "An improvement is to make the heading larger."
+ },
+ "Graphic Communication|Information": {
+  "simple": "Facts, sizes, instructions or data shown clearly in drawings, charts or text.",
+  "everyday": "Same as everyday English.",
+  "example": "The drawing gives information about the sizes."
+ },
+ "Graphic Communication|Informational graphic": {
+  "simple": "A graphic made to give facts, instructions or data clearly to an audience.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A map is an informational graphic."
+ },
+ "Graphic Communication|Investigation": {
+  "simple": "Researching products, users, markets and limits at the start of a project.",
+  "everyday": "In everyday English: a police inquiry.",
+  "example": "The investigation found that users want a smaller case."
+ },
+ "Graphic Communication|Manufacturing": {
+  "simple": "Making physical products in a factory from raw materials, using production drawings.",
+  "everyday": "Same as everyday English: making things.",
+  "example": "Manufacturing uses dimensioned drawings."
+ },
+ "Graphic Communication|Marketing": {
+  "simple": "Promoting and selling products to customers using branding, packaging, posters and adverts.",
+  "everyday": "Same as everyday English.",
+  "example": "Marketing uses a poster to advertise the product."
+ },
+ "Graphic Communication|Preliminary graphic": {
+  "simple": "An early freehand sketch, thumbnail or mood board used to explore ideas.",
+  "everyday": "In everyday English: preliminary means coming first.",
+  "example": "A thumbnail is a preliminary graphic."
+ },
+ "Graphic Communication|Presentation": {
+  "simple": "Showing a finished design to a client or audience using drawings, renders or models.",
+  "everyday": "In everyday English: giving a talk.",
+  "example": "The presentation shows the render of the product."
+ },
+ "Graphic Communication|Product": {
+  "simple": "A manufactured item or publication made to meet a need.",
+  "everyday": "Same as everyday English: something that is made and sold.",
+  "example": "The product is a new water bottle."
+ },
+ "Graphic Communication|Production graphic": {
+  "simple": "A detailed drawing, such as a dimensioned orthographic view or section, used to make or build the product.",
+  "everyday": "In everyday English: production means making something.",
+  "example": "The dimensioned elevation is a production graphic."
+ },
+ "Graphic Communication|Promotional display": {
+  "simple": "A visual arrangement that advertises a product or an event.",
+  "everyday": "In everyday English: promotion means advertising.",
+  "example": "A shop window is a promotional display."
+ },
+ "Graphic Communication|Promotional graphic": {
+  "simple": "An eye-catching graphic, such as a poster, packaging or an advert, that is made to promote a product.",
+  "everyday": "In everyday English: promotion means advertising.",
+  "example": "The poster is a promotional graphic."
+ },
+ "Graphic Communication|Proposal": {
+  "simple": "A design idea shown with sketches, CAD models and notes to explain how it solves the brief.",
+  "everyday": "In everyday English: a suggestion, or asking someone to marry you.",
+  "example": "The proposal includes a render and a section."
+ },
+ "Graphic Communication|Protocol": {
+  "simple": "An agreed set of rules for naming, storing and formatting shared design files.",
+  "everyday": "In everyday English: official rules of behaviour.",
+  "example": "The protocol says each file name must include the date."
+ },
+ "Graphic Communication|Publication": {
+  "simple": "A printed or digital multi-page work, such as a magazine, brochure or book.",
+  "everyday": "Same as everyday English.",
+  "example": "A magazine is a publication."
+ },
+ "Graphic Communication|Purpose": {
+  "simple": "The reason a graphic is made: preliminary (explore), production (make), promotional (advertise) or informational (inform).",
+  "everyday": "Same as everyday English: the reason for something.",
+  "example": "The purpose of the poster is to advertise the concert."
+ },
+ "Graphic Communication|Research": {
+  "simple": "Finding facts about users, ergonomics, materials and similar graphics to help the design.",
+  "everyday": "Same as everyday English.",
+  "example": "Research showed the users prefer large type."
+ },
+ "Graphic Communication|Review": {
+  "simple": "Checking a drawing or layout while you work to find mistakes and check that the brief is met.",
+  "everyday": "Same as everyday English: to look at again.",
+  "example": "Review the layout and check that every item in the brief is included."
+ },
+ "Graphic Communication|Spatial awareness": {
+  "simple": "The ability to picture 3D objects, turn them in your mind and understand how parts fit together.",
+  "everyday": "In everyday English: spatial means to do with space.",
+  "example": "Spatial awareness helps you imagine the plan from the elevation."
+ },
+ "Graphic Communication|Visual impact": {
+  "simple": "How strongly and quickly a graphic attracts the viewer's attention, using contrast, scale or colour.",
+  "everyday": "Same as everyday English: impact means a strong effect.",
+  "example": "The large red heading gives the poster strong visual impact."
+ },
+ "Graphic Communication|Visual literacy": {
+  "simple": "The ability to read, understand and make clear visual messages.",
+  "everyday": "In everyday English: literacy means being able to read and write.",
+  "example": "Visual literacy helps you understand a diagram."
+ },
+ "Graphic Communication|Auxiliary view": {
+  "simple": "An extra view looking at the object at right angles from a sloping face.",
+  "everyday": "In everyday English: auxiliary means extra.",
+  "example": "An auxiliary view is drawn by looking straight at the sloping face, so the face is not distorted."
+ },
+ "Graphic Communication|Linear section": {
+  "simple": "A section made by one straight cutting plane through an object.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The linear section A-A shows the inside of the cylinder."
+ },
+ "Graphic Communication|Partial section": {
+  "simple": "A section that shows only a selected part as cut away to show detail inside.",
+  "everyday": "In everyday English: partial means not complete.",
+  "example": "The partial section shows the screw thread only."
+ },
+ "Graphic Communication|Revolved section": {
+  "simple": "A section where the cut shape is turned through 90 degrees into the plane of the drawing, and drawn on the view.",
+  "everyday": "In everyday English: to revolve is to go round.",
+  "example": "A revolved section shows the shape of the spoke."
+ },
+ "Graphic Communication|Section hatching": {
+  "simple": "Thin lines drawn at 45 degrees on a section. They show the material that the cutting plane has cut through.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Section hatching fills the cut surface."
+ },
+ "Graphic Communication|Stepped section": {
+  "simple": "A section where the cutting plane changes direction in steps to pass through several features.",
+  "everyday": "In everyday English: a step is a movement of the foot.",
+  "example": "The stepped section passes through two holes of different depths."
+ },
+ "Graphic Communication|Bitmap": {
+  "simple": "BMP is one of the five raster file formats. It stores an image as a grid of pixels. It is a raster format, not a vector format.",
+  "everyday": "Not an everyday word.",
+  "example": "A .bmp file is a bitmap. It is a raster image, not a vector image."
+ },
+ "Graphic Communication|Image resolution": {
+  "simple": "The amount of detail in an image, shown as pixels per inch or total pixels.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An image resolution of 300 pixels per inch is good for printing."
+ },
+ "Graphic Communication|Pixel": {
+  "simple": "The smallest square of colour in a raster image.",
+  "everyday": "Not an everyday word.",
+  "example": "The image is 800 pixels wide."
+ },
+ "Graphic Communication|Resolution independence": {
+  "simple": "The ability of vector artwork to be made bigger or smaller without looking blocky.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A logo has resolution independence because it is a vector graphic."
+ },
+ "Graphic Communication|Vector graphic": {
+  "simple": "An image built from mathematical paths and shapes, not pixels.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The logo is a vector graphic and stays sharp when enlarged."
+ }
+}

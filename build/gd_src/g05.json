@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Tracking",
+"term": "Tracking",
+"simple": "Changing the space between all the letters in a word, a line or a paragraph at the same time. More tracking makes the text look wide and open.",
+"everyday": "In everyday English: following someone, or checking where a parcel is.",
+"example": "The designer adds more tracking to the title so every letter in it is spaced further apart."
+},
+{
+"k": "Graphic Communication|Transition fit",
+"term": "Transition fit",
+"simple": "A fit where the shaft and hole sizes overlap, so the parts may be slightly loose or slightly tight.",
+"everyday": "In everyday English: a transition is a change.",
+"example": "A transition fit is used for a gear on a shaft."
+},
+{
+"k": "Graphic Communication|Trapped white space",
+"term": "Trapped white space",
+"simple": "An unplanned gap of empty space surrounded by text and pictures. It looks like a hole in the layout.",
+"everyday": "Not an everyday phrase.",
+"example": "The gap between the picture and the pull quote is trapped white space. Move the picture to fix it."
+},
+{
+"k": "Graphic Communication|Trapping",
+"term": "Trapping",
+"simple": "Printing two neighbouring colours so that they overlap by a tiny amount. This stops white gaps if the plates are slightly out of line.",
+"everyday": "In everyday English: catching an animal or a person in a trap.",
+"example": "The yellow is trapped under the red to stop a white gap."
+},
+{
+"k": "Graphic Communication|True shape",
+"term": "True shape",
+"simple": "The real shape and size of a face, shown with no shortening.",
+"everyday": "In everyday English: the real shape.",
+"example": "An auxiliary view shows the true shape of the sloping face."
+},
+{
+"k": "Graphic Communication|Typeface",
+"term": "Typeface",
+"simple": "A matching set of letters, numbers and symbols with one design and one name, such as Arial or Helvetica. It comes in many sizes.",
+"everyday": "Not an everyday word.",
+"example": "Use a sans serif typeface for the body text."
+},
+{
+"k": "Graphic Communication|Typography metrics",
+"term": "Typography metrics",
+"simple": "The measurements of type: baseline, cap height, x-height, ascender, descender and point size.",
+"everyday": "Not an everyday phrase.",
+"example": "Typography metrics show that the letter b has an ascender and the letter p has a descender."
+},
+{
+"k": "Graphic Communication|Unity",
+"term": "Unity",
+"simple": "All parts of a design work together and look like one whole.",
+"everyday": "In everyday English: being together as one group.",
+"example": "Repeating the same colours and fonts gives the layout unity."
+},
+{
+"k": "Graphic Communication|Value",
+"term": "Value",
+"simple": "How light or how dark a colour is. Light colours have a high value and dark colours have a low value. You can see value if you make the picture black and white.",
+"everyday": "In everyday English: how much something costs, or how important it is.",
+"example": "In a black and white copy, light yellow looks almost white (high value) and dark navy looks almost black (low value)."
+},
+{
+"k": "Graphic Communication|Vector image",
+"term": "Vector image",
+"simple": "An image made from mathematical lines and shapes, not pixels. It stays sharp at any size.",
+"everyday": "Not an everyday phrase.",
+"example": "A logo is saved as a vector image so it can be enlarged for a poster."
+},
+{
+"k": "Graphic Communication|Vehicle wrap",
+"term": "Vehicle wrap",
+"simple": "A large graphic printed on vinyl and stuck onto a vehicle to advertise something.",
+"everyday": "In everyday English: to cover something in paper or cloth.",
+"example": "The van has a vehicle wrap with the company logo."
+},
+{
+"k": "Graphic Communication|Visual",
+"term": "Visual",
+"simple": "In layout design, a more detailed drawing than a thumbnail. It shows what the final layout will look like.",
+"everyday": "In everyday English: relating to seeing.",
+"example": "The client looks at the visual before the final layout is made."
+},
+{
+"k": "Graphic Communication|Volumetric lighting",
+"term": "Volumetric lighting",
+"simple": "A render effect that shows beams of light in the air, for example sunlight through a window.",
+"everyday": "Not an everyday phrase.",
+"example": "Volumetric lighting shows beams of light through the dusty air."
+},
+{
+"k": "Graphic Communication|Wall tie",
+"term": "Wall tie",
+"simple": "A metal strip or wire that joins the two layers of a cavity wall.",
+"everyday": "In everyday English: a tie is a piece of clothing, or to fasten something.",
+"example": "Wall ties hold the inner and outer wall together."
+},
+{
+"k": "Graphic Communication|Web (Rib)",
+"term": "Web (Rib)",
+"simple": "A thin strengthening wall on a moulded or cast part.",
+"everyday": "In everyday English: a spider web, or the internet.",
+"example": "A rib stops the plastic case from bending."
+},
+{
+"k": "Graphic Communication|Weight",
+"term": "Weight",
+"simple": "How strongly an item draws the eye on a page. In type, weight also means how thick the strokes are, such as bold.",
+"everyday": "In everyday English: how heavy something is.",
+"example": "The bold heading has more visual weight than the body text."
+},
+{
+"k": "Graphic Communication|Widow",
+"term": "Widow",
+"simple": "The last line of a paragraph left alone at the top of a page or column. It should be avoided.",
+"everyday": "In everyday English: a woman whose husband has died.",
+"example": "Move the text so there is no widow at the top of the next column."
+},
+{
+"k": "Graphic Communication|Zebra stripe analysis",
+"term": "Zebra stripe analysis",
+"simple": "A CAD check that shows black and white stripes on a 3D model. It shows whether surfaces join smoothly.",
+"everyday": "Not an everyday phrase.",
+"example": "The stripes bend at the join, so the surfaces are not smooth."
+},
+{
+"k": "Engineering Science|3/2 valve",
+"term": "3/2 valve",
+"simple": "An air valve with 3 ports and 2 positions. It controls a single-acting cylinder.",
+"everyday": "Not an everyday phrase. The numbers mean 3 ports and 2 positions.",
+"example": "A 3/2 valve lets air into the cylinder or lets it out."
+},
+{
+"k": "Engineering Science|5/2 valve",
+"term": "5/2 valve",
+"simple": "An air valve with 5 ports and 2 positions. It controls a double-acting cylinder.",
+"everyday": "Not an everyday phrase. The numbers mean 5 ports and 2 positions.",
+"example": "A 5/2 valve sends air to one side of the piston, then the other."
+},
+{
+"k": "Engineering Science|Analogue signal",
+"term": "Analogue signal",
+"simple": "An electrical signal that changes smoothly and can have any value in a range.",
+"everyday": "In everyday English: analogue means not digital, such as an old clock with hands.",
+"example": "A temperature sensor gives an analogue signal."
+},
+{
+"k": "Engineering Science|Back-EMF",
+"term": "Back-EMF",
+"simple": "A voltage spike made when the current to a motor or relay coil is switched off. A diode protects the circuit from it.",
+"everyday": "Not an everyday phrase.",
+"example": "A diode across the relay coil stops damage from back-EMF."
+},
+{
+"k": "Engineering Science|Bearing",
+"term": "Bearing",
+"simple": "A part that holds a turning shaft and reduces friction.",
+"everyday": "In everyday English: the direction you are moving in, or the way you behave.",
+"example": "A bearing lets the wheel turn smoothly on the axle."
+},
+{
+"k": "Engineering Science|Cam and follower",
+"term": "Cam and follower",
+"simple": "A mechanism where a shaped turning wheel (cam) pushes a rod (follower) up and down.",
+"everyday": "In everyday English: a cam is also a camera.",
+"example": "The cam turns and the follower moves up and down."
+},
+{
+"k": "Engineering Science|Capacitor",
+"term": "Capacitor",
+"simple": "A part that stores electrical charge. It is used in timing circuits and to smooth voltage.",
+"everyday": "Not an everyday word.",
+"example": "A capacitor and a resistor make a time delay."
+},
+{
+"k": "Engineering Science|Combinational logic",
+"term": "Combinational logic",
+"simple": "A circuit of logic gates where the output depends only on the inputs now.",
+"everyday": "Not an everyday word.",
+"example": "An AND gate and a NOT gate together make combinational logic."
+},
+{
+"k": "Engineering Science|Comparator",
+"term": "Comparator",
+"simple": "A circuit that compares two voltages and switches its output on or off depending on which is bigger.",
+"everyday": "Not an everyday word.",
+"example": "A comparator turns the lamp on when the light level is low."
+},
+{
+"k": "Engineering Science|Crank and slider",
+"term": "Crank and slider",
+"simple": "A mechanism that turns round and round movement into back and forth movement.",
+"everyday": "In everyday English: a crank is a strange person, or a handle you turn.",
+"example": "A car engine has a crank and slider."
+},
+{
+"k": "Engineering Science|Digital signal",
+"term": "Digital signal",
+"simple": "A signal that has only two states: high (1) or low (0).",
+"everyday": "In everyday English: digital means using computers.",
+"example": "A switch gives a digital signal."
+},
+{
+"k": "Engineering Science|Diode",
+"term": "Diode",
+"simple": "A part that lets current flow one way only.",
+"everyday": "Not an everyday word.",
+"example": "A diode protects the circuit if the battery is put in backwards."
+}
+]

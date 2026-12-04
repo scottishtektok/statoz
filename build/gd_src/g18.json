@@ -1,0 +1,212 @@
+[
+ {
+  "k": "Graphic Communication|Hidden detail line",
+  "term": "Hidden detail line",
+  "simple": "A dashed line that shows an edge or feature that you cannot see in that view.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The dashed hidden detail line shows the hole inside."
+ },
+ {
+  "k": "Graphic Communication|Hierarchy",
+  "term": "Hierarchy",
+  "simple": "Organising items by size, weight, colour and position so the viewer reads the most important item first.",
+  "everyday": "In everyday English: a list of people or things from most important to least important.",
+  "example": "The large heading is at the top of the hierarchy."
+ },
+ {
+  "k": "Graphic Communication|Highlight",
+  "term": "Highlight",
+  "simple": "The brightest spot on a shiny surface, where light reflects towards the viewer.",
+  "everyday": "In everyday English: to mark text with a coloured pen, or the best part of an event.",
+  "example": "Add a white highlight on the top of the bottle."
+ },
+ {
+  "k": "Graphic Communication|Horizon line",
+  "term": "Horizon line",
+  "simple": "The level of the viewer's eye in a perspective drawing. The vanishing points are on it.",
+  "everyday": "Same as everyday English: the line where the sky meets the land.",
+  "example": "Draw the horizon line, then mark the vanishing point."
+ },
+ {
+  "k": "Graphic Communication|Housekeeping",
+  "term": "Housekeeping",
+  "simple": "Keeping desks, boards and floors tidy so that nobody has an accident.",
+  "everyday": "In everyday English: cleaning and looking after a home.",
+  "example": "Good housekeeping keeps cables off the floor."
+ },
+ {
+  "k": "Graphic Communication|Hue",
+  "term": "Hue",
+  "simple": "The pure name of a colour, such as red, blue or green. Hue tells you which colour family it is, not how light or how bright it is.",
+  "everyday": "Not a common everyday word. People usually say \"colour\".",
+  "example": "Light blue and dark blue have the same hue (blue) but a different value."
+ },
+ {
+  "k": "Graphic Communication|Hyperbola",
+  "term": "Hyperbola",
+  "simple": "A curve made when a plane cuts both halves of a double cone.",
+  "everyday": "Not an everyday word.",
+  "example": "A plane cutting a double cone makes a hyperbola."
+ },
+ {
+  "k": "Graphic Communication|IGES",
+  "term": "IGES",
+  "simple": "A neutral file type for moving 2D and 3D CAD shapes between different programs.",
+  "everyday": "Not an everyday word. It is said \"eye-jess\".",
+  "example": "Export the model as an IGES file for the other company."
+ },
+ {
+  "k": "Graphic Communication|Illustration",
+  "term": "Illustration",
+  "simple": "A drawn or digital picture that explains, decorates or promotes a product or idea.",
+  "everyday": "In everyday English: a picture in a book.",
+  "example": "The illustration shows the parts of the product."
+ },
+ {
+  "k": "Graphic Communication|Image resolution",
+  "term": "Image resolution",
+  "simple": "The amount of detail in an image, shown as pixels per inch or total pixels.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An image resolution of 300 pixels per inch is good for printing."
+ },
+ {
+  "k": "Graphic Communication|Import",
+  "term": "Import",
+  "simple": "Bringing a file or model from another program into the program you are using.",
+  "everyday": "In everyday English: to bring goods into a country.",
+  "example": "Import the logo into the layout."
+ },
+ {
+  "k": "Graphic Communication|Improvement",
+  "term": "Improvement",
+  "simple": "A change made after evaluation to better meet the brief.",
+  "everyday": "Same as everyday English: making something better.",
+  "example": "An improvement is to make the heading larger."
+ },
+ {
+  "k": "Graphic Communication|Industry",
+  "term": "Industry",
+  "simple": "A type of business or work, such as architecture, engineering or printing.",
+  "everyday": "In everyday English: hard work.",
+  "example": "The graphics industry includes publishing and advertising."
+ },
+ {
+  "k": "Graphic Communication|Infographics",
+  "term": "Infographics",
+  "simple": "A picture that uses charts, symbols and a little text to show information quickly and clearly.",
+  "everyday": "Not an everyday word.",
+  "example": "An infographic shows how much water each person uses in a day."
+ },
+ {
+  "k": "Graphic Communication|Information",
+  "term": "Information",
+  "simple": "Facts, sizes, instructions or data shown clearly in drawings, charts or text.",
+  "everyday": "Same as everyday English.",
+  "example": "The drawing gives information about the sizes."
+ },
+ {
+  "k": "Graphic Communication|Informational graphic",
+  "term": "Informational graphic",
+  "simple": "A graphic made to give facts, instructions or data clearly to an audience.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A map is an informational graphic."
+ },
+ {
+  "k": "Graphic Communication|Input",
+  "term": "Input",
+  "simple": "Data, commands or images that go into a computer, for example from a mouse, keyboard or scanner.",
+  "everyday": "Same as everyday English: what you put in.",
+  "example": "The scanner is used for input."
+ },
+ {
+  "k": "Graphic Communication|Input device",
+  "term": "Input device",
+  "simple": "Hardware that sends information or commands into a computer, such as a mouse, keyboard, scanner or graphics tablet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A graphics tablet is an input device."
+ },
+ {
+  "k": "Graphic Communication|Internal radius",
+  "term": "Internal radius",
+  "simple": "A rounded inside corner where two surfaces meet.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The internal radius rounds the inside corner of the bracket."
+ },
+ {
+  "k": "Graphic Communication|Internal tangency",
+  "term": "Internal tangency",
+  "simple": "One circle that touches another from the inside at one point only.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A small circle inside a large circle touching at one point shows internal tangency."
+ },
+ {
+  "k": "Graphic Communication|International communication",
+  "term": "International communication",
+  "simple": "Sharing drawings and graphics between countries without language problems, by using standard symbols and conventions.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A BS 8888 drawing can be read by engineers in different countries."
+ },
+ {
+  "k": "Graphic Communication|Intersect",
+  "term": "Intersect",
+  "simple": "To cross over or overlap. In 3D CAD, it keeps only the shared volume where two solids overlap.",
+  "everyday": "Same as everyday English: to cross.",
+  "example": "Intersect the two cylinders to keep only the shared volume."
+ },
+ {
+  "k": "Graphic Communication|Intersect operation",
+  "term": "Intersect operation",
+  "simple": "A Boolean operation that keeps only the volume shared by overlapping solids.",
+  "everyday": "Same as everyday English: to cross.",
+  "example": "Use the intersect operation to keep only the overlap."
+ },
+ {
+  "k": "Graphic Communication|Intersecting surfaces",
+  "term": "Intersecting surfaces",
+  "simple": "Two surfaces or solids that pass into each other and make a line where they meet.",
+  "everyday": "Same as everyday English: surfaces that cross.",
+  "example": "Two intersecting pipes make a line of intersection."
+ },
+ {
+  "k": "Graphic Communication|Intersection",
+  "term": "Intersection",
+  "simple": "The point or line where two lines, surfaces or solids meet.",
+  "everyday": "In everyday English: a place where two roads cross.",
+  "example": "The line of intersection is where the two pipes meet."
+ },
+ {
+  "k": "Graphic Communication|Investigation",
+  "term": "Investigation",
+  "simple": "Researching products, users, markets and limits at the start of a project.",
+  "everyday": "In everyday English: a police inquiry.",
+  "example": "The investigation found that users want a smaller case."
+ },
+ {
+  "k": "Graphic Communication|Involute",
+  "term": "Involute",
+  "simple": "A curve made by the end of a taut string that is unwound from a circle. It is used for the shape of gear teeth.",
+  "everyday": "Not an everyday word.",
+  "example": "Gear teeth have an involute shape."
+ },
+ {
+  "k": "Graphic Communication|Irregular chamfer",
+  "term": "Irregular chamfer",
+  "simple": "A sloping edge where the two distances or angles are not equal, so it is not 45 degrees.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The irregular chamfer is longer on the top face than on the side."
+ },
+ {
+  "k": "Graphic Communication|Irregular fillet",
+  "term": "Irregular fillet",
+  "simple": "A rounded edge whose radius changes smoothly along its length.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The irregular fillet is larger at one end of the edge."
+ },
+ {
+  "k": "Graphic Communication|Isometric axis",
+  "term": "Isometric axis",
+  "simple": "One of three lines in an isometric drawing. They are 120 degrees apart: one vertical and two at 30 degrees.",
+  "everyday": "In everyday English: the Axis powers in the Second World War.",
+  "example": "Draw the three isometric axes from the corner."
+ }
+]

@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Visible outline",
+"term": "Visible outline",
+"simple": "A continuous thick line that shows the edges you can see in a view.",
+"everyday": "Not an everyday phrase.",
+"example": "Draw the visible outline with a thick line."
+},
+{
+"k": "Graphic Communication|Visual enhancement",
+"term": "Visual enhancement",
+"simple": "Adding thick and thin outlines, shading, highlights or drop shadows to make a sketch look more 3D.",
+"everyday": "Not an everyday phrase.",
+"example": "Add visual enhancement to the sketch with a thick outline and a shadow."
+},
+{
+"k": "Graphic Communication|Visual hierarchy",
+"term": "Visual hierarchy",
+"simple": "Arranging items so the viewer looks at the most important one first, then the next. Size, colour and position are used.",
+"everyday": "Not an everyday phrase. A hierarchy is a list from most important to least important.",
+"example": "The large red headline is seen first, so it is at the top of the visual hierarchy."
+},
+{
+"k": "Graphic Communication|Visual impact",
+"term": "Visual impact",
+"simple": "How strongly and quickly a graphic attracts the viewer's attention, using contrast, scale or colour.",
+"everyday": "Same as everyday English: impact means a strong effect.",
+"example": "The large red heading gives the poster strong visual impact."
+},
+{
+"k": "Graphic Communication|Visual literacy",
+"term": "Visual literacy",
+"simple": "The ability to read, understand and make clear visual messages.",
+"everyday": "In everyday English: literacy means being able to read and write.",
+"example": "Visual literacy helps you understand a diagram."
+},
+{
+"k": "Graphic Communication|Warm colour",
+"term": "Warm colour",
+"simple": "A colour from the red, orange and yellow side of the colour wheel. It feels energetic and seems to come forward.",
+"everyday": "Same as everyday English: warm means a little hot.",
+"example": "Use warm colours for a poster about a summer festival."
+},
+{
+"k": "Graphic Communication|White space",
+"term": "White space",
+"simple": "Empty space on a page with no text or pictures. It makes a layout clear and helps the reader notice important items.",
+"everyday": "Same as everyday English, but here the space does not have to be white.",
+"example": "The wide white space around the logo makes it stand out."
+},
+{
+"k": "Graphic Communication|Window sill",
+"term": "Window sill",
+"simple": "The shelf at the bottom of a window frame that sticks out from the wall.",
+"everyday": "Not an everyday phrase.",
+"example": "The window sill is made from concrete."
+},
+{
+"k": "Graphic Communication|Work environment",
+"term": "Work environment",
+"simple": "The conditions in a studio or workshop, such as light, air, noise and temperature.",
+"everyday": "Same as everyday English.",
+"example": "Good light is part of a safe work environment."
+},
+{
+"k": "Graphic Communication|Work plane",
+"term": "Work plane",
+"simple": "A flat reference surface used to place sketches and features in a CAD model.",
+"everyday": "In everyday English: a plane is an aeroplane.",
+"example": "Create a work plane 20 mm above the base."
+},
+{
+"k": "Graphic Communication|Workplace",
+"term": "Workplace",
+"simple": "Any studio, classroom, workshop or office where design and making tasks are done.",
+"everyday": "Same as everyday English: a place of work.",
+"example": "The workshop is a workplace with hazards."
+},
+{
+"k": "Engineering Science|Actuator",
+"term": "Actuator",
+"simple": "A part that turns a signal or energy into movement, such as a motor or a cylinder.",
+"everyday": "Not an everyday word.",
+"example": "A motor is an actuator that makes the fan turn."
+},
+{
+"k": "Engineering Science|Belt drive",
+"term": "Belt drive",
+"simple": "A mechanism where a belt passes round two pulleys and carries turning movement from one to the other.",
+"everyday": "In everyday English: a belt holds up trousers.",
+"example": "A belt drive joins the motor to the fan."
+},
+{
+"k": "Engineering Science|Bending moment",
+"term": "Bending moment",
+"simple": "The turning effect inside a beam that makes it bend.",
+"everyday": "In everyday English: a moment is a very short time.",
+"example": "The bending moment is greatest in the middle of the beam."
+},
+{
+"k": "Engineering Science|Bending stress",
+"term": "Bending stress",
+"simple": "The stress inside a beam when it bends. One side is pulled and the other side is squeezed.",
+"everyday": "In everyday English: stress means feeling worried.",
+"example": "The bottom of the beam has tensile bending stress."
+},
+{
+"k": "Engineering Science|Bipolar junction transistor (BJT)",
+"term": "Bipolar junction transistor (BJT)",
+"simple": "A transistor with three legs. A small current in the base controls a larger current. It is used as a switch or an amplifier.",
+"everyday": "Not an everyday phrase.",
+"example": "A small base current turns the BJT on and the lamp lights."
+},
+{
+"k": "Engineering Science|Boolean expression",
+"term": "Boolean expression",
+"simple": "A short sum using logic symbols, such as A AND B, that shows how inputs give an output.",
+"everyday": "Not an everyday word.",
+"example": "The Boolean expression Q = A AND B means both inputs must be on."
+},
+{
+"k": "Engineering Science|Brake",
+"term": "Brake",
+"simple": "A part that uses friction to slow down or stop movement.",
+"everyday": "Same as everyday English: the part that stops a bicycle or car.",
+"example": "A disc brake stops the wheel."
+},
+{
+"k": "Engineering Science|Chain drive",
+"term": "Chain drive",
+"simple": "A mechanism where a chain passes round two toothed wheels (sprockets) and carries turning movement.",
+"everyday": "In everyday English: a chain can be a jewellery necklace, or a line of shops.",
+"example": "A bicycle has a chain drive."
+},
+{
+"k": "Engineering Science|Closed-loop control",
+"term": "Closed-loop control",
+"simple": "A control system that measures the output and uses it to correct itself.",
+"everyday": "In everyday English: a loop is a circle shape.",
+"example": "A heating system with a thermostat is closed-loop control."
+},
+{
+"k": "Engineering Science|Clutch",
+"term": "Clutch",
+"simple": "A part that joins or separates two shafts, so turning force is passed on or not.",
+"everyday": "Same as everyday English: the pedal in a manual car.",
+"example": "The clutch disconnects the motor from the wheels."
+},
+{
+"k": "Engineering Science|Compound gear train",
+"term": "Compound gear train",
+"simple": "A set of gears where one shaft has two gears on it. It gives a large speed change.",
+"everyday": "In everyday English: a compound is a mixture, or a fenced area.",
+"example": "A compound gear train reduces the speed a lot."
+},
+{
+"k": "Engineering Science|Compression",
+"term": "Compression",
+"simple": "A pushing force that squeezes a part and makes it shorter.",
+"everyday": "In everyday English: making something smaller, such as a zip file.",
+"example": "The column is in compression."
+},
+{
+"k": "Engineering Science|Compressive member",
+"term": "Compressive member",
+"simple": "A part of a structure that carries a pushing force.",
+"everyday": "Not an everyday phrase.",
+"example": "The top bar of the frame is a compressive member."
+},
+{
+"k": "Engineering Science|Control diagram",
+"term": "Control diagram",
+"simple": "A diagram of boxes and arrows that shows the parts of a control system and the signals between them.",
+"everyday": "Not an everyday phrase.",
+"example": "The control diagram shows the sensor, the processor and the output."
+},
+{
+"k": "Engineering Science|Control routine",
+"term": "Control routine",
+"simple": "A set of program instructions that reads inputs, makes decisions and switches outputs.",
+"everyday": "In everyday English: a routine is what you do every day.",
+"example": "The control routine switches on the heater if it is cold."
+},
+{
+"k": "Engineering Science|Current",
+"term": "Current",
+"simple": "The flow of electric charge round a circuit. It is measured in amperes (amps).",
+"everyday": "In everyday English: happening now, or water moving in a river.",
+"example": "The current in the circuit is 2 A."
+},
+{
+"k": "Engineering Science|Current gain",
+"term": "Current gain",
+"simple": "How many times larger the output current is than the input current.",
+"everyday": "Not an everyday phrase.",
+"example": "A current gain of 100 means 1 mA input gives 100 mA output."
+},
+{
+"k": "Engineering Science|Difference amplifier",
+"term": "Difference amplifier",
+"simple": "An op-amp circuit that gives an output based on the difference between two input voltages.",
+"everyday": "Not an everyday phrase.",
+"example": "A difference amplifier compares two sensors."
+},
+{
+"k": "Engineering Science|Distributed load",
+"term": "Distributed load",
+"simple": "A load spread along a length or over an area instead of one point.",
+"everyday": "In everyday English: to distribute means to give out.",
+"example": "Snow on a roof is a distributed load."
+}
+]

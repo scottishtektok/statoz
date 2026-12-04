@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Engineering Science|NAND gate",
+  "it": {
+   "t": "Porta NAND",
+   "s": "Porta logica la cui uscita è 0 solo quando tutti gli ingressi sono 1.",
+   "e": "Non è una parola comune.",
+   "x": "Con i due ingressi a 1, l'uscita della porta NAND è 0."
+  }
+ },
+ {
+  "k": "Engineering Science|Negative feedback",
+  "it": {
+   "t": "Retroazione negativa",
+   "s": "Retroazione che riduce la differenza tra l'uscita e il valore desiderato.",
+   "e": "In inglese comune: «negative» significa brutto o cattivo.",
+   "x": "Un termostato usa la retroazione negativa per mantenere stabile la temperatura della stanza."
+  }
+ },
+ {
+  "k": "Engineering Science|Neutral axis",
+  "it": {
+   "t": "Asse neutro",
+   "s": "La linea di una trave in cui non ci sono né trazione né compressione quando si flette.",
+   "e": "In inglese comune: «neutral» significa che non sta da nessuna parte.",
+   "x": "L'asse neutro si trova a metà della trave."
+  }
+ },
+ {
+  "k": "Engineering Science|Nodal analysis",
+  "it": {
+   "t": "Metodo dei nodi",
+   "s": "Metodo per trovare le forze in un telaio osservando le forze in ogni giunto.",
+   "e": "In inglese comune: un «node» è un punto di collegamento.",
+   "x": "Si usa il metodo dei nodi per trovare le forze nella capriata."
+  }
+ },
+ {
+  "k": "Engineering Science|Non-inverting amplifier",
+  "it": {
+   "t": "Amplificatore non invertente",
+   "s": "Circuito con amplificatore operazionale che ingrandisce il segnale e mantiene lo stesso segno.",
+   "e": "Non è un'espressione comune.",
+   "x": "L'uscita di un amplificatore non invertente è in fase con l'ingresso."
+  }
+ },
+ {
+  "k": "Engineering Science|Npn transistor",
+  "it": {
+   "t": "Transistor npn",
+   "s": "Transistor BJT che si accende con una tensione positiva sulla base. La corrente scorre dal collettore all'emettitore.",
+   "e": "Non è una parola comune.",
+   "x": "Un transistor npn si accende quando la base è a livello alto."
+  }
+ },
+ {
+  "k": "Engineering Science|Open-loop control",
+  "it": {
+   "t": "Controllo ad anello aperto",
+   "s": "Sistema di controllo senza retroazione. Non controlla l'uscita.",
+   "e": "In inglese comune: un «loop» è una forma circolare.",
+   "x": "Il timer di un tostapane è un controllo ad anello aperto."
+  }
+ },
+ {
+  "k": "Engineering Science|Operational amplifier",
+  "it": {
+   "t": "Amplificatore operazionale",
+   "s": "Un chip che amplifica o confronta tensioni. Si chiama anche op-amp.",
+   "e": "In inglese comune: un'«operation» può essere un intervento chirurgico.",
+   "x": "L'op-amp ingrandisce il segnale del sensore."
+  }
+ },
+ {
+  "k": "Engineering Science|Output",
+  "it": {
+   "t": "Uscita",
+   "s": "Nel vostro corso, il segnale o l'azione che esce da un sistema, come una lampada o un motore.",
+   "e": "In inglese comune: stesso significato, ciò che esce.",
+   "x": "Il motore è l'uscita."
+  }
+ },
+ {
+  "k": "Engineering Science|Pawl and ratchet",
+  "it": {
+   "t": "Nottolino e ruota a cricchetto",
+   "s": "Una ruota dentata e un nottolino che lascia girare la ruota in un solo senso.",
+   "e": "Non è una parola comune.",
+   "x": "Una chiave a cricchetto funziona con un nottolino."
+  }
+ },
+ {
+  "k": "Engineering Science|Pin-jointed framework",
+  "it": {
+   "t": "Struttura reticolare a cerniere",
+   "s": "Struttura fatta di barre dritte unite da perni. Le barre sopportano solo trazione o compressione.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una travatura reticolare di un ponte è una struttura a cerniere."
+  }
+ },
+ {
+  "k": "Engineering Science|Pneumatic system",
+  "it": {
+   "t": "Sistema pneumatico",
+   "s": "Sistema che usa aria compressa per produrre un movimento.",
+   "e": "Non è una parola comune. In inglese si pronuncia «new-matic».",
+   "x": "Un sistema pneumatico apre la porta dell'autobus."
+  }
+ },
+ {
+  "k": "Engineering Science|Point load",
+  "it": {
+   "t": "Carico concentrato",
+   "s": "Carico che agisce in un solo punto.",
+   "e": "In inglese comune: un «point» è una posizione.",
+   "x": "Una persona in piedi su una trave è un carico concentrato."
+  }
+ },
+ {
+  "k": "Engineering Science|Power",
+  "it": {
+   "t": "Potenza",
+   "s": "La rapidità con cui si usa energia o si compie lavoro. Si misura in watt.",
+   "e": "In inglese comune: forza o controllo.",
+   "x": "Una lampada da 60 W usa 60 joule al secondo."
+  }
+ },
+ {
+  "k": "Engineering Science|Process",
+  "it": {
+   "t": "Elaborazione",
+   "s": "L'azione in un sistema che trasforma l'ingresso in uscita.",
+   "e": "In inglese comune: una serie di passaggi.",
+   "x": "Il microcontrollore esegue l'elaborazione."
+  }
+ },
+ {
+  "k": "Engineering Science|Proportional control",
+  "it": {
+   "t": "Controllo proporzionale",
+   "s": "Metodo di controllo in cui la correzione è più grande quando l'errore è più grande.",
+   "e": "In inglese comune: «proportional» significa nello stesso rapporto.",
+   "x": "Un errore più grande fa girare il motore più velocemente."
+  }
+ },
+ {
+  "k": "Engineering Science|Pulse-width modulation (PWM)",
+  "it": {
+   "t": "Modulazione di larghezza di impulso (PWM)",
+   "s": "Un modo per controllare la potenza cambiando per quanto tempo un segnale digitale è attivo in ogni ciclo.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un segnale PWM controlla la luminosità del LED."
+  }
+ },
+ {
+  "k": "Engineering Science|Rack and pinion",
+  "it": {
+   "t": "Pignone e cremagliera",
+   "s": "Una piccola ruota dentata (il pignone) gira su una barra dritta dentata (la cremagliera). Trasforma il moto rotatorio in moto rettilineo.",
+   "e": "Non è una parola comune.",
+   "x": "Lo sterzo a pignone e cremagliera fa girare le ruote dell'auto."
+  }
+ },
+ {
+  "k": "Engineering Science|Radial bearing",
+  "it": {
+   "t": "Cuscinetto radiale",
+   "s": "Cuscinetto che sopporta carichi a 90 gradi rispetto all'albero.",
+   "e": "In inglese comune: «radial» significa attorno a un centro.",
+   "x": "Un cuscinetto di ruota è un cuscinetto radiale."
+  }
+ },
+ {
+  "k": "Engineering Science|Reaction force",
+  "it": {
+   "t": "Reazione vincolare",
+   "s": "La forza di un appoggio che equilibra i carichi.",
+   "e": "In inglese comune: una «reaction» è il modo in cui si risponde.",
+   "x": "Ogni estremità della trave ha una reazione vincolare."
+  }
+ },
+ {
+  "k": "Engineering Science|Relay",
+  "it": {
+   "t": "Relè",
+   "s": "Interruttore elettrico che usa una piccola corrente per comandare una corrente più grande.",
+   "e": "Non è una parola comune.",
+   "x": "Un relè permette a un piccolo circuito di comandare un motore."
+  }
+ },
+ {
+  "k": "Engineering Science|Resistance",
+  "it": {
+   "t": "Resistenza",
+   "s": "Quanto un componente si oppone al passaggio della corrente. Si misura in ohm.",
+   "e": "In inglese comune: rifiutare o combattere qualcosa.",
+   "x": "La resistenza del resistore è di 100 ohm."
+  }
+ },
+ {
+  "k": "Engineering Science|Resultant force",
+  "it": {
+   "t": "Forza risultante",
+   "s": "Una sola forza che ha lo stesso effetto di più forze insieme.",
+   "e": "In inglese comune: un «result» è un risultato.",
+   "x": "La forza risultante è di 5 N verso destra."
+  }
+ },
+ {
+  "k": "Engineering Science|Rigid coupling",
+  "it": {
+   "t": "Giunto rigido",
+   "s": "Pezzo che collega due alberi così saldamente che girano insieme, senza alcun movimento tra loro.",
+   "e": "In inglese comune: «rigid» significa rigido.",
+   "x": "Un giunto rigido richiede alberi perfettamente allineati."
+  }
+ },
+ {
+  "k": "Engineering Science|Sankey diagram",
+  "it": {
+   "t": "Diagramma di Sankey",
+   "s": "Diagramma con frecce. La larghezza di ogni freccia mostra quanta energia è utile o persa.",
+   "e": "Non è una parola comune.",
+   "x": "Il diagramma di Sankey mostra l'80% di energia utile e il 20% di perdita di calore."
+  }
+ },
+ {
+  "k": "Engineering Science|Saturation (Transistor / Op-amp)",
+  "it": {
+   "t": "Saturazione (transistor / op-amp)",
+   "s": "Quando un transistor è completamente acceso, o l'uscita di un op-amp è alla sua tensione massima.",
+   "e": "In inglese comune: completamente pieno d'acqua.",
+   "x": "Il transistor è in saturazione quando la lampada è alla massima luminosità."
+  }
+ },
+ {
+  "k": "Engineering Science|Second moment of area",
+  "it": {
+   "t": "Momento di inerzia della sezione",
+   "s": "Numero che descrive la forma di una sezione e mostra quanto resiste alla flessione.",
+   "e": "Non è un'espressione comune.",
+   "x": "Una trave a I ha un momento di inerzia elevato."
+  }
+ },
+ {
+  "k": "Engineering Science|Sensor",
+  "it": {
+   "t": "Sensore",
+   "s": "Componente che rileva una grandezza fisica, come la luce o il calore, e fornisce un segnale.",
+   "e": "Non è una parola comune. In inglese si pronuncia «sen-sor».",
+   "x": "Un termistore è un sensore di temperatura."
+  }
+ },
+ {
+  "k": "Engineering Science|Shear force",
+  "it": {
+   "t": "Forza di taglio",
+   "s": "Forza che agisce attraverso un pezzo e cerca di far scorrere uno strato sull'altro.",
+   "e": "In inglese comune: «to shear» significa tosare la lana di una pecora.",
+   "x": "Un bullone sottoposto a taglio può essere tranciato di traverso."
+  }
+ },
+ {
+  "k": "Engineering Science|Shear stress",
+  "it": {
+   "t": "Sforzo di taglio",
+   "s": "La forza per unità di superficie quando gli strati di un materiale cercano di scorrere.",
+   "e": "In inglese comune: «stress» significa preoccupazione.",
+   "x": "Sforzo di taglio = forza di taglio divisa per l'area."
+  }
+ },
+ {
+  "k": "Engineering Science|Shuttle valve (OR gate)",
+  "it": {
+   "t": "Valvola selettrice (funzione OR)",
+   "s": "Valvola pneumatica con due ingressi e una uscita. L'aria da uno qualsiasi degli ingressi arriva all'uscita. È una funzione OR.",
+   "e": "In inglese comune: una «shuttle» è una navetta o un veicolo spaziale.",
+   "x": "Una valvola selettrice permette a uno qualsiasi dei due pulsanti di avviare il cilindro."
+  }
+ },
+ {
+  "k": "Engineering Science|Single-acting cylinder",
+  "it": {
+   "t": "Cilindro a semplice effetto",
+   "s": "Cilindro in cui l'aria spinge lo stantuffo verso l'esterno e una molla lo fa tornare indietro.",
+   "e": "In inglese comune: un «cylinder» è una forma a tubo.",
+   "x": "Un cilindro a semplice effetto ha una sola luce di alimentazione dell'aria."
+  }
+ },
+ {
+  "k": "Engineering Science|Solenoid valve",
+  "it": {
+   "t": "Elettrovalvola",
+   "s": "Valvola per aria o liquido che si apre e si chiude con un elettromagnete.",
+   "e": "Non è una parola comune.",
+   "x": "L'elettrovalvola controlla il cilindro."
+  }
+ },
+ {
+  "k": "Engineering Science|Specific heat capacity",
+  "it": {
+   "t": "Calore specifico",
+   "s": "Quanta energia serve per scaldare di 1 grado 1 kg di un materiale.",
+   "e": "In inglese comune: «heat» significa essere caldo.",
+   "x": "L'acqua ha un calore specifico elevato."
+  }
+ },
+ {
+  "k": "Engineering Science|Strain",
+  "it": {
+   "t": "Deformazione",
+   "s": "Di quanto un materiale si allunga rispetto alla sua lunghezza originale.",
+   "e": "In inglese comune: «to strain» significa fare uno sforzo molto grande.",
+   "x": "Una deformazione di 0,01 significa un allungamento dell'1%."
+  }
+ },
+ {
+  "k": "Engineering Science|Stress",
+  "it": {
+   "t": "Sforzo",
+   "s": "La forza su un materiale divisa per la sua area.",
+   "e": "In inglese comune: sentirsi preoccupati.",
+   "x": "Sforzo = forza divisa per l'area."
+  }
+ },
+ {
+  "k": "Engineering Science|Subroutine",
+  "it": {
+   "t": "Sottoprogramma",
+   "s": "Piccolo programma conservato a parte e richiamato quando serve dal programma principale.",
+   "e": "Non è una parola comune.",
+   "x": "Il sottoprogramma fa lampeggiare il LED."
+  }
+ },
+ {
+  "k": "Engineering Science|Subsystem",
+  "it": {
+   "t": "Sottosistema",
+   "s": "Un sistema più piccolo che fa parte di un sistema più grande.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un sensore è un sottosistema dell'allarme."
+  }
+ },
+ {
+  "k": "Engineering Science|Summing amplifier",
+  "it": {
+   "t": "Amplificatore sommatore",
+   "s": "Circuito con amplificatore operazionale che somma due o più tensioni.",
+   "e": "In inglese comune: «to sum up» significa sommare.",
+   "x": "L'amplificatore sommatore mescola due segnali audio."
+  }
+ },
+ {
+  "k": "Engineering Science|System",
+  "it": {
+   "t": "Sistema",
+   "s": "Parti che lavorano insieme per svolgere un compito.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Un sistema di riscaldamento ha un sensore, un regolatore e una caldaia."
+  }
+ },
+ {
+  "k": "Engineering Science|Tensile member",
+  "it": {
+   "t": "Elemento teso",
+   "s": "Parte di una struttura che sopporta una forza di trazione.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il cavo è un elemento teso."
+  }
+ },
+ {
+  "k": "Engineering Science|Tension",
+  "it": {
+   "t": "Trazione",
+   "s": "Forza di tiro che cerca di allungare un pezzo.",
+   "e": "In inglese comune: sentirsi nervosi.",
+   "x": "Una corda in trazione viene tirata."
+  }
+ },
+ {
+  "k": "Engineering Science|Thermistor",
+  "it": {
+   "t": "Termistore",
+   "s": "Resistore la cui resistenza cambia con la temperatura.",
+   "e": "Non è una parola comune.",
+   "x": "Un termistore si usa come sensore di calore."
+  }
+ },
+ {
+  "k": "Engineering Science|Thrust bearing",
+  "it": {
+   "t": "Cuscinetto assiale",
+   "s": "Cuscinetto che sopporta carichi lungo l'asse dell'albero.",
+   "e": "In inglese comune: «thrust» significa una forte spinta.",
+   "x": "Il cuscinetto assiale impedisce all'albero di scorrere lungo il suo asse."
+  }
+ },
+ {
+  "k": "Engineering Science|Time delay",
+  "it": {
+   "t": "Ritardo temporale",
+   "s": "Un'attesa programmata prima dell'azione successiva.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "Aggiungere un ritardo temporale di 2 secondi prima che il motore si fermi."
+  }
+ },
+ {
+  "k": "Engineering Science|Torque",
+  "it": {
+   "t": "Coppia",
+   "s": "La forza che fa girare un albero. Si misura in newton metri.",
+   "e": "Non è una parola comune.",
+   "x": "Il motore fornisce una coppia di 5 Nm."
+  }
+ },
+ {
+  "k": "Engineering Science|Transducer",
+  "it": {
+   "t": "Trasduttore",
+   "s": "Dispositivo che trasforma un tipo di energia o di segnale in un altro.",
+   "e": "Non è una parola comune.",
+   "x": "Un microfono è un trasduttore."
+  }
+ },
+ {
+  "k": "Engineering Science|Truth table",
+  "it": {
+   "t": "Tabella di verità",
+   "s": "Tabella di tutti gli ingressi possibili con l'uscita per ciascuno.",
+   "e": "In inglese comune: una «table» è un mobile.",
+   "x": "La tabella di verità mostra che una porta AND dà 1 solo quando i due ingressi sono 1."
+  }
+ },
+ {
+  "k": "Engineering Science|Two-state feedback",
+  "it": {
+   "t": "Retroazione a due stati",
+   "s": "Retroazione in cui l'uscita è solo accesa o spenta.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un termostato usa la retroazione a due stati."
+  }
+ },
+ {
+  "k": "Engineering Science|Ultimate tensile strength (UTS)",
+  "it": {
+   "t": "Resistenza a trazione massima (UTS)",
+   "s": "Lo sforzo di trazione più alto che un materiale può sopportare prima di rompersi.",
+   "e": "In inglese comune: «ultimate» significa il più grande.",
+   "x": "L'acciaio ha una UTS elevata."
+  }
+ },
+ {
+  "k": "Engineering Science|Unidirectional restrictor",
+  "it": {
+   "t": "Regolatore di flusso unidirezionale",
+   "s": "Valvola pneumatica che rallenta l'aria in un senso e la lascia passare liberamente nell'altro.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il regolatore di flusso rallenta l'uscita dello stelo del cilindro."
+  }
+ },
+ {
+  "k": "Engineering Science|Uniformly distributed load",
+  "it": {
+   "t": "Carico uniformemente distribuito",
+   "s": "Carico distribuito in modo uniforme su una lunghezza o su una superficie.",
+   "e": "In inglese comune: «uniform» significa tutto uguale.",
+   "x": "La sabbia distribuita in modo uniforme su una trave è un carico uniformemente distribuito."
+  }
+ },
+ {
+  "k": "Engineering Science|Useful energy output",
+  "it": {
+   "t": "Energia utile in uscita",
+   "s": "La parte dell'energia in uscita che svolge il lavoro desiderato.",
+   "e": "In inglese comune: stesso significato.",
+   "x": "L'energia utile in uscita di una lampada è la luce."
+  }
+ },
+ {
+  "k": "Engineering Science|Variable resistor",
+  "it": {
+   "t": "Resistore variabile",
+   "s": "Resistore la cui resistenza può essere cambiata.",
+   "e": "In inglese comune: «variable» significa che cambia.",
+   "x": "Una manopola del volume è un resistore variabile."
+  }
+ },
+ {
+  "k": "Engineering Science|Velocity ratio",
+  "it": {
+   "t": "Rapporto di velocità",
+   "s": "La distanza percorsa dallo sforzo divisa per la distanza percorsa dal carico.",
+   "e": "In inglese comune: «velocity» significa velocità.",
+   "x": "Un rapporto di velocità di 4 significa che lo sforzo si sposta 4 volte più lontano."
+  }
+ },
+ {
+  "k": "Engineering Science|Voltage",
+  "it": {
+   "t": "Tensione",
+   "s": "La spinta che fa circolare la corrente in un circuito. Si misura in volt.",
+   "e": "Non è una parola comune.",
+   "x": "La tensione della batteria è di 9 V."
+  }
+ },
+ {
+  "k": "Engineering Science|Voltage divider",
+  "it": {
+   "t": "Partitore di tensione",
+   "s": "Due resistori in serie che danno una tensione di uscita più piccola a partire da un'alimentazione.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un partitore di tensione dà 3 V da un'alimentazione di 9 V."
+  }
+ },
+ {
+  "k": "Engineering Science|Voltage follower",
+  "it": {
+   "t": "Inseguitore di tensione",
+   "s": "Circuito con amplificatore operazionale con guadagno 1. Copia la tensione e non carica il sensore.",
+   "e": "Non è un'espressione comune.",
+   "x": "Un inseguitore di tensione si usa come buffer."
+  }
+ },
+ {
+  "k": "Engineering Science|Work done",
+  "it": {
+   "t": "Lavoro",
+   "s": "L'energia usata quando una forza sposta un oggetto. Lavoro = forza x distanza.",
+   "e": "In inglese comune: un lavoro finito.",
+   "x": "Sollevare 10 N per 2 m significa 20 J di lavoro."
+  }
+ },
+ {
+  "k": "Engineering Science|Worm and nut",
+  "it": {
+   "t": "Vite e madrevite",
+   "s": "Una vite che gira fa avanzare un dado (madrevite) lungo la sua lunghezza.",
+   "e": "In inglese comune: un «worm» è un animale.",
+   "x": "Una vite madre sposta il tavolo con una vite e una madrevite."
+  }
+ },
+ {
+  "k": "Engineering Science|Worm and wheel",
+  "it": {
+   "t": "Ruota e vite senza fine",
+   "s": "Una vite (la vite senza fine) fa girare una ruota dentata. Dà una grande riduzione di velocità.",
+   "e": "In inglese comune: un «worm» è un animale.",
+   "x": "Una ruota e vite senza fine può far girare il meccanismo di accordatura di una chitarra."
+  }
+ },
+ {
+  "k": "Engineering Science|Yield stress",
+  "it": {
+   "t": "Sforzo di snervamento",
+   "s": "Lo sforzo a cui un materiale inizia a deformarsi e non torna più alla sua forma.",
+   "e": "In inglese comune: «to yield» significa cedere.",
+   "x": "Una graffetta piegata oltre lo sforzo di snervamento resta piegata."
+  }
+ },
+ {
+  "k": "Engineering Science|Young's modulus",
+  "it": {
+   "t": "Modulo di Young",
+   "s": "Numero che indica la rigidità di un materiale: sforzo diviso per deformazione.",
+   "e": "Non è una parola comune. Prende il nome da Thomas Young.",
+   "x": "L'acciaio ha un modulo di Young elevato."
+  }
+ },
+ {
+  "k": "Graphic Communication|2D CAD",
+  "it": {
+   "t": "CAD 2D",
+   "s": "Uso del computer per fare disegni piatti che mostrano solo lunghezza e larghezza.",
+   "e": "Non è un'espressione comune. «2D» significa due dimensioni.",
+   "x": "La pianta di un piano è disegnata in CAD 2D."
+  }
+ },
+ {
+  "k": "Graphic Communication|2D chamfer",
+  "it": {
+   "t": "Smusso 2D",
+   "s": "Comando di schizzo che sostituisce un angolo tra due linee con un bordo dritto inclinato.",
+   "e": "Non è una parola comune. In inglese si pronuncia «sham-fer».",
+   "x": "Applicare uno smusso 2D di 3 mm all'angolo dello schizzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|2D constraint",
+  "it": {
+   "t": "Vincolo 2D",
+   "s": "Regola applicata a uno schizzo, come parallelo, perpendicolare o fisso. Mantiene le forme nelle posizioni corrette.",
+   "e": "In inglese comune: una «constraint» è un limite a ciò che si può fare.",
+   "x": "Un vincolo 2D di perpendicolarità mantiene due linee a 90 gradi."
+  }
+ },
+ {
+  "k": "Graphic Communication|2D drawing",
+  "it": {
+   "t": "Disegno 2D",
+   "s": "Disegno piatto che mostra lunghezza e larghezza su un solo piano, come una vista ortogonale.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il prospetto è un disegno 2D della parte anteriore del pezzo."
+  }
+ },
+ {
+  "k": "Graphic Communication|2D fillet",
+  "it": {
+   "t": "Raccordo 2D",
+   "s": "Comando di schizzo che unisce due linee con un arco di raggio stabilito, in modo che l'angolo sia arrotondato.",
+   "e": "In inglese comune: un «fillet» è un pezzo di pesce o di carne senza ossa.",
+   "x": "Applicare un raccordo 2D di raggio 5 mm per arrotondare l'angolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D CAD",
+  "it": {
+   "t": "CAD 3D",
+   "s": "Uso del computer per fare un modello di un oggetto con lunghezza, larghezza e profondità. Il modello può essere ruotato e guardato da ogni lato.",
+   "e": "Non è un'espressione comune. «3D» significa tre dimensioni.",
+   "x": "Il progettista costruisce un modello CAD 3D della tazza."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D chamfer",
+  "it": {
+   "t": "Smusso 3D",
+   "s": "Funzione CAD che sostituisce uno spigolo vivo di un solido con una faccia piana inclinata.",
+   "e": "Non è una parola comune. In inglese si pronuncia «sham-fer».",
+   "x": "Applicare uno smusso 3D allo spigolo superiore del blocco."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D constraint",
+  "it": {
+   "t": "Vincolo 3D",
+   "s": "Regola tra i pezzi di un assieme, come accoppiamento, allineamento o asse centrale. Posiziona i pezzi e limita il modo in cui possono muoversi.",
+   "e": "In inglese comune: una «constraint» è un limite a ciò che si può fare.",
+   "x": "Un vincolo di accoppiamento fissa il coperchio sopra la scatola."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D fillet",
+  "it": {
+   "t": "Raccordo 3D",
+   "s": "Funzione CAD che arrotonda uno spigolo di un solido con un raggio scelto.",
+   "e": "In inglese comune: un «fillet» è un pezzo di pesce o di carne senza ossa.",
+   "x": "Applicare un raccordo 3D di 4 mm allo spigolo d'angolo."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D modelling",
+  "it": {
+   "t": "Modellazione 3D",
+   "s": "Creazione di una versione digitale tridimensionale di un oggetto con un software CAD.",
+   "e": "In inglese comune: «modelling» può significare fare il modello presentando abiti come lavoro.",
+   "x": "La modellazione 3D permette al progettista di provare la forma prima di realizzarla."
+  }
+ },
+ {
+  "k": "Graphic Communication|3D rendering",
+  "it": {
+   "t": "Rendering 3D",
+   "s": "Creazione di un'immagine realistica da un modello CAD 3D aggiungendo materiali, texture, luci e una vista di telecamera.",
+   "e": "In inglese comune: «to render» può significare dare, o intonacare un muro.",
+   "x": "Il rendering 3D mostra che aspetto avrà il prodotto in negozio."
+  }
+ },
+ {
+  "k": "Graphic Communication|3DS",
+  "it": {
+   "t": "3DS",
+   "s": "Tipo di file 3D (.3ds) usato da alcuni software di modellazione e visualizzazione.",
+   "e": "Non è una parola comune.",
+   "x": "Esportare la scena come file 3DS."
+  }
+ },
+ {
+  "k": "Graphic Communication|Accent colour",
+  "it": {
+   "t": "Colore di accento",
+   "s": "Colore vivace o diverso, usato in piccole quantità per attirare l'attenzione su un'informazione importante.",
+   "e": "In inglese comune: un «accent» è il modo di parlare di una persona.",
+   "x": "Usare il rosso come colore di accento per il prezzo in saldo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Add",
+  "it": {
+   "t": "Unione",
+   "s": "Operazione booleana che unisce in un solo corpo due o più elementi solidi sovrapposti.",
+   "e": "In inglese comune: stesso significato, mettere una cosa con un'altra.",
+   "x": "Unire il cilindro al blocco per fare un solo corpo solido."
+  }
+ },
+ {
+  "k": "Graphic Communication|Add operation",
+  "it": {
+   "t": "Operazione di unione",
+   "s": "Operazione booleana che unisce in un solo corpo solidi sovrapposti.",
+   "e": "In inglese comune: stesso significato, mettere cose insieme.",
+   "x": "Usare l'operazione di unione per unire il manico alla tazza."
+  }
+ },
+ {
+  "k": "Graphic Communication|Additive colour",
+  "it": {
+   "t": "Colore additivo",
+   "s": "Colore ottenuto sommando luci. Luce rossa, verde e blu insieme danno luce bianca.",
+   "e": "Non è un'espressione comune.",
+   "x": "Lo schermo di un computer usa il colore additivo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Advancing colour",
+  "it": {
+   "t": "Colore avanzante",
+   "s": "Colore caldo, come il rosso o l'arancione, che sembra venire verso chi guarda.",
+   "e": "Non è un'espressione comune.",
+   "x": "Il pulsante rosso sembra più vicino perché il rosso è un colore avanzante."
+  }
+ },
+ {
+  "k": "Graphic Communication|Advantage",
+  "it": {
+   "t": "Vantaggio",
+   "s": "Punto a favore di un metodo, di uno strumento o di un procedimento rispetto a un altro.",
+   "e": "In inglese comune: stesso significato, una cosa buona che aiuta.",
+   "x": "Un vantaggio del CAD è che il disegno si può cambiare rapidamente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Align",
+  "it": {
+   "t": "Allineare",
+   "s": "Mettere sulla stessa linea retta bordi, assi o centri.",
+   "e": "In inglese comune: stesso significato, mettere le cose in linea retta.",
+   "x": "Allineare il centro del foro con il centro della piastra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Align constraint",
+  "it": {
+   "t": "Vincolo di allineamento",
+   "s": "Relazione di assieme che allinea assi, facce o spigoli scelti.",
+   "e": "In inglese comune: una «constraint» è un limite.",
+   "x": "Usare un vincolo di allineamento per allineare le due facce."
+  }
+ },
+ {
+  "k": "Graphic Communication|Alignment",
+  "it": {
+   "t": "Allineamento",
+   "s": "Disposizione di testo e immagini lungo lo stesso bordo o la stessa linea centrale. Il testo può essere allineato a sinistra, a destra, centrato o giustificato.",
+   "e": "In inglese comune: un accordo stretto tra gruppi.",
+   "x": "L'allineamento a sinistra mantiene tutti i titoli e il testo sullo stesso bordo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Alpha channel",
+  "it": {
+   "t": "Canale alfa",
+   "s": "Parte di un file immagine che memorizza quali aree sono trasparenti.",
+   "e": "In inglese comune: «alpha» è la prima lettera dell'alfabeto greco.",
+   "x": "Il canale alfa rende trasparente lo sfondo del logo."
+  }
+ },
+ {
+  "k": "Graphic Communication|Analogous colours",
+  "it": {
+   "t": "Colori analoghi",
+   "s": "Colori vicini sulla ruota dei colori, come blu, blu-verde e verde. Sembrano collegati.",
+   "e": "Non è una parola comune.",
+   "x": "Un'impaginazione in blu, blu-verde e verde usa colori analoghi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Angular dimension",
+  "it": {
+   "t": "Quota angolare",
+   "s": "Quota che mostra l'angolo tra due linee, spigoli o superfici.",
+   "e": "In inglese comune: «angular» può significare magro e ossuto, o di cattivo umore.",
+   "x": "La quota angolare è di 45 gradi."
+  }
+ },
+ {
+  "k": "Graphic Communication|Annotation",
+  "it": {
+   "t": "Annotazione",
+   "s": "Brevi note aggiunte a uno schizzo, a un disegno o a un'impaginazione per spiegare dimensioni, materiali o scelte di progetto.",
+   "e": "Non è una parola comune. «To annotate» significa aggiungere note.",
+   "x": "L'annotazione dice che il manico è di alluminio."
+  }
+ },
+ {
+  "k": "Graphic Communication|Appropriate scale",
+  "it": {
+   "t": "Scala appropriata",
+   "s": "Scala scelta in modo che l'oggetto stia sul foglio e tutti i dettagli siano chiari.",
+   "e": "In inglese comune: stesso significato, adatto.",
+   "x": "Scegliere una scala appropriata di 1:2 in modo che il pezzo stia sul foglio A3."
+  }
+ },
+ {
+  "k": "Graphic Communication|Arc of contact",
+  "it": {
+   "t": "Arco di contatto",
+   "s": "La parte curva di una circonferenza tra i due punti in cui una tangente la tocca. Serve a raccordare le curve in modo dolce.",
+   "e": "Non è un'espressione comune.",
+   "x": "L'arco di contatto è la parte della puleggia che la cinghia tocca."
+  }
+ },
+ {
+  "k": "Graphic Communication|Array",
+  "it": {
+   "t": "Matrice",
+   "s": "Funzione CAD che crea copie di un elemento secondo uno schema, in linea o attorno a un centro.",
+   "e": "In inglese comune: un grande gruppo o una grande raccolta di cose.",
+   "x": "Creare una matrice di sei fori attorno al cerchio."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ascender",
+  "it": {
+   "t": "Asta ascendente",
+   "s": "La parte alta di una lettera minuscola che sale sopra l'altezza della x, come in b, d, f, h, k e l.",
+   "e": "Non è una parola comune.",
+   "x": "La lettera d ha un'asta ascendente."
+  }
+ },
+ {
+  "k": "Graphic Communication|Aspect ratio",
+  "it": {
+   "t": "Rapporto d'aspetto",
+   "s": "Il rapporto tra la larghezza e l'altezza di un'immagine, come 16:9.",
+   "e": "In inglese comune: un «aspect» è una parte di una situazione.",
+   "x": "Mantenere il rapporto d'aspetto in modo che l'immagine non risulti stirata."
+  }
+ },
+ {
+  "k": "Graphic Communication|Assembly",
+  "it": {
+   "t": "Assieme",
+   "s": "Modello CAD di due o più pezzi posizionati insieme.",
+   "e": "In inglese comune: un'«assembly» è un'assemblea di tutta la scuola, o il montaggio di qualcosa.",
+   "x": "L'assieme mostra insieme il coperchio, la scatola e la cerniera."
+  }
+ },
+ {
+  "k": "Graphic Communication|Assembly drawing",
+  "it": {
+   "t": "Disegno d'insieme",
+   "s": "Disegno che mostra come pezzi separati si montano per formare il prodotto intero.",
+   "e": "In inglese comune: un'«assembly» può essere un'assemblea di tutta la scuola.",
+   "x": "Il disegno d'insieme mostra il coperchio, la scatola e le viti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Audience",
+  "it": {
+   "t": "Pubblico di destinazione",
+   "s": "Il gruppo di persone per cui è fatta una grafica, definito da età, interessi o bisogni.",
+   "e": "In inglese comune: le persone che guardano uno spettacolo.",
+   "x": "Il pubblico di destinazione del manifesto è composto da adolescenti."
+  }
+ },
+ {
+  "k": "Graphic Communication|Auxiliary view",
+  "it": {
+   "t": "Vista ausiliaria",
+   "s": "Vista in più che guarda l'oggetto ad angolo retto da una faccia inclinata.",
+   "e": "In inglese comune: «auxiliary» significa aggiuntivo.",
+   "x": "Una vista ausiliaria si disegna guardando la faccia inclinata di fronte, così la faccia non è deformata."
+  }
+ },
+ {
+  "k": "Graphic Communication|Axis",
+  "it": {
+   "t": "Asse",
+   "s": "Linea retta immaginaria attorno a cui un elemento ruota, o rispetto a cui viene specchiato o allineato.",
+   "e": "In inglese comune: le potenze dell'«Axis» nella Seconda guerra mondiale.",
+   "x": "Ruotare il profilo attorno all'asse verticale per ottenere un cono."
+  }
+ },
+ {
+  "k": "Graphic Communication|Balance",
+  "it": {
+   "t": "Equilibrio",
+   "s": "Il modo in cui il peso visivo è distribuito in un'impaginazione. Può essere simmetrico (uguale su entrambi i lati) o asimmetrico (diverso su ogni lato).",
+   "e": "In inglese comune: restare in piedi senza cadere, o la somma di denaro su un conto in banca.",
+   "x": "L'impaginazione è equilibrata perché la fotografia pesante a sinistra è compensata dal testo scuro a destra."
+  }
+ },
+ {
+  "k": "Graphic Communication|Baseline",
+  "it": {
+   "t": "Linea di base",
+   "s": "La linea su cui poggiano le lettere.",
+   "e": "In inglese comune: un livello di partenza usato per confrontare altri risultati.",
+   "x": "Le lettere g e y scendono sotto la linea di base."
+  }
+ }
+]

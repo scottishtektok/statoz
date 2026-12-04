@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Symbol",
+"fr": {
+"t": "Symbole",
+"s": "Une image ou un signe simple avec un sens convenu, comme le symbole de projection sur un dessin.",
+"e": "En anglais courant : un signe qui représente quelque chose.",
+"x": "Le symbole de projection indique la projection au troisième dièdre."
+}
+},
+{
+"k": "Graphic Communication|Tangency",
+"fr": {
+"t": "Tangence",
+"s": "Une rencontre douce de deux courbes, ou d'une courbe et d'une droite, en un point, sans angle.",
+"e": "Ce n'est pas un mot courant.",
+"x": "La tangence fait glisser la ligne en douceur vers l'arc."
+}
+},
+{
+"k": "Graphic Communication|Tangent",
+"fr": {
+"t": "Tangente",
+"s": "Une droite qui touche une courbe en un point et qui a la même direction que la courbe à cet endroit.",
+"e": "En anglais courant : s'éloigner du sujet principal quand on parle.",
+"x": "Tracer une tangente au cercle au point A."
+}
+},
+{
+"k": "Graphic Communication|Tangent constraint",
+"fr": {
+"t": "Contrainte de tangence",
+"s": "Une règle d'esquisse qui fait se toucher en douceur une courbe et une droite, ou deux courbes, en un point.",
+"e": "En anglais courant : «tangent» désigne aussi un sujet secondaire dans une conversation.",
+"x": "Appliquer une contrainte de tangence entre la droite et l'arc."
+}
+},
+{
+"k": "Graphic Communication|Taper",
+"fr": {
+"t": "Conicité",
+"s": "Un changement progressif de largeur ou de diamètre le long d'une forme, avec un côté incliné.",
+"e": "En anglais courant : devenir plus étroit à une extrémité, ou une bougie fine («taper»).",
+"x": "Appliquer une conicité à l'extrusion pour que le haut soit plus étroit que la base."
+}
+},
+{
+"k": "Graphic Communication|Technical pen",
+"fr": {
+"t": "Stylo technique",
+"s": "Un stylo de dessin qui trace des lignes d'une largeur toujours identique, comme 0,25 mm ou 0,5 mm.",
+"e": "Identique à l'anglais courant.",
+"x": "Utiliser un stylo technique de 0,5 mm pour tracer le contour."
+}
+},
+{
+"k": "Graphic Communication|Text box",
+"fr": {
+"t": "Zone de texte",
+"s": "Un cadre sur une page de PAO qui contient du texte. On peut le déplacer et changer sa taille.",
+"e": "Identique à l'anglais courant : une boîte pour du texte.",
+"x": "Tracer une zone de texte, puis taper le titre à l'intérieur."
+}
+},
+{
+"k": "Graphic Communication|Text wrap",
+"fr": {
+"t": "Habillage du texte",
+"s": "Du texte qui contourne le bord d'une image ou d'une forme au lieu de passer dessus.",
+"e": "En anglais courant : «to wrap» : couvrir un cadeau avec du papier.",
+"x": "Activer l'habillage du texte pour que le paragraphe contourne la photographie."
+}
+},
+{
+"k": "Graphic Communication|Texture",
+"fr": {
+"t": "Texture",
+"s": "La rugosité, le grain ou le motif d'une surface, comme le bois, le métal, le tissu ou le béton.",
+"e": "Identique à l'anglais courant : ce que l'on ressent au toucher.",
+"x": "Appliquer une texture de bois à la table."
+}
+},
+{
+"k": "Graphic Communication|Texture map",
+"fr": {
+"t": "Carte de texture",
+"s": "Une image plaquée autour d'un modèle 3D pour lui donner l'aspect d'une matière.",
+"e": "En anglais courant : «map» : une carte montre des lieux.",
+"x": "Appliquer une carte de texture de briques au mur."
+}
+},
+{
+"k": "Graphic Communication|Texture tessellation",
+"fr": {
+"t": "Pavage de texture",
+"s": "Créer une image de texture dont le haut correspond au bas et la gauche à la droite. Elle se répète sans raccord visible.",
+"e": "Ce n'est pas une expression courante. Un pavage («tessellation») est un motif répété de carreaux.",
+"x": "Une texture de briques en pavage couvre tout le mur sans raccord."
+}
+},
+{
+"k": "Graphic Communication|Textured fill",
+"fr": {
+"t": "Remplissage texturé",
+"s": "Un motif de surface ou une texture qui se répète à l'intérieur d'une forme, au lieu d'une couleur unie.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Utiliser un remplissage texturé en fil du bois sur le rectangle."
+}
+},
+{
+"k": "Graphic Communication|Third-angle projection",
+"fr": {
+"t": "Projection au troisième dièdre",
+"s": "La façon standard au Royaume-Uni de disposer les vues orthographiques. Le plan est dessiné au-dessus de l'élévation et l'élévation latérale est dessinée à droite de celle-ci.",
+"e": "En anglais courant : «angle» : l'espace entre deux lignes.",
+"x": "Le dessin utilise la projection au troisième dièdre, donc le plan est au-dessus de l'élévation."
+}
+},
+{
+"k": "Graphic Communication|Thumbnail",
+"fr": {
+"t": "Croquis miniature",
+"s": "Un très petit croquis rapide et approximatif, utilisé pour essayer vite beaucoup d'idées de mise en page.",
+"e": "En anglais courant : «thumbnail» désigne aussi la petite image d'une vidéo, ou l'ongle du pouce.",
+"x": "Dessiner six croquis miniatures de la mise en page de l'affiche en cinq minutes."
+}
+},
+{
+"k": "Graphic Communication|TIFF",
+"fr": {
+"t": "TIFF",
+"s": "Un type de fichier de haute qualité (.tiff) qui garde tous les détails. Il sert pour l'impression.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Enregistrer l'image en TIFF pour l'imprimeur."
+}
+},
+{
+"k": "Graphic Communication|Title",
+"fr": {
+"t": "Titre",
+"s": "Le nom principal d'une publication, d'une affiche ou d'un dessin technique.",
+"e": "En anglais courant : le nom d'un livre, ou un mot comme M. ou Dr.",
+"x": "Le titre est dans le cartouche du dessin."
+}
+},
+{
+"k": "Graphic Communication|Title block",
+"fr": {
+"t": "Cartouche",
+"s": "Un cadre sur un dessin avec le titre, l'échelle, la date, le nom du dessinateur et d'autres informations.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le cartouche indique que le dessin est à l'échelle 1:2."
+}
+},
+{
+"k": "Graphic Communication|Tolerance",
+"fr": {
+"t": "Tolérance",
+"s": "La quantité dont une mesure peut être plus grande ou plus petite que la dimension du dessin. Les pièces hors de cette plage ne sont pas acceptées.",
+"e": "En anglais courant : supporter avec patience des choses ou des personnes que l'on n'aime pas.",
+"x": "Un trou de 20 mm a une tolérance de plus ou moins 0,5 mm. Tout trou de 19,5 mm à 20,5 mm est correct."
+}
+},
+{
+"k": "Graphic Communication|Tolerance dimension",
+"fr": {
+"t": "Cote avec tolérance",
+"s": "Une cote qui inclut la variation permise, comme 20 ± 0,5 mm.",
+"e": "Ce n'est pas une expression courante.",
+"x": "La cote avec tolérance est 20 ± 0,5 mm."
+}
+},
+{
+"k": "Graphic Communication|Tone",
+"fr": {
+"t": "Ton",
+"s": "Une couleur à laquelle on a ajouté du gris. La couleur paraît plus douce, plus terne et moins vive que la couleur pure.",
+"e": "En anglais courant : le son d'une voix, ou l'humeur d'un message.",
+"x": "Mélanger du rouge pur avec de la peinture grise pour obtenir un rouge doux et terne. C'est un ton de rouge."
+}
+},
+{
+"k": "Graphic Communication|Tongue and groove (T&G)",
+"fr": {
+"t": "Rainure et languette",
+"s": "Un assemblage où une bande en relief (la languette) entre dans une fente (la rainure). Il sert pour les lames de parquet et les panneaux muraux.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Les lames de parquet utilisent un assemblage à rainure et languette."
+}
+},
+{
+"k": "Graphic Communication|Top-down modelling",
+"fr": {
+"t": "Modélisation descendante",
+"s": "Créer les pièces à l'intérieur de l'assemblage, de sorte que la forme d'une pièce dépend des autres.",
+"e": "Ce n'est pas une expression courante.",
+"x": "En modélisation descendante, le couvercle est dimensionné pour s'adapter à la boîte dans l'assemblage."
+}
+},
+{
+"k": "Graphic Communication|Tracing paper",
+"fr": {
+"t": "Papier calque",
+"s": "Un papier fin et transparent placé sur un dessin pour le décalquer ou le développer.",
+"e": "Identique à l'anglais courant.",
+"x": "Placer du papier calque sur le croquis et dessiner une nouvelle version."
+}
+},
+{
+"k": "Graphic Communication|Tracking",
+"fr": {
+"t": "Approche",
+"s": "Changer en même temps l'espace entre toutes les lettres d'un mot, d'une ligne ou d'un paragraphe. Plus d'approche rend le texte large et aéré.",
+"e": "En anglais courant : suivre quelqu'un, ou vérifier où se trouve un colis («tracking»).",
+"x": "Le graphiste ajoute plus d'approche au titre pour que chaque lettre soit plus espacée."
+}
+},
+{
+"k": "Graphic Communication|Transparency",
+"fr": {
+"t": "Transparence",
+"s": "Rendre une forme, un calque ou une matière en partie transparent, pour voir les objets qui sont derrière.",
+"e": "En anglais courant : être honnête et ouvert.",
+"x": "Augmenter la transparence de la forme pour que la photographie apparaisse à travers."
+}
+},
+{
+"k": "Graphic Communication|Trapped white space",
+"fr": {
+"t": "Blanc piégé",
+"s": "Un vide non prévu, entouré de texte et d'images. On dirait un trou dans la mise en page.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le vide entre l'image et la citation mise en exergue est un blanc piégé. Déplacer l'image pour le corriger."
+}
+},
+{
+"k": "Graphic Communication|Trim",
+"fr": {
+"t": "Ajuster",
+"s": "Une commande de CAO qui supprime une partie d'une ligne ou d'une courbe, jusqu'à l'endroit où elle croise une autre ligne.",
+"e": "En anglais courant : «to trim» : couper une petite quantité de quelque chose.",
+"x": "Ajuster la partie de ligne en trop à l'intérieur du cercle."
+}
+},
+{
+"k": "Graphic Communication|Trim size",
+"fr": {
+"t": "Format fini",
+"s": "La taille finale de la page imprimée après la coupe du papier.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le format fini du dépliant est A5."
+}
+},
+{
+"k": "Graphic Communication|True length",
+"fr": {
+"t": "Longueur réelle",
+"s": "La vraie longueur d'une arête inclinée, trouvée avec une projection qui la montre en grandeur réelle.",
+"e": "En anglais courant : «true» : vrai, correct.",
+"x": "Une vue auxiliaire montre la longueur réelle de l'arête inclinée."
+}
+},
+{
+"k": "Graphic Communication|True shape",
+"fr": {
+"t": "Forme réelle",
+"s": "La vraie forme et la vraie taille d'une face, montrées sans raccourcissement.",
+"e": "En anglais courant : la vraie forme.",
+"x": "Une vue auxiliaire montre la forme réelle de la face inclinée."
+}
+},
+{
+"k": "Graphic Communication|Two-point perspective",
+"fr": {
+"t": "Perspective à deux points de fuite",
+"s": "Un dessin en perspective où deux séries de lignes qui s'éloignent se rejoignent en deux points de fuite.",
+"e": "En anglais courant : «perspective» : un point de vue.",
+"x": "Une perspective à deux points de fuite montre un bâtiment vu d'un angle."
+}
+},
+{
+"k": "Graphic Communication|Type hierarchy",
+"fr": {
+"t": "Hiérarchie typographique",
+"s": "Utiliser des tailles et des graisses de caractères différentes pour montrer quel texte est le plus important. Le lecteur voit d'abord le titre, puis le sous-titre, puis le texte courant.",
+"e": "Ce n'est pas une expression courante. Une hiérarchie («hierarchy») est une liste du plus important au moins important.",
+"x": "Le titre est en 36 pt gras, le sous-titre en 18 pt et le texte courant en 10 pt. Cela crée une hiérarchie typographique claire."
+}
+},
+{
+"k": "Graphic Communication|Typeface",
+"fr": {
+"t": "Police de caractères",
+"s": "Un ensemble assorti de lettres, de chiffres et de symboles avec un seul dessin et un seul nom, comme Arial ou Helvetica. Elle existe en plusieurs tailles.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Utiliser une police de caractères sans empattement pour le texte courant."
+}
+},
+{
+"k": "Graphic Communication|Typography",
+"fr": {
+"t": "Typographie",
+"s": "Choisir et organiser les caractères pour que le texte soit facile à lire et agréable à regarder.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Une bonne typographie utilise peu de polices de caractères et une hiérarchie typographique claire."
+}
+},
+{
+"k": "Graphic Communication|Unity",
+"fr": {
+"t": "Unité",
+"s": "Toutes les parties d'un design fonctionnent ensemble et forment un tout.",
+"e": "En anglais courant : être ensemble comme un seul groupe («unity»).",
+"x": "Répéter les mêmes couleurs et les mêmes polices donne de l'unité à la mise en page."
+}
+},
+{
+"k": "Graphic Communication|Value",
+"fr": {
+"t": "Valeur",
+"s": "Le degré de clarté ou d'obscurité d'une couleur. Les couleurs claires ont une valeur haute et les couleurs sombres ont une valeur basse. On voit la valeur en mettant l'image en noir et blanc.",
+"e": "En anglais courant : «value» : combien coûte quelque chose, ou son importance.",
+"x": "Sur une copie en noir et blanc, le jaune clair paraît presque blanc (valeur haute) et le bleu marine foncé paraît presque noir (valeur basse)."
+}
+},
+{
+"k": "Graphic Communication|Vanishing point",
+"fr": {
+"t": "Point de fuite",
+"s": "Un point sur la ligne d'horizon où se rejoignent les lignes qui partent vers le fond de l'image. Il donne au dessin un aspect 3D.",
+"e": "En anglais courant : un endroit où quelque chose disparaît.",
+"x": "Dans un dessin en perspective d'une route, les deux bords de la route se rejoignent au point de fuite, au loin."
+}
+},
+{
+"k": "Graphic Communication|Vector graphic",
+"fr": {
+"t": "Graphique vectoriel",
+"s": "Une image construite avec des tracés et des formes mathématiques, pas avec des pixels.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Le logo est un graphique vectoriel et reste net quand on l'agrandit."
+}
+},
+{
+"k": "Graphic Communication|Vector image",
+"fr": {
+"t": "Image vectorielle",
+"s": "Une image faite de lignes et de formes mathématiques, pas de pixels. Elle reste nette à toutes les tailles.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Un logo est enregistré comme image vectorielle pour pouvoir être agrandi sur une affiche."
+}
+},
+{
+"k": "Graphic Communication|Vehicle wrap",
+"fr": {
+"t": "Covering de véhicule",
+"s": "Un grand visuel imprimé sur du vinyle et collé sur un véhicule pour faire de la publicité.",
+"e": "En anglais courant : «to wrap» : couvrir quelque chose avec du papier ou du tissu.",
+"x": "La camionnette a un covering de véhicule avec le logo de l'entreprise."
+}
+},
+{
+"k": "Graphic Communication|Vertex",
+"fr": {
+"t": "Sommet",
+"s": "Un point où se rejoignent les arêtes d'un modèle, comme le coin d'un cube.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Chaque coin d'un cube est un sommet."
+}
+},
+{
+"k": "Graphic Communication|Vertices",
+"fr": {
+"t": "Sommets",
+"s": "Les points d'angle où se rejoignent les arêtes. C'est le pluriel de sommet.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un cube a huit sommets."
+}
+},
+{
+"k": "Graphic Communication|Viewing direction",
+"fr": {
+"t": "Direction d'observation",
+"s": "La direction dans laquelle on regarde un objet pour obtenir une vue précise.",
+"e": "Identique à l'anglais courant.",
+"x": "La flèche indique la direction d'observation pour l'élévation latérale."
+}
+},
+{
+"k": "Graphic Communication|Visible outline",
+"fr": {
+"t": "Contour visible",
+"s": "Une ligne continue épaisse qui montre les arêtes que l'on voit dans une vue.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Tracer le contour visible avec un trait épais."
+}
+},
+{
+"k": "Graphic Communication|Visual",
+"fr": {
+"t": "Maquette",
+"s": "En conception de mise en page, un dessin plus détaillé qu'un croquis miniature. Il montre à quoi ressemblera la mise en page finale.",
+"e": "En anglais courant : «visual» : relatif à la vue.",
+"x": "Le client regarde la maquette avant la réalisation de la mise en page finale."
+}
+},
+{
+"k": "Graphic Communication|Visual enhancement",
+"fr": {
+"t": "Amélioration visuelle",
+"s": "Ajouter des contours épais et fins, des ombres, des reflets ou des ombres portées pour que l'esquisse paraisse plus 3D.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Ajouter une amélioration visuelle à l'esquisse avec un contour épais et une ombre."
+}
+},
+{
+"k": "Graphic Communication|Visual hierarchy",
+"fr": {
+"t": "Hiérarchie visuelle",
+"s": "Organiser les éléments pour que le spectateur regarde d'abord le plus important, puis le suivant. On utilise la taille, la couleur et la position.",
+"e": "Ce n'est pas une expression courante. Une hiérarchie («hierarchy») est une liste du plus important au moins important.",
+"x": "Le grand titre rouge est vu en premier, donc il est en haut de la hiérarchie visuelle."
+}
+},
+{
+"k": "Graphic Communication|Visual impact",
+"fr": {
+"t": "Impact visuel",
+"s": "La force et la rapidité avec lesquelles un visuel attire l'attention du spectateur, grâce au contraste, à l'échelle ou à la couleur.",
+"e": "Identique à l'anglais courant : «impact» veut dire un effet fort.",
+"x": "Le grand titre rouge donne à l'affiche un fort impact visuel."
+}
+},
+{
+"k": "Graphic Communication|Visual literacy",
+"fr": {
+"t": "Culture visuelle",
+"s": "La capacité de lire, de comprendre et de créer des messages visuels clairs.",
+"e": "En anglais courant : «literacy» : savoir lire et écrire.",
+"x": "La culture visuelle aide à comprendre un schéma."
+}
+},
+{
+"k": "Graphic Communication|Volumetric lighting",
+"fr": {
+"t": "Éclairage volumétrique",
+"s": "Un effet de rendu qui montre des faisceaux de lumière dans l'air, par exemple le soleil à travers une fenêtre.",
+"e": "Ce n'est pas une expression courante.",
+"x": "L'éclairage volumétrique montre des faisceaux de lumière dans l'air poussiéreux."
+}
+},
+{
+"k": "Graphic Communication|Wall tie",
+"fr": {
+"t": "Attache de liaison",
+"s": "Une bande ou un fil de métal qui relie les deux parois d'un mur creux.",
+"e": "En anglais courant : «tie» : un vêtement (la cravate), ou attacher quelque chose.",
+"x": "Les attaches de liaison tiennent ensemble le mur intérieur et le mur extérieur."
+}
+},
+{
+"k": "Graphic Communication|Warm colour",
+"fr": {
+"t": "Couleur chaude",
+"s": "Une couleur du côté rouge, orange et jaune du cercle chromatique. Elle donne une impression d'énergie et semble avancer.",
+"e": "Identique à l'anglais courant : «warm» veut dire un peu chaud.",
+"x": "Utiliser des couleurs chaudes pour une affiche de fête d'été."
+}
+},
+{
+"k": "Graphic Communication|Web (Rib)",
+"fr": {
+"t": "Nervure",
+"s": "Une fine paroi de renfort sur une pièce moulée ou coulée.",
+"e": "En anglais courant : «web» : une toile d'araignée, ou Internet.",
+"x": "Une nervure empêche le boîtier en plastique de plier."
+}
+},
+{
+"k": "Graphic Communication|Weight",
+"fr": {
+"t": "Poids",
+"s": "La force avec laquelle un élément attire l'œil sur une page. En typographie, le poids veut aussi dire l'épaisseur des traits, comme le gras.",
+"e": "En anglais courant : «weight» : le poids, ce qui est lourd.",
+"x": "Le titre en gras a plus de poids visuel que le texte courant."
+}
+},
+{
+"k": "Graphic Communication|White space",
+"fr": {
+"t": "Espace blanc",
+"s": "Un espace vide sur une page, sans texte ni images. Il rend la mise en page claire et aide le lecteur à remarquer les éléments importants.",
+"e": "Identique à l'anglais courant, mais ici l'espace n'a pas besoin d'être blanc.",
+"x": "Le large espace blanc autour du logo le fait ressortir."
+}
+},
+{
+"k": "Graphic Communication|Widow",
+"fr": {
+"t": "Veuve",
+"s": "La dernière ligne d'un paragraphe laissée seule en haut d'une page ou d'une colonne. Il faut l'éviter.",
+"e": "En anglais courant : une femme dont le mari est mort.",
+"x": "Déplacer le texte pour qu'il n'y ait pas de veuve en haut de la colonne suivante."
+}
+},
+{
+"k": "Graphic Communication|Window sill",
+"fr": {
+"t": "Appui de fenêtre",
+"s": "La tablette en bas d'un cadre de fenêtre qui dépasse du mur.",
+"e": "Ce n'est pas une expression courante.",
+"x": "L'appui de fenêtre est en béton."
+}
+},
+{
+"k": "Graphic Communication|Work environment",
+"fr": {
+"t": "Environnement de travail",
+"s": "Les conditions dans un studio ou un atelier, comme la lumière, l'air, le bruit et la température.",
+"e": "Identique à l'anglais courant.",
+"x": "Une bonne lumière fait partie d'un environnement de travail sûr."
+}
+},
+{
+"k": "Graphic Communication|Work plane",
+"fr": {
+"t": "Plan de travail",
+"s": "Une surface de référence plane qui sert à placer les esquisses et les fonctions dans un modèle de CAO.",
+"e": "En anglais courant : «plane» : un avion.",
+"x": "Créer un plan de travail à 20 mm au-dessus de la base."
+}
+},
+{
+"k": "Graphic Communication|Workplace",
+"fr": {
+"t": "Lieu de travail",
+"s": "Tout studio, salle de classe, atelier ou bureau où l'on fait des tâches de conception et de fabrication.",
+"e": "Identique à l'anglais courant : un endroit où l'on travaille.",
+"x": "L'atelier est un lieu de travail avec des dangers."
+}
+},
+{
+"k": "Practical Metalworking|Allowance",
+"fr": {
+"t": "Marge",
+"s": "De la matière en plus ajoutée à un patron à plat pour pouvoir le plier ou l'assembler.",
+"e": "En anglais courant : «allowance» : de l'argent reçu régulièrement, ou quelque chose de permis.",
+"x": "Ajouter une marge pour la couture sur la tôle."
+}
+},
+{
+"k": "Practical Metalworking|Annealing",
+"fr": {
+"t": "Recuit",
+"s": "Chauffer un métal et le refroidir lentement pour le rendre mou.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Recuire le cuivre pour qu'il soit assez mou pour être plié."
+}
+},
+{
+"k": "Practical Metalworking|Ball-pein hammer",
+"fr": {
+"t": "Marteau à panne ronde",
+"s": "Un marteau avec une face plate d'un côté et un bout rond de l'autre.",
+"e": "En anglais courant : «ball» : une balle est ronde.",
+"x": "Utiliser un marteau à panne ronde pour frapper le burin."
+}
+},
+{
+"k": "Practical Metalworking|Bending allowance",
+"fr": {
+"t": "Allongement de pliage",
+"s": "La longueur de métal en plus nécessaire pour le pli quand on calcule la taille à plat.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Ajouter l'allongement de pliage à la longueur du flan."
+}
+},
+{
+"k": "Practical Metalworking|Bending bars",
+"fr": {
+"t": "Barres de pliage",
+"s": "Des barres solides qui maintiennent la tôle pour la plier le long d'une ligne droite.",
+"e": "En anglais courant : «bar» : un bar (café), ou une longue pièce de métal.",
+"x": "Maintenir la tôle dans les barres de pliage et la rabattre au marteau pour faire un pli net."
+}
+},
+{
+"k": "Practical Metalworking|Blanking",
+"fr": {
+"t": "Découpage",
+"s": "Découper une forme plate dans de la tôle. La pièce découpée est la pièce que l'on veut.",
+"e": "En anglais courant : «blank» : laisser quelque chose vide.",
+"x": "Le découpage coupe la forme de la rondelle dans la tôle."
+}
+},
+{
+"k": "Practical Metalworking|Blind rivet",
+"fr": {
+"t": "Rivet aveugle",
+"s": "Un rivet qui peut être posé d'un seul côté. On l'appelle souvent rivet pop.",
+"e": "En anglais courant : «blind» : qui ne peut pas voir.",
+"x": "Utiliser un rivet aveugle quand on ne peut atteindre qu'un seul côté."
+}
+},
+{
+"k": "Practical Metalworking|Brazing",
+"fr": {
+"t": "Brasage fort",
+"s": "Assembler des métaux avec un métal d'apport en laiton fondu. Le métal de base ne fond pas.",
+"e": "Ce n'est pas un mot courant. Il se prononce « bray-zing » en anglais.",
+"x": "Le brasage assemble des pièces en acier avec de la brasure."
+}
+},
+{
+"k": "Practical Metalworking|Case hardening",
+"fr": {
+"t": "Cémentation",
+"s": "Durcir seulement l'extérieur d'une pièce en acier, pour que l'intérieur reste résistant.",
+"e": "En anglais courant : «case» : une boîte, et «hardening» : rendre dur.",
+"x": "Un engrenage est cémenté pour résister à l'usure."
+}
+},
+{
+"k": "Practical Metalworking|Centre punch",
+"fr": {
+"t": "Pointeau de centrage",
+"s": "Un outil pointu qui fait une petite marque pour guider un foret.",
+"e": "En anglais courant : «to punch» : donner un coup de poing.",
+"x": "Utiliser un pointeau de centrage avant de percer."
+}
+},
+{
+"k": "Practical Metalworking|Clearance hole",
+"fr": {
+"t": "Trou de passage",
+"s": "Un trou plus grand que le boulon pour que le boulon passe librement.",
+"e": "En anglais courant : «clearance» : un espace libre.",
+"x": "Percer un trou de passage de 6,5 mm pour un boulon M6."
+}
+},
+{
+"k": "Practical Metalworking|Cold chisel",
+"fr": {
+"t": "Burin",
+"s": "Un burin en acier dur que l'on frappe avec un marteau pour couper du métal à froid.",
+"e": "En anglais courant : «cold» : froid, pas chaud.",
+"x": "Utiliser un burin pour couper la tête du rivet."
+}
+},
+{
+"k": "Practical Metalworking|Countersink",
+"fr": {
+"t": "Fraisure",
+"s": "Un creux en forme de cône autour d'un trou pour que la tête de vis soit à fleur.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Faire une fraisure pour la vis à tête plate."
+}
+},
+{
+"k": "Practical Metalworking|Countersinking",
+"fr": {
+"t": "Fraisurage",
+"s": "Tailler une forme de cône autour d'un trou pour que la tête de vis soit à fleur.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Le fraisurage empêche la tête de vis de dépasser."
+}
+},
+{
+"k": "Practical Metalworking|Cross filing",
+"fr": {
+"t": "Limage en croix",
+"s": "Limer en poussant la lime en diagonale sur le métal pour enlever vite de la matière et garder la surface plane.",
+"e": "En anglais courant : «cross» : fâché, ou en forme de X.",
+"x": "Utiliser le limage en croix pour aplanir l'arête."
+}
+},
+{
+"k": "Practical Metalworking|Cross-pein hammer",
+"fr": {
+"t": "Marteau à panne droite",
+"s": "Un marteau dont le bout en forme de coin est placé en travers du manche.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Utiliser un marteau à panne droite pour façonner le métal."
+}
+},
+{
+"k": "Practical Metalworking|Datum",
+"fr": {
+"t": "Référence",
+"s": "Un bord ou un point de départ fixe à partir duquel on mesure.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Mesurer tous les trous à partir du bord de référence."
+}
+},
+{
+"k": "Practical Metalworking|Datum edge",
+"fr": {
+"t": "Bord de référence",
+"s": "Un bord plat et droit qui sert de point de départ à toutes les mesures et à tous les traçages.",
+"e": "Ce n'est pas une expression courante.",
+"x": "Limer d'abord le bord de référence."
+}
+},
+{
+"k": "Practical Metalworking|Deburring",
+"fr": {
+"t": "Ébavurage",
+"s": "Enlever les arêtes vives et les parties rugueuses laissées après la coupe.",
+"e": "Ce n'est pas un mot courant.",
+"x": "L'ébavurage rend l'arête sûre au toucher."
+}
+},
+{
+"k": "Practical Metalworking|Depth stop",
+"fr": {
+"t": "Butée de profondeur",
+"s": "Un réglage sur une perceuse qui l'empêche de descendre plus profond que voulu.",
+"e": "En anglais courant : «depth» : la profondeur de quelque chose.",
+"x": "Régler la butée de profondeur à 10 mm."
+}
+},
+{
+"k": "Practical Metalworking|Die",
+"fr": {
+"t": "Filière",
+"s": "Un outil pour tailler un filetage extérieur sur une tige.",
+"e": "En anglais courant : «to die» : mourir.",
+"x": "Utiliser une filière pour tailler un filetage sur le boulon."
+}
+},
+{
+"k": "Practical Metalworking|Die stock",
+"fr": {
+"t": "Porte-filière",
+"s": "Un support à deux poignées qui tient et fait tourner la filière.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Mettre la filière dans le porte-filière et le tourner."
+}
+},
+{
+"k": "Practical Metalworking|Dip coating",
+"fr": {
+"t": "Revêtement par trempage",
+"s": "Chauffer une pièce de métal et la tremper dans de la poudre de plastique pour qu'elle reçoive une couche lisse de plastique.",
+"e": "En anglais courant : «to dip» : plonger quelque chose dans un liquide.",
+"x": "Le manche d'un outil est revêtu de plastique par trempage."
+}
+},
+{
+"k": "Practical Metalworking|Dividers",
+"fr": {
+"t": "Compas à pointes",
+"s": "Un outil à deux pointes aiguës pour tracer des cercles et reporter des mesures.",
+"e": "En anglais courant : «divider» : ce qui sépare des choses.",
+"x": "Utiliser un compas à pointes pour tracer un cercle."
+}
+},
+{
+"k": "Practical Metalworking|Dot punch",
+"fr": {
+"t": "Pointeau de marquage",
+"s": "Un outil pointu qui fait de petits points sur une ligne tracée pour qu'elle reste visible.",
+"e": "En anglais courant : «dot» : une petite marque ronde.",
+"x": "Utiliser un pointeau de marquage le long de la ligne tracée."
+}
+},
+{
+"k": "Practical Metalworking|Draw filing",
+"fr": {
+"t": "Limage à tirer",
+"s": "Limer en tenant la lime en travers de la pièce et en la tirant pour obtenir une finition lisse.",
+"e": "En anglais courant : «to draw» : faire un dessin.",
+"x": "Le limage à tirer donne une finition lisse."
+}
+},
+{
+"k": "Practical Metalworking|Drilling",
+"fr": {
+"t": "Perçage",
+"s": "Faire un trou rond avec un foret qui tourne.",
+"e": "Identique à l'anglais courant.",
+"x": "Le perçage fait un trou de 5 mm."
+}
+},
+{
+"k": "Practical Metalworking|Emery cloth",
+"fr": {
+"t": "Toile émeri",
+"s": "Une toile avec du grain rugueux, utilisée pour lisser le métal.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Frotter la rouille avec de la toile émeri."
+}
+},
+{
+"k": "Practical Metalworking|Engineer's square",
+"fr": {
+"t": "Équerre de mécanicien",
+"s": "Une équerre de précision pour tracer et vérifier 90 degrés sur du métal.",
+"e": "En anglais courant : «square» : un carré (une forme).",
+"x": "Vérifier l'arête avec l'équerre de mécanicien."
+}
+},
+{
+"k": "Practical Metalworking|Facing",
+"fr": {
+"t": "Dressage",
+"s": "Couper l'extrémité d'une pièce en rotation sur un tour pour la rendre plane.",
+"e": "En anglais courant : «face» : le devant de quelque chose.",
+"x": "Le dressage rend plate l'extrémité de la barre."
+}
+},
+{
+"k": "Practical Metalworking|Ferrous metal",
+"fr": {
+"t": "Métal ferreux",
+"s": "Un métal qui contient du fer, comme l'acier.",
+"e": "Ce n'est pas un mot courant.",
+"x": "L'acier doux est un métal ferreux."
+}
+},
+{
+"k": "Practical Metalworking|File",
+"fr": {
+"t": "Lime",
+"s": "Un outil en acier dur avec des rangées de dents pour enlever de petites quantités de métal.",
+"e": "En anglais courant : «file» : un classeur pour des papiers.",
+"x": "Utiliser une lime pour adoucir l'arête."
+}
+},
+{
+"k": "Practical Metalworking|Filing",
+"fr": {
+"t": "Limage",
+"s": "Utiliser une lime pour façonner ou lisser le métal.",
+"e": "En anglais courant : «filing» : ranger des papiers dans un classeur.",
+"x": "Le limage enlève l'arête vive."
+}
+},
+{
+"k": "Practical Metalworking|Filler metal",
+"fr": {
+"t": "Métal d'apport",
+"s": "Du métal que l'on ajoute pour faire un joint, comme la soudure à l'étain ou la baguette de brasage.",
+"e": "En anglais courant : «filler» : quelque chose qui comble un trou.",
+"x": "Le laiton est le métal d'apport pour le brasage."
+}
+},
+{
+"k": "Practical Metalworking|Flux",
+"fr": {
+"t": "Flux décapant",
+"s": "Une pâte ou une poudre qui nettoie le métal et aide la soudure ou le métal de brasage à s'écouler.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Appliquer le flux décapant sur le joint avant de chauffer."
+}
+},
+{
+"k": "Practical Metalworking|Folding",
+"fr": {
+"t": "Pliage",
+"s": "Plier de la tôle le long d'une ligne droite.",
+"e": "En anglais courant : «folding» : plier du papier ou des vêtements.",
+"x": "Le pliage forme les côtés du plateau."
+}
+},
+{
+"k": "Practical Metalworking|Forging",
+"fr": {
+"t": "Forgeage",
+"s": "Façonner du métal chaud en le martelant ou en le pressant.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Un forgeron utilise le forgeage pour façonner un crochet."
+}
+},
+{
+"k": "Practical Metalworking|Four-jaw chuck",
+"fr": {
+"t": "Mandrin à quatre mors",
+"s": "Un mandrin de tour avec quatre mors que l'on déplace un par un. Il tient des pièces carrées ou de forme irrégulière.",
+"e": "En anglais courant : «jaw» : une partie du visage, la mâchoire.",
+"x": "Utiliser un mandrin à quatre mors pour tenir une barre carrée."
+}
+},
+{
+"k": "Practical Metalworking|Guillotine",
+"fr": {
+"t": "Cisaille guillotine",
+"s": "Une machine avec une longue lame qui coupe des lignes droites dans la tôle.",
+"e": "En anglais courant : «guillotine» : une machine utilisée autrefois pour les exécutions.",
+"x": "Couper la tôle sur la cisaille guillotine."
+}
+},
+{
+"k": "Practical Metalworking|Hacksaw",
+"fr": {
+"t": "Scie à métaux",
+"s": "Une scie avec une lame fine remplaçable pour couper le métal.",
+"e": "Ce n'est pas un mot courant.",
+"x": "Utiliser une scie à métaux pour couper la barre d'acier."
+}
+}
+]

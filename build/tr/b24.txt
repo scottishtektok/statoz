@@ -1,0 +1,240 @@
+## Graphic Communication|Planometric projection
+zh: 平面轴测投影 ¦ 一种绘图方法，以平面图为底，把竖直线向上投影出来。 ¦ 日常英语中：不是常用词。 ¦ 平面轴测投影用三维方式显示房间的布局。
+pl: Rzut planometryczny ¦ Metoda rysowania, w której pokazuje się rzut z góry (plan), a linie pionowe są wyprowadzone w górę. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Rzut planometryczny pokazuje układ pomieszczeń w 3D.
+ur: پلانومیٹرک پروجیکشن (Planometric projection) ¦ ڈرائنگ کا طریقہ جو پلان منظر دکھاتا ہے اور عمودی لکیریں اوپر کی طرف نکالی جاتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلانومیٹرک پروجیکشن کمروں کی ترتیب 3D میں دکھاتی ہے۔
+ar: الإسقاط البلانومتري (Planometric projection) ¦ طريقة رسم تُظهر المسقط الأفقي (plan) مع خطوط رأسية مسقَطة إلى الأعلى. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر الإسقاط البلانومتري تخطيط الغرف بثلاثة أبعاد.
+uk: Планометрична проєкція ¦ Метод креслення, що показує план із вертикальними лініями, проведеними вгору. ¦ У звичайній англійській: це не повсякденне слово. ¦ Планометрична проєкція показує розташування кімнат у 3D.
+## Graphic Communication|Planometric view
+zh: 平面轴测视图 ¦ 把平面图转一个角度后得到的三维视图，竖直线从平面图向上投影。 ¦ 日常英语中：不是常用词。 ¦ 平面轴测视图显示商店的布局。
+pl: Widok planometryczny ¦ Widok 3D utworzony z planu obróconego pod kątem, z pionowymi liniami wyprowadzonymi w górę. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Widok planometryczny pokazuje układ sklepu.
+ur: پلانومیٹرک منظر (Planometric view) ¦ پلان کو زاویے سے گھما کر بنایا گیا 3D منظر، جس سے عمودی لکیریں اوپر نکالی جاتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلانومیٹرک منظر دکان کی ترتیب دکھاتا ہے۔
+ar: المنظر البلانومتري (Planometric view) ¦ منظر ثلاثي الأبعاد من مسقط أفقي مُدار بزاوية، تُسقَط منه خطوط رأسية إلى الأعلى. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر المنظر البلانومتري تخطيط المتجر.
+uk: Планометричний вигляд ¦ 3D-вигляд, створений з плану, повернутого під кутом, з вертикальними лініями, проведеними вгору. ¦ У звичайній англійській: це не повсякденне слово. ¦ Планометричний вигляд показує планування магазину.
+## Graphic Communication|Plotter
+zh: 绘图仪 ¦ 一种大型打印机，用来打印大幅图纸，例如 A1 和 A0 图纸。 ¦ 日常英语中：不是常用词。 ¦ 建筑师用绘图仪打印总平面图。
+pl: Ploter ¦ Duża drukarka drukująca duże rysunki, na przykład arkusze A1 i A0. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Architekt drukuje plan zagospodarowania działki na ploterze.
+ur: پلاٹر (Plotter) ¦ بڑا پرنٹر جو بڑی ڈرائنگز چھاپتا ہے، جیسے A1 اور A0 شیٹیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ معمار سائٹ پلان پلاٹر پر پرنٹ کرتا ہے۔
+ar: الراسمة (Plotter) ¦ طابعة كبيرة تطبع رسومًا كبيرة، مثل أوراق A1 وA0. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يطبع المهندس المعماري مخطط الموقع على الراسمة.
+uk: Плотер ¦ Великий принтер, що друкує великі креслення, наприклад аркуші A1 та A0. ¦ У звичайній англійській: це не повсякденне слово. ¦ Архітектор друкує план ділянки на плотері.
+## Graphic Communication|Point of sale (POS)
+zh: 销售点（POS） ¦ 商店里顾客付款的地方。用于设计在那里被看到的展示品和包装。 ¦ 日常英语中：不是常用短语。 ¦ 销售点展示架摆在收银台旁边。
+pl: Punkt sprzedaży (POS) ¦ Miejsce w sklepie, gdzie ludzie płacą. Projektuje się dla niego ekspozytory i opakowania, które mają być tam widoczne. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Ekspozytor w punkcie sprzedaży stoi obok kasy.
+ur: پوائنٹ آف سیل (POS) (Point of sale) ¦ دکان میں وہ جگہ جہاں لوگ ادائیگی کرتے ہیں۔ یہاں نظر آنے کے لیے ڈسپلے اور پیکیجنگ ڈیزائن کی جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ پوائنٹ آف سیل ڈسپلے کیش کاؤنٹر کے ساتھ رکھا جاتا ہے۔
+ar: نقطة البيع (POS) (Point of sale) ¦ المكان في المتجر الذي يدفع فيه الناس. تُصمَّم له العروض والتغليف ليُرى هناك. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يوضع عرض نقطة البيع بجانب صندوق الدفع.
+uk: Місце продажу (POS) ¦ Місце в магазині, де люди розраховуються. Для нього проєктують дисплеї й упаковку, щоб їх там було видно. ¦ У звичайній англійській: це не поширена фраза. ¦ Дисплей у місці продажу стоїть біля каси.
+## Graphic Communication|Portrait
+zh: 纵向（竖版） ¦ 高度大于宽度的页面，是竖直方向的。 ¦ 日常英语中：一个人的画像或照片（肖像）。 ¦ 这封信采用纵向版面。
+pl: Orientacja pionowa (portrait) ¦ Strona wyższa niż szeroka. Jest ułożona pionowo. ¦ W zwykłym angielskim: obraz lub zdjęcie osoby (portret). ¦ List ma orientację pionową.
+ur: پورٹریٹ / عمودی صفحہ (Portrait) ¦ وہ صفحہ جو چوڑائی سے زیادہ اونچا ہو۔ یہ عمودی ہوتا ہے۔ ¦ عام انگریزی میں: کسی شخص کی پینٹنگ یا تصویر۔ ¦ خط عمودی (portrait) رخ میں ترتیب دیا گیا ہے۔
+ar: الاتجاه الرأسي (Portrait) ¦ صفحة أطول من عرضها. إنها رأسية. ¦ في الإنجليزية اليومية: لوحة أو صورة لشخص (بورتريه). ¦ الرسالة بالاتجاه الرأسي.
+uk: Книжкова орієнтація (portrait) ¦ Сторінка, вища за ширину. Вона вертикальна. ¦ У звичайній англійській: портрет — картина чи фото людини. ¦ Лист має книжкову орієнтацію.
+## Graphic Communication|Pre-press proof
+zh: 印前样张 ¦ 在最终批量印刷之前做的试印件。你检查版面、文字和颜色是否有错误。 ¦ 日常英语中：不是常用短语。 ¦ 客户检查印前样张并签字确认。
+pl: Odbitka próbna (pre-press proof) ¦ Próbny wydruk wykonany przed ostatecznym nakładem. Sprawdzasz układ, tekst i kolor pod kątem błędów. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Klient sprawdza odbitkę próbną i ją zatwierdza.
+ur: پری پریس پروف (Pre-press proof) ¦ آخری چھپائی سے پہلے بنایا گیا آزمائشی پرنٹ۔ آپ لے آؤٹ، متن اور رنگ میں غلطیاں دیکھتے ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ کلائنٹ پری پریس پروف دیکھ کر اس پر دستخط کرتا ہے۔
+ar: البروفة قبل الطباعة (Pre-press proof) ¦ طبعة تجريبية قبل الطبعة النهائية. تفحص فيها التخطيط والنص واللون بحثًا عن الأخطاء. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يفحص العميل البروفة ويوقّع عليها.
+uk: Пробний відбиток (pre-press proof) ¦ Пробний друк перед остаточним тиражем. Ви перевіряєте макет, текст і колір на помилки. ¦ У звичайній англійській: це не поширена фраза. ¦ Клієнт перевіряє пробний відбиток і підписує його.
+## Graphic Communication|Preliminary graphic
+zh: 初步图形 ¦ 用来探索想法的早期手绘草图、缩略图或情绪板。 ¦ 日常英语中：preliminary 的意思是最先的。 ¦ 缩略图是一种初步图形。
+pl: Grafika wstępna ¦ Wczesny szkic odręczny, miniatura lub tablica nastroju (mood board) służące do badania pomysłów. ¦ W zwykłym angielskim: „preliminary” znaczy wstępny, pierwszy. ¦ Miniatura jest grafiką wstępną.
+ur: ابتدائی گرافک (Preliminary graphic) ¦ ابتدائی ہاتھ کا خاکہ، تھمب نیل یا موڈ بورڈ جو خیالات کھوجنے کے لیے استعمال ہو۔ ¦ عام انگریزی میں: preliminary کا مطلب سب سے پہلے آنے والا۔ ¦ تھمب نیل ایک ابتدائی گرافک ہے۔
+ar: الرسم التمهيدي (Preliminary graphic) ¦ رسم تخطيطي باليد مبكر أو صورة مصغّرة أو لوحة مزاج تُستخدم لاستكشاف الأفكار. ¦ في الإنجليزية اليومية: «preliminary» تعني الذي يأتي أولًا. ¦ الصورة المصغّرة رسم تمهيدي.
+uk: Попередня графіка ¦ Ранній ескіз від руки, мініатюра чи мудборд для дослідження ідей. ¦ У звичайній англійській: preliminary означає «попередній, той, що йде першим». ¦ Мініатюра — попередня графіка.
+## Graphic Communication|Preliminary graphics
+zh: 初步图形（复数） ¦ 针对设计任务书探索和发展想法的早期图形。 ¦ 日常英语中：preliminary 的意思是最先的。 ¦ 缩略草图是初步图形。
+pl: Grafiki wstępne ¦ Wczesne grafiki badające i rozwijające pomysły w odpowiedzi na zadanie projektowe (brief). ¦ W zwykłym angielskim: „preliminary” znaczy wstępny, pierwszy. ¦ Szkice miniaturowe są grafikami wstępnymi.
+ur: ابتدائی گرافکس (Preliminary graphics) ¦ ابتدائی گرافکس جو ضرورت (brief) کے جواب میں خیالات کھوجتے اور ترقی دیتے ہیں۔ ¦ عام انگریزی میں: preliminary کا مطلب سب سے پہلے آنے والا۔ ¦ تھمب نیل خاکے ابتدائی گرافکس ہیں۔
+ar: الرسوم التمهيدية (Preliminary graphics) ¦ رسوم مبكرة تستكشف الأفكار وتطوّرها استجابةً للمهمة (brief). ¦ في الإنجليزية اليومية: «preliminary» تعني الذي يأتي أولًا. ¦ الرسوم التخطيطية المصغّرة رسوم تمهيدية.
+uk: Попередня графіка (множина) ¦ Ранні зображення, що досліджують і розвивають ідеї у відповідь на завдання (brief). ¦ У звичайній англійській: preliminary означає «попередній». ¦ Мініатюрні ескізи — попередня графіка.
+## Graphic Communication|Presentation
+zh: 展示（演示） ¦ 用图纸、渲染图或模型向客户或观众展示完成的设计。 ¦ 日常英语中：做一次演讲。 ¦ 演示中展示了产品的渲染图。
+pl: Prezentacja ¦ Pokazanie gotowego projektu klientowi lub publiczności za pomocą rysunków, renderów lub modeli. ¦ W zwykłym angielskim: wygłoszenie wystąpienia. ¦ Prezentacja pokazuje wizualizację produktu.
+ur: پیشکش (Presentation) ¦ تیار ڈیزائن کو کلائنٹ یا حاضرین کو ڈرائنگز، رینڈرز یا ماڈلوں سے دکھانا۔ ¦ عام انگریزی میں: تقریر یا گفتگو پیش کرنا۔ ¦ پیشکش میں مصنوعہ کا رینڈر دکھایا گیا ہے۔
+ar: العرض التقديمي (Presentation) ¦ إظهار تصميم منجز لعميل أو جمهور باستخدام رسوم أو تجسيمات أو نماذج. ¦ في الإنجليزية اليومية: إلقاء حديث. ¦ يعرض العرض التقديمي تجسيم المنتج.
+uk: Презентація ¦ Показ готового дизайну клієнту чи аудиторії за допомогою креслень, рендерів чи моделей. ¦ У звичайній англійській: виступ перед аудиторією. ¦ Презентація показує рендер виробу.
+## Graphic Communication|Primitive
+zh: 基本体（基础形体） ¦ 现成的基本三维形状，例如立方体或圆柱，用作起点。 ¦ 日常英语中：非常简单的，或非常古老的。 ¦ 从一个长方体基本体开始，再切成想要的形状。
+pl: Bryła podstawowa (primitive) ¦ Gotowa podstawowa bryła 3D, na przykład sześcian lub walec, używana jako punkt wyjścia. ¦ W zwykłym angielskim: bardzo prosty lub bardzo stary (prymitywny). ¦ Zacznij od prostopadłościanu podstawowego, a potem wytnij z niego kształt.
+ur: پرمٹو / بنیادی شکل (Primitive) ¦ تیار بنیادی 3D شکل، جیسے مکعب یا بیلن، جو نقطۂ آغاز کے طور پر استعمال ہو۔ ¦ عام انگریزی میں: بہت سادہ یا بہت قدیم۔ ¦ ڈبے کی بنیادی شکل سے شروع کریں، پھر اسے کاٹ کر شکل دیں۔
+ar: الشكل الأولي (Primitive) ¦ شكل ثلاثي الأبعاد أساسي جاهز، مثل المكعب أو الأسطوانة، يُستخدم نقطة بداية. ¦ في الإنجليزية اليومية: بسيط جدًا أو قديم جدًا (بدائي). ¦ ابدأ بشكل صندوق أولي ثم اقطعه إلى الشكل المطلوب.
+uk: Примітив (primitive) ¦ Базова готова 3D-форма, наприклад куб чи циліндр, що використовується як відправна точка. ¦ У звичайній англійській: дуже простий або дуже давній. ¦ Почніть із примітива «коробка», а потім виріжте з нього форму.
+## Graphic Communication|Printer
+zh: 打印机 ¦ 把数字文字和图形打印到纸或其他材料上的机器。 ¦ 日常英语中：与日常含义相同。 ¦ 激光打印机打印样张。
+pl: Drukarka ¦ Urządzenie drukujące cyfrowy tekst i grafikę na papierze lub innym materiale. ¦ Tak samo jak w zwykłym angielskim. ¦ Drukarka laserowa drukuje odbitkę próbną.
+ur: پرنٹر (Printer) ¦ وہ مشین جو ڈیجیٹل متن اور گرافکس کو کاغذ یا دوسرے مواد پر چھاپتی ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ لیزر پرنٹر پروف چھاپتا ہے۔
+ar: الطابعة (Printer) ¦ آلة تطبع النص والرسوم الرقمية على الورق أو مادة أخرى. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ تطبع الطابعة الليزرية البروفة.
+uk: Принтер ¦ Пристрій, що друкує цифровий текст і графіку на папері чи іншому матеріалі. ¦ У звичайній англійській: те саме. ¦ Лазерний принтер друкує пробний відбиток.
+## Graphic Communication|Prism
+zh: 棱柱 ¦ 一种实体，有两个相同且平行的端面，以及连接它们的平面侧面。 ¦ 日常英语中：把光分成各种颜色的玻璃形状（棱镜）。 ¦ 三棱柱有两个三角形的端面。
+pl: Graniastosłup (prism) ¦ Bryła z dwiema jednakowymi, równoległymi podstawami i płaskimi ścianami bocznymi, które je łączą. ¦ W zwykłym angielskim: szklany kształt rozszczepiający światło na kolory (pryzmat). ¦ Graniastosłup trójkątny ma dwie podstawy w kształcie trójkąta.
+ur: منشور (Prism) ¦ ٹھوس شکل جس کے دو ایک جیسے متوازی سرے اور انہیں ملانے والے چپٹے پہلو ہوتے ہیں۔ ¦ عام انگریزی میں: شیشے کی شکل جو روشنی کو رنگوں میں بانٹتی ہے۔ ¦ تکونی منشور کے دونوں سرے تکون ہوتے ہیں۔
+ar: المنشور (Prism) ¦ جسم صلب له قاعدتان متطابقتان متوازيتان وجوانب مسطحة تصل بينهما. ¦ في الإنجليزية اليومية: شكل زجاجي يحلّل الضوء إلى ألوان. ¦ المنشور المثلثي له قاعدتان مثلثتان.
+uk: Призма ¦ Тіло з двома однаковими паралельними основами та плоскими боками, що їх з'єднують. ¦ У звичайній англійській: скляна форма, що розкладає світло на кольори. ¦ Трикутна призма має дві трикутні основи.
+## Graphic Communication|Product
+zh: 产品 ¦ 为满足某种需要而制造的物品或出版物。 ¦ 日常英语中：与日常含义相同：制造出来并出售的东西。 ¦ 这个产品是一款新的水瓶。
+pl: Produkt ¦ Wytworzony przedmiot lub publikacja stworzona, aby zaspokoić potrzebę. ¦ Tak samo jak w zwykłym angielskim: coś, co się wytwarza i sprzedaje. ¦ Produktem jest nowa butelka na wodę.
+ur: مصنوعہ / پروڈکٹ (Product) ¦ بنائی گئی چیز یا اشاعت جو کسی ضرورت کو پورا کرنے کے لیے ہو۔ ¦ عام انگریزی میں: وہی مطلب: جو چیز بنائی اور بیچی جائے۔ ¦ مصنوعہ پانی کی نئی بوتل ہے۔
+ar: المنتج (Product) ¦ غرض مصنَّع أو منشور أُنتج لتلبية حاجة. ¦ في الإنجليزية اليومية: المعنى نفسه: شيء يُصنع ويُباع. ¦ المنتج زجاجة ماء جديدة.
+uk: Виріб (product) ¦ Виготовлений предмет чи видання, створені для задоволення потреби. ¦ У звичайній англійській: те саме: те, що виготовляють і продають. ¦ Виріб — нова пляшка для води.
+## Graphic Communication|Production graphic
+zh: 生产图形（生产图） ¦ 用来制造或建造产品的详细图纸，例如标有尺寸的正投影视图或剖视图。 ¦ 日常英语中：production 的意思是制造某物。 ¦ 标有尺寸的立面图是一种生产图形。
+pl: Grafika produkcyjna ¦ Szczegółowy rysunek, na przykład ortogonalny widok z wymiarami lub przekrój, używany do wykonania lub zbudowania produktu. ¦ W zwykłym angielskim: „production” to wytwarzanie czegoś. ¦ Widok z przodu (elevation) z wymiarami jest grafiką produkcyjną.
+ur: پیداواری گرافک (Production graphic) ¦ تفصیلی ڈرائنگ، جیسے پیمائش والا آرتھوگرافک منظر یا سیکشن، جو مصنوعہ بنانے یا تعمیر کرنے کے لیے استعمال ہو۔ ¦ عام انگریزی میں: production کا مطلب کوئی چیز بنانا۔ ¦ پیمائش والی ایلیویشن (elevation) ایک پیداواری گرافک ہے۔
+ar: الرسم الإنتاجي (Production graphic) ¦ رسم مفصّل، مثل منظر متعامد بأبعاد أو مقطع، يُستخدم لصنع المنتج أو بنائه. ¦ في الإنجليزية اليومية: «production» تعني صنع شيء. ¦ المسقط الأمامي (elevation) ذو الأبعاد رسم إنتاجي.
+uk: Виробнича графіка ¦ Докладне креслення, наприклад ортогональний вигляд з розмірами чи розріз, яке використовують для виготовлення або будівництва виробу. ¦ У звичайній англійській: production — виготовлення чогось. ¦ Вигляд спереду (elevation) з розмірами — виробнича графіка.
+## Graphic Communication|Production graphics
+zh: 生产图形（复数） ¦ 显示制造或生产一个设计所需信息的图形。 ¦ 日常英语中：production 的意思是制造某物。 ¦ 带尺寸的正投影图是生产图形。
+pl: Grafiki produkcyjne ¦ Grafiki pokazujące informacje potrzebne do wykonania lub wyprodukowania projektu. ¦ W zwykłym angielskim: „production” to wytwarzanie czegoś. ¦ Rysunek ortogonalny z wymiarami jest grafiką produkcyjną.
+ur: پیداواری گرافکس (Production graphics) ¦ وہ گرافکس جو ڈیزائن بنانے یا تیار کرنے کے لیے ضروری معلومات دکھاتے ہیں۔ ¦ عام انگریزی میں: production کا مطلب کوئی چیز بنانا۔ ¦ پیمائش والی آرتھوگرافک ڈرائنگ پیداواری گرافک ہے۔
+ar: الرسوم الإنتاجية (Production graphics) ¦ رسوم تُظهر المعلومات اللازمة لصنع تصميم أو إنتاجه. ¦ في الإنجليزية اليومية: «production» تعني صنع شيء. ¦ الرسم المتعامد ذو الأبعاد رسم إنتاجي.
+uk: Виробнича графіка (множина) ¦ Графіка, що показує інформацію, потрібну для виготовлення чи виробництва дизайну. ¦ У звичайній англійській: production — виготовлення чогось. ¦ Ортогональне креслення з розмірами — виробнича графіка.
+## Graphic Communication|Profile
+zh: 轮廓（截面轮廓） ¦ 在 CAD 中画出的封闭二维轮廓，之后再用来拉伸、旋转或扫掠。 ¦ 日常英语中：人脸的侧面，或者对一个人的描述（简介）。 ¦ 画出横截面的轮廓，再把它拉伸。
+pl: Profil (profile) ¦ Zamknięty kontur 2D naszkicowany w CAD, zanim zostanie wyciągnięty, obrócony lub przeciągnięty po ścieżce. ¦ W zwykłym angielskim: widok twarzy z boku albo opis osoby. ¦ Narysuj profil przekroju, a potem go wyciągnij.
+ur: پروفائل (Profile) ¦ CAD میں بنایا گیا بند 2D خاکہ، اس سے پہلے کہ اسے ایکسٹروڈ، ریوالو یا سویپ کیا جائے۔ ¦ عام انگریزی میں: چہرے کا پہلو، یا کسی شخص کا تعارف۔ ¦ عرضی تراش کا پروفائل بنائیں، پھر اسے ایکسٹروڈ کریں۔
+ar: المقطع الجانبي (Profile) ¦ مخطط ثنائي الأبعاد مغلق يُرسم في CAD قبل بثقه أو تدويره أو كنسه. ¦ في الإنجليزية اليومية: منظر جانبي لوجه، أو وصف لشخص (ملف تعريفي). ¦ ارسم مقطع المقطع العرضي ثم ابثقه.
+uk: Профіль (profile) ¦ Замкнений 2D-контур, накреслений у CAD, перш ніж його видавлять, обертають або тягнуть по траєкторії. ¦ У звичайній англійській: вигляд обличчя збоку або опис людини. ¦ Накресліть профіль поперечного перерізу, а потім видавіть його.
+## Graphic Communication|Projection
+zh: 投影 ¦ 把三维物体上的点和边转移到平面图纸上的方法。 ¦ 日常英语中：预测，或者把图像投射到墙上。 ¦ 投影线把立面图和平面图连起来。
+pl: Rzutowanie (projection) ¦ Metoda przenoszenia punktów i krawędzi przedmiotu 3D na płaski rysunek. ¦ W zwykłym angielskim: prognoza albo wyświetlanie obrazu na ścianie. ¦ Linie rzutujące łączą widok z przodu (elevation) z planem.
+ur: پروجیکشن (Projection) ¦ تین ابعادی چیز کے نقطوں اور کناروں کو چپٹی ڈرائنگ پر منتقل کرنے کا طریقہ۔ ¦ عام انگریزی میں: پیش گوئی، یا دیوار پر تصویر دکھانا۔ ¦ پروجیکشن لکیریں ایلیویشن (elevation) کو پلان سے ملاتی ہیں۔
+ar: الإسقاط (Projection) ¦ طريقة لنقل النقاط والحواف من جسم ثلاثي الأبعاد إلى رسم مسطح. ¦ في الإنجليزية اليومية: توقّع، أو عرض صورة على حائط. ¦ تصل خطوط الإسقاط المسقط الأمامي (elevation) بالمسقط الأفقي.
+uk: Проєкція ¦ Метод перенесення точок і ребер 3D-предмета на плоске креслення. ¦ У звичайній англійській: прогноз або показ зображення на стіні. ¦ Лінії проєкції з'єднують вигляд спереду (elevation) із планом.
+## Graphic Communication|Projection symbol
+zh: 投影符号 ¦ 图纸上的标准符号，表示是第一角投影还是第三角投影。 ¦  ¦ 投影符号在标题栏里。
+pl: Symbol rzutowania ¦ Standardowy symbol na rysunku pokazujący, czy jest to rzutowanie w pierwszym czy w trzecim kącie. ¦  ¦ Symbol rzutowania znajduje się w tabliczce rysunkowej.
+ur: پروجیکشن کی علامت (Projection symbol) ¦ ڈرائنگ پر معیاری علامت جو بتاتی ہے کہ یہ فرسٹ اینگل ہے یا تھرڈ اینگل پروجیکشن۔ ¦  ¦ پروجیکشن کی علامت ٹائٹل بلاک میں ہے۔
+ar: رمز الإسقاط (Projection symbol) ¦ رمز قياسي على الرسم يُظهر هل هو إسقاط بالزاوية الأولى أم الثالثة. ¦  ¦ رمز الإسقاط في مربع العنوان.
+uk: Символ проєкції ¦ Стандартний символ на кресленні, що показує, це проєкція першого чи третього кута. ¦  ¦ Символ проєкції — в основному написі.
+## Graphic Communication|Projector
+zh: 投影线（作图投射线） ¦ 一条细的作图线，连接两个视图中相对应的点。 ¦ 日常英语中：把图像投到墙上的机器（投影仪）。 ¦ 从立面图的顶部向右画一条投影线到端面立面图。
+pl: Linia rzutująca (projector) ¦ Cienka linia pomocnicza łącząca odpowiadające sobie punkty w dwóch widokach. ¦ W zwykłym angielskim: urządzenie wyświetlające obrazy na ścianie (projektor). ¦ Narysuj linię rzutującą od góry widoku z przodu (elevation) do widoku z boku (end elevation).
+ur: پروجیکٹر لائن (Projector) ¦ پتلی تعمیری لکیر جو دو مناظر میں ملتے جلتے نقطوں کو ملاتی ہے۔ ¦ عام انگریزی میں: وہ مشین جو دیوار پر تصویر دکھاتی ہے۔ ¦ ایلیویشن کے اوپر سے اینڈ ایلیویشن تک پروجیکٹر لائن کھینچیں۔
+ar: خط الإسقاط (Projector) ¦ خط إنشاء رفيع يصل النقاط المتناظرة في منظرين. ¦ في الإنجليزية اليومية: آلة تعرض الصور على حائط (جهاز عرض). ¦ ارسم خط إسقاط من أعلى المسقط الأمامي عبر إلى المسقط الجانبي (end elevation).
+uk: Лінія проєкційного зв'язку (projector) ¦ Тонка допоміжна лінія, що з'єднує відповідні точки на двох видах. ¦ У звичайній англійській: проєктор — апарат, що показує зображення на стіні. ¦ Проведіть лінію проєкційного зв'язку від верху виду спереду (elevation) до виду збоку (end elevation).
+## Graphic Communication|Promotional activity
+zh: 促销活动 ¦ 为产品做广告的行动，例如海报、传单、包装和车身广告。 ¦ 日常英语中：不是常用短语。promotion 是广告或特价优惠。 ¦ 海报宣传活动是一种促销活动。
+pl: Działanie promocyjne ¦ Działania reklamujące produkt, na przykład plakaty, ulotki, opakowania i oklejenie pojazdów. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Promotion” to reklama albo oferta specjalna. ¦ Kampania plakatowa jest działaniem promocyjnym.
+ur: تشہیری سرگرمی (Promotional activity) ¦ وہ اقدامات جو مصنوعہ کا اشتہار دیں، جیسے پوسٹر، فلائر، پیکیجنگ اور گاڑیوں پر لپٹے اشتہار۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ promotion اشتہار یا خاص رعایت ہے۔ ¦ پوسٹر مہم ایک تشہیری سرگرمی ہے۔
+ar: النشاط الترويجي (Promotional activity) ¦ إجراءات تعلن عن منتج، مثل الملصقات والنشرات والتغليف وأغلفة المركبات. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «promotion» إعلان أو عرض خاص. ¦ حملة الملصقات نشاط ترويجي.
+uk: Рекламна діяльність ¦ Дії, що рекламують виріб, наприклад плакати, листівки, упаковка й брендування транспорту. ¦ У звичайній англійській: це не поширена фраза. Promotion — реклама чи спеціальна пропозиція. ¦ Плакатна кампанія — рекламна діяльність.
+## Graphic Communication|Promotional display
+zh: 促销展示 ¦ 为产品或活动做广告的视觉布置。 ¦ 日常英语中：promotion 的意思是做广告。 ¦ 商店橱窗是一种促销展示。
+pl: Ekspozycja promocyjna ¦ Układ wizualny reklamujący produkt lub wydarzenie. ¦ W zwykłym angielskim: „promotion” to reklama. ¦ Witryna sklepowa jest ekspozycją promocyjną.
+ur: تشہیری ڈسپلے (Promotional display) ¦ بصری ترتیب جو مصنوعہ یا تقریب کا اشتہار دے۔ ¦ عام انگریزی میں: promotion کا مطلب اشتہار دینا۔ ¦ دکان کی کھڑکی تشہیری ڈسپلے ہے۔
+ar: العرض الترويجي (Promotional display) ¦ ترتيب بصري يعلن عن منتج أو حدث. ¦ في الإنجليزية اليومية: «promotion» تعني الإعلان. ¦ واجهة المتجر عرض ترويجي.
+uk: Рекламна експозиція ¦ Візуальне оформлення, що рекламує виріб чи подію. ¦ У звичайній англійській: promotion означає рекламу. ¦ Вітрина магазину — рекламна експозиція.
+## Graphic Communication|Promotional graphic
+zh: 宣传图形 ¦ 为推广产品而制作的吸引眼球的图形，例如海报、包装或广告。 ¦ 日常英语中：promotion 的意思是做广告。 ¦ 这张海报是宣传图形。
+pl: Grafika promocyjna ¦ Przyciągająca wzrok grafika, na przykład plakat, opakowanie lub reklama, stworzona do promocji produktu. ¦ W zwykłym angielskim: „promotion” to reklama. ¦ Plakat jest grafiką promocyjną.
+ur: تشہیری گرافک (Promotional graphic) ¦ نظر کھینچنے والا گرافک، جیسے پوسٹر، پیکیجنگ یا اشتہار، جو مصنوعہ کی تشہیر کے لیے بنایا جائے۔ ¦ عام انگریزی میں: promotion کا مطلب اشتہار دینا۔ ¦ پوسٹر ایک تشہیری گرافک ہے۔
+ar: الرسم الترويجي (Promotional graphic) ¦ رسم لافت، مثل ملصق أو تغليف أو إعلان، يُصنع للترويج لمنتج. ¦ في الإنجليزية اليومية: «promotion» تعني الإعلان. ¦ الملصق رسم ترويجي.
+uk: Рекламна графіка ¦ Графіка, що привертає увагу, наприклад плакат, упаковка чи оголошення, створена для просування виробу. ¦ У звичайній англійській: promotion означає рекламу. ¦ Плакат — рекламна графіка.
+## Graphic Communication|Promotional graphics
+zh: 宣传图形（复数） ¦ 向受众推广或介绍产品、服务或想法的图形。 ¦ 日常英语中：promotion 的意思是做广告。 ¦ 海报是宣传图形。
+pl: Grafiki promocyjne ¦ Grafiki promujące lub przedstawiające odbiorcom produkt, usługę lub pomysł. ¦ W zwykłym angielskim: „promotion” to reklama. ¦ Plakat jest grafiką promocyjną.
+ur: تشہیری گرافکس (Promotional graphics) ¦ وہ گرافکس جو ناظرین کے سامنے کسی مصنوعہ، خدمت یا خیال کی تشہیر یا پیشکش کریں۔ ¦ عام انگریزی میں: promotion کا مطلب اشتہار دینا۔ ¦ پوسٹر تشہیری گرافک ہے۔
+ar: الرسوم الترويجية (Promotional graphics) ¦ رسوم تروّج لمنتج أو خدمة أو فكرة أو تعرضها على جمهور. ¦ في الإنجليزية اليومية: «promotion» تعني الإعلان. ¦ الملصق رسم ترويجي.
+uk: Рекламна графіка (множина) ¦ Графіка, що просуває або представляє аудиторії виріб, послугу чи ідею. ¦ У звичайній англійській: promotion означає рекламу. ¦ Плакат — рекламна графіка.
+## Graphic Communication|Proportion
+zh: 比例（比例关系） ¦ 一个部分与另一个部分或与整体相比的大小。 ¦ 日常英语中：整体中的一部分，例如百分比。 ¦ 标志与海报的比例很协调。
+pl: Proporcja ¦ Rozmiar jednej części w porównaniu z inną częścią lub z całością. ¦ W zwykłym angielskim: część całości, na przykład procent. ¦ Logo ma dobrą proporcję względem plakatu.
+ur: تناسب (Proportion) ¦ ایک حصے کا سائز دوسرے حصے یا پورے کے مقابلے میں۔ ¦ عام انگریزی میں: کل کا ایک حصہ، جیسے فیصد۔ ¦ لوگو پوسٹر کے مقابلے میں اچھے تناسب میں ہے۔
+ar: النسبة (Proportion) ¦ حجم جزء مقارنةً بجزء آخر أو بالكل. ¦ في الإنجليزية اليومية: جزء من كل، مثل النسبة المئوية. ¦ الشعار بنسبة جيدة إلى الملصق.
+uk: Пропорція ¦ Розмір однієї частини порівняно з іншою або з цілим. ¦ У звичайній англійській: частина цілого, наприклад відсоток. ¦ Логотип у гарній пропорції до плаката.
+## Graphic Communication|Proposal
+zh: 设计方案 ¦ 用草图、CAD 模型和说明展示的设计想法，解释它如何解决设计任务书。 ¦ 日常英语中：一个建议，或者向某人求婚。 ¦ 设计方案包括一张渲染图和一张剖视图。
+pl: Propozycja projektowa (proposal) ¦ Pomysł projektowy pokazany za pomocą szkiców, modeli CAD i notatek, wyjaśniający, jak rozwiązuje zadanie projektowe (brief). ¦ W zwykłym angielskim: sugestia albo oświadczyny. ¦ Propozycja zawiera wizualizację i przekrój.
+ur: تجویز / ڈیزائن کی پیشکش (Proposal) ¦ ڈیزائن کا خیال جو خاکوں، CAD ماڈلوں اور نوٹس سے دکھایا جائے اور بتائے کہ وہ ضرورت (brief) کو کیسے حل کرتا ہے۔ ¦ عام انگریزی میں: مشورہ، یا کسی کو شادی کی پیشکش۔ ¦ تجویز میں رینڈر اور سیکشن شامل ہیں۔
+ar: المقترح (Proposal) ¦ فكرة تصميم تُعرض بالرسوم التخطيطية ونماذج CAD والملاحظات لتشرح كيف تحل المهمة (brief). ¦ في الإنجليزية اليومية: اقتراح، أو طلب الزواج. ¦ يتضمن المقترح تجسيمًا ومقطعًا.
+uk: Пропозиція (proposal) ¦ Ідея дизайну, показана ескізами, моделями CAD і примітками, що пояснює, як вона вирішує завдання (brief). ¦ У звичайній англійській: порада або освідчення. ¦ Пропозиція містить рендер і розріз.
+## Graphic Communication|Protocol
+zh: 协议（文件规程） ¦ 一套约定的规则，用于共享设计文件的命名、存放和格式。 ¦ 日常英语中：官方的行为规矩（礼仪规程）。 ¦ 规程规定每个文件名必须包含日期。
+pl: Protokół (protocol) ¦ Uzgodniony zestaw zasad nazywania, przechowywania i formatowania wspólnych plików projektowych. ¦ W zwykłym angielskim: oficjalne zasady zachowania. ¦ Protokół mówi, że każda nazwa pliku musi zawierać datę.
+ur: پروٹوکول (Protocol) ¦ مشترکہ ڈیزائن فائلوں کے نام رکھنے، محفوظ کرنے اور فارمیٹ کرنے کے طے شدہ قواعد۔ ¦ عام انگریزی میں: رویے کے سرکاری قواعد۔ ¦ پروٹوکول کہتا ہے کہ ہر فائل کے نام میں تاریخ ہونی چاہیے۔
+ar: البروتوكول (Protocol) ¦ مجموعة قواعد متفق عليها لتسمية ملفات التصميم المشتركة وتخزينها وتنسيقها. ¦ في الإنجليزية اليومية: قواعد رسمية للسلوك. ¦ ينص البروتوكول على أن كل اسم ملف يجب أن يتضمن التاريخ.
+uk: Протокол ¦ Узгоджений набір правил іменування, зберігання й форматування спільних файлів дизайну. ¦ У звичайній англійській: офіційні правила поведінки. ¦ Протокол вимагає, щоб кожна назва файлу містила дату.
+## Graphic Communication|Protractor
+zh: 量角器 ¦ 一种半圆形工具，上面标有度数，用来测量和画角度。 ¦ 日常英语中：不是常用词。 ¦ 用量角器画一个 60 度的角。
+pl: Kątomierz ¦ Półokrągłe narzędzie ze skalą w stopniach. Służy do mierzenia i rysowania kątów. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Użyj kątomierza, aby narysować kąt 60 stopni.
+ur: چاند ماپا / پروٹریکٹر (Protractor) ¦ ڈگریوں کے نشانات والا نصف دائرہ اوزار۔ یہ زاویے ناپنے اور بنانے کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ 60 ڈگری کا زاویہ بنانے کے لیے پروٹریکٹر استعمال کریں۔
+ar: المنقلة (Protractor) ¦ أداة نصف دائرية مدرَّجة بالدرجات. تُستخدم لقياس الزوايا ورسمها. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ استخدم المنقلة لرسم زاوية 60 درجة.
+uk: Транспортир ¦ Напівкругле знаряддя зі шкалою в градусах. Використовується для вимірювання й креслення кутів. ¦ У звичайній англійській: це не повсякденне слово. ¦ Використайте транспортир, щоб накреслити кут 60 градусів.
+## Graphic Communication|Proximity
+zh: 亲密性（相近原则） ¦ 把相关的内容放得靠近，表示它们属于一组。 ¦ 日常英语中：靠近某样东西（邻近）。 ¦ 照片和它的图注靠得很近，这就用了亲密性。
+pl: Bliskość (proximity) ¦ Umieszczanie elementów blisko siebie, aby pokazać, że do siebie należą. ¦ W zwykłym angielskim: bycie blisko czegoś. ¦ Zdjęcie i podpis są blisko siebie dzięki zasadzie bliskości.
+ur: قربت (Proximity) ¦ چیزوں کو قریب قریب رکھنا تاکہ ظاہر ہو کہ وہ ایک ساتھ تعلق رکھتی ہیں۔ ¦ عام انگریزی میں: کسی چیز کے قریب ہونا۔ ¦ تصویر اور اس کا کیپشن قربت کے اصول سے قریب رکھے گئے ہیں۔
+ar: التقارب (Proximity) ¦ وضع العناصر قريبة من بعضها لإظهار أنها تنتمي معًا. ¦ في الإنجليزية اليومية: القرب من شيء ما. ¦ الصورة وتعليقها قريبتان من بعضهما باستخدام التقارب.
+uk: Близькість (proximity) ¦ Розташування елементів поруч, щоб показати, що вони належать разом. ¦ У звичайній англійській: бути поблизу чогось. ¦ Фотографія та її підпис розташовані близько завдяки принципу близькості.
+## Graphic Communication|Publication
+zh: 出版物 ¦ 印刷或数字形式的多页作品，例如杂志、小册子或书。 ¦ 日常英语中：与日常含义相同。 ¦ 杂志是一种出版物。
+pl: Publikacja ¦ Drukowane lub cyfrowe wielostronicowe dzieło, na przykład magazyn, broszura lub książka. ¦ Tak samo jak w zwykłym angielskim. ¦ Magazyn jest publikacją.
+ur: اشاعت (Publication) ¦ چھپا ہوا یا ڈیجیٹل کئی صفحات کا کام، جیسے رسالہ، کتابچہ یا کتاب۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ رسالہ ایک اشاعت ہے۔
+ar: المنشور (Publication) ¦ عمل مطبوع أو رقمي من عدة صفحات، مثل مجلة أو كتيب أو كتاب. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ المجلة منشور.
+uk: Видання (publication) ¦ Друкована чи цифрова багатосторінкова праця, наприклад журнал, брошура чи книжка. ¦ У звичайній англійській: те саме. ¦ Журнал — видання.
+## Graphic Communication|Purpose
+zh: 目的（用途） ¦ 制作图形的原因：初步（探索）、生产（制造）、宣传（做广告）或信息（告知）。 ¦ 日常英语中：与日常含义相同：做某事的原因。 ¦ 这张海报的目的是为音乐会做广告。
+pl: Cel (purpose) ¦ Powód, dla którego powstaje grafika: wstępna (badanie), produkcyjna (wykonanie), promocyjna (reklama) lub informacyjna (informowanie). ¦ Tak samo jak w zwykłym angielskim: powód czegoś. ¦ Celem plakatu jest reklama koncertu.
+ur: مقصد (Purpose) ¦ گرافک بنانے کی وجہ: ابتدائی (کھوج)، پیداواری (بنانا)، تشہیری (اشتہار) یا معلوماتی (آگاہ کرنا)۔ ¦ عام انگریزی میں: وہی مطلب: کسی چیز کی وجہ۔ ¦ پوسٹر کا مقصد کنسرٹ کا اشتہار دینا ہے۔
+ar: الغرض (Purpose) ¦ سبب صنع الرسم: تمهيدي (استكشاف) أو إنتاجي (صنع) أو ترويجي (إعلان) أو معلوماتي (إعلام). ¦ في الإنجليزية اليومية: المعنى نفسه: سبب شيء ما. ¦ غرض الملصق هو الإعلان عن الحفلة الموسيقية.
+uk: Мета (purpose) ¦ Причина створення графіки: попередня (дослідження), виробнича (виготовлення), рекламна (реклама) або інформаційна (інформування). ¦ У звичайній англійській: те саме: причина чогось. ¦ Мета плаката — рекламувати концерт.
+## Graphic Communication|Pyramid
+zh: 棱锥 ¦ 一种三维实体，底面是平面多边形，侧面是相交于顶部一点的三角形。 ¦ 日常英语中：与日常含义相同：埃及金字塔的形状。 ¦ 方底棱锥有四个三角形面和一个方形底面。
+pl: Ostrosłup (pyramid) ¦ Bryła 3D z płaską podstawą wielokąta i trójkątnymi ścianami bocznymi, które spotykają się w punkcie na górze. ¦ Tak samo jak w zwykłym angielskim: kształt egipskich piramid. ¦ Ostrosłup o podstawie kwadratu ma cztery trójkątne ściany i kwadratową podstawę.
+ur: اہرام (Pyramid) ¦ تین ابعادی ٹھوس شکل جس کی بنیاد چپٹا کثیر الاضلاع اور پہلو تکونی ہوتے ہیں جو اوپر ایک نقطے پر ملتے ہیں۔ ¦ عام انگریزی میں: وہی مطلب: مصری اہرام کی شکل۔ ¦ چوکور بنیاد والے اہرام کے چار تکونی رخ اور ایک چوکور بنیاد ہوتی ہے۔
+ar: الهرم (Pyramid) ¦ جسم صلب بقاعدة مضلّعة مسطحة وجوانب مثلثة تلتقي عند نقطة في الأعلى. ¦ في الإنجليزية اليومية: المعنى نفسه: شكل الأهرامات المصرية. ¦ الهرم ذو القاعدة المربعة له أربعة أوجه مثلثة وقاعدة مربعة.
+uk: Піраміда ¦ 3D-тіло з плоскою багатокутною основою й трикутними боками, що сходяться в точці вгорі. ¦ У звичайній англійській: те саме: форма єгипетських пірамід. ¦ Піраміда з квадратною основою має чотири трикутні грані й квадратну основу.
+## Graphic Communication|RGB
+zh: RGB（红绿蓝） ¦ 屏幕上使用的红、绿、蓝三种光。把三种光都混合起来就得到白色。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 网站用 RGB，印刷用 CMYK。
+pl: RGB ¦ Czerwone, zielone i niebieskie światło używane na ekranach. Zmieszanie wszystkich trzech daje biel. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Użyj RGB dla strony internetowej, a CMYK do druku.
+ur: RGB (سرخ، سبز، نیلا) ¦ اسکرینوں پر استعمال ہونے والی سرخ، سبز اور نیلی روشنی۔ تینوں روشنیاں ملانے سے سفید بنتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ ویب سائٹ کے لیے RGB اور چھپائی کے لیے CMYK استعمال کریں۔
+ar: RGB (أحمر أخضر أزرق) ¦ الضوء الأحمر والأخضر والأزرق المستخدم في الشاشات. مزج الأضواء الثلاثة يعطي الأبيض. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ استخدم RGB للموقع الإلكتروني وCMYK للطباعة.
+uk: RGB (червоний, зелений, синій) ¦ Червоне, зелене й синє світло, що використовується на екранах. Змішування всіх трьох дає білий. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Використовуйте RGB для сайту, а CMYK — для друку.
+## Graphic Communication|Radial array
+zh: 环形阵列 ¦ 一种 CAD 阵列，围绕中心点或轴线重复一个特征。 ¦ 日常英语中：array 是一组东西。 ¦ 围绕中心做一个八个孔的环形阵列。
+pl: Szyk kołowy (radial array) ¦ Wzór CAD, który powtarza element wokół punktu środkowego lub osi. ¦ W zwykłym angielskim: „array” to zbiór rzeczy. ¦ Wykonaj szyk kołowy ośmiu otworów wokół środka.
+ur: ریڈیل ارے (Radial array) ¦ CAD کا نمونہ جو کسی خصوصیت کو مرکزی نقطے یا محور کے گرد دہراتا ہے۔ ¦ عام انگریزی میں: array چیزوں کا گروہ ہے۔ ¦ مرکز کے گرد آٹھ سوراخوں کا ریڈیل ارے بنائیں۔
+ar: المصفوفة الدائرية (Radial array) ¦ نمط في CAD يكرر ميزة حول نقطة مركزية أو محور. ¦ في الإنجليزية اليومية: «array» مجموعة من الأشياء. ¦ أنشئ مصفوفة دائرية من ثمانية ثقوب حول المركز.
+uk: Колове розташування (radial array) ¦ Шаблон у CAD, що повторює елемент навколо центральної точки чи осі. ¦ У звичайній англійській: array — набір речей. ¦ Створіть колове розташування з восьми отворів навколо центра.
+## Graphic Communication|Radial dimension
+zh: 半径尺寸 ¦ 表示圆弧或圆的半径的尺寸。 ¦  ¦ 半径尺寸是 R10。
+pl: Wymiar promienia ¦ Wymiar pokazujący promień łuku lub okręgu. ¦  ¦ Wymiar promienia to R10.
+ur: رداسی پیمائش (Radial dimension) ¦ وہ پیمائش جو قوس یا دائرے کا رداس دکھاتی ہے۔ ¦  ¦ رداسی پیمائش R10 ہے۔
+ar: البُعد نصف القطري (Radial dimension) ¦ بُعد يُظهر نصف قطر قوس أو دائرة. ¦  ¦ البُعد نصف القطري هو R10.
+uk: Радіальний розмір ¦ Розмір, що показує радіус дуги чи кола. ¦  ¦ Радіальний розмір — R10.
+## Graphic Communication|Radius
+zh: 半径 ¦ 从圆心到圆边的距离，是直径的一半。 ¦ 日常英语中：与日常含义相同。 ¦ 这个圆的半径是 15 毫米。
+pl: Promień ¦ Odległość od środka okręgu do jego krawędzi. Jest to połowa średnicy. ¦ Tak samo jak w zwykłym angielskim. ¦ Promień okręgu wynosi 15 mm.
+ur: رداس (Radius) ¦ دائرے کے مرکز سے اس کے کنارے تک کا فاصلہ۔ یہ قطر کا آدھا ہوتا ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ دائرے کا رداس 15 ملی میٹر ہے۔
+ar: نصف القطر (Radius) ¦ المسافة من مركز الدائرة إلى حافتها. وهو نصف القطر الكامل (diameter). ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ نصف قطر الدائرة 15 ملم.
+uk: Радіус ¦ Відстань від центра кола до його краю. Це половина діаметра. ¦ У звичайній англійській: те саме. ¦ Радіус кола — 15 мм.
+## Graphic Communication|Radius constraint
+zh: 半径约束 ¦ 一种草图尺寸，固定圆弧或圆的半径。 ¦ 日常英语中：constraint 的意思是限制。 ¦ 给圆弧应用 10 毫米的半径约束。
+pl: Wiązanie promienia ¦ Wymiar szkicu, który ustala promień łuku lub okręgu. ¦ W zwykłym angielskim: „constraint” to ograniczenie. ¦ Zastosuj wiązanie promienia 10 mm do łuku.
+ur: رداس کنسٹرینٹ (Radius constraint) ¦ اسکیچ کا سائز جو قوس یا دائرے کا رداس مقرر کر دیتا ہے۔ ¦ عام انگریزی میں: constraint کا مطلب پابندی یا حد ہے۔ ¦ قوس پر 10 ملی میٹر کا رداس کنسٹرینٹ لگائیں۔
+ar: قيد نصف القطر (Radius constraint) ¦ بُعد في المخطط يثبّت نصف قطر قوس أو دائرة. ¦ في الإنجليزية اليومية: «constraint» حدّ أو قيد. ¦ طبّق قيد نصف قطر 10 ملم على القوس.
+uk: Обмеження радіуса ¦ Розмір ескіза, що фіксує радіус дуги чи кола. ¦ У звичайній англійській: constraint — обмеження. ¦ Застосуйте обмеження радіуса 10 мм до дуги.
+## Graphic Communication|Raster graphic
+zh: 位图（栅格图像） ¦ 由像素网格组成的图像。放大太多会出现马赛克般的方块。 ¦ 日常英语中：不是常用词。 ¦ 照片是位图。
+pl: Grafika rastrowa ¦ Obraz zbudowany z siatki pikseli. Po zbyt dużym powiększeniu może wyglądać na „klockowaty”. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zdjęcie jest grafiką rastrową.
+ur: راسٹر گرافک (Raster graphic) ¦ پکسلوں کے گرڈ سے بنی تصویر۔ بہت زیادہ بڑی کریں تو بلاک نما لگ سکتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تصویر (فوٹوگراف) راسٹر گرافک ہے۔
+ar: الرسم النقطي (Raster graphic) ¦ صورة مكوَّنة من شبكة من البكسلات. قد تبدو مربعات إذا كُبّرت كثيرًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ الصورة الفوتوغرافية رسم نقطي.
+uk: Растрова графіка ¦ Зображення з сітки пікселів. Якщо його занадто збільшити, воно може виглядати блоковим. ¦ У звичайній англійській: це не повсякденне слово. ¦ Фотографія — растрова графіка.
+## Graphic Communication|Rectangle
+zh: 矩形（长方形） ¦ 有四条边和四个直角的图形。对边长度相等。 ¦ 日常英语中：与日常含义相同。 ¦ 画一个宽 40 毫米、高 20 毫米的矩形。
+pl: Prostokąt ¦ Czworobok z czterema kątami prostymi. Przeciwległe boki mają taką samą długość. ¦ Tak samo jak w zwykłym angielskim. ¦ Narysuj prostokąt o szerokości 40 mm i wysokości 20 mm.
+ur: مستطیل (Rectangle) ¦ چار اطراف والی شکل جس کے چاروں زاویے قائمہ ہوں۔ مخالف اطراف کی لمبائی برابر ہوتی ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ 40 ملی میٹر چوڑا اور 20 ملی میٹر اونچا مستطیل بنائیں۔
+ar: المستطيل (Rectangle) ¦ شكل بأربعة أضلاع وأربع زوايا قائمة. الأضلاع المتقابلة متساوية الطول. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ ارسم مستطيلًا عرضه 40 ملم وارتفاعه 20 ملم.
+uk: Прямокутник ¦ Чотирикутник із чотирма прямими кутами. Протилежні сторони однакової довжини. ¦ У звичайній англійській: те саме. ¦ Накресліть прямокутник завширшки 40 мм і заввишки 20 мм.
+## Graphic Communication|Recycled material
+zh: 再生材料 ¦ 用废料重新加工制成的纸、卡纸或塑料。 ¦ 日常英语中：与日常含义相同。 ¦ 这个包装是用再生卡纸做的。
+pl: Materiał z recyklingu ¦ Papier, karton lub plastik wykonany z odpadów, które zostały ponownie przetworzone. ¦ Tak samo jak w zwykłym angielskim. ¦ Opakowanie jest wykonane z kartonu z recyklingu.
+ur: ری سائیکل شدہ مواد (Recycled material) ¦ کاغذ، گتہ یا پلاسٹک جو کچرے کو دوبارہ پراسیس کر کے بنایا گیا ہو۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ پیکیجنگ ری سائیکل شدہ گتے سے بنی ہے۔
+ar: مادة معاد تدويرها (Recycled material) ¦ ورق أو كرتون أو بلاستيك مصنوع من نفايات أُعيدت معالجتها. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ التغليف مصنوع من كرتون معاد تدويره.
+uk: Вторинний матеріал ¦ Папір, картон чи пластик, виготовлені з відходів, що були перероблені знову. ¦ У звичайній англійській: те саме. ¦ Упаковка зроблена з вторинного картону.
+## Graphic Communication|Reduction
+zh: 缩小图 ¦ 把大的物体画得比实际尺寸小，例如按 1:50 的比例。 ¦ 日常英语中：使某物变少。 ¦ 房子按 1:100 的比例缩小绘制。
+pl: Pomniejszenie (reduction) ¦ Rysowanie dużego przedmiotu mniejszego niż w rzeczywistości, na przykład w skali 1:50. ¦ W zwykłym angielskim: zmniejszenie czegoś. ¦ Dom jest narysowany jako pomniejszenie w skali 1:100.
+ur: چھوٹا کرنا / ریڈکشن (Reduction) ¦ بڑی چیز کو اس کے اصل سائز سے چھوٹا بنانا، مثلاً 1:50 کے پیمانے پر۔ ¦ عام انگریزی میں: کسی چیز کو کم کرنا۔ ¦ گھر کو 1:100 کے پیمانے پر چھوٹا کر کے بنایا گیا ہے۔
+ar: التصغير (Reduction) ¦ رسم جسم كبير أصغر من حجمه الحقيقي، مثلًا بمقياس 1:50. ¦ في الإنجليزية اليومية: جعل شيء أقل. ¦ رُسم المنزل مصغّرًا بمقياس 1:100.
+uk: Зменшення ¦ Креслення великого предмета меншим за реальний розмір, наприклад у масштабі 1:50. ¦ У звичайній англійській: робити щось меншим. ¦ Будинок накреслено зі зменшенням у масштабі 1:100.

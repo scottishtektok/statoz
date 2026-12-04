@@ -1,0 +1,272 @@
+[
+{
+"k": "Design & Manufacture|Mild steel",
+"gd": {
+"t": "Stàilinn bhog (mild steel)",
+"s": "Stàilinn chumanta le glè bheag de charbon. Tha e furasta a lùbadh, a ghearradh agus a tàthadh.",
+"e": "Anns a’ Bheurla làitheil: tha mild a’ ciallachadh nach eil e làidir.",
+"x": "Tha bodhaig càir air a dèanamh à stàilinn bhog."
+}
+},
+{
+"k": "Design & Manufacture|Modular design",
+"gd": {
+"t": "Dealbhadh modalach (modular design)",
+"s": "A’ dealbhadh toraidh à pàirtean àbhaisteach (modailean) as urrainn atharrachadh no ath-nuadhachadh air leth.",
+"e": "Anns a’ Bheurla làitheil: tha modular a’ ciallachadh air a dhèanamh ann am pàirtean.",
+"x": "Leigidh fòn modalach leat a’ chamara a chur an àite."
+}
+},
+{
+"k": "Design & Manufacture|Morphological analysis",
+"gd": {
+"t": "Mion-sgrùdadh morphological (morphological analysis)",
+"s": "Dòigh airson ideachan: liosta na prìomh fheartan, agus an uair sin measgaich diofar roghainnean airson gach fear.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Mheasgaich mion-sgrùdadh morphological trì seòrsaichean làimhe le trì stuthan."
+}
+},
+{
+"k": "Design & Manufacture|One-off production",
+"gd": {
+"t": "Cinneasachadh aon-turas (one-off production)",
+"s": "A’ dèanamh aon toradh a-mhàin, gu tric a rèir fheumalachdan fhèin a’ chliant.",
+"e": "Anns a’ Bheurla làitheil: tha one-off a’ ciallachadh dìreach aon turas.",
+"x": "Is e cinneasachadh aon-turas a th’ ann an dreasa-bainnse."
+}
+},
+{
+"k": "Design & Manufacture|Polypropylene",
+"gd": {
+"t": "Polypropylene",
+"s": "Termoplastaig aotrom is sùbailte a thathar a’ cleachdadh airson shoithichean is phacaidean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Gu tric thèid bogsaichean bìdh a dhèanamh à polypropylene."
+}
+},
+{
+"k": "Design & Manufacture|Polystyrene",
+"gd": {
+"t": "Polystyrene",
+"s": "Plastaig a thathar a’ reic mar sholid no mar chobhar. Thathar ga chleachdadh ann am pacaidean.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh polystyrene leudaichte a’ dìon telebhisean na bhogsa."
+}
+},
+{
+"k": "Design & Manufacture|Primary function",
+"gd": {
+"t": "Prìomh ghnìomh (primary function)",
+"s": "Prìomh obair toraidh.",
+"e": "Anns a’ Bheurla làitheil: tha primary a’ ciallachadh a’ chiad fhear.",
+"x": "Is e prìomh ghnìomh solais-làimhe solas a thoirt."
+}
+},
+{
+"k": "Design & Manufacture|Product analysis",
+"gd": {
+"t": "Mion-sgrùdadh toraidh (product analysis)",
+"s": "A’ coimhead air toradh a tha ann gus a phàirtean, a stuthan agus cho math ’s a dh’obraicheas e a thuigsinn.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha mion-sgrùdadh toraidh air stapler a’ sealltainn gu bheil e a’ cleachdadh fuaran."
+}
+},
+{
+"k": "Design & Manufacture|Product life expectancy",
+"gd": {
+"t": "Dùil-beatha toraidh (product life expectancy)",
+"s": "Cho fada ’s a thathar an dùil gum mair toradh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha dùil-beatha toraidh de thrì bliadhna aig fòn-làimhe."
+}
+},
+{
+"k": "Design & Manufacture|Quality assurance",
+"gd": {
+"t": "Dearbhadh càileachd (quality assurance)",
+"s": "Ceumannan planaichte rè dèanamh a stadas lochdan mus tachair iad.",
+"e": "Anns a’ Bheurla làitheil: tha assurance a’ ciallachadh gealladh.",
+"x": "Tha dearbhadh càileachd a’ gabhail a-steach trèanadh luchd-obrach."
+}
+},
+{
+"k": "Design & Manufacture|Quality control",
+"gd": {
+"t": "Smachd càileachd (quality control)",
+"s": "A’ sgrùdadh thoraidhean gus lochdan no toraidhean a tha taobh a-muigh fulangas a lorg.",
+"e": "Anns a’ Bheurla làitheil: tha control a’ ciallachadh a bhith os cionn.",
+"x": "Bidh smachd càileachd a’ tomhas gach pàirt le gauge."
+}
+},
+{
+"k": "Design & Manufacture|Questionnaire",
+"gd": {
+"t": "Ceisteachan (questionnaire)",
+"s": "Seata cheistean a thathar a’ cleachdadh gus faighinn a-mach dè their daoine.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Thoir ceisteachan do 20 neach-cleachdaidh."
+}
+},
+{
+"k": "Design & Manufacture|Red pine",
+"gd": {
+"t": "Giuthas dearg (red pine)",
+"s": "Fiodh bog a thathar a’ cleachdadh airson togail is saoirsneachd.",
+"e": "Anns a’ Bheurla làitheil: is e craobh a th’ ann am pine.",
+"x": "Thathar a’ cleachdadh giuthas dearg airson frèaman dorais."
+}
+},
+{
+"k": "Design & Manufacture|Retailer",
+"gd": {
+"t": "Neach-reic (retailer)",
+"s": "Gnìomhachas a reiceas thoraidhean ri luchd-ceannach ann am bùthan no air-loidhne.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Is e neach-reic a th’ ann am bùth."
+}
+},
+{
+"k": "Design & Manufacture|Rotational moulding",
+"gd": {
+"t": "Mùldadh rothlach (rotational moulding)",
+"s": "A’ dèanamh thoraidhean plastaig falamh le bhith a’ teasachadh plastaig am broinn mùld a thionndaidheas anns gach taobh.",
+"e": "Anns a’ Bheurla làitheil: tha rotational a’ ciallachadh a’ tionndadh.",
+"x": "Thèid tanca uisge plastaig a dhèanamh le mùldadh rothlach."
+}
+},
+{
+"k": "Design & Manufacture|Sand casting",
+"gd": {
+"t": "Teilgeadh gainmhich (sand casting)",
+"s": "Dòigh air pàirtean meatailt a dhèanamh le bhith a’ dòrtadh meatailt leaghte a-steach do mhùld air a dhèanamh de ghainmheach.",
+"e": "Anns a’ Bheurla làitheil: tha gainmheach air tràigh.",
+"x": "Faodar pàirtean einnsein mòra a dhèanamh le teilgeadh gainmhich."
+}
+},
+{
+"k": "Design & Manufacture|Secondary function",
+"gd": {
+"t": "Gnìomh dàrnach (secondary function)",
+"s": "Obair a bharrachd a nì toradh, a bharrachd air a’ phrìomh obair.",
+"e": "Anns a’ Bheurla làitheil: tha secondary a’ ciallachadh an dàrna fear.",
+"x": "Tha solas-làimhe aig fòn mar ghnìomh dàrnach."
+}
+},
+{
+"k": "Design & Manufacture|Sketch model",
+"gd": {
+"t": "Modail sgeidse (sketch model)",
+"s": "Modail luath sìmplidh gus cumadh agus ideachan a dheuchainn tràth san dealbhadh.",
+"e": "Anns a’ Bheurla làitheil: is e dealbh luath a th’ ann an sgeidse.",
+"x": "Tha modail sgeidse cairt a’ sealltainn cumadh an stand."
+}
+},
+{
+"k": "Design & Manufacture|Smart material",
+"gd": {
+"t": "Stuth freagairteach (smart material)",
+"s": "Stuth a dh’atharraicheas feart nuair a dh’atharraicheas rudeigin timcheall air, leithid teas no solas.",
+"e": "Anns a’ Bheurla làitheil: tha smart a’ ciallachadh tapaidh.",
+"x": "Is e stuth tapaidh a th’ ann an inc thermochromic a dh’atharraicheas dath le teas."
+}
+},
+{
+"k": "Design & Manufacture|Spruce",
+"gd": {
+"t": "Sprùs (spruce)",
+"s": "Fiodh bog a thathar a’ cleachdadh airson togail is saoirsneachd. Tha e làidir airson a chuideim.",
+"e": "Anns a’ Bheurla làitheil: sgiobalta is cuimir, no craobh.",
+"x": "Thathar a’ cleachdadh sprùs airson frèaman mullaich."
+}
+},
+{
+"k": "Design & Manufacture|Stainless steel",
+"gd": {
+"t": "Stàilinn gun mheirg (stainless steel)",
+"s": "Stàilinn le crom nach meirgich gu furasta.",
+"e": "Anns a’ Bheurla làitheil: is e comharra a tha doirbh a thoirt air falbh a th’ ann an stain.",
+"x": "Tha sinci cidsin air an dèanamh à stàilinn gun staoin."
+}
+},
+{
+"k": "Design & Manufacture|Standard component",
+"gd": {
+"t": "Co-phàirt àbhaisteach (standard component)",
+"s": "Pàirt ullaichte air a dhèanamh aig meud cumanta, leithid sgriubha no bolt.",
+"e": "Anns a’ Bheurla làitheil: tha standard a’ ciallachadh àbhaisteach.",
+"x": "Is e co-phàirtean àbhaisteach a th’ ann am boltaichean M6."
+}
+},
+{
+"k": "Design & Manufacture|Target market",
+"gd": {
+"t": "Margadh targaid (target market)",
+"s": "A’ bhuidheann de dhaoine airson a bheil toradh air a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: is e rudeigin a tha thu a’ cuimseachadh air a th’ ann an targaid.",
+"x": "Is e deugairean am margadh targaid airson a’ gheama."
+}
+},
+{
+"k": "Design & Manufacture|Technology push",
+"gd": {
+"t": "Putadh teicneòlais (technology push)",
+"s": "Nuair a chruthaicheas teicneòlas ùr toradh ùr, eadhon ged nach eil luchd-ceannach air iarraidh fhathast.",
+"e": "Anns a’ Bheurla làitheil: tha push a’ ciallachadh rudeigin a ghluasad air falbh bhuat.",
+"x": "Lean cruthachadh an sgrìn-suathaidh gu putadh teicneòlais."
+}
+},
+{
+"k": "Design & Manufacture|Thermosetting plastic",
+"gd": {
+"t": "Plastaig theirmeachruaidh (thermosetting plastic)",
+"s": "Plastaig a shuidhicheas cruaidh nuair a thèid a theasachadh. Chan urrainn a dhèanamh bog a-rithist.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Tha plug air a dhèanamh à plastaig theirmeachruaidh."
+}
+},
+{
+"k": "Design & Manufacture|Urea formaldehyde",
+"gd": {
+"t": "Urea formaldehyde",
+"s": "Plastaig theirmeachruaidh a thathar a’ cleachdadh mar ghlaodh agus ann am bùird leithid bòrd-spealt.",
+"e": "Chan e facal làitheil a th’ ann.",
+"x": "Bidh bòrd-spealt a’ cleachdadh urea formaldehyde mar ghlaodh."
+}
+},
+{
+"k": "Design & Manufacture|User profile",
+"gd": {
+"t": "Pròifil neach-cleachdaidh (user profile)",
+"s": "Cunntas air an neach a chleachdas an toradh: aois, feumalachdan agus suidheachadh.",
+"e": "Anns a’ Bheurla làitheil: pròifil air meadhanan sòisealta.",
+"x": "Tha a’ phròifil neach-cleachdaidh ag ràdh gur e pàiste ochd bliadhna a dh’aois an neach-cleachdaidh."
+}
+},
+{
+"k": "Design & Manufacture|User trial",
+"gd": {
+"t": "Deuchainn le luchd-cleachdaidh (user trial)",
+"s": "Deuchainn far am feuch fìor luchd-cleachdaidh toradh agus a bheir iad fios-air-ais.",
+"e": "Anns a’ Bheurla làitheil: faodaidh trial a bhith na chùis-lagha.",
+"x": "Anns an deuchainn luchd-cleachdaidh, dh’fhosgail pàistean am botal."
+}
+},
+{
+"k": "Design & Manufacture|User trip",
+"gd": {
+"t": "Turas neach-cleachdaidh (user trip)",
+"s": "Clàr de na ceumannan a ghabhas neach-cleachdaidh nuair a chleachdas iad toradh.",
+"e": "Anns a’ Bheurla làitheil: is e turas a th’ ann an trip.",
+"x": "Tha an turas neach-cleachdaidh a’ sealltainn càit a bheil an neach-cleachdaidh a’ strì."
+}
+},
+{
+"k": "Design & Manufacture|User-centred design",
+"gd": {
+"t": "Dealbhadh le fòcas air an neach-cleachdaidh (user-centred design)",
+"s": "A’ dealbhadh toraidh le bhith a’ smaoineachadh air feumalachdan an neach-cleachdaidh an toiseach.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh dealbhadh le fòcas air an neach-cleachdaidh a’ faighneachd do luchd-cleachdaidh dè tha iad ag iarraidh."
+}
+}
+]

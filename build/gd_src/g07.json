@@ -1,0 +1,212 @@
+[
+{
+"k": "Engineering Science|Yield stress",
+"term": "Yield stress",
+"simple": "The stress where a material starts to bend and does not return to its shape.",
+"everyday": "In everyday English: to yield means to give way.",
+"example": "A paper clip bent past yield stress stays bent."
+},
+{
+"k": "Design & Manufacture|5th to 95th percentile",
+"term": "5th to 95th percentile",
+"simple": "The range of body sizes that fits 90% of people. The smallest 5% and the largest 5% are left out.",
+"everyday": "In everyday English: percent means out of 100.",
+"example": "The table height is designed for the 5th to 95th percentile."
+},
+{
+"k": "Design & Manufacture|Anthropometrics",
+"term": "Anthropometrics",
+"simple": "The study of measurements of the human body.",
+"everyday": "Not an everyday word.",
+"example": "Anthropometrics is used to design school desks."
+},
+{
+"k": "Design & Manufacture|Blow moulding",
+"term": "Blow moulding",
+"simple": "A way to make hollow plastic items. Hot plastic tube is blown up with air inside a mould.",
+"everyday": "In everyday English: to blow is to push air out of your mouth.",
+"example": "Plastic bottles are made by blow moulding."
+},
+{
+"k": "Design & Manufacture|Compression moulding",
+"term": "Compression moulding",
+"simple": "A way to make parts from thermosetting plastic by pressing it in a heated mould.",
+"everyday": "In everyday English: compression means squeezing.",
+"example": "Electrical sockets can be made by compression moulding."
+},
+{
+"k": "Design & Manufacture|Compressive strength",
+"term": "Compressive strength",
+"simple": "The most pushing force a material can take before it fails.",
+"everyday": "Not an everyday phrase.",
+"example": "Concrete has high compressive strength."
+},
+{
+"k": "Design & Manufacture|Constraint",
+"term": "Constraint",
+"simple": "A limit on the design, such as cost, size, time or materials.",
+"everyday": "In everyday English: something that stops you.",
+"example": "A budget of 5 pounds is a constraint."
+},
+{
+"k": "Design & Manufacture|Criterion",
+"term": "Criterion",
+"simple": "A standard used to judge a design. The plural is criteria.",
+"everyday": "Not an everyday word.",
+"example": "One criterion is that the chair must hold 100 kg."
+},
+{
+"k": "Design & Manufacture|Design for disassembly",
+"term": "Design for disassembly",
+"simple": "Designing a product so it is easy to take apart for repair or recycling.",
+"everyday": "Not an everyday phrase.",
+"example": "Screws instead of glue make a product easy to take apart."
+},
+{
+"k": "Design & Manufacture|Ductility",
+"term": "Ductility",
+"simple": "How easily a material can be stretched into a thin wire.",
+"everyday": "Not an everyday word.",
+"example": "Copper has good ductility, so it can be made into wire."
+},
+{
+"k": "Design & Manufacture|Elasticity",
+"term": "Elasticity",
+"simple": "The ability of a material to return to its first shape after being stretched or pushed.",
+"everyday": "In everyday English: how stretchy something is.",
+"example": "A spring has high elasticity."
+},
+{
+"k": "Design & Manufacture|Ergonomics",
+"term": "Ergonomics",
+"simple": "Designing products to fit the human body so they are comfortable and safe.",
+"everyday": "Not an everyday word. It is said \"er-go-nom-ics\".",
+"example": "A handle with a curved shape is good ergonomics."
+},
+{
+"k": "Design & Manufacture|Extrusion moulding",
+"term": "Extrusion moulding",
+"simple": "A way to make long shapes by pushing soft plastic or metal through a shaped hole (a die).",
+"everyday": "Not an everyday word.",
+"example": "Plastic pipes are made by extrusion moulding."
+},
+{
+"k": "Design & Manufacture|Fixture",
+"term": "Fixture",
+"simple": "A tool that holds the workpiece in position while it is being made.",
+"everyday": "In everyday English: something fixed in a building, such as a light.",
+"example": "A fixture holds the plate while it is drilled."
+},
+{
+"k": "Design & Manufacture|Form",
+"term": "Form",
+"simple": "The overall shape and structure of a product.",
+"everyday": "In everyday English: a paper you fill in, or a school year group.",
+"example": "The form of the chair is round."
+},
+{
+"k": "Design & Manufacture|Function",
+"term": "Function",
+"simple": "What a product is for and what it does.",
+"everyday": "In everyday English: a purpose, or a party.",
+"example": "The function of a kettle is to boil water."
+},
+{
+"k": "Design & Manufacture|Gantt chart",
+"term": "Gantt chart",
+"simple": "A bar chart that shows tasks and when they happen on a timeline.",
+"everyday": "Not an everyday word. It is said \"gant\".",
+"example": "The Gantt chart shows when to cut, drill and paint."
+},
+{
+"k": "Design & Manufacture|Hardness",
+"term": "Hardness",
+"simple": "How well a material resists scratches and dents.",
+"everyday": "In everyday English: hard means difficult.",
+"example": "Steel has more hardness than aluminium."
+},
+{
+"k": "Design & Manufacture|Injection moulding",
+"term": "Injection moulding",
+"simple": "A way to make plastic parts. Melted plastic is pushed under high pressure into a steel mould.",
+"everyday": "In everyday English: an injection is a medical needle.",
+"example": "LEGO bricks are made by injection moulding."
+},
+{
+"k": "Design & Manufacture|Intellectual property (IP)",
+"term": "Intellectual property (IP)",
+"simple": "Legal protection for an idea or design, such as a patent, a registered design, a trademark or copyright.",
+"everyday": "In everyday English: property means something you own.",
+"example": "IP stops other companies copying the design."
+},
+{
+"k": "Design & Manufacture|Investment casting",
+"term": "Investment casting",
+"simple": "A way to make detailed metal parts. A wax shape is covered in ceramic, the wax is melted out, then metal is poured in.",
+"everyday": "In everyday English: investment means putting money into something.",
+"example": "Jewellery can be made by investment casting."
+},
+{
+"k": "Design & Manufacture|Jig",
+"term": "Jig",
+"simple": "A tool that guides a cutting tool or holds parts so every part is made the same.",
+"everyday": "Not an everyday word.",
+"example": "A drilling jig makes the holes in the same place each time."
+},
+{
+"k": "Design & Manufacture|Malleability",
+"term": "Malleability",
+"simple": "How easily a material can be hammered or rolled into shape without cracking.",
+"everyday": "Not an everyday word.",
+"example": "Gold has high malleability."
+},
+{
+"k": "Design & Manufacture|Mock-up",
+"term": "Mock-up",
+"simple": "A full-size model, often from card or foam, used to test size and shape.",
+"everyday": "Not an everyday word.",
+"example": "A card mock-up of the chair shows if it is comfortable."
+},
+{
+"k": "Design & Manufacture|Model",
+"term": "Model",
+"simple": "A 3D copy of a design, digital or physical, used to test and show ideas.",
+"everyday": "In everyday English: a fashion model, or a small toy copy.",
+"example": "A foam model of the phone shows its size."
+},
+{
+"k": "Design & Manufacture|Over-moulding",
+"term": "Over-moulding",
+"simple": "Moulding a soft plastic over a hard plastic part, such as a rubber grip on a handle.",
+"everyday": "In everyday English: over means above.",
+"example": "A toothbrush has an over-moulded grip."
+},
+{
+"k": "Design & Manufacture|Patent",
+"term": "Patent",
+"simple": "A legal right that stops other people making or selling your new invention for a number of years.",
+"everyday": "In everyday English: patent can mean clear, or shiny leather.",
+"example": "The inventor has a patent on the new lock."
+},
+{
+"k": "Design & Manufacture|Physiology",
+"term": "Physiology",
+"simple": "How the human body works, such as muscle strength and tiredness, when it uses a product.",
+"everyday": "Not an everyday word.",
+"example": "Physiology shows that people get tired when they push a heavy lever."
+},
+{
+"k": "Design & Manufacture|Planned obsolescence",
+"term": "Planned obsolescence",
+"simple": "Designing a product so that it stops working or goes out of date after a short time, so customers buy a new one.",
+"everyday": "Not an everyday phrase.",
+"example": "A phone battery that cannot be changed is an example of planned obsolescence."
+},
+{
+"k": "Design & Manufacture|Plasticity",
+"term": "Plasticity",
+"simple": "The ability of a material to change shape permanently without breaking.",
+"everyday": "In everyday English: plastic is a material.",
+"example": "Clay has high plasticity."
+}
+]

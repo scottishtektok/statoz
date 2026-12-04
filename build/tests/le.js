@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();const e=[];p.on('pageerror',x=>e.push(x.message));await p.goto('file://'+process.env.STATOZ_FILE);await p.waitForTimeout(1500);console.log('load errors',e,'StatozAB',await p.evaluate(()=>!!window.StatozAB));await b.close()})()

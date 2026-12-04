@@ -1,0 +1,902 @@
+[
+{
+"k": "Graphic Communication|Bitmap",
+"es": {
+"t": "Mapa de bits (Bitmap)",
+"s": "BMP es uno de los cinco formatos de archivo ráster. Guarda una imagen como una cuadrícula de píxeles. Es un formato ráster, no vectorial.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un archivo .bmp es un mapa de bits. Es una imagen ráster, no una imagen vectorial."
+}
+},
+{
+"k": "Graphic Communication|Bleed",
+"es": {
+"t": "Sangrado",
+"s": "Arte adicional que sobrepasa el borde de la página. Después de imprimir, el papel se recorta siguiendo las marcas de corte y se elimina la parte sobrante. Así se evitan los finos bordes blancos.",
+"e": "En inglés cotidiano: «to bleed» es perder sangre.",
+"x": "Un cartel tiene un fondo azul. El azul sobrepasa 3 mm las marcas de corte, así que no queda borde blanco después de recortar el papel."
+}
+},
+{
+"k": "Graphic Communication|Blind hole",
+"es": {
+"t": "Agujero ciego",
+"s": "Un agujero que no atraviesa del todo el material.",
+"e": "En inglés cotidiano: «blind» significa que no puede ver.",
+"x": "Taladra un agujero ciego de 10 mm de profundidad."
+}
+},
+{
+"k": "Graphic Communication|BMP",
+"es": {
+"t": "BMP",
+"s": "Un tipo de archivo (.bmp) que guarda cada píxel sin compresión. Los archivos son muy grandes.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Un archivo BMP es mucho más grande que un JPEG de la misma imagen."
+}
+},
+{
+"k": "Graphic Communication|Boolean intersection",
+"es": {
+"t": "Intersección booleana",
+"s": "Una operación de CAD que conserva solo la parte en la que se solapan dos o más sólidos.",
+"e": "No es una expresión de uso cotidiano. «Boolean» es un tipo de matemáticas con unir, restar e intersecar.",
+"x": "Usa una intersección booleana para conservar solo la parte compartida de las dos formas."
+}
+},
+{
+"k": "Graphic Communication|Boolean subtraction",
+"es": {
+"t": "Resta booleana",
+"s": "Una operación de CAD que quita el volumen de un sólido a otro sólido.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa una resta booleana para hacer un agujero que atraviese el bloque."
+}
+},
+{
+"k": "Graphic Communication|Boolean union",
+"es": {
+"t": "Unión booleana",
+"s": "Una operación de CAD que une dos o más sólidos en un solo cuerpo.",
+"e": "En inglés cotidiano: una «union» puede ser un sindicato de trabajadores.",
+"x": "Usa una unión booleana para unir el asa a la taza."
+}
+},
+{
+"k": "Graphic Communication|Boss",
+"es": {
+"t": "Saliente cilíndrico (boss)",
+"s": "Una parte redonda elevada sobre una superficie, como una columna que sujeta un tornillo.",
+"e": "En inglés cotidiano: la persona que manda en un lugar de trabajo.",
+"x": "La carcasa tiene cuatro salientes cilíndricos para los tornillos."
+}
+},
+{
+"k": "Graphic Communication|Bottom-up modelling",
+"es": {
+"t": "Modelado de abajo arriba",
+"s": "Hacer primero cada pieza por separado y luego juntar las piezas en un ensamblaje.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "En el modelado de abajo arriba, el tornillo y la tuerca se modelan por separado y luego se ensamblan."
+}
+},
+{
+"k": "Graphic Communication|Bounce line",
+"es": {
+"t": "Línea de rebote",
+"s": "Una línea auxiliar a 45 grados que sirve para pasar una proyección de la planta al alzado lateral.",
+"e": "En inglés cotidiano: «to bounce» es rebotar después de golpear algo.",
+"x": "Dibuja la línea de rebote a 45 grados para trasladar las líneas de proyección."
+}
+},
+{
+"k": "Graphic Communication|Box array",
+"es": {
+"t": "Matriz rectangular",
+"s": "Un patrón de CAD que repite un elemento en dos o más direcciones rectas, para formar una cuadrícula.",
+"e": "En inglés cotidiano: un «array» es un grupo de cosas.",
+"x": "Haz una matriz rectangular de agujeros, con 4 filas y 5 columnas."
+}
+},
+{
+"k": "Graphic Communication|Branch pipe",
+"es": {
+"t": "Tubo de derivación",
+"s": "El tubo más pequeño que se une a otro tubo en una intersección o en un desarrollo de chapa.",
+"e": "En inglés cotidiano: una «branch» es una rama de un árbol, o una oficina local de un banco.",
+"x": "El tubo de derivación se une al tubo principal a 90 grados."
+}
+},
+{
+"k": "Graphic Communication|Break line",
+"es": {
+"t": "Línea de rotura",
+"s": "Una línea fina ondulada o en zigzag que se usa para mostrar que se ha omitido una parte de un objeto largo en el dibujo.",
+"e": "En inglés cotidiano: un descanso del trabajo, o un hueco.",
+"x": "Usa una línea de rotura para acortar el eje largo en el dibujo."
+}
+},
+{
+"k": "Graphic Communication|Brief",
+"es": {
+"t": "Planteamiento (brief)",
+"s": "Un documento escrito que expone lo que necesita un proyecto, como el público y los límites.",
+"e": "En inglés cotidiano: «brief» significa corto.",
+"x": "El planteamiento dice que el cartel debe ser A3."
+}
+},
+{
+"k": "Graphic Communication|BS 8888",
+"es": {
+"t": "BS 8888",
+"s": "La norma británica para dibujos técnicos. Establece las reglas de los tipos de línea, la proyección, las cotas y las tolerancias.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «B S eight-eight-eight-eight».",
+"x": "El dibujo sigue la norma BS 8888."
+}
+},
+{
+"k": "Graphic Communication|Building construction",
+"es": {
+"t": "Construcción de edificios",
+"s": "Los métodos y materiales que se usan para construir un edificio, como cimientos, muros de cámara, dinteles y tejados.",
+"e": "Igual que en inglés cotidiano: construir una casa.",
+"x": "La sección muestra la construcción del muro del edificio."
+}
+},
+{
+"k": "Graphic Communication|Building standards",
+"es": {
+"t": "Normas de edificación",
+"s": "Reglas del gobierno que dicen lo seguro y resistente que debe ser un edificio.",
+"e": "En inglés cotidiano: «standards» puede significar lo bueno que es algo.",
+"x": "El dibujo debe cumplir las normas de edificación."
+}
+},
+{
+"k": "Graphic Communication|Bump map",
+"es": {
+"t": "Mapa de relieve (bump map)",
+"s": "Una imagen en grises que hace que una superficie parezca rugosa en un renderizado sin cambiar la forma del modelo.",
+"e": "En inglés cotidiano: un «bump» es un bulto pequeño en una carretera o en la cabeza.",
+"x": "Un mapa de relieve hace que el cuero parezca rugoso."
+}
+},
+{
+"k": "Graphic Communication|Bush (Bushing)",
+"es": {
+"t": "Casquillo",
+"s": "Un manguito redondo extraíble que se coloca en un agujero para reducir el desgaste o guiar un eje.",
+"e": "En inglés cotidiano: una planta pequeña y frondosa.",
+"x": "Un casquillo en la polea permite que el eje gire con suavidad."
+}
+},
+{
+"k": "Graphic Communication|Cabinet projection",
+"es": {
+"t": "Proyección caballera reducida (cabinet)",
+"s": "Un dibujo oblicuo en el que las líneas de profundidad se dibujan a la mitad de su tamaño, así que parece más natural.",
+"e": "En inglés cotidiano: un «cabinet» es un armario.",
+"x": "En la proyección «cabinet», una profundidad de 40 mm se dibuja como 20 mm."
+}
+},
+{
+"k": "Graphic Communication|CAD",
+"es": {
+"t": "CAD",
+"s": "Usar un programa informático para hacer y modificar dibujos técnicos o modelos 3D. CAD significa diseño asistido por ordenador.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Usa CAD para dibujar el soporte antes de fabricarlo."
+}
+},
+{
+"k": "Graphic Communication|CAD library",
+"es": {
+"t": "Biblioteca CAD",
+"s": "Una colección de piezas, símbolos o elementos de modelo ya hechos que puedes insertar en tu diseño.",
+"e": "En inglés cotidiano: un edificio donde se toman libros prestados.",
+"x": "Inserta el perno desde la biblioteca CAD."
+}
+},
+{
+"k": "Graphic Communication|CAD/CAM",
+"es": {
+"t": "CAD/CAM",
+"s": "Usar un mismo modelo digital para diseñar (CAD) y para fabricar (CAM). El modelo se usa para controlar la máquina que fabrica la pieza.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El sistema CAD/CAM envía el modelo 3D a la máquina CNC."
+}
+},
+{
+"k": "Graphic Communication|CAG",
+"es": {
+"t": "CAG",
+"s": "Gráficos asistidos por ordenador: usar herramientas digitales para crear y compartir gráficos.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Se usa CAG para crear el cartel."
+}
+},
+{
+"k": "Graphic Communication|CAM",
+"es": {
+"t": "CAM",
+"s": "Usar sistemas informáticos para planificar o controlar la fabricación. CAM significa fabricación asistida por ordenador.",
+"e": "En inglés cotidiano: una «cam» también es una pieza de un motor que convierte un giro en un empuje.",
+"x": "El CAM convierte el modelo CAD en instrucciones para la máquina."
+}
+},
+{
+"k": "Graphic Communication|CAM bolt",
+"es": {
+"t": "Perno de excéntrica (CAM bolt)",
+"s": "Un elemento de fijación para muebles en kit. La cabeza tiene un agujero en un lado, así que une las piezas al girarla.",
+"e": "En inglés cotidiano: una «cam» también es una cámara.",
+"x": "El perno de excéntrica une los paneles."
+}
+},
+{
+"k": "Graphic Communication|Cap height",
+"es": {
+"t": "Altura de las mayúsculas",
+"s": "La altura de las letras mayúsculas de una tipografía, medida desde la línea base.",
+"e": "No es una expresión de uso cotidiano. «Cap» es la abreviatura de «capital letter» (letra mayúscula).",
+"x": "La altura de las mayúsculas de la letra H es mayor que la altura de la x."
+}
+},
+{
+"k": "Graphic Communication|Caption",
+"es": {
+"t": "Pie de foto",
+"s": "El texto que describe una imagen o una ilustración. Se coloca junto a la imagen.",
+"e": "No es una palabra muy común en el inglés cotidiano.",
+"x": "El pie de foto de la fotografía dice dónde se tomó."
+}
+},
+{
+"k": "Graphic Communication|Cast shadow",
+"es": {
+"t": "Sombra proyectada",
+"s": "Una forma oscura sobre el suelo o una superficie cercana en la que un objeto bloquea la luz.",
+"e": "En inglés cotidiano: «to cast» es lanzar.",
+"x": "La sombra proyectada de la botella muestra de dónde viene la luz."
+}
+},
+{
+"k": "Graphic Communication|Cavalier projection",
+"es": {
+"t": "Proyección caballera",
+"s": "Un dibujo oblicuo en el que las líneas de profundidad se dibujan a tamaño completo.",
+"e": "En inglés cotidiano: un «cavalier» es un soldado a caballo, o una persona descuidada.",
+"x": "En la proyección caballera, una profundidad de 40 mm se dibuja como 40 mm."
+}
+},
+{
+"k": "Graphic Communication|Cavity wall",
+"es": {
+"t": "Muro de cámara",
+"s": "Un muro construido con dos capas de ladrillo o bloque y un hueco entre ellas.",
+"e": "En inglés cotidiano: una «cavity» puede ser una caries en un diente.",
+"x": "El muro de cámara tiene aislante en el hueco."
+}
+},
+{
+"k": "Graphic Communication|Centre axis",
+"es": {
+"t": "Eje central",
+"s": "La línea imaginaria que pasa por el centro de un cilindro o de una pieza simétrica.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa el eje central para alinear el eje con el agujero."
+}
+},
+{
+"k": "Graphic Communication|Centre line",
+"es": {
+"t": "Línea de centro",
+"s": "Una línea de trazo y punto que marca el centro de un círculo o el medio de una pieza simétrica.",
+"e": "Igual que en inglés cotidiano: una línea que pasa por el medio.",
+"x": "Dibuja una línea de centro por el medio del agujero."
+}
+},
+{
+"k": "Graphic Communication|Centre-axis constraint",
+"es": {
+"t": "Restricción de eje central",
+"s": "Una relación de ensamblaje que alinea las líneas de centro de piezas redondas, como un perno y un agujero.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Usa una restricción de eje central para poner el perno en el agujero."
+}
+},
+{
+"k": "Graphic Communication|CFD",
+"es": {
+"t": "CFD",
+"s": "Dinámica de fluidos computacional: un programa informático que muestra cómo fluye el aire o un líquido.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "El CFD muestra cómo fluye el aire alrededor del coche."
+}
+},
+{
+"k": "Graphic Communication|Chamfer",
+"es": {
+"t": "Chaflán",
+"s": "Un borde inclinado que se hace quitando material en ángulo de una esquina o un borde.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «sham-fer».",
+"x": "Añade un chaflán de 2 mm al borde de la placa."
+}
+},
+{
+"k": "Graphic Communication|Circle",
+"es": {
+"t": "Círculo",
+"s": "Una forma redonda. Todos los puntos de la línea están a la misma distancia del centro.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Dibuja un círculo con un diámetro de 20 mm."
+}
+},
+{
+"k": "Graphic Communication|Clearance fit",
+"es": {
+"t": "Ajuste con juego",
+"s": "Un ajuste en el que el agujero es siempre mayor que el eje, de modo que las piezas se pueden mover con facilidad.",
+"e": "En inglés cotidiano: «clearance» puede significar un espacio libre.",
+"x": "Un eje que gira libremente en un casquillo es un ajuste con juego."
+}
+},
+{
+"k": "Graphic Communication|Client group",
+"es": {
+"t": "Grupo de clientes",
+"s": "Las personas o la empresa para las que se hace un gráfico.",
+"e": "En inglés cotidiano: un «client» es un cliente.",
+"x": "El grupo de clientes quiere un folleto para los visitantes."
+}
+},
+{
+"k": "Graphic Communication|Cloud computing",
+"es": {
+"t": "Computación en la nube",
+"s": "Usar ordenadores y servicios de internet en lugar de usar solo tu propio dispositivo.",
+"e": "En inglés cotidiano: una «cloud» es una forma blanca o gris en el cielo.",
+"x": "La computación en la nube permite que dos diseñadores trabajen en un mismo modelo."
+}
+},
+{
+"k": "Graphic Communication|Cloud storage",
+"es": {
+"t": "Almacenamiento en la nube",
+"s": "Guardar archivos en internet para poder abrirlos desde distintos dispositivos.",
+"e": "En inglés cotidiano: una «cloud» es una forma blanca o gris en el cielo.",
+"x": "Guarda el archivo en el almacenamiento en la nube para poder abrirlo en casa."
+}
+},
+{
+"k": "Graphic Communication|CMYK",
+"es": {
+"t": "CMYK",
+"s": "Las cuatro tintas que se usan en la impresión: cian, magenta, amarillo y negro (K). Al mezclar las tintas se obtienen otros colores.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Convierte el cartel a CMYK antes de imprimirlo."
+}
+},
+{
+"k": "Graphic Communication|Colour",
+"es": {
+"t": "Color",
+"s": "Lo que vemos cuando la luz se refleja en una superficie o sale de una pantalla. El tono, la saturación y el valor describen un color.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Describe el color con su tono, su saturación y su valor."
+}
+},
+{
+"k": "Graphic Communication|Colour contrast",
+"es": {
+"t": "Contraste de color",
+"s": "Usar colores muy distintos, como colores complementarios o texto claro sobre fondo oscuro, para que los elementos destaquen.",
+"e": "Igual que en inglés cotidiano: una diferencia clara.",
+"x": "El texto amarillo sobre fondo negro tiene un fuerte contraste de color."
+}
+},
+{
+"k": "Graphic Communication|Colour fill",
+"es": {
+"t": "Relleno de color",
+"s": "Un solo color liso dentro de una forma cerrada, un marco o un fondo.",
+"e": "En inglés cotidiano: llenar algo.",
+"x": "Aplica un relleno de color rojo al círculo."
+}
+},
+{
+"k": "Graphic Communication|Colour harmony",
+"es": {
+"t": "Armonía de color",
+"s": "Usar colores que quedan bien juntos, como los colores análogos. La maquetación se ve agradable y unificada.",
+"e": "En inglés cotidiano: la «harmony» también es cuando la música suena bien junta.",
+"x": "El cartel usa una armonía de azules y verdes."
+}
+},
+{
+"k": "Graphic Communication|Colour picker",
+"es": {
+"t": "Selector de color",
+"s": "Una herramienta de software que copia un color exacto de una imagen. También se llama cuentagotas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa el selector de color para copiar el azul del logotipo."
+}
+},
+{
+"k": "Graphic Communication|Colour theory",
+"es": {
+"t": "Teoría del color",
+"s": "Las reglas sobre cómo se mezclan los colores, cómo combinan y cómo hacen sentir a las personas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La teoría del color dice que el azul y el naranja son colores complementarios."
+}
+},
+{
+"k": "Graphic Communication|Coloured pencil",
+"es": {
+"t": "Lápiz de color",
+"s": "Un lápiz con mina de cera o de aceite de color. Se usa para añadir color y tono a un dibujo.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Usa lápiz de color para añadir tono al cilindro."
+}
+},
+{
+"k": "Graphic Communication|Column",
+"es": {
+"t": "Columna",
+"s": "Una franja vertical de una página donde se coloca el texto.",
+"e": "En inglés cotidiano: un pilar alto de piedra, o un artículo de periódico de un solo autor.",
+"x": "La página tiene tres columnas de texto."
+}
+},
+{
+"k": "Graphic Communication|Column rule",
+"es": {
+"t": "Filete de columna",
+"s": "Una línea fina colocada entre dos columnas de texto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un filete de columna separa las dos columnas del artículo."
+}
+},
+{
+"k": "Graphic Communication|Communication",
+"es": {
+"t": "Comunicación",
+"s": "Dar información con claridad a un público usando dibujos, palabras o imágenes.",
+"e": "Igual que en inglés cotidiano: compartir información.",
+"x": "El dibujo es una comunicación clara de las medidas."
+}
+},
+{
+"k": "Graphic Communication|Compass",
+"es": {
+"t": "Compás",
+"s": "Una herramienta de dibujo con dos patas para dibujar círculos y arcos.",
+"e": "En inglés cotidiano: un instrumento que señala el norte.",
+"x": "Usa un compás para dibujar un círculo de radio 30 mm."
+}
+},
+{
+"k": "Graphic Communication|Complementary colours",
+"es": {
+"t": "Colores complementarios",
+"s": "Colores que están opuestos en el círculo cromático, como el rojo y el verde. Juntos forman un contraste fuerte.",
+"e": "En inglés cotidiano: «complementary» significa que combinan bien. No lo confundas con «complimentary», que significa que elogia a alguien (un cumplido) o que es gratis.",
+"x": "El texto naranja sobre fondo azul usa colores complementarios."
+}
+},
+{
+"k": "Graphic Communication|Component",
+"es": {
+"t": "Componente",
+"s": "Una pieza independiente dentro de un ensamblaje CAD.",
+"e": "Igual que en inglés cotidiano: una parte de algo.",
+"x": "La bisagra es un componente del ensamblaje."
+}
+},
+{
+"k": "Graphic Communication|Composition",
+"es": {
+"t": "Composición",
+"s": "Cómo se organizan el texto, las imágenes, las formas y el espacio en blanco en una maquetación o una ilustración.",
+"e": "En inglés cotidiano: una pieza de música o un texto escrito.",
+"x": "La composición coloca el logotipo arriba a la izquierda y el texto a la derecha."
+}
+},
+{
+"k": "Graphic Communication|Computational fluid dynamics (CFD)",
+"es": {
+"t": "Dinámica de fluidos computacional (CFD)",
+"s": "Un programa informático que muestra cómo fluye el aire o un líquido alrededor de un modelo, por ejemplo el aire alrededor de un coche.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El CFD muestra cómo fluye el aire sobre el casco de bicicleta."
+}
+},
+{
+"k": "Graphic Communication|Computer numeric control (CNC)",
+"es": {
+"t": "Control numérico por ordenador (CNC)",
+"s": "Máquinas como fresadoras, tornos, rebajadoras y cortadoras láser controladas por un programa informático.",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "La fresadora CNC corta la forma a partir del archivo CAD."
+}
+},
+{
+"k": "Graphic Communication|Computer system",
+"es": {
+"t": "Sistema informático",
+"s": "El hardware (monitor, procesador, dispositivos de entrada y de salida) y el software que se usan para crear y editar gráficos.",
+"e": "Igual que en inglés cotidiano: un ordenador y sus partes.",
+"x": "Para el CAD se usa un sistema informático con un monitor grande."
+}
+},
+{
+"k": "Graphic Communication|Computer-aided design (CAD)",
+"es": {
+"t": "Diseño asistido por ordenador (CAD)",
+"s": "Usar un programa informático para hacer, modificar y comprobar dibujos 2D y modelos 3D precisos.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El diseñador usa el diseño asistido por ordenador para modelar la silla."
+}
+},
+{
+"k": "Graphic Communication|Computer-aided drawing",
+"es": {
+"t": "Dibujo asistido por ordenador",
+"s": "Hacer dibujos técnicos precisos en un ordenador en lugar de en un tablero de dibujo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un dibujo asistido por ordenador de la vista frontal se imprime en papel A3."
+}
+},
+{
+"k": "Graphic Communication|Concentric",
+"es": {
+"t": "Concéntrico",
+"s": "Dos o más círculos o arcos que tienen el mismo punto central.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El agujero y el avellanado cilíndrico son concéntricos."
+}
+},
+{
+"k": "Graphic Communication|Concentric constraint",
+"es": {
+"t": "Restricción de concentricidad",
+"s": "Una regla de croquis que hace que dos o más círculos o arcos compartan el mismo centro.",
+"e": "En inglés cotidiano: una «constraint» es un límite.",
+"x": "Aplica una restricción de concentricidad a los dos círculos."
+}
+},
+{
+"k": "Graphic Communication|Cone",
+"es": {
+"t": "Cono",
+"s": "Un sólido con una base redonda y un lado curvo que se estrecha hasta una punta arriba.",
+"e": "Igual que en inglés cotidiano: un cucurucho de helado o un cono de tráfico.",
+"x": "Un gorro de fiesta tiene forma de cono."
+}
+},
+{
+"k": "Graphic Communication|Conic section",
+"es": {
+"t": "Sección cónica",
+"s": "Una curva que se forma cuando un plano corta un cono, como un círculo, una elipse, una parábola o una hipérbola.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Un plano que corta un cono en ángulo forma una elipse."
+}
+},
+{
+"k": "Graphic Communication|Connecting arc",
+"es": {
+"t": "Arco de enlace",
+"s": "Un arco de radio fijo que une con suavidad dos líneas o curvas en una construcción de tangentes.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Un arco de enlace de radio 20 mm une las dos líneas."
+}
+},
+{
+"k": "Graphic Communication|Consistency",
+"es": {
+"t": "Coherencia",
+"s": "Repetir las mismas fuentes, colores, márgenes y alineación en todas las páginas para que la publicación se vea unificada.",
+"e": "En inglés cotidiano: actuar siempre de la misma manera.",
+"x": "Usa el mismo estilo de título en todas las páginas para lograr coherencia."
+}
+},
+{
+"k": "Graphic Communication|Construction line",
+"es": {
+"t": "Línea de construcción",
+"s": "Una línea guía fina y clara que se usa para hallar la geometría. No está pensada para quedar en el dibujo final.",
+"e": "En inglés cotidiano: «construction» significa construir.",
+"x": "Dibuja una línea de construcción y úsala para hallar el centro."
+}
+},
+{
+"k": "Graphic Communication|Context",
+"es": {
+"t": "Contexto",
+"s": "El lugar o el fondo que se muestra alrededor de un producto en una imagen. Muestra cómo se usa el producto.",
+"e": "En inglés cotidiano: la situación en la que ocurre algo.",
+"x": "Muestra la silla en un salón para darle contexto."
+}
+},
+{
+"k": "Graphic Communication|Contours",
+"es": {
+"t": "Curvas de nivel",
+"s": "Una línea de un mapa que une los puntos situados a la misma altura sobre el nivel del mar.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «con-tour».",
+"x": "Las curvas de nivel muy juntas indican una pendiente pronunciada."
+}
+},
+{
+"k": "Graphic Communication|Contrast",
+"es": {
+"t": "Contraste",
+"s": "Colocar opuestos juntos, como grande y pequeño, oscuro y claro, o grueso y fino. Crea interés y muestra lo que es importante.",
+"e": "Igual que en inglés cotidiano: una diferencia clara entre dos cosas.",
+"x": "El texto blanco grande sobre fondo oscuro tiene un fuerte contraste."
+}
+},
+{
+"k": "Graphic Communication|Convention",
+"es": {
+"t": "Convención",
+"s": "Una forma estándar acordada de mostrar algo, como los tipos de línea de la norma BS 8888.",
+"e": "En inglés cotidiano: una reunión grande de personas.",
+"x": "Una línea discontinua es una convención para los detalles ocultos."
+}
+},
+{
+"k": "Graphic Communication|Cool colour",
+"es": {
+"t": "Color frío",
+"s": "Un color del lado azul, verde y violeta del círculo cromático. Transmite calma y parece retroceder.",
+"e": "Igual que en inglés cotidiano: «cool» significa algo frío.",
+"x": "Usa colores fríos para un folleto sobre una piscina."
+}
+},
+{
+"k": "Graphic Communication|Coordinate system",
+"es": {
+"t": "Sistema de coordenadas",
+"s": "Un conjunto de ejes y un punto de origen que se usan para indicar exactamente dónde está algo en un modelo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El sistema de coordenadas tiene el origen en la esquina de la pieza."
+}
+},
+{
+"k": "Graphic Communication|Copy",
+"es": {
+"t": "Texto (copy)",
+"s": "En autoedición, el texto escrito de una publicación. También puede significar duplicar algo.",
+"e": "En inglés cotidiano: hacer una segunda versión de algo.",
+"x": "El texto del folleto lo escribe el cliente."
+}
+},
+{
+"k": "Graphic Communication|Copyright",
+"es": {
+"t": "Derechos de autor",
+"s": "El derecho legal de la persona que creó una obra original. Otras personas deben pedir permiso antes de copiarla.",
+"e": "En inglés cotidiano: «right» también puede significar correcto.",
+"x": "Debes tener permiso para usar una fotografía protegida por derechos de autor."
+}
+},
+{
+"k": "Graphic Communication|Cosmetic thread",
+"es": {
+"t": "Rosca cosmética",
+"s": "Un dibujo o modelo sencillo de la rosca de un tornillo. Muestra que hay una rosca sin modelar cada vuelta.",
+"e": "En inglés cotidiano: «cosmetic» significa relacionado con el aspecto, como el maquillaje.",
+"x": "Añade una rosca cosmética al extremo del perno."
+}
+},
+{
+"k": "Graphic Communication|Creativity",
+"es": {
+"t": "Creatividad",
+"s": "Tener ideas visuales nuevas, imaginativas y útiles en respuesta a un planteamiento.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El cartel muestra creatividad en su maquetación."
+}
+},
+{
+"k": "Graphic Communication|Crop",
+"es": {
+"t": "Recortar (crop)",
+"s": "Quitar las partes de una imagen que no quieres, de modo que solo quede la parte que quieres.",
+"e": "En inglés cotidiano: un «crop» es una planta que cultiva un agricultor.",
+"x": "Recorta la fotografía para mostrar solo la cara de la persona."
+}
+},
+{
+"k": "Graphic Communication|Crop mark",
+"es": {
+"t": "Marca de corte",
+"s": "Líneas finas impresas en las esquinas de la página. Muestran por dónde se recorta el papel.",
+"e": "En inglés cotidiano: un «crop» es una planta que cultiva un agricultor.",
+"x": "Las marcas de corte muestran por dónde recortar el cartel."
+}
+},
+{
+"k": "Graphic Communication|Crop marks",
+"es": {
+"t": "Marcas de corte",
+"s": "Líneas finas impresas en las esquinas de la página. Muestran por dónde se recorta el papel.",
+"e": "En inglés cotidiano: un «crop» es una planta que cultiva un agricultor.",
+"x": "Las marcas de corte muestran por dónde recortar el cartel."
+}
+},
+{
+"k": "Graphic Communication|Cross-section",
+"es": {
+"t": "Sección transversal",
+"s": "Una vista que muestra la forma interior de un objeto como si se hubiera cortado en línea recta.",
+"e": "En inglés cotidiano: un grupo típico de personas.",
+"x": "La sección transversal del tubo es un anillo."
+}
+},
+{
+"k": "Graphic Communication|Curved surface",
+"es": {
+"t": "Superficie curva",
+"s": "Una superficie que se curva con suavidad, como el lado de un cilindro.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El lado de una lata es una superficie curva."
+}
+},
+{
+"k": "Graphic Communication|Cut-away",
+"es": {
+"t": "Corte parcial (cut-away)",
+"s": "Un dibujo 3D en el que se quita una parte del exterior para mostrar las piezas interiores.",
+"e": "En inglés cotidiano: un «cut-away» es una escena que se muestra en una película.",
+"x": "El dibujo en corte parcial muestra el motor dentro de la carcasa."
+}
+},
+{
+"k": "Graphic Communication|Cutting plane",
+"es": {
+"t": "Plano de corte",
+"s": "Una superficie plana imaginaria que corta un objeto para hacer una vista en sección. Una línea del dibujo muestra dónde está.",
+"e": "En inglés cotidiano: un «plane» también es un avión.",
+"x": "El plano de corte A-A pasa por el medio del agujero."
+}
+},
+{
+"k": "Graphic Communication|Cylinder",
+"es": {
+"t": "Cilindro",
+"s": "Una forma 3D con dos extremos redondos iguales y un lado curvo.",
+"e": "Igual que en inglés cotidiano: una forma de tubo redondo.",
+"x": "Una lata es un cilindro."
+}
+},
+{
+"k": "Graphic Communication|Datum",
+"es": {
+"t": "Referencia (datum)",
+"s": "Un plano, eje o punto de referencia que se usa para colocar o construir las formas de un modelo.",
+"e": "En inglés cotidiano: un dato. Es el singular de «data».",
+"x": "Usa el plano frontal como referencia para el primer croquis."
+}
+},
+{
+"k": "Graphic Communication|Decal",
+"es": {
+"t": "Calcomanía (decal)",
+"s": "Una imagen colocada sobre la superficie de un modelo 3D, como una etiqueta o un logotipo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Coloca una calcomanía del logotipo en la parte delantera de la botella."
+}
+},
+{
+"k": "Graphic Communication|Densitometer bar",
+"es": {
+"t": "Barra de densitómetro",
+"s": "Una tira de bloques de color impresa fuera del área de corte. El impresor la mide para comprobar que la intensidad de la tinta es correcta.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La barra de densitómetro se recorta después de imprimir."
+}
+},
+{
+"k": "Graphic Communication|Depth",
+"es": {
+"t": "Profundidad",
+"s": "Una forma de hacer que una imagen plana parezca tener distancia, con cosas delante y cosas detrás.",
+"e": "En inglés cotidiano: lo profundo que es algo.",
+"x": "Una sombra paralela y las formas superpuestas añaden profundidad."
+}
+},
+{
+"k": "Graphic Communication|Depth of field (DoF)",
+"es": {
+"t": "Profundidad de campo (DoF)",
+"s": "Un efecto de una imagen en el que los objetos a una distancia se ven nítidos y los más cercanos o más lejanos se ven borrosos.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una profundidad de campo pequeña desenfoca el fondo."
+}
+},
+{
+"k": "Graphic Communication|Descender",
+"es": {
+"t": "Descendente",
+"s": "La parte de una letra minúscula que cuelga por debajo de la línea base, como en g, j, p, q e y.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La letra p tiene un descendente."
+}
+},
+{
+"k": "Graphic Communication|Design element",
+"es": {
+"t": "Elemento de diseño",
+"s": "Un componente básico de un diseño, como la línea, la forma, el volumen, el color, la textura o el espacio.",
+"e": "En inglés cotidiano: un «element» es una parte de algo.",
+"x": "La línea es un elemento de diseño."
+}
+},
+{
+"k": "Graphic Communication|Design principle",
+"es": {
+"t": "Principio de diseño",
+"s": "Una regla para organizar bien los elementos de diseño, como el equilibrio, la alineación, el contraste o la proximidad.",
+"e": "En inglés cotidiano: un «principle» es una creencia sobre lo que es correcto.",
+"x": "El equilibrio es un principio de diseño."
+}
+},
+{
+"k": "Graphic Communication|Desktop publishing",
+"es": {
+"t": "Autoedición",
+"s": "Usar un ordenador para crear una publicación completa, como un cartel o una revista, y prepararla para imprimirla.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Crea el folleto con un programa de autoedición."
+}
+},
+{
+"k": "Graphic Communication|Desktop publishing (DTP)",
+"es": {
+"t": "Autoedición (DTP)",
+"s": "Usar un ordenador para crear una publicación completa, como un cartel o una revista, y prepararla para imprimirla. DTP es la forma abreviada.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Produce el folleto con un programa de DTP."
+}
+},
+{
+"k": "Graphic Communication|Detail",
+"es": {
+"t": "Detalle",
+"s": "Un dibujo ampliado de una parte pequeña o compleja, como una unión.",
+"e": "En inglés cotidiano: un dato pequeño.",
+"x": "Un detalle muestra cómo se une el marco de la ventana a la pared."
+}
+},
+{
+"k": "Graphic Communication|Detail view",
+"es": {
+"t": "Vista de detalle",
+"s": "Una vista ampliada de una zona pequeña de un dibujo para que las características se vean con más claridad.",
+"e": "En inglés cotidiano: mirar de cerca algo pequeño.",
+"x": "La vista de detalle se dibuja a escala 5:1."
+}
+},
+{
+"k": "Graphic Communication|Device",
+"es": {
+"t": "Dispositivo",
+"s": "Una pieza de hardware como un escáner, una tableta gráfica, un trazador o una impresora 3D.",
+"e": "Igual que en inglés cotidiano: una máquina pequeña.",
+"x": "Una tableta gráfica es un dispositivo de entrada."
+}
+},
+{
+"k": "Graphic Communication|Diameter",
+"es": {
+"t": "Diámetro",
+"s": "La distancia en línea recta de un lado a otro de un círculo pasando por el centro.",
+"e": "Igual que en inglés cotidiano.",
+"x": "El diámetro del agujero es de 12 mm."
+}
+}
+]

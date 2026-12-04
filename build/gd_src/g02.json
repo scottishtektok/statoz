@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Front view",
+"term": "Front view",
+"simple": "Another name for the Elevation: the view looking straight at the front of an object. Use the word Elevation in your course.",
+"everyday": "Same as everyday English: the view of the front.",
+"example": "The front view is called the Elevation."
+},
+{
+"k": "Graphic Communication|Frustum",
+"term": "Frustum",
+"simple": "The part of a cone or pyramid that is left when the top is cut off by a plane parallel to the base.",
+"everyday": "Not an everyday word. It is said \"frus-tum\".",
+"example": "A lampshade is the shape of a frustum of a cone."
+},
+{
+"k": "Graphic Communication|Geometric tolerancing control frame",
+"term": "Geometric tolerancing control frame",
+"simple": "A divided box on a drawing. It shows the type of tolerance, the amount and the datum.",
+"everyday": "Not an everyday phrase.",
+"example": "The control frame shows a flatness tolerance of 0.1 mm."
+},
+{
+"k": "Graphic Communication|Geometrical Product Specification (GPS)",
+"term": "Geometrical Product Specification (GPS)",
+"simple": "An international set of rules for dimensions, limits, fits and tolerances on drawings.",
+"everyday": "Not an everyday phrase.",
+"example": "GPS explains how to show tolerances on a drawing."
+},
+{
+"k": "Graphic Communication|Gutter",
+"term": "Gutter",
+"simple": "The empty space between two columns of text on a page. It can also mean the space in the middle between two facing pages of a book.",
+"everyday": "In everyday English: the channel at the edge of a road or roof that carries rain water.",
+"example": "A newspaper page has three columns. The gap between each pair of columns is the gutter."
+},
+{
+"k": "Graphic Communication|Halftone",
+"term": "Halftone",
+"simple": "A way of printing a photograph using tiny dots of different sizes. Small dots look light and large dots look dark.",
+"everyday": "Not an everyday word.",
+"example": "The newspaper photograph is a halftone made of tiny dots."
+},
+{
+"k": "Graphic Communication|Hanging indent",
+"term": "Hanging indent",
+"simple": "The first line of a paragraph starts at the left margin. Every other line of the paragraph is indented.",
+"everyday": "Not an everyday phrase.",
+"example": "In a reference list, each entry has a hanging indent."
+},
+{
+"k": "Graphic Communication|Hatching",
+"term": "Hatching",
+"simple": "Thin lines drawn close together, usually at 45 degrees, on a section drawing. They show the material that the cutting plane has cut through.",
+"everyday": "In everyday English: a baby bird coming out of an egg.",
+"example": "On the section of a metal block, the material that the cutting plane has cut through is filled with 45 degree lines. These lines are the hatching."
+},
+{
+"k": "Graphic Communication|Hexagon across corners (A/C)",
+"term": "Hexagon across corners (A/C)",
+"simple": "The size of a hexagon measured from one corner to the opposite corner.",
+"everyday": "Not an everyday phrase.",
+"example": "The nut is 17 mm across flats and 19.6 mm across corners."
+},
+{
+"k": "Graphic Communication|Hexagon across flats (A/F)",
+"term": "Hexagon across flats (A/F)",
+"simple": "The size of a hexagon measured between two opposite flat sides. It is the size of the spanner.",
+"everyday": "Not an everyday phrase.",
+"example": "The nut is 17 mm across flats, so use a 17 mm spanner."
+},
+{
+"k": "Graphic Communication|Hole basis system",
+"term": "Hole basis system",
+"simple": "A system of fits where the hole size stays the same, for example H7, and the shaft size is changed.",
+"everyday": "Not an everyday phrase.",
+"example": "In the hole basis system, the hole is always H7."
+},
+{
+"k": "Graphic Communication|ICC profile",
+"term": "ICC profile",
+"simple": "A data file that describes the colours a device can show, such as a screen or a printer. It helps colours stay the same on different devices.",
+"everyday": "Not an everyday phrase.",
+"example": "Apply the printer's ICC profile to match the printed colours."
+},
+{
+"k": "Graphic Communication|Image based lighting (IBL)",
+"term": "Image based lighting (IBL)",
+"simple": "Lighting a 3D scene using a 360 degree photograph, so the model gets the colours and light of a real place.",
+"everyday": "Not an everyday phrase.",
+"example": "Use image based lighting so the car looks like it is outside."
+},
+{
+"k": "Graphic Communication|Imposition",
+"term": "Imposition",
+"simple": "Arranging pages on a large printing sheet so that, when the sheet is folded, the pages are in the correct order.",
+"everyday": "In everyday English: forcing a rule or a burden on someone.",
+"example": "Imposition places pages 1 and 8 on the same side of the sheet."
+},
+{
+"k": "Graphic Communication|Indent",
+"term": "Indent",
+"simple": "Starting a line of text further in from the left margin than the other lines.",
+"everyday": "In everyday English: to order goods, or a dent in a surface.",
+"example": "Indent the first line of each paragraph by 5 mm."
+},
+{
+"k": "Graphic Communication|Insert constraint",
+"term": "Insert constraint",
+"simple": "An assembly relationship that lines up the centre lines of two round parts and also brings their faces together.",
+"everyday": "In everyday English: to put one thing inside another.",
+"example": "An insert constraint puts the bolt into the hole and the head onto the surface."
+},
+{
+"k": "Graphic Communication|Interference fit",
+"term": "Interference fit",
+"simple": "A fit where the shaft is slightly bigger than the hole, so the parts are forced together and held tight.",
+"everyday": "In everyday English: interference means getting in the way.",
+"example": "A pin pressed into a tight hole is an interference fit."
+},
+{
+"k": "Graphic Communication|Interpenetration",
+"term": "Interpenetration",
+"simple": "When two 3D shapes pass into each other. The line where they meet is called the line of intersection. In your course, you usually say intersection.",
+"everyday": "Not an everyday word.",
+"example": "Two pipes that pass into each other make an intersection."
+},
+{
+"k": "Graphic Communication|Interrupted view",
+"term": "Interrupted view",
+"simple": "A view of a long part with the middle left out. Break lines show where it is shortened.",
+"everyday": "In everyday English: interrupted means stopped for a while.",
+"example": "The long shelf is drawn as an interrupted view."
+},
+{
+"k": "Graphic Communication|Isometric ellipse",
+"term": "Isometric ellipse",
+"simple": "A circle drawn in isometric. It looks like an ellipse and is built using a rhombus.",
+"everyday": "Not an everyday phrase.",
+"example": "The hole in the isometric view is drawn as an isometric ellipse."
+},
+{
+"k": "Graphic Communication|Kerning",
+"term": "Kerning",
+"simple": "Changing the space between just two letters that are next to each other. Some pairs, like A and V, look too far apart, so you move them closer.",
+"everyday": "Not an everyday word.",
+"example": "In the word AVOCADO the gap between A and V looks too big, so the designer uses kerning to move them closer."
+},
+{
+"k": "Graphic Communication|Kinematic simulation",
+"term": "Kinematic simulation",
+"simple": "A computer test of how the parts of a mechanism move. It checks whether any parts hit each other.",
+"everyday": "Not an everyday phrase.",
+"example": "The kinematic simulation shows that the arm hits the base."
+},
+{
+"k": "Graphic Communication|Knurling",
+"term": "Knurling",
+"simple": "A pattern of small ridges pressed into a round surface to make it easier to grip.",
+"everyday": "Not an everyday word. It is said \"nurling\".",
+"example": "The handle of the tool has knurling for grip."
+},
+{
+"k": "Graphic Communication|Leading",
+"term": "Leading",
+"simple": "The space between one line of text and the next line. More leading means a bigger gap between the lines, so long text is easier to read.",
+"everyday": "In everyday English: being in front, or being in charge. (In this subject it is said \"ledding\".)",
+"example": "The body text is 10 pt with 12 pt leading. This leaves a small, even gap between each line."
+},
+{
+"k": "Graphic Communication|Lintel",
+"term": "Lintel",
+"simple": "A beam above a window or door that carries the weight of the wall above.",
+"everyday": "Not an everyday word.",
+"example": "The steel lintel is above the window."
+},
+{
+"k": "Graphic Communication|Load / force application",
+"term": "Load / force application",
+"simple": "Setting the forces, pressures or weights on a model in FEA to copy real conditions.",
+"everyday": "Not an everyday phrase.",
+"example": "Apply a load of 200 N to the top face of the bracket."
+},
+{
+"k": "Graphic Communication|Loft",
+"term": "Loft",
+"simple": "A CAD feature that blends smoothly between two or more profiles on different planes.",
+"everyday": "In everyday English: a room under the roof of a house.",
+"example": "Loft between the circle and the square to make a funnel."
+},
+{
+"k": "Graphic Communication|Margin",
+"term": "Margin",
+"simple": "The empty space between the edge of the page and the content, such as text and pictures. It stops things being cut off or too close to the edge.",
+"everyday": "In everyday English: the difference between two numbers, or extra profit.",
+"example": "The page has a 15 mm margin on all four sides, so no text touches the edge."
+},
+{
+"k": "Graphic Communication|Mass",
+"term": "Mass",
+"simple": "The visual bulk of an item. A large or dark item has more mass on the page.",
+"everyday": "In everyday English: a large amount of something.",
+"example": "The large black shape has more mass than the small grey shape."
+},
+{
+"k": "Graphic Communication|Master page",
+"term": "Master page",
+"simple": "A page template that holds items repeated on other pages, such as page numbers, headers and guides.",
+"everyday": "In everyday English: \"master\" means a person in control, or an expert.",
+"example": "Put the folio and the running headline on the master page."
+}
+]

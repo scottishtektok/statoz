@@ -1,0 +1,240 @@
+## Graphic Communication|Reduction scale
+zh: 缩小比例 ¦ 把物体画得比实际尺寸小的比例，例如 1:50。 ¦  ¦ 1:50 的比例是缩小比例。
+pl: Skala pomniejszenia ¦ Skala pokazująca przedmiot mniejszy niż w rzeczywistości, na przykład 1:50. ¦  ¦ Skala 1:50 jest skalą pomniejszenia.
+ur: چھوٹا کرنے کا پیمانہ (Reduction scale) ¦ وہ پیمانہ جو چیز کو اصل سائز سے چھوٹا دکھاتا ہے، جیسے 1:50۔ ¦  ¦ 1:50 کا پیمانہ چھوٹا کرنے کا پیمانہ ہے۔
+ar: مقياس التصغير (Reduction scale) ¦ مقياس يُظهر الجسم أصغر من حجمه الحقيقي، مثل 1:50. ¦  ¦ المقياس 1:50 مقياس تصغير.
+uk: Масштаб зменшення ¦ Масштаб, що показує предмет меншим за реальний розмір, наприклад 1:50. ¦  ¦ Масштаб 1:50 — масштаб зменшення.
+## Graphic Communication|Reflection
+zh: 反射（倒影） ¦ 光从光亮表面弹回，让你看到周围的物体。 ¦ 日常英语中：镜子里的影像，或者认真的思考。 ¦ 窗户的倒影出现在金属表面上。
+pl: Odbicie (reflection) ¦ Światło odbijające się od błyszczącej powierzchni, tak że widać przedmioty wokół. ¦ W zwykłym angielskim: obraz w lustrze albo poważne zastanowienie się. ¦ Odbicie okna widać na powierzchni metalu.
+ur: انعکاس / عکس (Reflection) ¦ چمکدار سطح سے ٹکرا کر لوٹنے والی روشنی جس سے آس پاس کی چیزیں نظر آتی ہیں۔ ¦ عام انگریزی میں: آئینے میں تصویر، یا گہری سوچ۔ ¦ کھڑکی کا عکس دھات کی سطح پر ہے۔
+ar: الانعكاس (Reflection) ¦ ضوء يرتد عن سطح لامع فترى الأجسام المحيطة. ¦ في الإنجليزية اليومية: صورة في مرآة، أو تفكير جاد. ¦ انعكاس النافذة على سطح المعدن.
+uk: Відбиття (reflection) ¦ Світло, що відбивається від блискучої поверхні, так що видно навколишні предмети. ¦ У звичайній англійській: зображення в дзеркалі або серйозне роздумування. ¦ Відбиття вікна видно на поверхні металу.
+## Graphic Communication|Regular chamfer
+zh: 等边倒角 ¦ 标准的 45 度斜边，两边尺寸相同。 ¦  ¦ 在这条边上做 2 毫米的等边倒角。
+pl: Fazowanie równomierne ¦ Standardowa skośna krawędź pod kątem 45 stopni, o jednakowym rozmiarze po obu stronach. ¦  ¦ Na krawędzi zastosowano fazowanie równomierne 2 mm.
+ur: برابر چیمفر (Regular chamfer) ¦ معیاری 45 ڈگری کا ڈھلوان کنارہ جس کا سائز دونوں طرف برابر ہو۔ ¦  ¦ کنارے پر 2 ملی میٹر کا برابر چیمفر لگایا گیا ہے۔
+ar: شطفة منتظمة (Regular chamfer) ¦ حافة مائلة قياسية بزاوية 45 درجة لها الحجم نفسه على الجانبين. ¦  ¦ طُبّقت شطفة منتظمة 2 ملم على الحافة.
+uk: Рівна фаска ¦ Стандартне скошене ребро під 45 градусів, однакове з обох боків. ¦  ¦ До ребра застосовано рівну фаску 2 мм.
+## Graphic Communication|Regular fillet
+zh: 等半径圆角 ¦ 沿整条边半径都相同的圆边。 ¦ 日常英语中：一块去了骨的鱼肉或肉（鱼片）。 ¦ 等半径圆角的半径恒定为 4 毫米。
+pl: Zaokrąglenie równomierne ¦ Zaokrąglona krawędź o tym samym promieniu na całej długości. ¦ W zwykłym angielskim: kawałek ryby lub mięsa bez kości (filet). ¦ Zaokrąglenie równomierne ma stały promień 4 mm.
+ur: برابر فِلیٹ (Regular fillet) ¦ گول کیا ہوا کنارہ جس کا رداس پوری لمبائی میں ایک جیسا ہو۔ ¦ عام انگریزی میں: بغیر ہڈی کے مچھلی یا گوشت کا ٹکڑا۔ ¦ برابر فِلیٹ کا رداس مستقل 4 ملی میٹر ہے۔
+ar: تدوير منتظم (Regular fillet) ¦ حافة مستديرة بنصف القطر نفسه على طولها كله. ¦ في الإنجليزية اليومية: قطعة سمك أو لحم بلا عظم (شريحة). ¦ للتدوير المنتظم نصف قطر ثابت 4 ملم.
+uk: Рівне скруглення ¦ Заокруглене ребро з однаковим радіусом по всій довжині. ¦ У звичайній англійській: шматок риби чи м'яса без кісток (філе). ¦ Рівне скруглення має постійний радіус 4 мм.
+## Graphic Communication|Related orthographic views
+zh: 相关正投影视图 ¦ 两个或更多个相互对齐的视图，例如立面图、平面图和端面立面图。 ¦  ¦ 立面图和平面图是相关的正投影视图。
+pl: Powiązane widoki ortogonalne ¦ Dwa lub więcej widoków, takich jak elevation, plan i end elevation, ustawione względem siebie w jednej linii. ¦  ¦ Widok z przodu i plan są powiązanymi widokami ortogonalnymi.
+ur: متعلقہ آرتھوگرافک مناظر (Related orthographic views) ¦ دو یا زیادہ مناظر، جیسے ایلیویشن، پلان اور اینڈ ایلیویشن، جو ایک دوسرے کے ساتھ سیدھ میں ہوں۔ ¦  ¦ ایلیویشن اور پلان متعلقہ آرتھوگرافک مناظر ہیں۔
+ar: المناظر المتعامدة المترابطة (Related orthographic views) ¦ منظران أو أكثر، مثل المسقط الأمامي والأفقي والجانبي، متحاذية مع بعضها. ¦  ¦ المسقط الأمامي والمسقط الأفقي منظران متعامدان مترابطان.
+uk: Пов'язані ортогональні види ¦ Два чи більше види, наприклад вигляд спереду (elevation), план і вигляд збоку (end elevation), вирівняні один з одним. ¦  ¦ Вигляд спереду й план — пов'язані ортогональні види.
+## Graphic Communication|Remote working
+zh: 远程协作（远程工作） ¦ 在不同的地方，用云存储和在线沟通来完成一个项目。 ¦ 日常英语中：remote 可以指遥远。 ¦ 远程协作让两位设计师共享一个 CAD 文件。
+pl: Praca zdalna ¦ Praca nad projektem z innego miejsca, z użyciem chmury i komunikacji online. ¦ W zwykłym angielskim: „remote” może znaczyć daleki. ¦ Praca zdalna pozwala dwóm projektantom dzielić jeden plik CAD.
+ur: دور سے کام (Remote working) ¦ کسی دوسری جگہ سے منصوبے پر کام کرنا، کلاؤڈ اسٹوریج اور آن لائن رابطے کے ساتھ۔ ¦ عام انگریزی میں: remote کا مطلب دور بھی ہو سکتا ہے۔ ¦ دور سے کام دو ڈیزائنرز کو CAD فائل بانٹنے دیتا ہے۔
+ar: العمل عن بُعد (Remote working) ¦ العمل على مشروع من مكان مختلف باستخدام التخزين السحابي والتواصل عبر الإنترنت. ¦ في الإنجليزية اليومية: «remote» قد تعني بعيدًا. ¦ يتيح العمل عن بُعد لمصمّمَين مشاركة ملف CAD.
+uk: Дистанційна робота ¦ Робота над проєктом з іншого місця з використанням хмарного сховища й онлайн-спілкування. ¦ У звичайній англійській: remote може означати «далекий». ¦ Дистанційна робота дозволяє двом дизайнерам ділитися файлом CAD.
+## Graphic Communication|Render
+zh: 渲染 ¦ 计算机根据三维模型生成的逼真图片。程序添加颜色、材质、光线和阴影，使它看起来像照片。 ¦ 日常英语中：使某物变成某种状态，或者给墙抹水泥。 ¦ 设计师用木材质和窗光给椅子模型做渲染，展示给客户。
+pl: Render (wizualizacja) ¦ Realistyczny obraz tworzony przez komputer z modelu 3D. Program dodaje kolor, materiały, światło i cienie, aby wyglądał jak zdjęcie. ¦ W zwykłym angielskim: sprawić, że coś stanie się jakieś, albo otynkować ścianę cementem. ¦ Projektant renderuje model krzesła z materiałem drewna i światłem z okna, aby pokazać go klientowi.
+ur: رینڈر (Render) ¦ 3D ماڈل سے کمپیوٹر کی بنائی ہوئی حقیقت جیسی تصویر۔ پروگرام رنگ، مواد، روشنی اور سائے شامل کرتا ہے تاکہ یہ فوٹو جیسی لگے۔ ¦ عام انگریزی میں: کسی چیز کو کسی خاص حالت میں بدلنا، یا دیوار پر سیمنٹ کا پلستر کرنا۔ ¦ ڈیزائنر کلائنٹ کو دکھانے کے لیے کرسی کے ماڈل کو لکڑی کے مواد اور کھڑکی کی روشنی سے رینڈر کرتا ہے۔
+ar: التجسيم (Render) ¦ صورة واقعية ينتجها الحاسوب من نموذج ثلاثي الأبعاد. يضيف البرنامج اللون والمواد والضوء والظلال لتبدو كصورة فوتوغرافية. ¦ في الإنجليزية اليومية: جعل شيء يصبح على حال، أو تلبيس جدار بالإسمنت. ¦ يجسّم المصمم نموذج الكرسي بمادة الخشب وضوء النافذة ليعرضه على العميل.
+uk: Рендер ¦ Реалістичне зображення, створене комп'ютером із 3D-моделі. Програма додає колір, матеріали, світло й тіні, щоб воно виглядало як фото. ¦ У звичайній англійській: зробити щось якимось або оштукатурити стіну цементом. ¦ Дизайнер рендерить модель стільця з матеріалом дерева й світлом від вікна, щоб показати клієнту.
+## Graphic Communication|Rendering marker
+zh: 渲染马克笔 ¦ 一种专业笔，常为酒精性，用来画平滑的色彩和明暗层次。 ¦ 日常英语中：render 的意思是给予，或者给墙抹灰。 ¦ 用渲染马克笔给瓶子的侧面上色。
+pl: Marker do rysunku (rendering marker) ¦ Profesjonalny pisak, często na bazie alkoholu, do gładkich warstw koloru i tonu. ¦ W zwykłym angielskim: „render” znaczy dawać albo tynkować ścianę. ¦ Użyj markera do rysunku, aby pokolorować bok butelki.
+ur: رینڈرنگ مارکر (Rendering marker) ¦ پیشہ ورانہ قلم، اکثر الکحل پر مبنی، جو رنگ اور ٹون کی ہموار تہوں کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: render کا مطلب دینا، یا دیوار پر پلستر کرنا۔ ¦ بوتل کے پہلو میں رنگ بھرنے کے لیے رینڈرنگ مارکر استعمال کریں۔
+ar: قلم التلوين المهني (Rendering marker) ¦ قلم احترافي، غالبًا كحولي الأساس، لطبقات ناعمة من اللون والتدرج. ¦ في الإنجليزية اليومية: «render» تعني يعطي، أو يلبّس جدارًا. ¦ استخدم قلم تلوين مهنيًا لتلوين جانب الزجاجة.
+uk: Маркер для рендерингу ¦ Професійний маркер, часто на спиртовій основі, для гладких шарів кольору й тону. ¦ У звичайній англійській: render означає «давати» або «штукатурити стіну». ¦ Використайте маркер для рендерингу, щоб розфарбувати бік пляшки.
+## Graphic Communication|Repetitive strain injury (RSI)
+zh: 重复性劳损（RSI） ¦ 因为多次重复同一个动作（例如使用鼠标）而引起的手、手腕或手臂的疼痛或损伤。 ¦ 日常英语中：与日常含义相同：因重复动作引起的健康问题。 ¦ 定时休息，避免重复性劳损。
+pl: Uraz wynikający z powtarzalnych ruchów (RSI) ¦ Ból lub uszkodzenie dłoni, nadgarstków lub ramion spowodowane wielokrotnym wykonywaniem tego samego ruchu, na przykład używaniem myszy. ¦ Tak samo jak w zwykłym angielskim: problem zdrowotny wynikający z powtarzanych ruchów. ¦ Rób regularne przerwy, aby uniknąć RSI.
+ur: بار بار حرکت سے چوٹ (RSI) (Repetitive strain injury) ¦ ہاتھوں، کلائیوں یا بازوؤں میں درد یا نقصان جو ایک ہی حرکت بار بار کرنے سے ہو، مثلاً ماؤس استعمال کرنے سے۔ ¦ عام انگریزی میں: وہی مطلب: بار بار کی حرکت سے صحت کا مسئلہ۔ ¦ RSI سے بچنے کے لیے باقاعدگی سے وقفے لیں۔
+ar: إصابة الإجهاد المتكرر (RSI) (Repetitive strain injury) ¦ ألم أو تلف في اليدين أو المعصمين أو الذراعين ناتج عن تكرار الحركة نفسها مرات كثيرة، مثل استخدام الفأرة. ¦ في الإنجليزية اليومية: المعنى نفسه: مشكلة صحية من حركة متكررة. ¦ خذ فترات راحة منتظمة لتجنب إصابة الإجهاد المتكرر.
+uk: Травма від повторюваних рухів (RSI) ¦ Біль або ушкодження кистей, зап'ясть чи рук через багаторазове виконання того самого руху, наприклад користування мишею. ¦ У звичайній англійській: те саме: проблема зі здоров'ям від повторюваних рухів. ¦ Робіть регулярні перерви, щоб уникнути RSI.
+## Graphic Communication|Research
+zh: 调研 ¦ 查找关于用户、人体工程学、材料和类似图形的事实，帮助设计。 ¦ 日常英语中：与日常含义相同。 ¦ 调研显示用户喜欢大号字体。
+pl: Badania (research) ¦ Zbieranie faktów o użytkownikach, ergonomii, materiałach i podobnej grafice, aby pomóc w projekcie. ¦ Tak samo jak w zwykłym angielskim. ¦ Badania wykazały, że użytkownicy wolą duży druk.
+ur: تحقیق (Research) ¦ صارفین، ارگونومکس، مواد اور ملتی جلتی گرافکس کے بارے میں حقائق ڈھونڈنا تاکہ ڈیزائن میں مدد ملے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ تحقیق نے دکھایا کہ صارف بڑی تحریر پسند کرتے ہیں۔
+ar: البحث (Research) ¦ إيجاد حقائق عن المستخدمين وبيئة العمل والمواد ورسوم مشابهة لمساعدة التصميم. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ أظهر البحث أن المستخدمين يفضّلون الخط الكبير.
+uk: Дослідження (research) ¦ Пошук фактів про користувачів, ергономіку, матеріали й подібну графіку, щоб допомогти дизайну. ¦ У звичайній англійській: те саме. ¦ Дослідження показало, що користувачі віддають перевагу великому шрифту.
+## Graphic Communication|Resolution
+zh: 分辨率 ¦ 图像中细节的多少，用像素或每英寸像素数来衡量。 ¦ 日常英语中：一个决定，或者解决一个问题。 ¦ 高分辨率的图像打印出来很清晰。
+pl: Rozdzielczość ¦ Ilość szczegółów w obrazie. Mierzona w pikselach lub pikselach na cal. ¦ W zwykłym angielskim: decyzja albo rozwiązanie problemu. ¦ Obraz o wysokiej rozdzielczości po wydruku wygląda ostro.
+ur: ریزولوشن (Resolution) ¦ تصویر میں تفصیل کی مقدار۔ اسے پکسل یا پکسل فی انچ میں ناپا جاتا ہے۔ ¦ عام انگریزی میں: فیصلہ، یا مسئلہ حل کرنا۔ ¦ اعلیٰ ریزولوشن کی تصویر چھپنے پر تیز نظر آتی ہے۔
+ar: الدقة (Resolution) ¦ مقدار التفاصيل في الصورة. تُقاس بالبكسلات أو البكسل لكل بوصة. ¦ في الإنجليزية اليومية: قرار، أو حل مشكلة. ¦ تبدو الصورة عالية الدقة حادة عند طباعتها.
+uk: Роздільна здатність ¦ Кількість деталей у зображенні. Вимірюється в пікселях або пікселях на дюйм. ¦ У звичайній англійській: рішення або вирішення проблеми. ¦ Зображення з високою роздільною здатністю виглядає чітким під час друку.
+## Graphic Communication|Resolution independence
+zh: 分辨率无关性 ¦ 矢量图可以放大或缩小而不会出现马赛克方块的能力。 ¦  ¦ 标志是矢量图，所以具有分辨率无关性。
+pl: Niezależność od rozdzielczości ¦ Zdolność grafiki wektorowej do powiększania lub pomniejszania bez wyglądania „klockowato”. ¦  ¦ Logo jest niezależne od rozdzielczości, bo to grafika wektorowa.
+ur: ریزولوشن سے آزادی (Resolution independence) ¦ ویکٹر آرٹ ورک کی صلاحیت کہ اسے بغیر بلاک نما ہوئے بڑا یا چھوٹا کیا جا سکے۔ ¦  ¦ لوگو ریزولوشن سے آزاد ہے کیونکہ یہ ویکٹر گرافک ہے۔
+ar: الاستقلال عن الدقة (Resolution independence) ¦ قدرة الرسم المتجهي على أن يُكبَّر أو يُصغَّر دون أن يبدو مربعات. ¦  ¦ للشعار استقلال عن الدقة لأنه رسم متجهي.
+uk: Незалежність від роздільної здатності ¦ Здатність векторної графіки збільшуватися чи зменшуватися без блокового вигляду. ¦  ¦ Логотип незалежний від роздільної здатності, бо це векторна графіка.
+## Graphic Communication|Reversed type
+zh: 反白文字 ¦ 在深色背景上使用白色或浅色的字，而不是在浅色背景上用深色字。黑白互换。 ¦ 日常英语中：向后退。 ¦ 标题从黑色横幅中反白出来，所以字母是白色的。
+pl: Tekst negatywowy (reversed type) ¦ Tekst biały lub jasny na ciemnym tle zamiast ciemnego na jasnym. Biele i czernie zamieniają się miejscami. ¦ W zwykłym angielskim: „reversed” znaczy cofnięty. ¦ Tytuł jest wyświetlony negatywowo z czarnego paska, więc litery są białe.
+ur: الٹا ٹائپ (Reversed type) ¦ ٹائپ جو ہلکے پس منظر پر گہرے کی بجائے گہرے پس منظر پر سفید یا ہلکا ہو۔ سفید اور سیاہ بدل جاتے ہیں۔ ¦ عام انگریزی میں: پیچھے کی طرف جانا۔ ¦ عنوان کالے بینر میں الٹا (reversed out) ہے، اس لیے حروف سفید ہیں۔
+ar: النص المعكوس (Reversed type) ¦ نص أبيض أو فاتح على خلفية داكنة بدلًا من داكن على فاتح. يتبدل الأبيض والأسود. ¦ في الإنجليزية اليومية: الرجوع إلى الخلف. ¦ العنوان معكوس من اللافتة السوداء، لذا الحروف بيضاء.
+uk: Інвертований шрифт (reversed type) ¦ Білий чи світлий текст на темному тлі замість темного на світлому. Білий і чорний міняються місцями. ¦ У звичайній англійській: reversed означає «повернутий назад». ¦ Заголовок виведено інверсно з чорного банера, тому літери білі.
+## Graphic Communication|Review
+zh: 检查（审阅） ¦ 在工作过程中检查图纸或版面，找出错误，确认符合设计任务书。 ¦ 日常英语中：与日常含义相同：再看一遍。 ¦ 检查版面，确认设计任务书中的每一项都包括在内。
+pl: Przegląd (review) ¦ Sprawdzanie rysunku lub układu w trakcie pracy, aby znaleźć błędy i upewnić się, że spełniono założenia zadania (brief). ¦ Tak samo jak w zwykłym angielskim: spojrzeć jeszcze raz. ¦ Przejrzyj układ i sprawdź, czy uwzględniono każdy punkt zadania.
+ur: جائزہ لینا (Review) ¦ کام کے دوران ڈرائنگ یا لے آؤٹ کو جانچنا تاکہ غلطیاں ملیں اور ضرورت (brief) پوری ہونے کی تصدیق ہو۔ ¦ عام انگریزی میں: وہی مطلب: دوبارہ دیکھنا۔ ¦ لے آؤٹ کا جائزہ لیں اور دیکھیں کہ ضرورت (brief) کی ہر چیز شامل ہے۔
+ar: المراجعة (Review) ¦ فحص رسم أو تخطيط أثناء العمل لإيجاد الأخطاء والتأكد من تلبية المهمة (brief). ¦ في الإنجليزية اليومية: المعنى نفسه: النظر مرة أخرى. ¦ راجع التخطيط وتأكد من تضمين كل بند في المهمة.
+uk: Перегляд (review) ¦ Перевірка креслення чи макета під час роботи, щоб знайти помилки й переконатися, що завдання (brief) виконано. ¦ У звичайній англійській: те саме: подивитися ще раз. ¦ Перегляньте макет і перевірте, чи включено кожен пункт завдання.
+## Graphic Communication|Revolution feature
+zh: 旋转特征 ¦ 一种 CAD 特征，把轮廓绕轴线旋转，做成实体或曲面。 ¦ 日常英语中：不是常用短语。revolution 在日常中可指大变革或转一整圈。 ¦ 用旋转特征，从一个轮廓做出圆形的瓶子。
+pl: Operacja obrotu (revolution feature) ¦ Operacja CAD tworząca bryłę lub powierzchnię przez obracanie profilu wokół osi. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Revolution” to wielka zmiana albo pełny obrót. ¦ Użyj operacji obrotu, aby z profilu zrobić okrągłą butelkę.
+ur: ریوولوشن فیچر (Revolution feature) ¦ CAD کا فیچر جو پروفائل کو محور کے گرد گھما کر ٹھوس یا سطح بناتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ revolution کا مطلب بڑی تبدیلی یا پورا چکر بھی ہے۔ ¦ پروفائل سے گول بوتل بنانے کے لیے ریوولوشن فیچر استعمال کریں۔
+ar: ميزة الدوران (Revolution feature) ¦ ميزة في CAD تُنشأ بتدوير مقطع حول محور لتكوين جسم أو سطح. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «revolution» قد تعني تغييرًا كبيرًا أو دورة كاملة. ¦ استخدم ميزة الدوران لعمل زجاجة مستديرة من مقطع.
+uk: Елемент обертання (revolution feature) ¦ Елемент CAD, що створюється обертанням профілю навколо осі для утворення тіла чи поверхні. ¦ У звичайній англійській: це не поширена фраза. Revolution також означає велику зміну чи повний оберт. ¦ Використайте елемент обертання, щоб зробити круглу пляшку з профілю.
+## Graphic Communication|Revolve
+zh: 旋转（旋转成形） ¦ CAD 操作，把轮廓绕轴线旋转，做出三维形体。 ¦ 日常英语中：绕圈转动。 ¦ 把半个轮廓旋转 360 度，做成一只碗。
+pl: Obrót (revolve) ¦ Operacja CAD, która obraca profil wokół osi, tworząc bryłę 3D. ¦ W zwykłym angielskim: krążyć po okręgu. ¦ Obróć półprofil o 360 stopni, aby powstała miska.
+ur: ریوالو (Revolve) ¦ CAD کا عمل جو پروفائل کو محور کے گرد گھما کر 3D شکل بناتا ہے۔ ¦ عام انگریزی میں: دائرے میں گھومنا۔ ¦ پیالہ بنانے کے لیے آدھے پروفائل کو 360 ڈگری ریوالو کریں۔
+ar: تدوير حول محور (Revolve) ¦ عملية في CAD تدير مقطعًا حول محور لتكوين شكل ثلاثي الأبعاد. ¦ في الإنجليزية اليومية: الدوران في دائرة. ¦ دوّر نصف المقطع 360 درجة لعمل وعاء.
+uk: Обертання (revolve) ¦ Операція CAD, що обертає профіль навколо осі, створюючи 3D-форму. ¦ У звичайній англійській: рухатися по колу. ¦ Оберніть напівпрофіль на 360 градусів, щоб утворити миску.
+## Graphic Communication|Revolved section
+zh: 旋转剖面（重合剖面） ¦ 把剖切形状旋转 90 度到图纸平面上，画在视图上的剖面。 ¦ 日常英语中：revolve 的意思是转圈。 ¦ 旋转剖面显示辐条的形状。
+pl: Przekrój wyrwany obrócony (revolved section) ¦ Przekrój, w którym kształt przecięcia jest obrócony o 90 stopni do płaszczyzny rysunku i narysowany na widoku. ¦ W zwykłym angielskim: „revolve” znaczy obracać się. ¦ Przekrój obrócony pokazuje kształt szprychy.
+ur: گھمائی ہوئی تراش (Revolved section) ¦ ایسی تراش جس میں کٹی ہوئی شکل کو 90 ڈگری گھما کر ڈرائنگ کی سطح میں لایا جاتا ہے اور منظر پر ہی بنایا جاتا ہے۔ ¦ عام انگریزی میں: revolve کا مطلب گھومنا۔ ¦ گھمائی ہوئی تراش تیلی (spoke) کی شکل دکھاتی ہے۔
+ar: المقطع المدوَّر (Revolved section) ¦ مقطع يُدار فيه الشكل المقطوع 90 درجة إلى مستوى الرسم ويُرسم على المنظر. ¦ في الإنجليزية اليومية: «revolve» تعني يدور. ¦ يُظهر المقطع المدوَّر شكل الدعامة (spoke).
+uk: Накладений розріз (revolved section) ¦ Розріз, у якому форму перерізу повернуто на 90 градусів у площину креслення й накреслено на виді. ¦ У звичайній англійській: revolve означає «обертатися». ¦ Накладений розріз показує форму спиці.
+## Graphic Communication|Revolved surface
+zh: 旋转曲面 ¦ 把一条曲线绕轴线旋转得到的曲面。 ¦  ¦ 花瓶是旋转曲面。
+pl: Powierzchnia obrotowa ¦ Powierzchnia powstała przez obrót krzywej wokół osi. ¦  ¦ Wazon ma powierzchnię obrotową.
+ur: گھمائی ہوئی سطح (Revolved surface) ¦ وہ سطح جو منحنی کو محور کے گرد گھمانے سے بنے۔ ¦  ¦ گلدان کی سطح گھمائی ہوئی سطح ہے۔
+ar: سطح الدوران (Revolved surface) ¦ سطح تنشأ بتدوير منحنى حول محور. ¦  ¦ للمزهرية سطح دوران.
+uk: Поверхня обертання ¦ Поверхня, утворена обертанням кривої навколо осі. ¦  ¦ Ваза має поверхню обертання.
+## Graphic Communication|Right prism
+zh: 直棱柱 ¦ 侧面与上下底面成 90 度的棱柱。 ¦ 日常英语中：right 也可以表示正确。 ¦ 盒子是直棱柱。
+pl: Graniastosłup prosty ¦ Graniastosłup, którego ściany boczne są pod kątem 90 stopni do podstawy górnej i dolnej. ¦ W zwykłym angielskim: „right” może też znaczyć poprawny. ¦ Pudełko jest graniastosłupem prostym.
+ur: قائمہ منشور (Right prism) ¦ ایسا منشور جس کے پہلو اوپر اور نیچے کے رخوں سے 90 ڈگری پر ہوں۔ ¦ عام انگریزی میں: right کا مطلب درست بھی ہو سکتا ہے۔ ¦ ڈبہ قائمہ منشور ہے۔
+ar: المنشور القائم (Right prism) ¦ منشور تكون جوانبه بزاوية 90 درجة على وجهيه العلوي والسفلي. ¦ في الإنجليزية اليومية: «right» قد تعني أيضًا صحيح. ¦ الصندوق منشور قائم.
+uk: Пряма призма ¦ Призма, бічні грані якої перпендикулярні (90 градусів) до верхньої й нижньої основ. ¦ У звичайній англійській: right може означати також «правильний». ¦ Коробка — пряма призма.
+## Graphic Communication|Risk
+zh: 风险 ¦ 一个危险源造成伤害的可能性有多大，以及伤害会有多严重。 ¦ 日常英语中：与日常含义相同：发生坏事的可能。 ¦ 被电线绊倒的风险很高。
+pl: Ryzyko ¦ Jak prawdopodobne jest, że zagrożenie spowoduje szkodę, i jak poważna byłaby ta szkoda. ¦ Tak samo jak w zwykłym angielskim: szansa na coś złego. ¦ Ryzyko potknięcia się o kabel jest wysokie.
+ur: خطرے کا امکان (Risk) ¦ کتنا امکان ہے کہ کوئی خطرہ (hazard) نقصان پہنچائے، اور وہ نقصان کتنا سنگین ہوگا۔ ¦ عام انگریزی میں: وہی مطلب: کسی بری چیز کا امکان۔ ¦ تار سے ٹھوکر لگنے کا خطرہ زیادہ ہے۔
+ar: الخطر المحتمل (Risk) ¦ مدى احتمال أن يسبب مصدر خطر (hazard) ضررًا، ومدى جسامة الضرر. ¦ في الإنجليزية اليومية: المعنى نفسه: احتمال حدوث شيء سيئ. ¦ خطر التعثر بالسلك مرتفع.
+uk: Ризик ¦ Наскільки ймовірно, що небезпека (hazard) завдасть шкоди, і наскільки серйозною буде шкода. ¦ У звичайній англійській: те саме: ймовірність чогось поганого. ¦ Ризик перечепитися об кабель високий.
+## Graphic Communication|Risk assessment
+zh: 风险评估 ¦ 在开始工作前找出危险源，判断风险有多大，并决定如何降低它。 ¦  ¦ 风险评估规定切割时要戴护目镜。
+pl: Ocena ryzyka ¦ Szukanie zagrożeń, ocenianie wielkości ryzyka i decydowanie, jak je zmniejszyć, przed rozpoczęciem pracy. ¦  ¦ Ocena ryzyka mówi, że podczas cięcia trzeba nosić gogle.
+ur: خطرے کا جائزہ (Risk assessment) ¦ کام شروع کرنے سے پہلے خطرات تلاش کرنا، خطرے کی شدت طے کرنا اور اسے کم کرنے کا طریقہ سوچنا۔ ¦  ¦ خطرے کے جائزے میں لکھا ہے کہ کاٹتے وقت چشمے پہنیں۔
+ar: تقييم المخاطر (Risk assessment) ¦ البحث عن مصادر الخطر وتحديد حجم الخطر وتقرير كيفية تقليله قبل بدء العمل. ¦  ¦ ينص تقييم المخاطر على ارتداء نظارات واقية عند القص.
+uk: Оцінка ризиків ¦ Пошук небезпек, визначення розміру ризику й вирішення, як його зменшити, перед початком роботи. ¦  ¦ Оцінка ризиків вимагає носити захисні окуляри під час різання.
+## Graphic Communication|Rotate
+zh: 旋转 ¦ 把物体、模型或视图绕中心点或轴线转过一个角度。 ¦ 日常英语中：与日常含义相同：转动。 ¦ 把图形旋转 90 度。
+pl: Obróć (rotate) ¦ Obrócić obiekt, model lub widok wokół punktu środkowego lub osi o pewien kąt. ¦ Tak samo jak w zwykłym angielskim: obrócić się. ¦ Obróć kształt o 90 stopni.
+ur: گھمانا / روٹیٹ (Rotate) ¦ کسی چیز، ماڈل یا منظر کو مرکزی نقطے یا محور کے گرد کسی زاویے سے گھمانا۔ ¦ عام انگریزی میں: وہی مطلب: گھومنا۔ ¦ شکل کو 90 ڈگری گھمائیں۔
+ar: تدوير (Rotate) ¦ إدارة جسم أو نموذج أو منظر حول نقطة مركزية أو محور بزاوية. ¦ في الإنجليزية اليومية: المعنى نفسه: يدور. ¦ دوّر الشكل 90 درجة.
+uk: Повернути (rotate) ¦ Повернути об'єкт, модель чи вигляд навколо центральної точки або осі на певний кут. ¦ У звичайній англійській: те саме: обертатися. ¦ Поверніть форму на 90 градусів.
+## Graphic Communication|Ruled surface
+zh: 直纹曲面 ¦ 用直线连接两条曲线或两条边上对应的点所形成的曲面。 ¦ 日常英语中：不是常用短语。这里的 “ruled” 不是指用尺子画线。 ¦ 直纹曲面用直线把上面的曲线和下面的曲线连起来。
+pl: Powierzchnia prostokreślna (ruled surface) ¦ Powierzchnia utworzona z prostych linii łączących odpowiadające sobie punkty na dwóch krzywych lub krawędziach. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. „Ruled” nie oznacza tu linii poprowadzonych linijką. ¦ Powierzchnia prostokreślna łączy górną i dolną krzywą prostymi liniami.
+ur: رولڈ سرفیس / سیدھی لکیروں والی سطح (Ruled surface) ¦ وہ سطح جو دو منحنیوں یا کناروں کے ملتے جلتے نقطوں کو سیدھی لکیروں سے جوڑنے سے بنے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ یہاں "ruled" کا مطلب فٹے سے لکیر کھینچنا نہیں ہے۔ ¦ رولڈ سرفیس اوپر کے منحنی کو نیچے کے منحنی سے سیدھی لکیروں سے جوڑتی ہے۔
+ar: السطح المسطَّر (Ruled surface) ¦ سطح تنشأ من خطوط مستقيمة تصل النقاط المتناظرة على منحنيين أو حافتين. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. «ruled» هنا لا تعني مرسومًا بمسطرة. ¦ يصل السطح المسطَّر المنحنى العلوي بالمنحنى السفلي بخطوط مستقيمة.
+uk: Лінійчата поверхня (ruled surface) ¦ Поверхня, утворена прямими лініями, що з'єднують відповідні точки на двох кривих чи ребрах. ¦ У звичайній англійській: це не поширена фраза. «Ruled» тут не означає «проведений лінійкою». ¦ Лінійчата поверхня з'єднує верхню криву з нижньою прямими лініями.
+## Graphic Communication|Ruler
+zh: 直尺 ¦ 一种笔直的测量工具，标有毫米刻度，用来测量长度和画直线。 ¦ 日常英语中：国王或女王（统治者）。 ¦ 用直尺测量这条线。
+pl: Linijka ¦ Prosty przyrząd pomiarowy ze skalą w milimetrach, do mierzenia długości i rysowania prostych linii. ¦ W zwykłym angielskim: król lub królowa (władca). ¦ Zmierz linię linijką.
+ur: فٹا / رولر (Ruler) ¦ سیدھا ناپنے کا اوزار جس پر ملی میٹر کے نشان ہوتے ہیں، لمبائی ناپنے اور سیدھی لکیر کھینچنے کے لیے۔ ¦ عام انگریزی میں: بادشاہ یا ملکہ (حکمران)۔ ¦ لکیر ناپنے کے لیے فٹا استعمال کریں۔
+ar: المسطرة (Ruler) ¦ أداة قياس مستقيمة مدرَّجة بالملليمترات تُستخدم لقياس الأطوال ورسم خطوط مستقيمة. ¦ في الإنجليزية اليومية: ملك أو ملكة (حاكم). ¦ استخدم المسطرة لقياس الخط.
+uk: Лінійка ¦ Прямий вимірювальний інструмент із позначками в міліметрах для вимірювання довжин і проведення прямих ліній. ¦ У звичайній англійській: король чи королева (правитель). ¦ Виміряйте лінію лінійкою.
+## Graphic Communication|Running headline
+zh: 书眉（页眉标题） ¦ 在每一页（或每隔一页）的上页边距重复出现的一行文字。 ¦  ¦ 书眉在每一页顶部显示书名。
+pl: Żywa pagina (running headline) ¦ Wiersz tekstu powtarzany w górnym marginesie każdej strony lub co drugiej strony. ¦  ¦ Żywa pagina pokazuje tytuł książki u góry każdej strony.
+ur: رننگ ہیڈلائن (Running headline) ¦ ٹائپ کی لکیر جو ہر صفحے یا ہر دوسرے صفحے کے اوپر حاشیے میں دہرائی جاتی ہے۔ ¦  ¦ رننگ ہیڈلائن ہر صفحے کے اوپر کتاب کا نام دکھاتی ہے۔
+ar: العنوان الجاري (Running headline) ¦ سطر نص تتكرر في الهامش العلوي لكل صفحة أو لكل صفحة ثانية. ¦  ¦ يُظهر العنوان الجاري اسم الكتاب أعلى كل صفحة.
+uk: Колонтитул із назвою (running headline) ¦ Рядок тексту, що повторюється у верхньому полі кожної сторінки або кожної другої сторінки. ¦  ¦ Колонтитул показує назву книжки вгорі кожної сторінки.
+## Graphic Communication|STEP
+zh: STEP（三维模型交换格式） ¦ 一种中性文件类型，用来在不同 CAD 系统之间传递三维产品模型。 ¦ 日常英语中：脚的一个动作，或者过程中的一个阶段（步骤）。 ¦ 把模型存成 STEP 文件，发给制造商。
+pl: STEP ¦ Neutralny typ pliku do przenoszenia modeli 3D produktów między różnymi systemami CAD. ¦ W zwykłym angielskim: krok nogą albo jeden etap procesu. ¦ Zapisz model jako plik STEP, aby wysłać go producentowi.
+ur: STEP (3D ماڈل کا تبادلہ فائل فارمیٹ) ¦ غیر جانبدار فائل کی قسم جو 3D مصنوعاتی ماڈلوں کو مختلف CAD نظاموں کے درمیان منتقل کرتی ہے۔ ¦ عام انگریزی میں: پاؤں کی حرکت (قدم)، یا کسی عمل کا ایک مرحلہ۔ ¦ ماڈل کو STEP فائل کے طور پر محفوظ کر کے بنانے والے کو بھیجیں۔
+ar: STEP (صيغة تبادل نماذج ثلاثية الأبعاد) ¦ نوع ملف محايد لنقل نماذج المنتجات ثلاثية الأبعاد بين أنظمة CAD المختلفة. ¦ في الإنجليزية اليومية: خطوة بالقدم، أو مرحلة في عملية. ¦ احفظ النموذج كملف STEP لإرساله إلى المصنّع.
+uk: STEP (формат обміну 3D-моделями) ¦ Нейтральний тип файлу для перенесення 3D-моделей виробів між різними системами CAD. ¦ У звичайній англійській: крок ногою або один етап процесу. ¦ Збережіть модель як файл STEP, щоб надіслати виробнику.
+## Graphic Communication|SVG
+zh: SVG（矢量图格式） ¦ 一种矢量文件类型（.svg）。在任何尺寸下都保持清晰，用于网站和激光切割机。 ¦ 日常英语中：不是常用词，要逐个字母读出来。 ¦ 把标志存成 SVG，放大时不会损失质量。
+pl: SVG ¦ Wektorowy typ pliku (.svg). Pozostaje ostry w każdym rozmiarze; używany na stronach internetowych i wycinarkach laserowych. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Wymawia się każdą literę osobno. ¦ Zapisz logo jako SVG, aby można je było powiększać bez utraty jakości.
+ur: SVG (ویکٹر فائل فارمیٹ) ¦ ویکٹر فائل کی قسم (.svg)۔ یہ ہر سائز پر تیز رہتی ہے اور ویب سائٹس اور لیزر کٹروں پر استعمال ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے ہر حرف الگ الگ بول کر پڑھا جاتا ہے۔ ¦ لوگو کو SVG کے طور پر محفوظ کریں تاکہ بڑا کرنے پر معیار نہ گھٹے۔
+ar: SVG (صيغة رسم متجهي) ¦ نوع ملف متجهي (.svg). يبقى حادًا بأي حجم ويُستخدم في المواقع الإلكترونية وقاطعات الليزر. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق بذكر كل حرف على حدة. ¦ احفظ الشعار بصيغة SVG ليمكن تكبيره دون فقدان الجودة.
+uk: SVG (векторний формат) ¦ Векторний тип файлу (.svg). Залишається чітким у будь-якому розмірі й використовується на сайтах і лазерних різаках. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється кожна літера окремо. ¦ Збережіть логотип як SVG, щоб його можна було збільшувати без втрати якості.
+## Graphic Communication|Safe working
+zh: 安全作业 ¦ 在工作室或车间里遵守安全规则，避免事故或受伤。 ¦ 日常英语中：与日常含义相同。 ¦ 安全作业包括调整座椅和让眼睛离开屏幕休息。
+pl: Bezpieczna praca ¦ Przestrzeganie zasad bezpieczeństwa w pracowni lub warsztacie, aby uniknąć wypadków lub urazów. ¦ Tak samo jak w zwykłym angielskim. ¦ Bezpieczna praca obejmuje ustawienie krzesła i przerwy od ekranu.
+ur: محفوظ کام (Safe working) ¦ اسٹوڈیو یا ورکشاپ میں حفاظتی قواعد پر عمل کرنا تاکہ حادثے یا چوٹ سے بچا جائے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ محفوظ کام میں اپنی کرسی ٹھیک کرنا اور اسکرین سے وقفے لینا شامل ہیں۔
+ar: العمل الآمن (Safe working) ¦ اتباع قواعد السلامة في الاستوديو أو الورشة لتجنب الحوادث أو الإصابات. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ يشمل العمل الآمن ضبط المقعد وأخذ فترات راحة من الشاشة.
+uk: Безпечна робота ¦ Дотримання правил безпеки в студії чи майстерні, щоб уникнути нещасних випадків і травм. ¦ У звичайній англійській: те саме. ¦ Безпечна робота включає регулювання сидіння й перерви від екрана.
+## Graphic Communication|Safe working practice
+zh: 安全作业规范 ¦ 安全的做法，例如调整显示器高度、休息，以及切割时使用安全直尺。 ¦ 日常英语中：与日常含义相同。 ¦ 在切割垫上裁纸，遵守安全作业规范。
+pl: Bezpieczna praktyka pracy ¦ Rutynowe zasady bezpieczeństwa, takie jak ustawienie wysokości monitora, przerwy i używanie linijki zabezpieczającej przy cięciu. ¦ Tak samo jak w zwykłym angielskim. ¦ Tnij papier na macie, zgodnie z bezpieczną praktyką pracy.
+ur: محفوظ کام کا طریقہ (Safe working practice) ¦ حفاظتی معمولات، جیسے مانیٹر کی اونچائی ٹھیک کرنا، وقفے لینا اور کاٹتے وقت حفاظتی فٹا استعمال کرنا۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ محفوظ کام کے طریقے پر چلنے کے لیے کاغذ کٹنگ میٹ پر کاٹیں۔
+ar: ممارسة العمل الآمن (Safe working practice) ¦ روتينات السلامة، مثل ضبط ارتفاع الشاشة وأخذ فترات راحة واستخدام مسطرة أمان عند القص. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ اقطع الورق على لوح قص لاتباع ممارسة العمل الآمن.
+uk: Безпечна практика роботи ¦ Звичні правила безпеки, як-от регулювання висоти монітора, перерви й використання захисної лінійки під час різання. ¦ У звичайній англійській: те саме. ¦ Ріжте папір на килимку, дотримуючись безпечної практики роботи.
+## Graphic Communication|Sans serif
+zh: 无衬线体 ¦ 没有衬线的字体，字母的末端是平直的。Arial 和 Helvetica 都是无衬线字体。 ¦ 日常英语中：在法语中，“sans” 的意思是“没有”。 ¦ 标题用无衬线字体，因为它清晰而简洁。
+pl: Bezszeryfowy (sans serif) ¦ Krój pisma bez szeryfów, więc zakończenia liter są proste. Arial i Helvetica to kroje bezszeryfowe. ¦ W zwykłym angielskim: po francusku „sans” znaczy „bez”. ¦ Użyj kroju bezszeryfowego do tytułu, bo jest czytelny i prosty.
+ur: سینز سیرف (Sans serif) ¦ ایسا ٹائپ جس میں سیرف (حروف کے سروں پر چھوٹی لکیریں) نہ ہوں، اس لیے حروف کے سرے سادہ ہوتے ہیں۔ Arial اور Helvetica سینز سیرف ہیں۔ ¦ عام انگریزی میں: فرانسیسی میں "sans" کا مطلب "بغیر" ہے۔ ¦ عنوان کے لیے سینز سیرف ٹائپ فیس استعمال کریں کیونکہ یہ واضح اور سادہ ہے۔
+ar: خط بلا زوائد (Sans serif) ¦ خط بلا زوائد (serifs)، فتكون نهايات الحروف بسيطة. Arial وHelvetica من الخطوط بلا زوائد. ¦ في الإنجليزية اليومية: في الفرنسية «sans» تعني «بدون». ¦ استخدم خطًا بلا زوائد للعنوان لأنه واضح وبسيط.
+uk: Рубаний шрифт (sans serif) ¦ Шрифт без засічок, тож кінці літер прості. Arial і Helvetica — рубані гарнітури. ¦ У звичайній англійській: французькою «sans» означає «без». ¦ Використайте рубаний шрифт для заголовка, бо він чіткий і простий.
+## Graphic Communication|Sans serif font
+zh: 无衬线字体 ¦ 没有衬线的字体，字母的末端是平直的。Arial 是无衬线字体。 ¦ 日常英语中：在法语中，“sans” 的意思是“没有”。 ¦ 标题使用无衬线字体。
+pl: Czcionka bezszeryfowa ¦ Czcionka bez szeryfów, więc zakończenia liter są proste. Arial jest czcionką bezszeryfową. ¦ W zwykłym angielskim: po francusku „sans” znaczy „bez”. ¦ Użyj czcionki bezszeryfowej do nagłówka.
+ur: سینز سیرف فونٹ (Sans serif font) ¦ ایسا فونٹ جس میں سیرف نہ ہوں، اس لیے حروف کے سرے سادہ ہوتے ہیں۔ Arial سینز سیرف فونٹ ہے۔ ¦ عام انگریزی میں: فرانسیسی میں "sans" کا مطلب "بغیر" ہے۔ ¦ سرخی کے لیے سینز سیرف فونٹ استعمال کریں۔
+ar: الخط بلا زوائد (Sans serif font) ¦ خط بلا زوائد (serifs)، فتكون نهايات الحروف بسيطة. Arial خط بلا زوائد. ¦ في الإنجليزية اليومية: في الفرنسية «sans» تعني «بدون». ¦ استخدم خطًا بلا زوائد للعنوان.
+uk: Рубаний шрифт (font) ¦ Шрифт без засічок, тож кінці літер прості. Arial — рубаний шрифт. ¦ У звичайній англійській: французькою «sans» означає «без». ¦ Використайте рубаний шрифт для заголовка.
+## Graphic Communication|Sans serif type
+zh: 无衬线体字型 ¦ 没有衬线的字型，字母的末端是平直的。Arial 和 Helvetica 都是无衬线字体。 ¦ 日常英语中：在法语中，“sans” 的意思是“没有”。 ¦ 无衬线字型在屏幕上容易阅读。
+pl: Pismo bezszeryfowe ¦ Pismo bez szeryfów, więc zakończenia liter są proste. Arial i Helvetica to kroje bezszeryfowe. ¦ W zwykłym angielskim: po francusku „sans” znaczy „bez”. ¦ Pismo bezszeryfowe łatwo się czyta na ekranie.
+ur: سینز سیرف ٹائپ (Sans serif type) ¦ ایسا ٹائپ جس میں سیرف نہ ہوں، اس لیے حروف کے سرے سادہ ہوتے ہیں۔ Arial اور Helvetica سینز سیرف ٹائپ فیس ہیں۔ ¦ عام انگریزی میں: فرانسیسی میں "sans" کا مطلب "بغیر" ہے۔ ¦ سینز سیرف ٹائپ اسکرین پر پڑھنے میں آسان ہے۔
+ar: الحروف بلا زوائد (Sans serif type) ¦ حروف بلا زوائد (serifs)، فتكون نهايات الحروف بسيطة. Arial وHelvetica من الخطوط بلا زوائد. ¦ في الإنجليزية اليومية: في الفرنسية «sans» تعني «بدون». ¦ الحروف بلا زوائد سهلة القراءة على الشاشة.
+uk: Рубаний шрифт (type) ¦ Шрифт без засічок, тож кінці літер прості. Arial і Helvetica — рубані гарнітури. ¦ У звичайній англійській: французькою «sans» означає «без». ¦ Рубаний шрифт легко читати на екрані.
+## Graphic Communication|Saturation
+zh: 饱和度 ¦ 颜色有多浓、多鲜艳。高饱和度的颜色鲜艳而纯；低饱和度的颜色看起来暗淡发灰。 ¦ 日常英语中：完全湿透。 ¦ 红色交通标志的饱和度高，褪色的红砖饱和度低。
+pl: Nasycenie (saturation) ¦ Jak intensywny i żywy jest kolor. Kolor o wysokim nasyceniu jest żywy i czysty. Kolor o niskim nasyceniu wygląda blado i szaro. ¦ W zwykłym angielskim: kompletnie przemoczony. ¦ Czerwony znak drogowy ma wysokie nasycenie. Wyblakła czerwona cegła ma niskie nasycenie.
+ur: سیچوریشن / رنگ کی شدت (Saturation) ¦ رنگ کتنا گہرا اور چمکدار ہے۔ زیادہ سیچوریشن والا رنگ شوخ اور خالص ہوتا ہے۔ کم سیچوریشن والا رنگ پھیکا اور سرمئی لگتا ہے۔ ¦ عام انگریزی میں: پوری طرح بھیگا ہوا۔ ¦ سرخ ٹریفک نشان کی سیچوریشن زیادہ ہے۔ مٹی ہوئی سرخ اینٹ کی سیچوریشن کم ہے۔
+ar: التشبّع (Saturation) ¦ مدى قوة اللون وسطوعه. اللون عالي التشبّع زاهٍ ونقي، ومنخفض التشبّع يبدو باهتًا ورماديًا. ¦ في الإنجليزية اليومية: مبلَّل تمامًا. ¦ لافتة المرور الحمراء عالية التشبّع. الطوب الأحمر الباهت منخفض التشبّع.
+uk: Насиченість ¦ Наскільки сильний і яскравий колір. Колір із високою насиченістю соковитий і чистий. Колір із низькою насиченістю виглядає тьмяним і сірим. ¦ У звичайній англійській: цілком мокрий. ¦ Червоний дорожній знак має високу насиченість. Вицвіла червона цегла має низьку насиченість.
+## Graphic Communication|Scale rule
+zh: 比例尺（三棱尺） ¦ 一种特殊的尺，带有多种比例，例如 1:20 或 1:50，让你按这些比例测量图纸。 ¦ 日常英语中：scale 也可以指鱼的鳞片。 ¦ 用比例尺按 1:50 测量平面图。
+pl: Podziałka (scale rule) ¦ Specjalna linijka z kilkoma skalami, na przykład 1:20 lub 1:50, aby mierzyć rysunki w tych skalach. ¦ W zwykłym angielskim: „scale” to też łuska ryby. ¦ Użyj podziałki, aby zmierzyć plan w skali 1:50.
+ur: اسکیل رول / پیمانہ فٹا (Scale rule) ¦ خاص فٹا جس پر کئی پیمانے ہوتے ہیں، جیسے 1:20 یا 1:50، تاکہ آپ ان پیمانوں پر ڈرائنگ ناپ سکیں۔ ¦ عام انگریزی میں: scale مچھلی کی کھال کا چھلکا (فلس) بھی ہوتا ہے۔ ¦ پلان کو 1:50 پر ناپنے کے لیے اسکیل رول استعمال کریں۔
+ar: مسطرة المقياس (Scale rule) ¦ مسطرة خاصة بعدة مقاييس، مثل 1:20 أو 1:50، لقياس الرسوم بتلك المقاييس. ¦ في الإنجليزية اليومية: «scale» قد تعني أيضًا حرشفة السمكة. ¦ استخدم مسطرة المقياس لقياس المسقط الأفقي بمقياس 1:50.
+uk: Масштабна лінійка ¦ Спеціальна лінійка з кількома масштабами, наприклад 1:20 чи 1:50, щоб вимірювати креслення в цих масштабах. ¦ У звичайній англійській: scale — також луска риби. ¦ Використайте масштабну лінійку, щоб виміряти план у масштабі 1:50.
+## Graphic Communication|Scanner
+zh: 扫描仪 ¦ 把纸质图纸、草图或照片变成数字文件的设备。 ¦ 日常英语中：与日常含义相同。 ¦ 用扫描仪把手绘图放进计算机。
+pl: Skaner ¦ Urządzenie zamieniające rysunek na papierze, szkic lub zdjęcie w plik cyfrowy. ¦ Tak samo jak w zwykłym angielskim. ¦ Użyj skanera, aby wprowadzić rysunek odręczny do komputera.
+ur: اسکینر (Scanner) ¦ وہ آلہ جو کاغذ کی ڈرائنگ، خاکے یا تصویر کو ڈیجیٹل فائل بنا دیتا ہے۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ ہاتھ کی ڈرائنگ کو کمپیوٹر میں لانے کے لیے اسکینر استعمال کریں۔
+ar: الماسح الضوئي (Scanner) ¦ جهاز يحوّل رسمًا أو تخطيطًا أو صورة ورقية إلى ملف رقمي. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ استخدم الماسح الضوئي لإدخال الرسم اليدوي إلى الحاسوب.
+uk: Сканер ¦ Пристрій, що перетворює паперове креслення, ескіз чи фотографію на цифровий файл. ¦ У звичайній англійській: те саме. ¦ Використайте сканер, щоб ввести малюнок від руки в комп'ютер.
+## Graphic Communication|Scene
+zh: 场景 ¦ 为渲染搭好的完整三维环境，包括模型、地面、背景、材质、灯光和摄像机。 ¦ 日常英语中：电影或戏剧的一段，或者事情发生的地方。 ¦ 把模型放在白色纯色背景的场景里。
+pl: Scena (scene) ¦ Kompletne ustawienie 3D do renderu: model, podłoże, tło, materiały, światła i kamera. ¦ W zwykłym angielskim: fragment filmu lub sztuki albo miejsce zdarzenia. ¦ Umieść model w scenie z jednolitym białym tłem.
+ur: منظر / سین (Scene) ¦ رینڈر کے لیے مکمل 3D ترتیب، جس میں ماڈل، زمین، پس منظر، مواد، روشنیاں اور کیمرا ہوتے ہیں۔ ¦ عام انگریزی میں: فلم یا ڈرامے کا حصہ، یا وہ جگہ جہاں کچھ ہوا۔ ¦ ماڈل کو سادہ سفید پس منظر والے سین میں رکھیں۔
+ar: المشهد (Scene) ¦ الإعداد الثلاثي الأبعاد الكامل للتجسيم، مع النموذج والأرضية والخلفية والمواد والأضواء والكاميرا. ¦ في الإنجليزية اليومية: جزء من فيلم أو مسرحية، أو مكان حدث فيه شيء. ¦ ضع النموذج في مشهد بخلفية بيضاء سادة.
+uk: Сцена (scene) ¦ Повне 3D-налаштування для рендера: модель, земля, тло, матеріали, світло й камера. ¦ У звичайній англійській: частина фільму чи п'єси або місце, де щось сталося. ¦ Помістіть модель у сцену з простим білим тлом.
+## Graphic Communication|Script font
+zh: 手写体字体 ¦ 看起来像连笔手写的字体。 ¦ 日常英语中：剧本或电影的文字（脚本）。 ¦ 请柬上的手写体字体显得优雅，但长段落很难读。
+pl: Czcionka kaligraficzna (script font) ¦ Czcionka wyglądająca jak pismo odręczne łączone. ¦ W zwykłym angielskim: tekst sztuki lub filmu (scenariusz). ¦ Czcionka kaligraficzna na zaproszeniu wygląda elegancko, ale w długich akapitach jest trudna do czytania.
+ur: اسکرپٹ فونٹ (Script font) ¦ ایسا فونٹ جو جڑی ہوئی ہاتھ کی لکھائی جیسا لگے۔ ¦ عام انگریزی میں: ڈرامے یا فلم کے لکھے ہوئے الفاظ (اسکرپٹ)۔ ¦ دعوت نامے پر اسکرپٹ فونٹ خوبصورت لگتا ہے مگر لمبے پیراگراف میں پڑھنا مشکل ہے۔
+ar: الخط المخطوط (Script font) ¦ خط يشبه الكتابة اليدوية المتصلة. ¦ في الإنجليزية اليومية: كلمات مسرحية أو فيلم (نص). ¦ يبدو الخط المخطوط أنيقًا على بطاقة الدعوة، لكنه صعب القراءة في الفقرات الطويلة.
+uk: Рукописний шрифт (script font) ¦ Шрифт, схожий на зв'язний рукописний текст. ¦ У звичайній англійській: текст п'єси чи фільму (сценарій). ¦ Рукописний шрифт на запрошенні виглядає елегантно, але в довгих абзацах його важко читати.
+## Graphic Communication|Section
+zh: 剖视图 ¦ 一种显示物体内部的图，就像用剖切面把它切开。主视图上的一条线表示剖切面的位置。 ¦ 日常英语中：较大事物的一部分，例如书的一节。 ¦ 杯子的剖视图显示杯壁有多厚以及里面的空间。
+pl: Przekrój (section) ¦ Rysunek pokazujący wnętrze przedmiotu, jakby został przecięty płaszczyzną cięcia. Linia na widoku głównym pokazuje, gdzie jest płaszczyzna cięcia. ¦ W zwykłym angielskim: jedna część czegoś większego, na przykład rozdział książki. ¦ Przekrój kubka pokazuje, jak grube są ścianki i pustą przestrzeń w środku.
+ur: تراش / سیکشن (Section) ¦ ڈرائنگ جو چیز کا اندرونی حصہ دکھاتی ہے، گویا کاٹنے والی سطح (cutting plane) نے اسے کاٹا ہو۔ مرکزی منظر پر ایک لکیر بتاتی ہے کہ کاٹنے والی سطح کہاں ہے۔ ¦ عام انگریزی میں: کسی بڑی چیز کا ایک حصہ، جیسے کتاب کا حصہ۔ ¦ پیالے کی تراش دیواروں کی موٹائی اور اندر کی خالی جگہ دکھاتی ہے۔
+ar: المقطع (Section) ¦ رسم يُظهر داخل جسم كما لو قُطع بمستوى قطع. خط على المنظر الرئيسي يُظهر موضع مستوى القطع. ¦ في الإنجليزية اليومية: جزء من شيء أكبر، مثل قسم من كتاب. ¦ يُظهر المقطع عبر الكوب سُمك الجدران والفراغ في الداخل.
+uk: Розріз (section) ¦ Креслення, що показує внутрішню частину предмета, наче його розрізала січна площина. Лінія на головному виді показує, де розташована січна площина. ¦ У звичайній англійській: одна частина чогось більшого, наприклад розділ книжки. ¦ Розріз чашки показує товщину стінок і порожнє місце всередині.
+## Graphic Communication|Section hatching
+zh: 剖面线 ¦ 画在剖面上的 45 度细线，表示剖切面切到的材料。 ¦  ¦ 剖面线填满被切开的表面。
+pl: Kreskowanie przekroju ¦ Cienkie linie pod kątem 45 stopni na przekroju. Pokazują materiał, który przecięła płaszczyzna cięcia. ¦  ¦ Kreskowanie przekroju wypełnia przeciętą powierzchnię.
+ur: سیکشن ہیچنگ (Section hatching) ¦ سیکشن پر 45 ڈگری پر کھینچی گئی پتلی لکیریں۔ یہ اس مواد کو دکھاتی ہیں جسے کاٹنے والی سطح نے کاٹا ہے۔ ¦  ¦ سیکشن ہیچنگ کٹی ہوئی سطح کو بھرتی ہے۔
+ar: تهشير المقطع (Section hatching) ¦ خطوط رفيعة بزاوية 45 درجة على المقطع. تُظهر المادة التي قطعها مستوى القطع. ¦  ¦ يملأ التهشير السطح المقطوع.
+uk: Штриховка розрізу ¦ Тонкі лінії під 45 градусів на розрізі. Показують матеріал, який перетнула січна площина. ¦  ¦ Штриховка заповнює перерізану поверхню.
+## Graphic Communication|Section symbol
+zh: 剖切符号 ¦ 剖切线两端的箭头和字母，例如 A-A。它们表示剖在哪里以及看的方向。 ¦  ¦ 剖切符号 A-A 显示剖切面的位置。
+pl: Symbol przekroju ¦ Strzałki i litery, na przykład A-A, na końcach linii płaszczyzny cięcia. Pokazują, gdzie jest cięcie i w którą stronę patrzymy. ¦  ¦ Symbol przekroju A-A pokazuje, gdzie jest płaszczyzna cięcia.
+ur: سیکشن کی علامت (Section symbol) ¦ کاٹنے والی سطح کی لکیر کے سروں پر تیر اور حروف، جیسے A-A۔ یہ دکھاتے ہیں کہ کٹاؤ کہاں ہے اور آپ کس سمت میں دیکھ رہے ہیں۔ ¦  ¦ سیکشن کی علامت A-A دکھاتی ہے کہ کاٹنے والی سطح کہاں ہے۔
+ar: رمز المقطع (Section symbol) ¦ الأسهم والحروف، مثل A-A، عند طرفي خط مستوى القطع. تُظهر أين القطع واتجاه النظر. ¦  ¦ يُظهر رمز المقطع A-A موضع مستوى القطع.
+uk: Позначення розрізу ¦ Стрілки та літери, наприклад A-A, на кінцях лінії січної площини. Показують, де розріз і в якому напрямку дивитися. ¦  ¦ Позначення розрізу A-A показує, де розташована січна площина.

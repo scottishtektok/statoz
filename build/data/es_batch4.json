@@ -1,0 +1,662 @@
+{
+ "Engineering Science|3/2 valve": {
+  "simple": "An air valve with 3 ports and 2 positions. It controls a single-acting cylinder.",
+  "everyday": "Not an everyday phrase. The numbers mean 3 ports and 2 positions.",
+  "example": "A 3/2 valve lets air into the cylinder or lets it out."
+ },
+ "Engineering Science|5/2 valve": {
+  "simple": "An air valve with 5 ports and 2 positions. It controls a double-acting cylinder.",
+  "everyday": "Not an everyday phrase. The numbers mean 5 ports and 2 positions.",
+  "example": "A 5/2 valve sends air to one side of the piston, then the other."
+ },
+ "Engineering Science|Actuator": {
+  "simple": "A part that turns a signal or energy into movement, such as a motor or a cylinder.",
+  "everyday": "Not an everyday word.",
+  "example": "A motor is an actuator that makes the fan turn."
+ },
+ "Engineering Science|Analogue signal": {
+  "simple": "An electrical signal that changes smoothly and can have any value in a range.",
+  "everyday": "In everyday English: analogue means not digital, such as an old clock with hands.",
+  "example": "A temperature sensor gives an analogue signal."
+ },
+ "Engineering Science|Back-EMF": {
+  "simple": "A voltage made in a motor or relay coil that pushes against the current. A spinning motor makes it all the time. When the coil is switched off it makes a sudden voltage spike, so a diode protects the circuit.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A diode across the relay coil stops damage from back-EMF."
+ },
+ "Engineering Science|Bearing": {
+  "simple": "A part that holds a turning shaft and reduces friction.",
+  "everyday": "In everyday English: the direction you are moving in, or the way you behave.",
+  "example": "A bearing lets the wheel turn smoothly on the axle."
+ },
+ "Engineering Science|Belt drive": {
+  "simple": "A mechanism where a belt passes round two pulleys and carries turning movement from one to the other.",
+  "everyday": "In everyday English: a belt holds up trousers.",
+  "example": "A belt drive joins the motor to the fan."
+ },
+ "Engineering Science|Bending moment": {
+  "simple": "The turning effect inside a beam that makes it bend.",
+  "everyday": "In everyday English: a moment is a very short time.",
+  "example": "The bending moment is greatest in the middle of the beam."
+ },
+ "Engineering Science|Bending stress": {
+  "simple": "The stress inside a beam when it bends. One side is pulled and the other side is squeezed.",
+  "everyday": "In everyday English: stress means feeling worried.",
+  "example": "The bottom of the beam has tensile bending stress."
+ },
+ "Engineering Science|Bipolar junction transistor (BJT)": {
+  "simple": "A transistor with three legs. A small current in the base controls a larger current. It is used as a switch or an amplifier.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A small base current turns the BJT on and the lamp lights."
+ },
+ "Engineering Science|Boolean expression": {
+  "simple": "A short sum using logic symbols, such as A AND B, that shows how inputs give an output.",
+  "everyday": "Not an everyday word.",
+  "example": "The Boolean expression Q = A AND B means both inputs must be on."
+ },
+ "Engineering Science|Brake": {
+  "simple": "A part that uses friction to slow down or stop movement.",
+  "everyday": "Same as everyday English: the part that stops a bicycle or car.",
+  "example": "A disc brake stops the wheel."
+ },
+ "Engineering Science|Cam and follower": {
+  "simple": "A mechanism where a shaped turning wheel (cam) pushes a rod (follower) up and down.",
+  "everyday": "In everyday English: a cam is also a camera.",
+  "example": "The cam turns and the follower moves up and down."
+ },
+ "Engineering Science|Capacitor": {
+  "simple": "A part that stores electrical charge. It is used in timing circuits and to smooth voltage.",
+  "everyday": "Not an everyday word.",
+  "example": "A capacitor and a resistor make a time delay."
+ },
+ "Engineering Science|Chain drive": {
+  "simple": "A mechanism where a chain passes round two toothed wheels (sprockets) and carries turning movement.",
+  "everyday": "In everyday English: a chain can be a jewellery necklace, or a line of shops.",
+  "example": "A bicycle has a chain drive."
+ },
+ "Engineering Science|Closed-loop control": {
+  "simple": "A control system that measures the output and uses it to correct itself.",
+  "everyday": "In everyday English: a loop is a circle shape.",
+  "example": "A heating system with a thermostat is closed-loop control."
+ },
+ "Engineering Science|Clutch": {
+  "simple": "A part that joins or separates two shafts, so turning force is passed on or not.",
+  "everyday": "Same as everyday English: the pedal in a manual car.",
+  "example": "The clutch disconnects the motor from the wheels."
+ },
+ "Engineering Science|Combinational logic": {
+  "simple": "A circuit of logic gates where the output depends only on the inputs now.",
+  "everyday": "Not an everyday word.",
+  "example": "An AND gate and a NOT gate together make combinational logic."
+ },
+ "Engineering Science|Comparator": {
+  "simple": "A circuit that compares two voltages and switches its output on or off depending on which is bigger.",
+  "everyday": "Not an everyday word.",
+  "example": "A comparator turns the lamp on when the light level is low."
+ },
+ "Engineering Science|Compound gear train": {
+  "simple": "A set of gears where one shaft has two gears on it. It gives a large speed change.",
+  "everyday": "In everyday English: a compound is a mixture, or a fenced area.",
+  "example": "A compound gear train reduces the speed a lot."
+ },
+ "Engineering Science|Compression": {
+  "simple": "A pushing force that squeezes a part and makes it shorter.",
+  "everyday": "In everyday English: making something smaller, such as a zip file.",
+  "example": "The column is in compression."
+ },
+ "Engineering Science|Compressive member": {
+  "simple": "A part of a structure that carries a pushing force.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The top bar of the frame is a compressive member."
+ },
+ "Engineering Science|Control diagram": {
+  "simple": "A diagram of boxes and arrows that shows the parts of a control system and the signals between them.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The control diagram shows the sensor, the processor and the output."
+ },
+ "Engineering Science|Control routine": {
+  "simple": "A set of program instructions that reads inputs, makes decisions and switches outputs.",
+  "everyday": "In everyday English: a routine is what you do every day.",
+  "example": "The control routine switches on the heater if it is cold."
+ },
+ "Engineering Science|Crank and slider": {
+  "simple": "A mechanism that turns round and round movement into back and forth movement.",
+  "everyday": "In everyday English: a crank is a strange person, or a handle you turn.",
+  "example": "A car engine has a crank and slider."
+ },
+ "Engineering Science|Current": {
+  "simple": "The flow of electric charge round a circuit. It is measured in amperes (amps).",
+  "everyday": "In everyday English: happening now, or water moving in a river.",
+  "example": "The current in the circuit is 2 A."
+ },
+ "Engineering Science|Current gain": {
+  "simple": "How many times larger the output current is than the input current.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A current gain of 100 means 1 mA input gives 100 mA output."
+ },
+ "Engineering Science|Difference amplifier": {
+  "simple": "An op-amp circuit that gives an output based on the difference between two input voltages.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A difference amplifier compares two sensors."
+ },
+ "Engineering Science|Digital signal": {
+  "simple": "A signal that has only two states: high (1) or low (0).",
+  "everyday": "In everyday English: digital means using computers.",
+  "example": "A switch gives a digital signal."
+ },
+ "Engineering Science|Diode": {
+  "simple": "A part that lets current flow one way only.",
+  "everyday": "Not an everyday word.",
+  "example": "A diode protects the circuit if the battery is put in backwards."
+ },
+ "Engineering Science|Distributed load": {
+  "simple": "A load spread along a length or over an area instead of one point.",
+  "everyday": "In everyday English: to distribute means to give out.",
+  "example": "Snow on a roof is a distributed load."
+ },
+ "Engineering Science|Double-acting cylinder": {
+  "simple": "A cylinder where air pushes the piston out and then pushes it back in.",
+  "everyday": "In everyday English: a cylinder is a tube shape.",
+  "example": "A double-acting cylinder uses air for both movements."
+ },
+ "Engineering Science|Efficiency": {
+  "simple": "How much of the energy put in gives useful output. It is often shown as a percentage.",
+  "everyday": "Same as everyday English: working well without waste.",
+  "example": "The motor has an efficiency of 80%."
+ },
+ "Engineering Science|Electrical energy": {
+  "simple": "Energy carried by an electric current.",
+  "everyday": "Same as everyday English.",
+  "example": "The lamp changes electrical energy into light and heat."
+ },
+ "Engineering Science|Energy audit": {
+  "simple": "A check of where energy goes in a system: how much is used, how much is useful and how much is lost.",
+  "everyday": "In everyday English: an audit is an official check of money.",
+  "example": "The energy audit shows most energy is lost as heat."
+ },
+ "Engineering Science|Energy input": {
+  "simple": "The total energy put into a system.",
+  "everyday": "Same as everyday English.",
+  "example": "The energy input to the motor is 100 J."
+ },
+ "Engineering Science|Energy loss": {
+  "simple": "Energy that goes to the surroundings and is not useful, such as heat from friction.",
+  "everyday": "Same as everyday English.",
+  "example": "The energy loss in the gearbox is heat."
+ },
+ "Engineering Science|EOR gate": {
+  "simple": "A logic gate that gives output 1 only when its two inputs are different. It is the same as XOR.",
+  "everyday": "Not an everyday phrase.",
+  "example": "With inputs 1 and 0 the EOR gate output is 1."
+ },
+ "Engineering Science|Equilibrant": {
+  "simple": "A force the same size as the resultant but in the opposite direction. It balances the other forces.",
+  "everyday": "Not an everyday word.",
+  "example": "The equilibrant stops the object from moving."
+ },
+ "Engineering Science|Equilibrium": {
+  "simple": "A state where forces and moments are balanced. The object does not move or turn.",
+  "everyday": "In everyday English: a balance.",
+  "example": "The beam is in equilibrium."
+ },
+ "Engineering Science|Error detection": {
+  "simple": "Finding the difference between the wanted value and the real measured value.",
+  "everyday": "In everyday English: to find a mistake.",
+  "example": "The comparator does error detection by comparing temperatures."
+ },
+ "Engineering Science|Error signal": {
+  "simple": "The difference between the wanted value and the measured value.",
+  "everyday": "In everyday English: an error is a mistake.",
+  "example": "The error signal is 5 degrees."
+ },
+ "Engineering Science|Exclusive OR (XOR)": {
+  "simple": "A logic function that gives 1 only when its two inputs are different.",
+  "everyday": "Not an everyday phrase.",
+  "example": "XOR gives 0 when both inputs are 1."
+ },
+ "Engineering Science|Factor of safety": {
+  "simple": "How many times stronger a part is made than the load it carries, for safety.",
+  "everyday": "Same as everyday English: being safe.",
+  "example": "A factor of safety of 3 means the part could take 3 times the load."
+ },
+ "Engineering Science|Feedback": {
+  "simple": "Information about the output that is sent back to the input to change what happens next.",
+  "everyday": "In everyday English: comments on your work.",
+  "example": "The sensor gives feedback to the controller."
+ },
+ "Engineering Science|Finite loop": {
+  "simple": "A program loop that repeats a set number of times and then stops.",
+  "everyday": "In everyday English: finite means with an end.",
+  "example": "The finite loop flashes the LED five times."
+ },
+ "Engineering Science|Flexible coupling": {
+  "simple": "A part that joins two shafts and allows a small misalignment.",
+  "everyday": "In everyday English: flexible means able to bend.",
+  "example": "A flexible coupling joins the motor and the pump."
+ },
+ "Engineering Science|Flowchart": {
+  "simple": "A diagram of a program using standard shapes joined by arrows.",
+  "everyday": "Not an everyday word.",
+  "example": "The flowchart has a diamond for a decision."
+ },
+ "Engineering Science|Free-body diagram": {
+  "simple": "A simple sketch of one part showing all the forces on it, including support reactions.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The free-body diagram of the beam shows two reactions and a point load."
+ },
+ "Engineering Science|Gear ratio": {
+  "simple": "The relationship between the number of teeth, or the speeds, of two gears.",
+  "everyday": "In everyday English: a ratio compares two numbers.",
+  "example": "The gear ratio is 3:1."
+ },
+ "Engineering Science|Gravitational potential energy": {
+  "simple": "Energy stored in an object because of its height.",
+  "everyday": "In everyday English: potential means possible.",
+  "example": "A book on a shelf has gravitational potential energy."
+ },
+ "Engineering Science|Hydraulic system": {
+  "simple": "A system that uses pressurised liquid, usually oil, to carry power.",
+  "everyday": "Not an everyday word.",
+  "example": "A car jack is a hydraulic system."
+ },
+ "Engineering Science|Idler gear": {
+  "simple": "A gear between two gears that changes the direction of turning but not the gear ratio.",
+  "everyday": "In everyday English: an idler is a lazy person.",
+  "example": "An idler gear makes both gears turn the same way."
+ },
+ "Engineering Science|Infinite loop": {
+  "simple": "A program loop that never stops.",
+  "everyday": "In everyday English: infinite means with no end.",
+  "example": "The program keeps checking the sensor in an infinite loop."
+ },
+ "Engineering Science|Input-process-output": {
+  "simple": "A way of describing a system: what goes in, what happens, and what comes out.",
+  "everyday": "Not an everyday phrase.",
+  "example": "Input: switch. Process: microcontroller. Output: lamp."
+ },
+ "Engineering Science|Inverting amplifier": {
+  "simple": "An op-amp circuit that makes the signal bigger and turns it upside down.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The output of an inverting amplifier has the opposite sign to the input."
+ },
+ "Engineering Science|Journal bearing": {
+  "simple": "A simple bearing where a shaft turns in a smooth, oiled hole.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The crankshaft turns in a journal bearing."
+ },
+ "Engineering Science|Kinetic energy": {
+  "simple": "Energy that an object has because it is moving.",
+  "everyday": "Not an everyday word.",
+  "example": "A moving car has kinetic energy."
+ },
+ "Engineering Science|Light-dependent resistor (LDR)": {
+  "simple": "A resistor whose resistance goes down when more light falls on it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An LDR can switch a street light on at night."
+ },
+ "Engineering Science|Light-emitting diode (LED)": {
+  "simple": "A diode that gives off light. It needs a resistor in series to protect it.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The LED needs a 330 ohm resistor."
+ },
+ "Engineering Science|Logic gate": {
+  "simple": "A circuit that follows a logic rule such as AND, OR or NOT.",
+  "everyday": "In everyday English: a gate is a door in a fence.",
+  "example": "An AND gate gives 1 only if both inputs are 1."
+ },
+ "Engineering Science|Mechanical advantage": {
+  "simple": "How many times a mechanism multiplies the force you put in.",
+  "everyday": "In everyday English: advantage means a good point.",
+  "example": "A mechanical advantage of 4 means you push 1 N to lift 4 N."
+ },
+ "Engineering Science|Member force": {
+  "simple": "The pulling or pushing force in one bar of a frame.",
+  "everyday": "In everyday English: a member is a person in a group.",
+  "example": "The member force in the top bar is 10 kN compression."
+ },
+ "Engineering Science|Microcontroller": {
+  "simple": "A small computer on one chip that reads inputs and controls outputs.",
+  "everyday": "Not an everyday word.",
+  "example": "The microcontroller turns the motor on."
+ },
+ "Engineering Science|Moment": {
+  "simple": "The turning effect of a force. Moment = force x perpendicular distance.",
+  "everyday": "In everyday English: a very short time.",
+  "example": "A spanner gives a moment of 20 Nm."
+ },
+ "Engineering Science|MOSFET": {
+  "simple": "A transistor used as a switch. A voltage on the gate turns it on.",
+  "everyday": "Not an everyday word. It is said \"moss-fet\".",
+  "example": "The MOSFET switches the motor."
+ },
+ "Engineering Science|N-channel enhancement MOSFET": {
+  "simple": "A MOSFET that turns on when the gate voltage is higher than the source voltage.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The N-channel MOSFET turns on when the gate is high."
+ },
+ "Engineering Science|NAND equivalent": {
+  "simple": "The same logic circuit made only from NAND gates.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An AND gate can be built as a NAND equivalent."
+ },
+ "Engineering Science|NAND gate": {
+  "simple": "A logic gate whose output is 0 only when all inputs are 1.",
+  "everyday": "Not an everyday word.",
+  "example": "With both inputs 1, the NAND gate output is 0."
+ },
+ "Engineering Science|Negative feedback": {
+  "simple": "Feedback that reduces the difference between the output and the wanted value.",
+  "everyday": "In everyday English: negative means bad.",
+  "example": "A thermostat uses negative feedback to keep the room steady."
+ },
+ "Engineering Science|Neutral axis": {
+  "simple": "The line in a beam where there is no tension or compression when it bends.",
+  "everyday": "In everyday English: neutral means not on any side.",
+  "example": "The neutral axis is in the middle of the beam."
+ },
+ "Engineering Science|Nodal analysis": {
+  "simple": "A method to find the forces in a frame by looking at the forces at each joint.",
+  "everyday": "In everyday English: a node is a connection point.",
+  "example": "Use nodal analysis to find the forces in the truss."
+ },
+ "Engineering Science|Non-inverting amplifier": {
+  "simple": "An op-amp circuit that makes the signal bigger and keeps the same sign.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The output of a non-inverting amplifier is in phase with the input."
+ },
+ "Engineering Science|Npn transistor": {
+  "simple": "A BJT transistor with a positive base voltage that turns it on. Current flows from collector to emitter.",
+  "everyday": "Not an everyday word.",
+  "example": "An npn transistor turns on when the base is high."
+ },
+ "Engineering Science|Open-loop control": {
+  "simple": "A control system with no feedback. It does not check the output.",
+  "everyday": "In everyday English: a loop is a circle shape.",
+  "example": "A toaster timer is open-loop control."
+ },
+ "Engineering Science|Operational amplifier": {
+  "simple": "A chip that amplifies or compares voltages. It is also called an op-amp.",
+  "everyday": "In everyday English: an operation can be a surgery.",
+  "example": "The op-amp makes the sensor signal larger."
+ },
+ "Engineering Science|Pawl and ratchet": {
+  "simple": "A toothed wheel and a catch that lets the wheel turn one way only.",
+  "everyday": "Not an everyday word.",
+  "example": "A ratchet spanner works with a pawl."
+ },
+ "Engineering Science|Pin-jointed framework": {
+  "simple": "A structure made of straight bars joined by pins. The bars carry only tension or compression.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A bridge truss is a pin-jointed framework."
+ },
+ "Engineering Science|Pneumatic system": {
+  "simple": "A system that uses compressed air to make movement.",
+  "everyday": "Not an everyday word. It is said \"new-matic\".",
+  "example": "A pneumatic system opens the bus door."
+ },
+ "Engineering Science|Point load": {
+  "simple": "A load that acts at one point only.",
+  "everyday": "In everyday English: a point is a position.",
+  "example": "A person standing on a beam is a point load."
+ },
+ "Engineering Science|Power": {
+  "simple": "How fast energy is used or work is done. It is measured in watts.",
+  "everyday": "In everyday English: strength or control.",
+  "example": "A 60 W lamp uses 60 joules each second."
+ },
+ "Engineering Science|Process": {
+  "simple": "The action in a system that changes the input into the output.",
+  "everyday": "In everyday English: a series of steps.",
+  "example": "The microcontroller carries out the process."
+ },
+ "Engineering Science|Proportional control": {
+  "simple": "A control method where the correction is bigger when the error is bigger.",
+  "everyday": "In everyday English: proportional means in the same ratio.",
+  "example": "A bigger error makes the motor turn faster."
+ },
+ "Engineering Science|Pulse-width modulation (PWM)": {
+  "simple": "A way to control power by changing how long a digital signal is on in each cycle.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A PWM signal controls the brightness of the LED."
+ },
+ "Engineering Science|Rack and pinion": {
+  "simple": "A small gear (pinion) turns on a straight toothed bar (rack). It changes turning to straight movement.",
+  "everyday": "Not an everyday word.",
+  "example": "Rack and pinion steering turns the car wheels."
+ },
+ "Engineering Science|Radial bearing": {
+  "simple": "A bearing that carries loads at 90 degrees to the shaft.",
+  "everyday": "In everyday English: radial means round a centre.",
+  "example": "A wheel bearing is a radial bearing."
+ },
+ "Engineering Science|Reaction force": {
+  "simple": "The force from a support that balances the loads.",
+  "everyday": "In everyday English: a reaction is how you respond.",
+  "example": "Each end of the beam has a reaction force."
+ },
+ "Engineering Science|Relay": {
+  "simple": "An electric switch that uses a small current to switch a larger current.",
+  "everyday": "Not an everyday word.",
+  "example": "A relay lets a small circuit switch a motor."
+ },
+ "Engineering Science|Resistance": {
+  "simple": "How much a part opposes the flow of current. It is measured in ohms.",
+  "everyday": "In everyday English: refusing or fighting something.",
+  "example": "The resistance of the resistor is 100 ohms."
+ },
+ "Engineering Science|Resultant force": {
+  "simple": "One force that has the same effect as several forces together.",
+  "everyday": "In everyday English: a result is an outcome.",
+  "example": "The resultant force is 5 N to the right."
+ },
+ "Engineering Science|Rigid coupling": {
+  "simple": "A part that joins two shafts so tightly that they turn together with no movement between them.",
+  "everyday": "In everyday English: rigid means stiff.",
+  "example": "A rigid coupling needs perfectly aligned shafts."
+ },
+ "Engineering Science|Sankey diagram": {
+  "simple": "A diagram with arrows. The width of each arrow shows how much energy is useful or lost.",
+  "everyday": "Not an everyday word.",
+  "example": "The Sankey diagram shows 80% useful energy and 20% heat loss."
+ },
+ "Engineering Science|Saturation (Transistor / Op-amp)": {
+  "simple": "When a transistor is fully on, or an op-amp output is at its maximum voltage.",
+  "everyday": "In everyday English: completely full of water.",
+  "example": "The transistor is in saturation when the lamp is at full brightness."
+ },
+ "Engineering Science|Second moment of area": {
+  "simple": "A number for the shape of a cross-section that shows how well it resists bending.",
+  "everyday": "Not an everyday phrase.",
+  "example": "An I-beam has a high second moment of area."
+ },
+ "Engineering Science|Sensor": {
+  "simple": "A part that detects a physical quantity, such as light or heat, and gives a signal.",
+  "everyday": "Not an everyday word. It is said \"sen-sor\".",
+  "example": "A thermistor is a temperature sensor."
+ },
+ "Engineering Science|Shear force": {
+  "simple": "A force that acts across a part and tries to slide one layer over the next.",
+  "everyday": "In everyday English: to shear is to cut wool off a sheep.",
+  "example": "A bolt in shear can be cut across."
+ },
+ "Engineering Science|Shear stress": {
+  "simple": "The force per area when layers of a material are trying to slide.",
+  "everyday": "In everyday English: stress means worry.",
+  "example": "Shear stress = shear force divided by area."
+ },
+ "Engineering Science|Shuttle valve (OR gate)": {
+  "simple": "An air valve with two inlets and one outlet. Air from either inlet reaches the outlet. It is an OR function.",
+  "everyday": "In everyday English: a shuttle is a bus or a spacecraft.",
+  "example": "A shuttle valve lets either button start the cylinder."
+ },
+ "Engineering Science|Single-acting cylinder": {
+  "simple": "A cylinder where air pushes the piston out and a spring pushes it back.",
+  "everyday": "In everyday English: a cylinder is a tube shape.",
+  "example": "A single-acting cylinder has one air port."
+ },
+ "Engineering Science|Solenoid valve": {
+  "simple": "An air or liquid valve that opens and closes with an electromagnet.",
+  "everyday": "Not an everyday word.",
+  "example": "The solenoid valve controls the cylinder."
+ },
+ "Engineering Science|Specific heat capacity": {
+  "simple": "How much energy is needed to heat 1 kg of a material by 1 degree.",
+  "everyday": "In everyday English: heat means being warm.",
+  "example": "Water has a high specific heat capacity."
+ },
+ "Engineering Science|Strain": {
+  "simple": "How much a material stretches compared with its original length.",
+  "everyday": "In everyday English: to strain is to try very hard.",
+  "example": "A strain of 0.01 means a 1% stretch."
+ },
+ "Engineering Science|Stress": {
+  "simple": "The force on a material divided by its area.",
+  "everyday": "In everyday English: feeling worried.",
+  "example": "Stress = force divided by area."
+ },
+ "Engineering Science|Subroutine": {
+  "simple": "A small program stored separately and called when needed by the main program.",
+  "everyday": "Not an everyday word.",
+  "example": "The subroutine flashes the LED."
+ },
+ "Engineering Science|Subsystem": {
+  "simple": "A smaller system that is part of a larger system.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A sensor is a subsystem of the alarm."
+ },
+ "Engineering Science|Summing amplifier": {
+  "simple": "An op-amp circuit that adds two or more voltages together.",
+  "everyday": "In everyday English: to sum up means to add.",
+  "example": "The summing amplifier mixes two audio signals."
+ },
+ "Engineering Science|System": {
+  "simple": "Parts that work together to do a job.",
+  "everyday": "Same as everyday English.",
+  "example": "A heating system has a sensor, a controller and a boiler."
+ },
+ "Engineering Science|Tensile member": {
+  "simple": "A part of a structure that carries a pulling force.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The cable is a tensile member."
+ },
+ "Engineering Science|Tension": {
+  "simple": "A pulling force that tries to make a part longer.",
+  "everyday": "In everyday English: feeling nervous.",
+  "example": "A rope in tension is being pulled."
+ },
+ "Engineering Science|Thermistor": {
+  "simple": "A resistor whose resistance changes with temperature.",
+  "everyday": "Not an everyday word.",
+  "example": "A thermistor is used as a heat sensor."
+ },
+ "Engineering Science|Thrust bearing": {
+  "simple": "A bearing that carries loads along the shaft.",
+  "everyday": "In everyday English: thrust means a strong push.",
+  "example": "The thrust bearing stops the shaft from sliding along."
+ },
+ "Engineering Science|Time delay": {
+  "simple": "A programmed wait before the next action.",
+  "everyday": "Same as everyday English.",
+  "example": "Add a time delay of 2 seconds before the motor stops."
+ },
+ "Engineering Science|Torque": {
+  "simple": "The turning force on a shaft. It is measured in newton metres.",
+  "everyday": "Not an everyday word.",
+  "example": "The motor gives a torque of 5 Nm."
+ },
+ "Engineering Science|Transducer": {
+  "simple": "A device that changes one kind of energy or signal into another.",
+  "everyday": "Not an everyday word.",
+  "example": "A microphone is a transducer."
+ },
+ "Engineering Science|Truth table": {
+  "simple": "A table of all possible inputs and the output for each.",
+  "everyday": "In everyday English: a table is furniture.",
+  "example": "The truth table shows an AND gate gives 1 only when both inputs are 1."
+ },
+ "Engineering Science|Two-state feedback": {
+  "simple": "Feedback where the output is only on or off.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A thermostat uses two-state feedback."
+ },
+ "Engineering Science|Ultimate tensile strength (UTS)": {
+  "simple": "The highest pulling stress a material can take before it breaks.",
+  "everyday": "In everyday English: ultimate means the greatest.",
+  "example": "Steel has a high UTS."
+ },
+ "Engineering Science|Unidirectional restrictor": {
+  "simple": "An air valve that slows the air one way and lets it flow freely the other way.",
+  "everyday": "Not an everyday phrase.",
+  "example": "The restrictor slows the outstroke of the cylinder."
+ },
+ "Engineering Science|Uniformly distributed load": {
+  "simple": "A load spread evenly along a length or over an area.",
+  "everyday": "In everyday English: uniform means all the same.",
+  "example": "Sand spread evenly on a beam is a uniformly distributed load."
+ },
+ "Engineering Science|Useful energy output": {
+  "simple": "The part of the output energy that does the job you want.",
+  "everyday": "Same as everyday English.",
+  "example": "The useful energy output of a lamp is light."
+ },
+ "Engineering Science|Variable resistor": {
+  "simple": "A resistor whose resistance you can change.",
+  "everyday": "In everyday English: variable means that it changes.",
+  "example": "A volume control is a variable resistor."
+ },
+ "Engineering Science|Velocity ratio": {
+  "simple": "The distance the effort moves divided by the distance the load moves.",
+  "everyday": "In everyday English: velocity means speed.",
+  "example": "A velocity ratio of 4 means the effort moves 4 times as far."
+ },
+ "Engineering Science|Voltage": {
+  "simple": "The push that drives current round a circuit. It is measured in volts.",
+  "everyday": "Not an everyday word.",
+  "example": "The battery voltage is 9 V."
+ },
+ "Engineering Science|Voltage divider": {
+  "simple": "Two resistors in series that give a smaller output voltage from a supply.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A voltage divider gives 3 V from a 9 V supply."
+ },
+ "Engineering Science|Voltage follower": {
+  "simple": "An op-amp circuit with a gain of 1. It copies the voltage and does not load the sensor.",
+  "everyday": "Not an everyday phrase.",
+  "example": "A voltage follower is used as a buffer."
+ },
+ "Engineering Science|Work done": {
+  "simple": "The energy used when a force moves an object. Work done = force x distance.",
+  "everyday": "In everyday English: a job completed.",
+  "example": "Lifting 10 N by 2 m is 20 J of work done."
+ },
+ "Engineering Science|Worm and nut": {
+  "simple": "A turning screw (worm) moves a nut along its length.",
+  "everyday": "In everyday English: a worm is an animal.",
+  "example": "A lead screw moves the table using a worm and nut."
+ },
+ "Engineering Science|Worm and wheel": {
+  "simple": "A screw (worm) turns a toothed wheel. It gives a big speed reduction.",
+  "everyday": "In everyday English: a worm is an animal.",
+  "example": "A worm and wheel can turn a guitar tuning peg."
+ },
+ "Engineering Science|Yield stress": {
+  "simple": "The stress where a material starts to bend and does not return to its shape.",
+  "everyday": "In everyday English: to yield means to give way.",
+  "example": "A paper clip bent past yield stress stays bent."
+ },
+ "Engineering Science|Young's modulus": {
+  "simple": "A number for how stiff a material is: stress divided by strain.",
+  "everyday": "Not an everyday word. It is named after Thomas Young.",
+  "example": "Steel has a high Young's modulus."
+ },
+ "Engineering Science|Input": {
+  "simple": "In your course, a signal or energy that goes into a system, such as a switch or a sensor signal.",
+  "everyday": "Same as everyday English: what you put in.",
+  "example": "The light sensor is the input."
+ },
+ "Engineering Science|Output": {
+  "simple": "In your course, the signal or action that comes out of a system, such as a lamp or a motor.",
+  "everyday": "Same as everyday English: what comes out.",
+  "example": "The motor is the output."
+ }
+}

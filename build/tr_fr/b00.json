@@ -1,0 +1,902 @@
+[
+ {
+  "k": "Design & Manufacture|Blow moulding",
+  "fr": {
+   "t": "Moulage par soufflage",
+   "s": "Une méthode pour fabriquer des objets creux en plastique. Un tube de plastique chaud est gonflé avec de l'air dans un moule.",
+   "e": "En anglais courant : « to blow » veut dire pousser de l'air hors de la bouche.",
+   "x": "Les bouteilles en plastique sont fabriquées par moulage par soufflage."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Injection moulding",
+  "fr": {
+   "t": "Moulage par injection",
+   "s": "Une méthode pour fabriquer des pièces en plastique. Du plastique fondu est poussé sous haute pression dans un moule en acier.",
+   "e": "En anglais courant : « an injection » est une piqûre avec une aiguille médicale.",
+   "x": "Les briques LEGO sont fabriquées par moulage par injection."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Vacuum forming",
+  "fr": {
+   "t": "Thermoformage sous vide",
+   "s": "Une méthode pour mettre en forme une feuille de plastique chaude. L'air est aspiré pour que le plastique soit tiré contre un moule.",
+   "e": "En anglais courant : « a vacuum cleaner » est un aspirateur qui aspire la saleté.",
+   "x": "Un pot de yaourt peut être fabriqué par thermoformage sous vide."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Toughness",
+  "fr": {
+   "t": "Ténacité",
+   "s": "La capacité d'un matériau à encaisser un choc violent sans se casser.",
+   "e": "En anglais courant : « tough » veut dire fort, ou difficile à gérer.",
+   "x": "Une tête de marteau a besoin de ténacité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Hardness",
+  "fr": {
+   "t": "Dureté",
+   "s": "La capacité d'un matériau à résister aux rayures et aux marques de choc.",
+   "e": "En anglais courant : « hard » veut dire difficile.",
+   "x": "L'acier a plus de dureté que l'aluminium."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Malleability",
+  "fr": {
+   "t": "Malléabilité",
+   "s": "La facilité avec laquelle un matériau peut être martelé ou laminé pour prendre forme sans se fissurer.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "L'or a une grande malléabilité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ductility",
+  "fr": {
+   "t": "Ductilité",
+   "s": "La facilité avec laquelle un matériau peut être étiré en un fil fin.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Le cuivre a une bonne ductilité, donc on peut en faire du fil."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Planned obsolescence",
+  "fr": {
+   "t": "Obsolescence programmée",
+   "s": "Concevoir un produit pour qu'il cesse de fonctionner ou devienne démodé après peu de temps, afin que les clients en achètent un nouveau.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Une batterie de téléphone qui ne peut pas être changée est un exemple d'obsolescence programmée."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design for disassembly",
+  "fr": {
+   "t": "Conception pour le démontage",
+   "s": "Concevoir un produit pour qu'il soit facile à démonter, pour la réparation ou le recyclage.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Des vis au lieu de colle rendent un produit facile à démonter."
+  }
+ },
+ {
+  "k": "Design & Manufacture|5th to 95th percentile",
+  "fr": {
+   "t": "Du 5e au 95e centile",
+   "s": "La plage de tailles de corps qui convient à 90 % des personnes. Les 5 % les plus petits et les 5 % les plus grands sont exclus.",
+   "e": "En anglais courant : « percent » veut dire sur 100.",
+   "x": "La hauteur de la table est conçue pour le 5e au 95e centile."
+  }
+ },
+ {
+  "k": "Graphic Communication|Pre-press colour management",
+  "fr": {
+   "t": "Gestion des couleurs en prépresse",
+   "s": "Régler et vérifier les couleurs pour que les couleurs à l'écran (RVB) correspondent le plus possible aux couleurs imprimées (CMJN).",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "La gestion des couleurs évite que le rouge de l'écran paraisse terne à l'impression."
+  }
+ },
+ {
+  "k": "Graphic Communication|ICC profile",
+  "fr": {
+   "t": "Profil ICC",
+   "s": "Un fichier de données qui décrit les couleurs qu'un appareil peut afficher, comme un écran ou une imprimante. Il aide les couleurs à rester les mêmes sur différents appareils.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Appliquer le profil ICC de l'imprimante pour faire correspondre les couleurs imprimées."
+  }
+ },
+ {
+  "k": "Graphic Communication|Trapping",
+  "fr": {
+   "t": "Recouvrement",
+   "s": "Imprimer deux couleurs voisines de façon qu'elles se chevauchent très légèrement. Cela évite des espaces blancs si les plaques sont un peu décalées.",
+   "e": "En anglais courant : « trapping » veut dire attraper un animal ou une personne dans un piège.",
+   "x": "Le jaune est recouvert par le rouge pour éviter un espace blanc."
+  }
+ },
+ {
+  "k": "Graphic Communication|Imposition",
+  "fr": {
+   "t": "Imposition",
+   "s": "Disposer les pages sur une grande feuille d'impression pour que, une fois la feuille pliée, les pages soient dans le bon ordre.",
+   "e": "En anglais courant : « imposition » veut dire imposer une règle ou une charge à quelqu'un.",
+   "x": "L'imposition place les pages 1 et 8 du même côté de la feuille."
+  }
+ },
+ {
+  "k": "Graphic Communication|Halftone",
+  "fr": {
+   "t": "Similigravure",
+   "s": "Une méthode pour imprimer une photographie avec de minuscules points de tailles différentes. Les petits points paraissent clairs et les gros points paraissent foncés.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "La photographie du journal est une similigravure faite de minuscules points."
+  }
+ },
+ {
+  "k": "Graphic Communication|Typography metrics",
+  "fr": {
+   "t": "Métriques typographiques",
+   "s": "Les mesures des caractères : ligne de base, hauteur des capitales, hauteur d'x, ascendante, descendante et corps en points.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Les métriques typographiques montrent que la lettre b a une ascendante et que la lettre p a une descendante."
+  }
+ },
+ {
+  "k": "Graphic Communication|Print production workflow",
+  "fr": {
+   "t": "Flux de production d'impression",
+   "s": "Les étapes entre la conception et l'impression terminée : mise en page, prépresse, épreuve, fabrication des plaques, impression et finition.",
+   "e": "Ce n'est pas une expression courante. Un « workflow » est l'ordre des étapes d'un travail.",
+   "x": "Le flux de production d'impression se termine par la finition, comme le pliage."
+  }
+ },
+ {
+  "k": "Graphic Communication|Offset lithography",
+  "fr": {
+   "t": "Lithographie offset",
+   "s": "Une méthode d'impression pour un grand nombre d'exemplaires. L'encre passe d'une plaque d'impression à un blanchet en caoutchouc, puis au papier.",
+   "e": "En anglais courant : « offset » veut dire compenser une chose par une autre.",
+   "x": "Les magazines sont imprimés en lithographie offset."
+  }
+ },
+ {
+  "k": "Graphic Communication|Pre-flighting",
+  "fr": {
+   "t": "Contrôle préliminaire des fichiers",
+   "s": "Vérifier un fichier numérique avant qu'il aille à l'imprimeur. On vérifie que les polices, les images, le fond perdu, les traits de coupe et les couleurs sont corrects.",
+   "e": "En anglais courant : « pre-flight » veut dire avant un vol en avion.",
+   "x": "Le contrôle préliminaire a trouvé qu'une image avait une faible résolution."
+  }
+ },
+ {
+  "k": "Graphic Communication|Collation",
+  "fr": {
+   "t": "Assemblage des cahiers",
+   "s": "Mettre les feuilles ou les cahiers imprimés dans le bon ordre avant la reliure.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "L'assemblage des cahiers met les parties imprimées du livre dans l'ordre."
+  }
+ },
+ {
+  "k": "Design & Manufacture|ABS",
+  "fr": {
+   "t": "ABS",
+   "s": "Un thermoplastique résistant utilisé pour des produits moulés comme les jouets et les coques de téléphone.",
+   "e": "Ce n'est pas un mot courant. On le dit en prononçant chaque lettre.",
+   "x": "Les briques LEGO sont fabriquées en ABS."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Acrylic",
+  "fr": {
+   "t": "Acrylique",
+   "s": "Un plastique transparent souvent utilisé à la place du verre.",
+   "e": "En anglais courant : « acrylic » peut aussi être un type de peinture.",
+   "x": "Une enseigne de magasin est fabriquée en acrylique."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Aesthetics",
+  "fr": {
+   "t": "Esthétique",
+   "s": "L'apparence, le toucher et le son d'un produit. Cela concerne le style et l'aspect.",
+   "e": "Ce n'est pas un mot courant. En anglais, il se prononce « ess-thet-ics ».",
+   "x": "La forme courbe améliore l'esthétique de la lampe."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Aluminium",
+  "fr": {
+   "t": "Aluminium",
+   "s": "Un métal argenté léger qui ne rouille pas.",
+   "e": "Comme en anglais courant : le métal des canettes de boisson.",
+   "x": "L'aluminium est utilisé pour les cadres de vélo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Anthropometric data",
+  "fr": {
+   "t": "Données anthropométriques",
+   "s": "Des mesures du corps humain, comme la taille et la longueur du bras, utilisées pour décider des dimensions d'un produit.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Les données anthropométriques aident à décider de la hauteur d'une chaise."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Anthropometrics",
+  "fr": {
+   "t": "Anthropométrie",
+   "s": "L'étude des mesures du corps humain.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "L'anthropométrie sert à concevoir des bureaux d'école."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ash",
+  "fr": {
+   "t": "Frêne",
+   "s": "Un bois dur résistant qui encaisse bien les chocs. Il est utilisé pour les manches d'outils.",
+   "e": "En anglais courant : « ash » est la poussière grise après un feu.",
+   "x": "Un manche de marteau peut être fabriqué en frêne."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Assembly feature",
+  "fr": {
+   "t": "Élément d'assemblage",
+   "s": "Une forme intégrée à une pièce pour l'aider à s'ajuster ou à tenir avec d'autres pièces.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Un petit ergot est un élément d'assemblage qui aide à aligner deux pièces."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Batch production",
+  "fr": {
+   "t": "Production par lots",
+   "s": "Fabriquer un groupe du même produit en une seule fois, par exemple 100 chaises.",
+   "e": "En anglais courant : « a batch » est un groupe, comme « a batch of cookies » (une fournée de biscuits).",
+   "x": "Une boulangerie utilise la production par lots pour faire 200 pains."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Beech",
+  "fr": {
+   "t": "Hêtre",
+   "s": "Un bois dur au grain fin et régulier, utilisé pour les meubles et les jouets.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Une planche à découper peut être fabriquée en hêtre."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Block model",
+  "fr": {
+   "t": "Maquette volumique",
+   "s": "Un modèle simple fait de formes de base, comme de la mousse, pour vérifier la taille et la forme.",
+   "e": "En anglais courant : « a block » est un morceau de bois ou un groupe d'immeubles.",
+   "x": "Une maquette volumique en mousse montre la forme du téléphone."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brainstorming",
+  "fr": {
+   "t": "Brainstorming",
+   "s": "Une méthode pour trouver beaucoup d'idées rapidement, sans encore les juger.",
+   "e": "En anglais courant : « a storm » est du mauvais temps, mais le « brainstorming » concerne les idées.",
+   "x": "Le groupe a utilisé le brainstorming pour trouver des idées pour une nouvelle poubelle."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brand identity",
+  "fr": {
+   "t": "Identité de marque",
+   "s": "L'apparence et le style d'une entreprise : son nom, son logo et ses couleurs.",
+   "e": "En anglais courant : « identity » veut dire qui vous êtes.",
+   "x": "Le logo et les couleurs font partie de l'identité de marque."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Brass",
+  "fr": {
+   "t": "Laiton",
+   "s": "Un métal jaune fait de cuivre et de zinc.",
+   "e": "En anglais courant : « brass » désigne les cuivres, les instruments d'une fanfare.",
+   "x": "Une poignée de porte est fabriquée en laiton."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Carbon footprint",
+  "fr": {
+   "t": "Empreinte carbone",
+   "s": "La quantité totale de gaz à effet de serre qu'un produit cause pendant toute sa vie.",
+   "e": "En anglais courant : « a footprint » est une marque laissée par un pied.",
+   "x": "Un vol en avion a une grande empreinte carbone."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Cast iron",
+  "fr": {
+   "t": "Fonte",
+   "s": "Un fer dur contenant beaucoup de carbone. Elle est mise en forme en versant du métal fondu dans un moule.",
+   "e": "En anglais courant : « a cast » est aussi un plâtre pour un bras cassé.",
+   "x": "Une poêle peut être fabriquée en fonte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Commercial manufacture",
+  "fr": {
+   "t": "Fabrication commerciale",
+   "s": "Fabriquer des produits pour les vendre aux clients.",
+   "e": "En anglais courant : « commercial » peut désigner une publicité.",
+   "x": "La fabrication commerciale des téléphones a lieu dans des usines."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Comparison against specification",
+  "fr": {
+   "t": "Comparaison avec le cahier des charges",
+   "s": "Vérifier une conception par rapport à chaque point du cahier des charges.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "La comparaison avec le cahier des charges montre que le produit est plus léger que 500 g."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Composite material",
+  "fr": {
+   "t": "Matériau composite",
+   "s": "Un matériau fait en combinant deux matériaux différents ou plus pour obtenir de meilleures propriétés.",
+   "e": "En anglais courant : « composite » veut dire fait de différentes parties.",
+   "x": "La fibre de carbone est un matériau composite."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Compression moulding",
+  "fr": {
+   "t": "Moulage par compression",
+   "s": "Une méthode pour fabriquer des pièces en plastique thermodurcissable en le pressant dans un moule chauffé.",
+   "e": "En anglais courant : « compression » veut dire écraser.",
+   "x": "Les prises électriques peuvent être fabriquées par moulage par compression."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Compressive strength",
+  "fr": {
+   "t": "Résistance à la compression",
+   "s": "La plus grande force de poussée qu'un matériau peut supporter avant de céder.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Le béton a une grande résistance à la compression."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Computer-aided manufacture",
+  "fr": {
+   "t": "Fabrication assistée par ordinateur",
+   "s": "Utiliser des machines commandées par ordinateur pour fabriquer des produits. On l'appelle souvent FAO.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Une fraiseuse CNC est utilisée en fabrication assistée par ordinateur."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Computer-generated model",
+  "fr": {
+   "t": "Modèle numérique",
+   "s": "Un modèle 3D réalisé dans un logiciel pour tester et présenter une conception.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Le modèle numérique montre la bouteille sous tous les angles."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Concept generation",
+  "fr": {
+   "t": "Génération de concepts",
+   "s": "Imaginer beaucoup d'idées différentes avant d'en choisir une.",
+   "e": "En anglais courant : « a concept » est une idée.",
+   "x": "La génération de concepts a produit dix conceptions."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Concept screening",
+  "fr": {
+   "t": "Présélection des concepts",
+   "s": "Comparer les premières idées à des critères pour trouver les meilleures.",
+   "e": "En anglais courant : « a screen » montre des images.",
+   "x": "La présélection des concepts a éliminé trois idées faibles."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Constraint",
+  "fr": {
+   "t": "Contrainte",
+   "s": "Une limite imposée à la conception, comme le coût, la taille, le temps ou les matériaux.",
+   "e": "En anglais courant : quelque chose qui vous arrête.",
+   "x": "Un budget de 5 £ est une contrainte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Consumer",
+  "fr": {
+   "t": "Consommateur",
+   "s": "Une personne qui achète ou utilise un produit.",
+   "e": "Comme en anglais courant : la personne qui achète ou utilise quelque chose.",
+   "x": "Le consommateur veut un sac bon marché et solide."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Continuous production",
+  "fr": {
+   "t": "Production en continu",
+   "s": "Fabriquer un produit sans s'arrêter, 24 heures sur 24, en grande quantité.",
+   "e": "En anglais courant : « continuous » veut dire sans arrêt.",
+   "x": "L'essence est produite en continu dans une raffinerie."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Copper",
+  "fr": {
+   "t": "Cuivre",
+   "s": "Un métal brun-rouge qui conduit très bien l'électricité et la chaleur.",
+   "e": "Comme en anglais courant : le métal rouge-brun.",
+   "x": "Les fils électriques sont en cuivre."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Criterion",
+  "fr": {
+   "t": "Critère",
+   "s": "Une norme utilisée pour juger une conception. Le pluriel est « critères ».",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Un critère est que la chaise doit supporter 100 kg."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design brief",
+  "fr": {
+   "t": "Brief de conception",
+   "s": "Un court texte qui décrit le problème ou le besoin qu'une conception doit résoudre.",
+   "e": "En anglais courant : « brief » veut dire court.",
+   "x": "Le brief de conception demande une lampe pour un bureau d'élève."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design development",
+  "fr": {
+   "t": "Développement de la conception",
+   "s": "Améliorer une idée choisie en précisant les détails, les dimensions, les matériaux et la façon de la fabriquer.",
+   "e": "En anglais courant : « development » veut dire croissance.",
+   "x": "Le développement de la conception comprend le choix des vis."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design factor",
+  "fr": {
+   "t": "Facteur de conception",
+   "s": "Quelque chose qui influence la conception, comme la fonction, l'apparence, les matériaux ou l'ergonomie.",
+   "e": "En anglais courant : « a factor » est quelque chose qui a un effet.",
+   "x": "Le coût est un facteur de conception."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design loop",
+  "fr": {
+   "t": "Boucle de conception",
+   "s": "Répéter les étapes de conception, de fabrication, d'essai et d'amélioration.",
+   "e": "En anglais courant : « a loop » est une forme en cercle.",
+   "x": "La boucle de conception continue jusqu'à ce que le produit fonctionne bien."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design specification",
+  "fr": {
+   "t": "Cahier des charges de conception",
+   "s": "Une liste d'exigences mesurables que le produit doit respecter.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Le cahier des charges de conception indique que le poids doit être inférieur à 1 kg."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design validation",
+  "fr": {
+   "t": "Validation de la conception",
+   "s": "Vérifier que le produit fini fait ce dont l'utilisateur a besoin.",
+   "e": "En anglais courant : « to validate » veut dire confirmer.",
+   "x": "La validation de la conception montre que les utilisateurs ouvrent facilement la boîte."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Design/make/test",
+  "fr": {
+   "t": "Concevoir/fabriquer/tester",
+   "s": "Un cycle : concevoir une solution, fabriquer un modèle, le tester et l'améliorer.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Les élèves ont utilisé concevoir/fabriquer/tester pour améliorer le pont."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Die casting",
+  "fr": {
+   "t": "Moulage sous pression",
+   "s": "Une méthode pour fabriquer des pièces métalliques en forçant du métal fondu sous pression dans un moule en acier (une matrice).",
+   "e": "En anglais courant : « to die » veut dire cesser de vivre.",
+   "x": "Les petites voitures miniatures sont fabriquées par moulage sous pression."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Disassembly",
+  "fr": {
+   "t": "Démontage",
+   "s": "Séparer les pièces d'un produit pour voir comment il est fabriqué.",
+   "e": "En anglais courant : le contraire de « assembly » (montage).",
+   "x": "Le démontage d'une lampe de poche montre les pièces à l'intérieur."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Elasticity",
+  "fr": {
+   "t": "Élasticité",
+   "s": "La capacité d'un matériau à retrouver sa forme de départ après avoir été étiré ou comprimé.",
+   "e": "En anglais courant : le degré d'étirement de quelque chose.",
+   "x": "Un ressort a une grande élasticité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Ergonomics",
+  "fr": {
+   "t": "Ergonomie",
+   "s": "Concevoir des produits adaptés au corps humain pour qu'ils soient confortables et sûrs.",
+   "e": "Ce n'est pas un mot courant. En anglais, il se prononce « er-go-nom-ics ».",
+   "x": "Une poignée qui s'adapte bien à la main montre une bonne ergonomie."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Evaluation",
+  "fr": {
+   "t": "Évaluation",
+   "s": "Juger un produit fini par rapport au brief de conception et au cahier des charges.",
+   "e": "Comme en anglais courant : juger la qualité de quelque chose.",
+   "x": "L'évaluation dit que le produit est trop lourd."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Extrusion moulding",
+  "fr": {
+   "t": "Extrusion",
+   "s": "Une méthode pour fabriquer des formes longues en poussant du plastique ou du métal mou à travers un trou profilé (une filière).",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Les tuyaux en plastique sont fabriqués par extrusion."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Fitness for purpose",
+  "fr": {
+   "t": "Adéquation à l'usage",
+   "s": "La façon dont un produit remplit bien le travail pour lequel il est fabriqué.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "Un couteau bien aiguisé a une bonne adéquation à l'usage."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Fixture",
+  "fr": {
+   "t": "Montage d'usinage",
+   "s": "Un outil qui maintient la pièce en position pendant sa fabrication.",
+   "e": "En anglais courant : quelque chose de fixé dans un bâtiment, comme une lampe.",
+   "x": "Un montage d'usinage maintient la plaque pendant qu'elle est percée."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Flexi-ply",
+  "fr": {
+   "t": "Contreplaqué souple",
+   "s": "Un contreplaqué mince qui peut se courber autour de formes arrondies.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Le contreplaqué souple sert à fabriquer un siège courbe."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Form",
+  "fr": {
+   "t": "Forme",
+   "s": "La forme générale et la structure d'un produit.",
+   "e": "En anglais courant : « a form » est un papier à remplir, ou une classe de l'école.",
+   "x": "La forme de la chaise est ronde."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Function",
+  "fr": {
+   "t": "Fonction",
+   "s": "À quoi sert un produit et ce qu'il fait.",
+   "e": "En anglais courant : un but, ou une fête.",
+   "x": "La fonction d'une bouilloire est de faire bouillir de l'eau."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Gantt chart",
+  "fr": {
+   "t": "Diagramme de Gantt",
+   "s": "Un diagramme à barres qui montre les tâches et leur moment sur une ligne de temps.",
+   "e": "Ce n'est pas un mot courant. En anglais, il se prononce « gant ».",
+   "x": "Le diagramme de Gantt montre quand découper, percer et peindre."
+  }
+ },
+ {
+  "k": "Design & Manufacture|High-carbon steel",
+  "fr": {
+   "t": "Acier à haute teneur en carbone",
+   "s": "Un acier avec plus de carbone que l'acier doux. Il peut être rendu très dur.",
+   "e": "En anglais courant : « carbon » est dans la mine d'un crayon.",
+   "x": "Les ciseaux à bois sont fabriqués en acier à haute teneur en carbone."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Inclusive design",
+  "fr": {
+   "t": "Conception inclusive",
+   "s": "Concevoir un produit pour que beaucoup de personnes puissent l'utiliser, y compris des personnes ayant des capacités différentes.",
+   "e": "En anglais courant : « inclusive » veut dire qui inclut tout le monde.",
+   "x": "Une porte avec une large ouverture est une conception inclusive."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Intellectual property (IP)",
+  "fr": {
+   "t": "Propriété intellectuelle (PI)",
+   "s": "Une protection légale pour une idée ou une conception, comme un brevet, un dessin ou modèle déposé, une marque ou un droit d'auteur.",
+   "e": "En anglais courant : « property » veut dire quelque chose que l'on possède.",
+   "x": "La PI empêche d'autres entreprises de copier la conception."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Investment casting",
+  "fr": {
+   "t": "Fonderie à la cire perdue",
+   "s": "Une méthode pour fabriquer des pièces métalliques détaillées. Une forme en cire est recouverte de céramique, la cire est fondue, puis le métal est versé.",
+   "e": "En anglais courant : « investment » veut dire placer de l'argent dans quelque chose.",
+   "x": "Les bijoux peuvent être fabriqués par fonderie à la cire perdue."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Iterative design",
+  "fr": {
+   "t": "Conception itérative",
+   "s": "Concevoir en répétant : développer, tester et améliorer encore et encore.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "La conception itérative a amélioré le prototype cinq fois."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Jig",
+  "fr": {
+   "t": "Gabarit",
+   "s": "Un outil qui guide un outil de coupe ou maintient des pièces pour que chaque pièce soit fabriquée de la même façon.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Un gabarit de perçage fait les trous au même endroit à chaque fois."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Knock-down fitting",
+  "fr": {
+   "t": "Fixation démontable",
+   "s": "Une fixation qui permet de monter et démonter un meuble de nombreuses fois, utilisée dans les meubles en kit.",
+   "e": "En anglais courant : « to knock down » veut dire détruire.",
+   "x": "Une vis à came est une fixation démontable."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Laser cutter",
+  "fr": {
+   "t": "Découpeuse laser",
+   "s": "Une machine qui utilise un faisceau laser pour couper ou graver un matériau à partir d'un fichier numérique.",
+   "e": "En anglais courant : « a laser » est un faisceau de lumière puissant.",
+   "x": "Une découpeuse laser découpe l'acrylique en forme de porte-clés."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Life-cycle analysis",
+  "fr": {
+   "t": "Analyse du cycle de vie",
+   "s": "Étudier l'effet d'un produit pendant toutes ses étapes : matériaux, fabrication, utilisation et élimination.",
+   "e": "En anglais courant : « a cycle » est un vélo, ou un motif qui se répète.",
+   "x": "L'analyse du cycle de vie montre que l'énergie est surtout utilisée quand le produit est fabriqué."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Life-cycle assessment",
+  "fr": {
+   "t": "Évaluation du cycle de vie",
+   "s": "Une étude de l'effet d'un produit sur l'environnement, de la matière première à l'élimination.",
+   "e": "En anglais courant : « an assessment » est un test.",
+   "x": "L'évaluation du cycle de vie compare les sacs en papier et en plastique."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mahogany",
+  "fr": {
+   "t": "Acajou",
+   "s": "Un bois dur brun-rouge utilisé pour les meubles.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "L'acajou est utilisé pour une table de grande qualité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Maintenance",
+  "fr": {
+   "t": "Maintenance",
+   "s": "Le travail fait pour qu'un produit continue de fonctionner en toute sécurité.",
+   "e": "Comme en anglais courant : garder quelque chose en bon état.",
+   "x": "Huiler la chaîne fait partie de la maintenance."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Market pull",
+  "fr": {
+   "t": "Tirage par le marché",
+   "s": "Quand la demande des clients conduit à un nouveau produit.",
+   "e": "En anglais courant : « pull » veut dire tirer vers soi.",
+   "x": "Les clients voulaient un ordinateur portable plus léger, donc le tirage par le marché a créé une nouvelle conception."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Market research",
+  "fr": {
+   "t": "Étude de marché",
+   "s": "Découvrir ce que veulent les clients et quels autres produits existent.",
+   "e": "En anglais courant : « a market » est un endroit où l'on achète des choses.",
+   "x": "L'étude de marché montre que les gens veulent une enceinte plus petite."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mass production",
+  "fr": {
+   "t": "Production de masse",
+   "s": "Fabriquer un très grand nombre des mêmes produits, souvent sur une chaîne de production.",
+   "e": "En anglais courant : « mass » veut dire beaucoup.",
+   "x": "Les voitures sont fabriquées en production de masse."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Melamine formaldehyde",
+  "fr": {
+   "t": "Mélamine-formaldéhyde",
+   "s": "Un plastique thermodurcissable dur utilisé pour les plans de travail de cuisine et les assiettes.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Certaines assiettes de pique-nique sont fabriquées en mélamine-formaldéhyde."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mild steel",
+  "fr": {
+   "t": "Acier doux",
+   "s": "Un acier courant à faible teneur en carbone. Il est facile à plier, à couper et à souder.",
+   "e": "En anglais courant : « mild » veut dire pas fort.",
+   "x": "Une carrosserie de voiture est fabriquée en acier doux."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Mock-up",
+  "fr": {
+   "t": "Maquette grandeur nature",
+   "s": "Un modèle à taille réelle, souvent en carton ou en mousse, utilisé pour tester la taille et la forme.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Une maquette de la chaise en carton montre si elle est confortable."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Model",
+  "fr": {
+   "t": "Modèle",
+   "s": "Une copie en 3D d'une conception, numérique ou physique, utilisée pour tester et présenter des idées.",
+   "e": "En anglais courant : « a model » est un mannequin de mode, ou une petite copie de jouet.",
+   "x": "Un modèle en mousse du téléphone montre sa taille."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Modular design",
+  "fr": {
+   "t": "Conception modulaire",
+   "s": "Concevoir un produit à partir de pièces standard (modules) qui peuvent être changées ou remplacées séparément.",
+   "e": "En anglais courant : « modular » veut dire fait en parties.",
+   "x": "Un téléphone modulaire permet de remplacer l'appareil photo."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Morphological analysis",
+  "fr": {
+   "t": "Analyse morphologique",
+   "s": "Une méthode pour trouver des idées : lister les caractéristiques principales, puis combiner différentes options pour chacune.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "L'analyse morphologique a combiné trois types de poignées avec trois matériaux."
+  }
+ },
+ {
+  "k": "Design & Manufacture|One-off production",
+  "fr": {
+   "t": "Production à l'unité",
+   "s": "Fabriquer un seul produit, souvent selon les besoins propres d'un client.",
+   "e": "En anglais courant : « one-off » veut dire une seule fois.",
+   "x": "Une robe de mariée est une production à l'unité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Over-moulding",
+  "fr": {
+   "t": "Surmoulage",
+   "s": "Mouler un plastique souple sur une pièce en plastique dur, comme une prise en caoutchouc sur un manche.",
+   "e": "En anglais courant : « over » veut dire au-dessus.",
+   "x": "Une brosse à dents a une prise surmoulée."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Patent",
+  "fr": {
+   "t": "Brevet",
+   "s": "Un droit légal qui empêche d'autres personnes de fabriquer ou de vendre votre nouvelle invention pendant un certain nombre d'années.",
+   "e": "En anglais courant : « patent » peut vouloir dire évident, ou « patent leather » (cuir verni).",
+   "x": "L'inventeur a un brevet sur la nouvelle serrure."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Physiology",
+  "fr": {
+   "t": "Physiologie",
+   "s": "Le fonctionnement du corps humain, comme la force des muscles et la fatigue, quand il utilise un produit.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "La physiologie montre que les gens se fatiguent quand ils poussent un levier lourd."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Plasticity",
+  "fr": {
+   "t": "Plasticité",
+   "s": "La capacité d'un matériau à changer de forme de façon permanente sans se casser.",
+   "e": "En anglais courant : « plastic » est un matériau.",
+   "x": "L'argile a une grande plasticité."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Polypropylene",
+  "fr": {
+   "t": "Polypropylène",
+   "s": "Un thermoplastique léger et souple utilisé pour les récipients et les emballages.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Les boîtes alimentaires sont souvent fabriquées en polypropylène."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Polystyrene",
+  "fr": {
+   "t": "Polystyrène",
+   "s": "Un plastique vendu sous forme solide ou de mousse. Il est utilisé dans les emballages.",
+   "e": "Ce n'est pas un mot courant.",
+   "x": "Le polystyrène expansé protège un téléviseur dans son carton."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Press forming",
+  "fr": {
+   "t": "Emboutissage",
+   "s": "Mettre en forme une tôle entre deux pièces assorties (un poinçon et une matrice) sous une grande force.",
+   "e": "En anglais courant : « to press » veut dire pousser.",
+   "x": "Les portières de voiture sont fabriquées par emboutissage."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Primary function",
+  "fr": {
+   "t": "Fonction principale",
+   "s": "Le travail principal d'un produit.",
+   "e": "En anglais courant : « primary » veut dire premier.",
+   "x": "La fonction principale d'une lampe de poche est de donner de la lumière."
+  }
+ },
+ {
+  "k": "Design & Manufacture|Product analysis",
+  "fr": {
+   "t": "Analyse de produit",
+   "s": "Examiner un produit existant pour comprendre ses pièces, ses matériaux et son bon fonctionnement.",
+   "e": "Ce n'est pas une expression courante.",
+   "x": "L'analyse de produit d'une agrafeuse montre qu'elle utilise un ressort."
+  }
+ }
+]

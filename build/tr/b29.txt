@@ -1,0 +1,240 @@
+## Engineering Science|Light-emitting diode (LED)
+zh: 发光二极管（LED） ¦ 会发光的二极管。需要串联一个电阻来保护它。 ¦ 日常英语中：不是常用短语。 ¦ LED 需要一个 330 欧的电阻。
+pl: Dioda elektroluminescencyjna (LED) ¦ Dioda, która świeci. Potrzebuje szeregowego rezystora, aby ją chronić. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ LED potrzebuje rezystora 330 omów.
+ur: روشنی خارج کرنے والا ڈایوڈ (LED) ¦ ڈایوڈ جو روشنی دیتا ہے۔ اسے بچانے کے لیے سیریز میں ریزسٹر چاہیے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ LED کو 330 اوہم کا ریزسٹر چاہیے۔
+ar: الصمام الثنائي الباعث للضوء (LED) ¦ صمام ثنائي يُصدر ضوءًا. يحتاج إلى مقاومة على التسلسل لحمايته. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يحتاج الـ LED إلى مقاومة 330 أوم.
+uk: Світлодіод (LED) ¦ Діод, що випромінює світло. Потребує послідовного резистора для захисту. ¦ У звичайній англійській: це не поширена фраза. ¦ Світлодіоду потрібен резистор 330 Ом.
+## Engineering Science|Logic gate
+zh: 逻辑门 ¦ 遵循 AND、OR 或 NOT 等逻辑规则的电路。 ¦ 日常英语中：gate 是栅栏上的门。 ¦ 只有两个输入都为 1 时，与门才输出 1。
+pl: Bramka logiczna (logic gate) ¦ Układ, który realizuje regułę logiczną, taką jak AND, OR lub NOT. ¦ W zwykłym angielskim: „gate” to furtka w ogrodzeniu. ¦ Bramka AND daje 1 tylko wtedy, gdy oba wejścia mają 1.
+ur: منطقی گیٹ (Logic gate) ¦ سرکٹ جو AND، OR یا NOT جیسے منطقی اصول پر چلتا ہے۔ ¦ عام انگریزی میں: gate باڑ میں لگا دروازہ ہے۔ ¦ AND گیٹ صرف اس وقت 1 دیتا ہے جب دونوں ان پٹ 1 ہوں۔
+ar: البوابة المنطقية (Logic gate) ¦ دارة تتبع قاعدة منطقية مثل AND أو OR أو NOT. ¦ في الإنجليزية اليومية: «gate» باب في سياج. ¦ تعطي بوابة AND الخرج 1 فقط إذا كان المدخلان 1.
+uk: Логічний вентиль (logic gate) ¦ Схема, що виконує логічне правило, як-от AND, OR або NOT. ¦ У звичайній англійській: gate — хвіртка в огорожі. ¦ Вентиль AND дає 1 лише якщо обидва входи дорівнюють 1.
+## Engineering Science|MOSFET
+zh: MOSFET（场效应管） ¦ 用作开关的晶体管。栅极上的电压使它导通。 ¦ 日常英语中：不是常用词。读作 “moss-fet”。 ¦ MOSFET 控制电动机的通断。
+pl: MOSFET (tranzystor polowy) ¦ Tranzystor używany jako przełącznik. Napięcie na bramce go włącza. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „mos-fet”. ¦ MOSFET przełącza silnik.
+ur: MOSFET (فیلڈ ایفیکٹ ٹرانزسٹر) ¦ ٹرانزسٹر جو سوئچ کے طور پر استعمال ہوتا ہے۔ گیٹ پر وولٹیج اسے آن کرتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "ماس-فیٹ" پڑھتے ہیں۔ ¦ MOSFET موٹر کو آن آف کرتا ہے۔
+ar: ترانزستور MOSFET (ترانزستور تأثير المجال) ¦ ترانزستور يُستخدم مفتاحًا. جهد على البوابة (gate) يشغّله. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «موس-فِت». ¦ يبدّل الـ MOSFET تشغيل المحرك.
+uk: MOSFET (польовий транзистор) ¦ Транзистор, що використовується як перемикач. Напруга на затворі вмикає його. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «мос-фет». ¦ MOSFET перемикає двигун.
+## Engineering Science|Mechanical advantage
+zh: 机械利益（机械效益） ¦ 机构把你施加的力放大了多少倍。 ¦ 日常英语中：advantage 的意思是好处。 ¦ 机械利益为 4 表示你用 1 牛的力就能抬起 4 牛。
+pl: Korzyść mechaniczna (mechanical advantage) ¦ Ile razy mechanizm zwielokrotnia siłę, którą wkładasz. ¦ W zwykłym angielskim: „advantage” to zaleta. ¦ Korzyść mechaniczna 4 oznacza, że naciskasz 1 N, aby podnieść 4 N.
+ur: میکانی فائدہ (Mechanical advantage) ¦ میکانزم آپ کی لگائی ہوئی قوت کو کتنی گنا بڑھاتا ہے۔ ¦ عام انگریزی میں: advantage کا مطلب اچھا پہلو۔ ¦ میکانی فائدہ 4 کا مطلب ہے 4 نیوٹن اٹھانے کے لیے آپ 1 نیوٹن دھکیلتے ہیں۔
+ar: الفائدة الميكانيكية (Mechanical advantage) ¦ كم مرة تضاعف آلية القوة التي تبذلها. ¦ في الإنجليزية اليومية: «advantage» تعني ميزة. ¦ فائدة ميكانيكية 4 تعني أنك تدفع 1 نيوتن لرفع 4 نيوتن.
+uk: Механічний виграш (mechanical advantage) ¦ У скільки разів механізм примножує силу, яку ви прикладаєте. ¦ У звичайній англійській: advantage — перевага. ¦ Механічний виграш 4 означає, що ви тиснете 1 Н, щоб підняти 4 Н.
+## Engineering Science|Member force
+zh: 杆件力 ¦ 框架中一根杆件里的拉力或压力。 ¦ 日常英语中：member 是团体里的一个人（成员）。 ¦ 顶部杆件的杆件力是 10 千牛的压力。
+pl: Siła w pręcie (member force) ¦ Siła rozciągająca lub ściskająca w jednym pręcie ramy. ¦ W zwykłym angielskim: „member” to osoba w grupie (członek). ¦ Siła w górnym pręcie wynosi 10 kN ściskania.
+ur: رکن کی قوت (Member force) ¦ فریم کی ایک سلاخ میں کھنچاؤ یا دباؤ کی قوت۔ ¦ عام انگریزی میں: member کسی گروہ کا فرد (رکن) ہے۔ ¦ اوپر والی سلاخ میں رکن کی قوت 10 کلو نیوٹن دباؤ ہے۔
+ar: قوة العنصر (Member force) ¦ قوة الشد أو الضغط في قضيب واحد من إطار. ¦ في الإنجليزية اليومية: «member» شخص في مجموعة (عضو). ¦ قوة العنصر في القضيب العلوي 10 كيلو نيوتن ضغطًا.
+uk: Зусилля в стрижні (member force) ¦ Сила розтягу чи стиснення в одному стрижні рами. ¦ У звичайній англійській: member — людина в групі (учасник). ¦ Зусилля у верхньому стрижні — 10 кН стиснення.
+## Engineering Science|N-channel enhancement MOSFET
+zh: N 沟道增强型 MOSFET ¦ 栅极电压高于源极电压时导通的 MOSFET。 ¦ 日常英语中：不是常用短语。 ¦ 栅极为高电平时，N 沟道 MOSFET 导通。
+pl: MOSFET z kanałem N wzbogacany (N-channel enhancement) ¦ MOSFET, który włącza się, gdy napięcie bramki jest wyższe niż napięcie źródła. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ MOSFET z kanałem N włącza się, gdy bramka ma stan wysoki.
+ur: N-چینل اینہانسمنٹ MOSFET (N-channel enhancement MOSFET) ¦ MOSFET جو اس وقت آن ہوتا ہے جب گیٹ وولٹیج سورس وولٹیج سے زیادہ ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ گیٹ ہائی ہو تو N-چینل MOSFET آن ہو جاتا ہے۔
+ar: ترانزستور MOSFET تعزيزي بقناة N (N-channel enhancement MOSFET) ¦ MOSFET يعمل عندما يكون جهد البوابة أعلى من جهد المصدر. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يعمل MOSFET ذو القناة N عندما تكون البوابة عالية.
+uk: MOSFET із n-каналом, збагаченого типу ¦ MOSFET, що вмикається, коли напруга на затворі вища за напругу на витоку. ¦ У звичайній англійській: це не поширена фраза. ¦ MOSFET із n-каналом вмикається, коли на затворі високий рівень.
+## Engineering Science|NAND equivalent
+zh: 与非门等效电路 ¦ 只用与非门（NAND）搭成的同样的逻辑电路。 ¦ 日常英语中：不是常用短语。 ¦ 与门可以做成与非门等效电路。
+pl: Odpowiednik NAND (NAND equivalent) ¦ Ten sam układ logiczny zbudowany wyłącznie z bramek NAND. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Bramkę AND można zbudować jako odpowiednik NAND.
+ur: NAND کے برابر سرکٹ (NAND equivalent) ¦ وہی منطقی سرکٹ جو صرف NAND گیٹوں سے بنایا گیا ہو۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ AND گیٹ کو NAND کے برابر سرکٹ کے طور پر بنایا جا سکتا ہے۔
+ar: المكافئ بـ NAND (NAND equivalent) ¦ الدارة المنطقية نفسها مصنوعة من بوابات NAND فقط. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يمكن بناء بوابة AND كمكافئ بـ NAND.
+uk: Еквівалент на NAND (NAND equivalent) ¦ Та сама логічна схема, зібрана лише з вентилів NAND. ¦ У звичайній англійській: це не поширена фраза. ¦ Вентиль AND можна побудувати як еквівалент на NAND.
+## Engineering Science|NAND gate
+zh: 与非门（NAND 门） ¦ 只有所有输入都为 1 时，输出才为 0 的逻辑门。 ¦ 日常英语中：不是常用词。 ¦ 两个输入都为 1 时，与非门输出为 0。
+pl: Bramka NAND (NAND gate) ¦ Bramka logiczna, której wyjście wynosi 0 tylko wtedy, gdy wszystkie wejścia mają 1. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Gdy oba wejścia mają 1, wyjście bramki NAND wynosi 0.
+ur: NAND گیٹ (NAND gate) ¦ منطقی گیٹ جس کا آؤٹ پٹ صرف اس وقت 0 ہوتا ہے جب تمام ان پٹ 1 ہوں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ دونوں ان پٹ 1 ہوں تو NAND گیٹ کا آؤٹ پٹ 0 ہے۔
+ar: بوابة NAND (NAND gate) ¦ بوابة منطقية يكون خرجها 0 فقط عندما تكون كل المداخل 1. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ عندما يكون المدخلان 1، يكون خرج بوابة NAND هو 0.
+uk: Вентиль NAND (NAND gate) ¦ Логічний вентиль, вихід якого дорівнює 0 лише тоді, коли всі входи дорівнюють 1. ¦ У звичайній англійській: це не повсякденне слово. ¦ Коли обидва входи дорівнюють 1, вихід вентиля NAND — 0.
+## Engineering Science|Negative feedback
+zh: 负反馈 ¦ 减小输出与想要的值之间差别的反馈。 ¦ 日常英语中：negative 的意思是不好的。 ¦ 恒温器用负反馈使房间温度保持稳定。
+pl: Ujemne sprzężenie zwrotne (negative feedback) ¦ Sprzężenie zwrotne, które zmniejsza różnicę między wyjściem a wartością zadaną. ¦ W zwykłym angielskim: „negative” znaczy zły. ¦ Termostat używa ujemnego sprzężenia zwrotnego, aby utrzymać stałą temperaturę w pokoju.
+ur: منفی فیڈ بیک (Negative feedback) ¦ فیڈ بیک جو آؤٹ پٹ اور مطلوبہ قدر کے فرق کو کم کرتا ہے۔ ¦ عام انگریزی میں: negative کا مطلب برا۔ ¦ تھرموسٹیٹ کمرے کو مستحکم رکھنے کے لیے منفی فیڈ بیک استعمال کرتا ہے۔
+ar: التغذية الراجعة السالبة (Negative feedback) ¦ تغذية راجعة تقلل الفرق بين الخرج والقيمة المطلوبة. ¦ في الإنجليزية اليومية: «negative» تعني سيئًا. ¦ يستخدم منظّم الحرارة التغذية الراجعة السالبة ليُبقي الغرفة ثابتة.
+uk: Від'ємний зворотний зв'язок (negative feedback) ¦ Зворотний зв'язок, що зменшує різницю між виходом і бажаним значенням. ¦ У звичайній англійській: negative означає поганий. ¦ Термостат використовує від'ємний зворотний зв'язок, щоб підтримувати стабільну температуру в кімнаті.
+## Engineering Science|Neutral axis
+zh: 中性轴 ¦ 梁弯曲时，梁中既不受拉也不受压的那条线。 ¦ 日常英语中：neutral 的意思是不偏向任何一方。 ¦ 中性轴在梁的中间。
+pl: Oś obojętna (neutral axis) ¦ Linia w belce, w której nie ma rozciągania ani ściskania, gdy belka się zgina. ¦ W zwykłym angielskim: „neutral” znaczy nie po żadnej stronie. ¦ Oś obojętna jest pośrodku belki.
+ur: غیر جانبدار محور (Neutral axis) ¦ شہتیر میں وہ لکیر جہاں مڑتے وقت نہ کھنچاؤ ہوتا ہے نہ دباؤ۔ ¦ عام انگریزی میں: neutral کا مطلب کسی طرف نہ ہونا۔ ¦ نیوٹرل ایکسس شہتیر کے درمیان میں ہے۔
+ar: المحور المحايد (Neutral axis) ¦ الخط في العارضة الذي لا يوجد عنده شد ولا ضغط عندما تنحني. ¦ في الإنجليزية اليومية: «neutral» تعني لا ينحاز إلى أي جانب. ¦ المحور المحايد في منتصف العارضة.
+uk: Нейтральна вісь (neutral axis) ¦ Лінія в балці, де немає ні розтягу, ні стиснення, коли вона згинається. ¦ У звичайній англійській: neutral означає не на чийомусь боці. ¦ Нейтральна вісь — посередині балки.
+## Engineering Science|Nodal analysis
+zh: 节点分析 ¦ 通过分析每个节点（连接处）的力来求框架中各杆受力的方法。 ¦ 日常英语中：node 是连接点。 ¦ 用节点分析求桁架中的各杆内力。
+pl: Analiza węzłów (nodal analysis) ¦ Metoda znajdowania sił w ramie przez rozpatrywanie sił w każdym węźle. ¦ W zwykłym angielskim: „node” to punkt połączenia. ¦ Użyj analizy węzłów, aby znaleźć siły w kratownicy.
+ur: نوڈل تجزیہ (Nodal analysis) ¦ فریم میں قوتیں معلوم کرنے کا طریقہ جس میں ہر جوڑ پر قوتیں دیکھی جاتی ہیں۔ ¦ عام انگریزی میں: node جوڑنے کا نقطہ ہے۔ ¦ ٹرس میں قوتیں معلوم کرنے کے لیے نوڈل تجزیہ استعمال کریں۔
+ar: تحليل العقد (Nodal analysis) ¦ طريقة لإيجاد القوى في إطار بدراسة القوى عند كل وصلة. ¦ في الإنجليزية اليومية: «node» نقطة اتصال. ¦ استخدم تحليل العقد لإيجاد القوى في الجمالون.
+uk: Аналіз вузлів (nodal analysis) ¦ Метод визначення зусиль у рамі шляхом розгляду сил у кожному вузлі. ¦ У звичайній англійській: node — точка з'єднання. ¦ Використайте аналіз вузлів, щоб знайти зусилля у фермі.
+## Engineering Science|Non-inverting amplifier
+zh: 同相放大器 ¦ 一种运放电路，把信号放大并保持符号不变。 ¦ 日常英语中：不是常用短语。 ¦ 同相放大器的输出与输入同相。
+pl: Wzmacniacz nieodwracający (non-inverting amplifier) ¦ Układ ze wzmacniaczem operacyjnym, który powiększa sygnał i zachowuje ten sam znak. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Wyjście wzmacniacza nieodwracającego jest w fazie z wejściem.
+ur: نان انورٹنگ ایمپلیفائر (Non-inverting amplifier) ¦ op-amp سرکٹ جو سگنل کو بڑا کرتا ہے اور علامت وہی رکھتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ نان انورٹنگ ایمپلیفائر کا آؤٹ پٹ ان پٹ کے ساتھ ہم فیز ہوتا ہے۔
+ar: مضخِّم غير عاكس (Non-inverting amplifier) ¦ دارة مضخّم عمليات تكبّر الإشارة وتحتفظ بالإشارة نفسها. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ خرج المضخِّم غير العاكس متفق في الطور مع الدخل.
+uk: Неінвертувальний підсилювач (non-inverting amplifier) ¦ Схема на операційному підсилювачі, що збільшує сигнал і зберігає той самий знак. ¦ У звичайній англійській: це не поширена фраза. ¦ Вихід неінвертувального підсилювача збігається за фазою зі входом.
+## Engineering Science|Npn transistor
+zh: NPN 晶体管 ¦ 基极加正电压就会导通的 BJT 晶体管。电流从集电极流向发射极。 ¦ 日常英语中：不是常用词。 ¦ 基极为高电平时，NPN 晶体管导通。
+pl: Tranzystor npn (npn transistor) ¦ Tranzystor BJT, który włącza się przy dodatnim napięciu bazy. Prąd płynie od kolektora do emitera. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Tranzystor npn włącza się, gdy baza ma stan wysoki.
+ur: NPN ٹرانزسٹر (Npn transistor) ¦ BJT ٹرانزسٹر جو بیس پر مثبت وولٹیج سے آن ہوتا ہے۔ کرنٹ کلیکٹر سے ایمیٹر کی طرف بہتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ بیس ہائی ہو تو NPN ٹرانزسٹر آن ہو جاتا ہے۔
+ar: ترانزستور npn (Npn transistor) ¦ ترانزستور BJT يشتغل بجهد موجب على القاعدة. يمر التيار من المجمّع (collector) إلى الباعث (emitter). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يعمل ترانزستور npn عندما تكون القاعدة عالية.
+uk: Транзистор npn (npn transistor) ¦ BJT-транзистор, що вмикається додатною напругою на базі. Струм тече від колектора до емітера. ¦ У звичайній англійській: це не повсякденне слово. ¦ Транзистор npn вмикається, коли на базі високий рівень.
+## Engineering Science|Open-loop control
+zh: 开环控制 ¦ 没有反馈的控制系统。它不检查输出。 ¦ 日常英语中：loop 是圆圈形状。 ¦ 烤面包机的定时器是开环控制。
+pl: Sterowanie w pętli otwartej (open-loop) ¦ System sterowania bez sprzężenia zwrotnego. Nie sprawdza wyjścia. ¦ W zwykłym angielskim: „loop” to kształt pętli lub koła. ¦ Timer w tosterze to sterowanie w pętli otwartej.
+ur: کھلا حلقہ کنٹرول (Open-loop control) ¦ کنٹرول نظام جس میں فیڈ بیک نہیں ہوتا۔ وہ آؤٹ پٹ کو چیک نہیں کرتا۔ ¦ عام انگریزی میں: loop دائرے کی شکل ہے۔ ¦ ٹوسٹر کا ٹائمر کھلا حلقہ کنٹرول ہے۔
+ar: التحكم بالحلقة المفتوحة (Open-loop control) ¦ نظام تحكم بلا تغذية راجعة. لا يتحقق من الخرج. ¦ في الإنجليزية اليومية: «loop» شكل دائرة. ¦ مؤقّت محمصة الخبز تحكم بالحلقة المفتوحة.
+uk: Керування з розімкненим контуром (open-loop) ¦ Система керування без зворотного зв'язку. Вона не перевіряє вихід. ¦ У звичайній англійській: loop — форма петлі чи кола. ¦ Таймер тостера — керування з розімкненим контуром.
+## Engineering Science|Operational amplifier
+zh: 运算放大器 ¦ 放大或比较电压的芯片。也叫 op-amp（运放）。 ¦ 日常英语中：operation 也指手术。 ¦ 运放使传感器的信号变大。
+pl: Wzmacniacz operacyjny (operational amplifier) ¦ Układ scalony, który wzmacnia lub porównuje napięcia. Nazywany też op-amp. ¦ W zwykłym angielskim: „operation” to też operacja chirurgiczna. ¦ Wzmacniacz operacyjny powiększa sygnał z czujnika.
+ur: آپریشنل ایمپلیفائر (Operational amplifier) ¦ چپ جو وولٹیج کو بڑھاتی یا ان کا موازنہ کرتی ہے۔ اسے op-amp بھی کہتے ہیں۔ ¦ عام انگریزی میں: operation کا مطلب سرجری (آپریشن) بھی ہے۔ ¦ op-amp سینسر کے سگنل کو بڑا کرتا ہے۔
+ar: مضخّم العمليات (Operational amplifier) ¦ شريحة تضخّم الجهود أو تقارن بينها. تُسمى أيضًا op-amp. ¦ في الإنجليزية اليومية: «operation» قد تعني عملية جراحية. ¦ يكبّر مضخّم العمليات إشارة المستشعر.
+uk: Операційний підсилювач (operational amplifier) ¦ Мікросхема, що підсилює або порівнює напруги. Також називається op-amp. ¦ У звичайній англійській: operation — також хірургічна операція. ¦ Операційний підсилювач збільшує сигнал датчика.
+## Engineering Science|Pin-jointed framework
+zh: 铰接框架 ¦ 由直杆用销钉连接而成的结构。杆只承受拉力或压力。 ¦ 日常英语中：不是常用短语。 ¦ 桥的桁架是铰接框架。
+pl: Konstrukcja przegubowa (pin-jointed framework) ¦ Konstrukcja z prostych prętów połączonych sworzniami. Pręty przenoszą tylko rozciąganie lub ściskanie. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Kratownica mostu jest konstrukcją przegubową.
+ur: پن جوڑ والا فریم ورک (Pin-jointed framework) ¦ سیدھی سلاخوں سے بنا ڈھانچہ جو پنوں سے جڑی ہوں۔ سلاخیں صرف کھنچاؤ یا دباؤ اٹھاتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ پل کا ٹرس پن جوڑ والا فریم ورک ہے۔
+ar: إطار مفصلي بالمسامير (Pin-jointed framework) ¦ هيكل من قضبان مستقيمة موصولة بمسامير. تحمل القضبان شدًّا أو ضغطًا فقط. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ جمالون الجسر إطار مفصلي بالمسامير.
+uk: Шарнірно-стрижнева конструкція (pin-jointed framework) ¦ Конструкція з прямих стрижнів, з'єднаних шарнірами. Стрижні несуть лише розтяг або стиснення. ¦ У звичайній англійській: це не поширена фраза. ¦ Ферма мосту — шарнірно-стрижнева конструкція.
+## Engineering Science|Pneumatic system
+zh: 气动系统 ¦ 用压缩空气产生运动的系统。 ¦ 日常英语中：不是常用词。读作 “new-matic”。 ¦ 气动系统打开公共汽车的门。
+pl: Układ pneumatyczny (pneumatic system) ¦ Układ używający sprężonego powietrza do wytwarzania ruchu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „nju-matik”. ¦ Układ pneumatyczny otwiera drzwi autobusu.
+ur: ہوائی دباؤ کا نظام (Pneumatic system) ¦ ایسا نظام جو دبی ہوئی ہوا سے حرکت پیدا کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "نیو-میٹک" پڑھتے ہیں۔ ¦ ہوائی دباؤ کا نظام بس کا دروازہ کھولتا ہے۔
+ar: النظام الهوائي (Pneumatic system) ¦ نظام يستخدم الهواء المضغوط لإنتاج الحركة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «نيو-ماتيك». ¦ النظام الهوائي يفتح باب الحافلة.
+uk: Пневматична система (pneumatic system) ¦ Система, що використовує стиснене повітря для створення руху. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «ньюматик». ¦ Пневматична система відчиняє двері автобуса.
+## Engineering Science|Point load
+zh: 集中载荷 ¦ 只作用在一点上的载荷。 ¦ 日常英语中：point 是位置。 ¦ 站在梁上的人是集中载荷。
+pl: Obciążenie skupione (point load) ¦ Obciążenie działające tylko w jednym punkcie. ¦ W zwykłym angielskim: „point” to miejsce. ¦ Osoba stojąca na belce jest obciążeniem skupionym.
+ur: نقطہ بوجھ (Point load) ¦ ایسا بوجھ جو صرف ایک نقطے پر لگے۔ ¦ عام انگریزی میں: point ایک جگہ (نقطہ) ہے۔ ¦ شہتیر پر کھڑا شخص نقطہ بوجھ ہے۔
+ar: حمل نقطي (Point load) ¦ حمل يؤثر في نقطة واحدة فقط. ¦ في الإنجليزية اليومية: «point» موضع. ¦ شخص يقف على عارضة حمل نقطي.
+uk: Зосереджене навантаження (point load) ¦ Навантаження, що діє лише в одній точці. ¦ У звичайній англійській: point — місце. ¦ Людина, що стоїть на балці, — зосереджене навантаження.
+## Engineering Science|Proportional control
+zh: 比例控制 ¦ 误差越大，修正量就越大的控制方法。 ¦ 日常英语中：proportional 的意思是比例相同。 ¦ 误差越大，电动机转得越快。
+pl: Sterowanie proporcjonalne (proportional control) ¦ Metoda sterowania, w której korekta jest tym większa, im większy jest błąd. ¦ W zwykłym angielskim: „proportional” znaczy w tym samym stosunku. ¦ Większy błąd sprawia, że silnik obraca się szybciej.
+ur: تناسبی کنٹرول (Proportional control) ¦ کنٹرول کا طریقہ جس میں غلطی (error) جتنی بڑی ہو، درستی اتنی بڑی ہوتی ہے۔ ¦ عام انگریزی میں: proportional کا مطلب ایک ہی تناسب میں۔ ¦ زیادہ فرق ہونے پر موٹر تیز گھومتی ہے۔
+ar: التحكم التناسبي (Proportional control) ¦ طريقة تحكم يكون فيها التصحيح أكبر كلما كان الخطأ أكبر. ¦ في الإنجليزية اليومية: «proportional» تعني بالنسبة نفسها. ¦ الخطأ الأكبر يجعل المحرك يدور أسرع.
+uk: Пропорційне керування (proportional control) ¦ Метод керування, у якому корекція тим більша, чим більша похибка. ¦ У звичайній англійській: proportional означає в тому самому співвідношенні. ¦ Більша похибка змушує двигун обертатися швидше.
+## Engineering Science|Pulse-width modulation
+zh: 脉宽调制 ¦ 通过改变数字信号在每个周期中保持接通的时间来控制功率的方法。 ¦ 日常英语中：不是常用短语。 ¦ 50% 的 PWM 使电动机以一半的功率运转。
+pl: Modulacja szerokości impulsów (pulse-width modulation) ¦ Sposób sterowania mocą przez zmianę czasu, przez jaki sygnał cyfrowy jest włączony w każdym cyklu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ PWM 50% sprawia, że silnik pracuje z połową mocy.
+ur: پلس وڈتھ ماڈیولیشن (Pulse-width modulation) ¦ طاقت کنٹرول کرنے کا طریقہ جس میں ہر چکر میں ڈیجیٹل سگنل کے آن رہنے کا وقت بدلا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ 50% PWM موٹر کو آدھی طاقت پر چلاتا ہے۔
+ar: تعديل عرض النبضة (Pulse-width modulation) ¦ طريقة للتحكم بالقدرة بتغيير مدة تشغيل الإشارة الرقمية في كل دورة. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ PWM بنسبة 50% يجعل المحرك يعمل بنصف القدرة.
+uk: Широтно-імпульсна модуляція (pulse-width modulation) ¦ Спосіб керування потужністю зміною часу, коли цифровий сигнал увімкнений у кожному циклі. ¦ У звичайній англійській: це не поширена фраза. ¦ ШІМ 50 % змушує двигун працювати на половині потужності.
+## Engineering Science|Pulse-width modulation (PWM)
+zh: 脉宽调制（PWM） ¦ 通过改变数字信号在每个周期中保持接通的时间来控制功率的方法。 ¦ 日常英语中：不是常用短语。 ¦ PWM 信号控制 LED 的亮度。
+pl: Modulacja szerokości impulsów (PWM) ¦ Sposób sterowania mocą przez zmianę czasu, przez jaki sygnał cyfrowy jest włączony w każdym cyklu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Sygnał PWM steruje jasnością diody LED.
+ur: پلس وڈتھ ماڈیولیشن (PWM) ¦ طاقت کنٹرول کرنے کا طریقہ جس میں ہر چکر میں ڈیجیٹل سگنل کے آن رہنے کا وقت بدلا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ PWM سگنل LED کی روشنی کو کنٹرول کرتا ہے۔
+ar: تعديل عرض النبضة (PWM) ¦ طريقة للتحكم بالقدرة بتغيير مدة تشغيل الإشارة الرقمية في كل دورة. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ تتحكم إشارة PWM في سطوع الـ LED.
+uk: Широтно-імпульсна модуляція (PWM) ¦ Спосіб керування потужністю зміною часу, коли цифровий сигнал увімкнений у кожному циклі. ¦ У звичайній англійській: це не поширена фраза. ¦ Сигнал ШІМ (PWM) керує яскравістю світлодіода.
+## Engineering Science|Rack and pinion
+zh: 齿轮齿条 ¦ 一个小齿轮（齿轮）在带齿的直杆（齿条）上转动。它把转动变成直线运动。 ¦ 日常英语中：不是常用词。 ¦ 齿轮齿条转向系统使汽车车轮转向。
+pl: Zębatka i koło zębate (rack and pinion) ¦ Małe koło zębate (zębnik) obraca się na prostej listwie zębatej (zębatce). Zamienia ruch obrotowy w prostoliniowy. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Układ kierowniczy zębatkowy obraca koła samochodu.
+ur: ریک اینڈ پنین (Rack and pinion) ¦ چھوٹا گیئر (پنین) سیدھی دندانے دار پٹی (ریک) پر گھومتا ہے۔ یہ گھومنے کی حرکت کو سیدھی حرکت میں بدلتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ریک اینڈ پنین اسٹیئرنگ گاڑی کے پہیے موڑتی ہے۔
+ar: الجريدة والترس (Rack and pinion) ¦ ترس صغير (pinion) يدور على قضيب مسنّن مستقيم (rack). يحوّل الحركة الدورانية إلى حركة مستقيمة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ توجيه الجريدة والترس يدير عجلات السيارة.
+uk: Рейка й шестірня (rack and pinion) ¦ Мала шестірня (pinion) обертається на прямій зубчастій рейці (rack). Перетворює обертання на прямолінійний рух. ¦ У звичайній англійській: це не повсякденне слово. ¦ Рульове керування «рейка й шестірня» повертає колеса автомобіля.
+## Engineering Science|Radial bearing
+zh: 径向轴承 ¦ 承受与轴成 90 度方向载荷的轴承。 ¦ 日常英语中：radial 的意思是围绕中心的。 ¦ 车轮轴承是径向轴承。
+pl: Łożysko poprzeczne (radial bearing) ¦ Łożysko przenoszące obciążenia pod kątem 90 stopni do wału. ¦ W zwykłym angielskim: „radial” znaczy wokół środka (promieniowy). ¦ Łożysko koła jest łożyskiem poprzecznym.
+ur: ریڈیل بیئرنگ (Radial bearing) ¦ بیئرنگ جو شافٹ کے ساتھ 90 ڈگری زاویے پر لگنے والے بوجھ اٹھاتی ہے۔ ¦ عام انگریزی میں: radial کا مطلب مرکز کے گرد۔ ¦ پہیے کی بیئرنگ ریڈیل بیئرنگ ہے۔
+ar: المحمل الشعاعي (Radial bearing) ¦ محمل يحمل أحمالًا بزاوية 90 درجة على العمود. ¦ في الإنجليزية اليومية: «radial» تعني حول مركز. ¦ محمل العجلة محمل شعاعي.
+uk: Радіальний підшипник (radial bearing) ¦ Підшипник, що несе навантаження під кутом 90 градусів до вала. ¦ У звичайній англійській: radial означає навколо центра. ¦ Підшипник колеса — радіальний підшипник.
+## Engineering Science|Resistance
+zh: 电阻 ¦ 部件阻碍电流流动的程度。用欧姆来测量。 ¦ 日常英语中：拒绝或反抗某事。 ¦ 这个电阻器的电阻是 100 欧。
+pl: Rezystancja (resistance) ¦ Jak bardzo część przeciwstawia się przepływowi prądu. Mierzy się ją w omach. ¦ W zwykłym angielskim: odmawianie lub opieranie się czemuś (opór). ¦ Rezystancja rezystora wynosi 100 omów.
+ur: مزاحمت (Resistance) ¦ پرزہ کرنٹ کے بہاؤ کی کتنی مخالفت کرتا ہے۔ اسے اوہم میں ناپا جاتا ہے۔ ¦ عام انگریزی میں: کسی چیز سے انکار یا اس کا مقابلہ کرنا۔ ¦ ریزسٹر کی مزاحمت 100 اوہم ہے۔
+ar: المقاومة (Resistance) ¦ مدى ممانعة الجزء لتدفق التيار. تُقاس بالأوم. ¦ في الإنجليزية اليومية: رفض شيء أو مقاومته. ¦ مقاومة المقاوِم 100 أوم.
+uk: Опір (resistance) ¦ Наскільки деталь протидіє проходженню струму. Вимірюється в омах. ¦ У звичайній англійській: відмова чи боротьба з чимось (опір). ¦ Опір резистора — 100 Ом.
+## Engineering Science|Resultant force
+zh: 合力 ¦ 与几个力共同作用效果相同的一个力。 ¦ 日常英语中：result 是结果。 ¦ 合力是向右 5 牛。
+pl: Siła wypadkowa (resultant force) ¦ Jedna siła, która ma taki sam skutek jak kilka sił razem. ¦ W zwykłym angielskim: „result” to wynik. ¦ Siła wypadkowa wynosi 5 N w prawo.
+ur: حاصل قوت (Resultant force) ¦ ایک قوت جس کا اثر کئی قوتوں کے مجموعی اثر جیسا ہو۔ ¦ عام انگریزی میں: result کا مطلب نتیجہ۔ ¦ حاصل قوت دائیں طرف 5 نیوٹن ہے۔
+ar: القوة المحصّلة (Resultant force) ¦ قوة واحدة لها التأثير نفسه الذي لعدة قوى مجتمعة. ¦ في الإنجليزية اليومية: «result» تعني نتيجة. ¦ القوة المحصّلة 5 نيوتن نحو اليمين.
+uk: Рівнодійна сила (resultant force) ¦ Одна сила, що має той самий ефект, що й кілька сил разом. ¦ У звичайній англійській: result — результат. ¦ Рівнодійна сила — 5 Н праворуч.
+## Engineering Science|Rigid coupling
+zh: 刚性联轴器 ¦ 把两根轴连接得很紧，使它们一起转动、彼此没有相对运动的部件。 ¦ 日常英语中：rigid 的意思是僵硬。 ¦ 刚性联轴器需要两根轴完全对准。
+pl: Sprzęgło sztywne (rigid coupling) ¦ Część łącząca dwa wały tak mocno, że obracają się razem bez żadnego ruchu względem siebie. ¦ W zwykłym angielskim: „rigid” znaczy sztywny. ¦ Sprzęgło sztywne wymaga idealnie współosiowych wałów.
+ur: سخت کپلنگ (Rigid coupling) ¦ وہ پرزہ جو دو شافٹوں کو اتنی مضبوطی سے جوڑتا ہے کہ وہ ایک ساتھ گھومتے ہیں اور ان کے بیچ کوئی حرکت نہیں ہوتی۔ ¦ عام انگریزی میں: rigid کا مطلب سخت۔ ¦ سخت کپلنگ کے لیے شافٹوں کا بالکل سیدھ میں ہونا ضروری ہے۔
+ar: وصلة صلبة (Rigid coupling) ¦ جزء يصل عمودين بإحكام بحيث يدوران معًا دون أي حركة بينهما. ¦ في الإنجليزية اليومية: «rigid» تعني متصلب. ¦ تحتاج الوصلة الصلبة إلى عمودين متحاذيين تمامًا.
+uk: Жорстка муфта (rigid coupling) ¦ Деталь, що з'єднує два вали так міцно, що вони обертаються разом без руху між ними. ¦ У звичайній англійській: rigid означає жорсткий. ¦ Жорстка муфта потребує ідеально співвісних валів.
+## Engineering Science|Second moment of area
+zh: 截面二次矩（惯性矩） ¦ 表示横截面形状抵抗弯曲能力的一个数。 ¦ 日常英语中：不是常用短语。 ¦ 工字梁的截面二次矩很大。
+pl: Moment bezwładności przekroju (second moment of area) ¦ Liczba opisująca kształt przekroju poprzecznego, pokazująca, jak dobrze opiera się zginaniu. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Dwuteownik ma duży moment bezwładności przekroju.
+ur: رقبے کا دوسرا معیارِ اثر (Second moment of area) ¦ کراس سیکشن کی شکل کا عدد جو دکھاتا ہے کہ وہ مڑنے کا مقابلہ کتنا اچھا کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ I-beam کا رقبے کا دوسرا معیارِ اثر زیادہ ہوتا ہے۔
+ar: عزم القصور الذاتي للمساحة (Second moment of area) ¦ رقم لشكل المقطع العرضي يبيّن مدى مقاومته للانحناء. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ للعارضة I عزم قصور ذاتي كبير للمساحة.
+uk: Момент інерції перерізу (second moment of area) ¦ Число для форми поперечного перерізу, що показує, наскільки добре він чинить опір згинанню. ¦ У звичайній англійській: це не поширена фраза. ¦ Двотавр має великий момент інерції перерізу.
+## Engineering Science|Sensor
+zh: 传感器 ¦ 检测光或热等物理量并给出信号的部件。 ¦ 日常英语中：不是常用词。读作 “sen-sor”。 ¦ 热敏电阻是温度传感器。
+pl: Czujnik (sensor) ¦ Część wykrywająca wielkość fizyczną, taką jak światło lub ciepło, i dająca sygnał. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „sen-sor”. ¦ Termistor jest czujnikiem temperatury.
+ur: سینسر (Sensor) ¦ وہ پرزہ جو روشنی یا حرارت جیسی طبعی مقدار کو محسوس کرتا ہے اور سگنل دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "سین-سر" پڑھتے ہیں۔ ¦ تھرمسٹر درجۂ حرارت کا سینسر ہے۔
+ar: المستشعر (Sensor) ¦ جزء يكشف كمية فيزيائية مثل الضوء أو الحرارة ويعطي إشارة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «سين-سور». ¦ الثرمستور مستشعر حرارة.
+uk: Датчик (sensor) ¦ Деталь, що виявляє фізичну величину, як-от світло чи тепло, і дає сигнал. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «сен-сор». ¦ Термістор — датчик температури.
+## Engineering Science|Shear force
+zh: 剪力 ¦ 横向作用在部件上，想使一层滑过另一层的力。 ¦ 日常英语中：shear 是给羊剪毛。 ¦ 受剪的螺栓会被横向剪断。
+pl: Siła tnąca (shear force) ¦ Siła działająca w poprzek części, która próbuje przesunąć jedną warstwę po drugiej. ¦ W zwykłym angielskim: „shear” to strzyc owcę. ¦ Śruba ścinana może zostać przecięta w poprzek.
+ur: قینچی قوت (Shear force) ¦ وہ قوت جو پرزے کے آر پار لگتی ہے اور ایک تہہ کو دوسری پر پھسلانے کی کوشش کرتی ہے۔ ¦ عام انگریزی میں: shear بھیڑ کی اون کاٹنا ہے۔ ¦ قینچی قوت میں بولٹ آر پار کٹ سکتا ہے۔
+ar: قوة القص (Shear force) ¦ قوة تؤثر عبر الجزء وتحاول انزلاق طبقة فوق التالية. ¦ في الإنجليزية اليومية: «shear» جزّ صوف الخروف. ¦ المسمار المعرَّض للقص قد يُقطع عرضيًا.
+uk: Поперечна сила (shear force) ¦ Сила, що діє впоперек деталі й намагається зсунути один шар по іншому. ¦ У звичайній англійській: shear — стригти вівцю. ¦ Болт, що працює на зріз, може бути перерізаний упоперек.
+## Engineering Science|Shear stress
+zh: 剪应力 ¦ 材料各层想要滑动时，单位面积上的力。 ¦ 日常英语中：stress 的意思是忧虑。 ¦ 剪应力 = 剪力除以面积。
+pl: Naprężenie ścinające (shear stress) ¦ Siła na jednostkę powierzchni, gdy warstwy materiału próbują się przesunąć. ¦ W zwykłym angielskim: „stress” to zmartwienie (stres). ¦ Naprężenie ścinające = siła tnąca podzielona przez pole.
+ur: قینچی تناؤ (Shear stress) ¦ فی رقبہ قوت جب مادّے کی تہیں پھسلنے کی کوشش کریں۔ ¦ عام انگریزی میں: stress کا مطلب پریشانی۔ ¦ قینچی تناؤ = قینچی قوت تقسیم رقبہ۔
+ar: إجهاد القص (Shear stress) ¦ القوة لكل وحدة مساحة عندما تحاول طبقات المادة الانزلاق. ¦ في الإنجليزية اليومية: «stress» تعني قلقًا. ¦ إجهاد القص = قوة القص مقسومة على المساحة.
+uk: Дотичне напруження (shear stress) ¦ Сила на одиницю площі, коли шари матеріалу намагаються зсунутися. ¦ У звичайній англійській: stress — тривога. ¦ Дотичне напруження = поперечна сила, поділена на площу.
+## Engineering Science|Solenoid valve
+zh: 电磁阀 ¦ 用电磁铁开关的空气或液体阀门。 ¦ 日常英语中：不是常用词。 ¦ 电磁阀控制气缸。
+pl: Zawór elektromagnetyczny (solenoid valve) ¦ Zawór powietrza lub cieczy otwierany i zamykany elektromagnesem. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zawór elektromagnetyczny steruje siłownikiem.
+ur: سولینائڈ والو (Solenoid valve) ¦ ہوا یا مائع کا والو جو برقی مقناطیس سے کھلتا اور بند ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سولینائڈ والو سلنڈر کو کنٹرول کرتا ہے۔
+ar: الصمام اللولبي الكهربائي (Solenoid valve) ¦ صمام للهواء أو السائل يُفتح ويُغلق بمغناطيس كهربائي. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يتحكم الصمام اللولبي الكهربائي في الأسطوانة.
+uk: Електромагнітний клапан (solenoid valve) ¦ Клапан для повітря чи рідини, що відкривається й закривається електромагнітом. ¦ У звичайній англійській: це не повсякденне слово. ¦ Електромагнітний клапан керує циліндром.
+## Engineering Science|Specific heat capacity
+zh: 比热容 ¦ 把 1 千克的某种材料加热 1 度所需的能量。 ¦ 日常英语中：heat 的意思是温暖。 ¦ 水的比热容很大。
+pl: Ciepło właściwe (specific heat capacity) ¦ Ile energii potrzeba, aby ogrzać 1 kg materiału o 1 stopień. ¦ W zwykłym angielskim: „heat” znaczy ciepło, bycie ciepłym. ¦ Woda ma duże ciepło właściwe.
+ur: مخصوص حرارتی گنجائش (Specific heat capacity) ¦ کسی مادّے کے 1 کلوگرام کو 1 ڈگری گرم کرنے کے لیے کتنی توانائی چاہیے۔ ¦ عام انگریزی میں: heat کا مطلب گرم ہونا۔ ¦ پانی کی مخصوص حرارتی گنجائش زیادہ ہے۔
+ar: السعة الحرارية النوعية (Specific heat capacity) ¦ كمية الطاقة اللازمة لتسخين 1 كغ من مادة درجة واحدة. ¦ في الإنجليزية اليومية: «heat» تعني الدفء. ¦ للماء سعة حرارية نوعية عالية.
+uk: Питома теплоємність (specific heat capacity) ¦ Скільки енергії потрібно, щоб нагріти 1 кг матеріалу на 1 градус. ¦ У звичайній англійській: heat означає тепло. ¦ Вода має високу питому теплоємність.
+## Engineering Science|Summing amplifier
+zh: 加法放大器 ¦ 把两个或更多电压加在一起的运放电路。 ¦ 日常英语中：sum up 的意思是相加。 ¦ 加法放大器把两个音频信号混合起来。
+pl: Wzmacniacz sumujący (summing amplifier) ¦ Układ ze wzmacniaczem operacyjnym, który dodaje do siebie dwa lub więcej napięć. ¦ W zwykłym angielskim: „sum up” znaczy dodać. ¦ Wzmacniacz sumujący miesza dwa sygnały audio.
+ur: سمنگ ایمپلیفائر (Summing amplifier) ¦ op-amp سرکٹ جو دو یا زیادہ وولٹیجز کو جمع کرتا ہے۔ ¦ عام انگریزی میں: sum up کا مطلب جمع کرنا۔ ¦ سمنگ ایمپلیفائر دو آڈیو سگنل ملاتا ہے۔
+ar: مضخِّم الجمع (Summing amplifier) ¦ دارة مضخّم عمليات تجمع جهدين أو أكثر معًا. ¦ في الإنجليزية اليومية: «sum up» تعني يجمع. ¦ يمزج مضخِّم الجمع إشارتين صوتيتين.
+uk: Суматор-підсилювач (summing amplifier) ¦ Схема на операційному підсилювачі, що додає дві чи більше напруг. ¦ У звичайній англійській: sum up означає додавати. ¦ Суматор-підсилювач змішує два аудіосигнали.
+## Engineering Science|Tensile member
+zh: 受拉构件 ¦ 结构中承受拉力的部分。 ¦ 日常英语中：不是常用短语。 ¦ 缆索是受拉构件。
+pl: Element rozciągany (tensile member) ¦ Część konstrukcji, która przenosi siłę rozciągającą. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Lina jest elementem rozciąganym.
+ur: کھنچاؤ برداشت کرنے والا حصہ (Tensile member) ¦ ڈھانچے کا وہ حصہ جو کھینچنے والی قوت اٹھاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ تار (کیبل) کھنچاؤ والا رکن ہے۔
+ar: عنصر شد (Tensile member) ¦ جزء من الهيكل يحمل قوة سحب. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ الكابل عنصر شد.
+uk: Розтягнутий елемент (tensile member) ¦ Частина конструкції, що несе силу, яка тягне. ¦ У звичайній англійській: це не поширена фраза. ¦ Трос — розтягнутий елемент.
+## Engineering Science|Tension
+zh: 拉力（受拉） ¦ 想使部件变长的拉力。 ¦ 日常英语中：感到紧张。 ¦ 受拉的绳子正在被拉。
+pl: Rozciąganie (tension) ¦ Siła ciągnąca, która próbuje wydłużyć część. ¦ W zwykłym angielskim: uczucie zdenerwowania (napięcie). ¦ Lina w napięciu jest ciągnięta.
+ur: کھنچاؤ (Tension) ¦ کھینچنے والی قوت جو پرزے کو لمبا کرنے کی کوشش کرتی ہے۔ ¦ عام انگریزی میں: گھبراہٹ محسوس کرنا (تناؤ)۔ ¦ کھنچاؤ میں رسی کو کھینچا جا رہا ہوتا ہے۔
+ar: الشد (Tension) ¦ قوة سحب تحاول جعل الجزء أطول. ¦ في الإنجليزية اليومية: الشعور بالتوتر. ¦ الحبل المشدود يُسحب.
+uk: Розтяг (tension) ¦ Сила, що тягне й намагається видовжити деталь. ¦ У звичайній англійській: відчуття нервування (напруга). ¦ Канат у розтягу тягнуть.
+## Engineering Science|Thermistor
+zh: 热敏电阻 ¦ 电阻随温度变化的电阻器。 ¦ 日常英语中：不是常用词。 ¦ 热敏电阻被用作热传感器。
+pl: Termistor (thermistor) ¦ Rezystor, którego rezystancja zmienia się wraz z temperaturą. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Termistor jest używany jako czujnik ciepła.
+ur: تھرمسٹر (Thermistor) ¦ ریزسٹر جس کی مزاحمت درجۂ حرارت کے ساتھ بدلتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تھرمسٹر حرارت کے سینسر کے طور پر استعمال ہوتا ہے۔
+ar: الثرمستور (Thermistor) ¦ مقاوِم تتغير مقاومته مع درجة الحرارة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم الثرمستور مستشعر حرارة.
+uk: Термістор (thermistor) ¦ Резистор, опір якого змінюється з температурою. ¦ У звичайній англійській: це не повсякденне слово. ¦ Термістор використовується як датчик тепла.
+## Engineering Science|Thrust bearing
+zh: 推力轴承 ¦ 承受沿轴方向载荷的轴承。 ¦ 日常英语中：thrust 的意思是用力推。 ¦ 推力轴承防止轴沿轴向滑动。
+pl: Łożysko wzdłużne (thrust bearing) ¦ Łożysko przenoszące obciążenia wzdłuż wału. ¦ W zwykłym angielskim: „thrust” to silne pchnięcie. ¦ Łożysko wzdłużne zapobiega przesuwaniu się wału wzdłuż osi.
+ur: تھرسٹ بیئرنگ (Thrust bearing) ¦ بیئرنگ جو شافٹ کی لمبائی کی سمت میں لگنے والے بوجھ اٹھاتی ہے۔ ¦ عام انگریزی میں: thrust کا مطلب زور کا دھکا۔ ¦ تھرسٹ بیئرنگ شافٹ کو لمبائی میں پھسلنے سے روکتی ہے۔
+ar: المحمل الدفعي (Thrust bearing) ¦ محمل يحمل الأحمال على امتداد العمود. ¦ في الإنجليزية اليومية: «thrust» تعني دفعة قوية. ¦ يمنع المحمل الدفعي العمود من الانزلاق على طوله.
+uk: Упорний підшипник (thrust bearing) ¦ Підшипник, що несе навантаження вздовж вала. ¦ У звичайній англійській: thrust означає сильний поштовх. ¦ Упорний підшипник не дає валу зсуватися вздовж осі.
+## Engineering Science|Time delay
+zh: 延时 ¦ 在下一个动作之前，程序设定的等待。 ¦ 日常英语中：与日常含义相同。 ¦ 在电动机停止前添加 2 秒的延时。
+pl: Opóźnienie czasowe (time delay) ¦ Zaprogramowane oczekiwanie przed następną czynnością. ¦ Tak samo jak w zwykłym angielskim. ¦ Dodaj opóźnienie 2 sekund, zanim silnik się zatrzyma.
+ur: وقت کی تاخیر (Time delay) ¦ اگلے عمل سے پہلے پروگرام کیا گیا انتظار۔ ¦ عام انگریزی میں: وہی مطلب۔ ¦ موٹر رکنے سے پہلے 2 سیکنڈ کی تاخیر شامل کریں۔
+ar: التأخير الزمني (Time delay) ¦ انتظار مبرمج قبل الإجراء التالي. ¦ في الإنجليزية اليومية: المعنى نفسه. ¦ أضف تأخيرًا زمنيًا مدته ثانيتان قبل أن يتوقف المحرك.
+uk: Затримка за часом (time delay) ¦ Запрограмоване очікування перед наступною дією. ¦ У звичайній англійській: те саме. ¦ Додайте затримку 2 секунди, перш ніж двигун зупиниться.
+## Engineering Science|Truth table
+zh: 真值表 ¦ 列出所有可能的输入以及每种输入对应输出的表。 ¦ 日常英语中：table 是家具（桌子）。 ¦ 真值表显示与门只有两个输入都为 1 时才输出 1。
+pl: Tablica prawdy (truth table) ¦ Tabela wszystkich możliwych wejść i wyjścia dla każdego z nich. ¦ W zwykłym angielskim: „table” to mebel (stół). ¦ Tablica prawdy pokazuje, że bramka AND daje 1 tylko wtedy, gdy oba wejścia mają 1.
+ur: ٹروتھ ٹیبل (Truth table) ¦ تمام ممکنہ ان پٹ اور ہر ایک کے آؤٹ پٹ کا جدول۔ ¦ عام انگریزی میں: table فرنیچر (میز) ہے۔ ¦ ٹروتھ ٹیبل دکھاتا ہے کہ AND گیٹ صرف اس وقت 1 دیتا ہے جب دونوں ان پٹ 1 ہوں۔
+ar: جدول الحقيقة (Truth table) ¦ جدول بكل المداخل الممكنة والخرج لكل منها. ¦ في الإنجليزية اليومية: «table» قطعة أثاث (طاولة). ¦ يُظهر جدول الحقيقة أن بوابة AND تعطي 1 فقط عندما يكون المدخلان 1.
+uk: Таблиця істинності (truth table) ¦ Таблиця всіх можливих входів і виходу для кожного з них. ¦ У звичайній англійській: table — меблі (стіл). ¦ Таблиця істинності показує, що вентиль AND дає 1 лише коли обидва входи дорівнюють 1.
+## Engineering Science|Two-state feedback
+zh: 双态反馈 ¦ 输出只有开或关的反馈。 ¦ 日常英语中：不是常用短语。 ¦ 恒温器使用双态反馈。
+pl: Sprzężenie dwustanowe (two-state feedback) ¦ Sprzężenie zwrotne, w którym wyjście jest tylko włączone lub wyłączone. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Termostat używa sprzężenia dwustanowego.
+ur: دو حالتی فیڈ بیک (Two-state feedback) ¦ فیڈ بیک جس میں آؤٹ پٹ صرف آن یا آف ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ تھرموسٹیٹ دو حالتی فیڈ بیک استعمال کرتا ہے۔
+ar: التغذية الراجعة ثنائية الحالة (Two-state feedback) ¦ تغذية راجعة يكون فيها الخرج تشغيلًا أو إيقافًا فقط. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ يستخدم منظّم الحرارة تغذية راجعة ثنائية الحالة.
+uk: Двостановий зворотний зв'язок (two-state feedback) ¦ Зворотний зв'язок, де вихід лише ввімкнений або вимкнений. ¦ У звичайній англійській: це не поширена фраза. ¦ Термостат використовує двостановий зворотний зв'язок.

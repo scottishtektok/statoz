@@ -1,0 +1,212 @@
+[
+{
+"k": "Engineering Science|EOR gate",
+"term": "EOR gate",
+"simple": "A logic gate that gives output 1 only when its two inputs are different. It is the same as XOR.",
+"everyday": "Not an everyday phrase.",
+"example": "With inputs 1 and 0 the EOR gate output is 1."
+},
+{
+"k": "Engineering Science|Electrical energy",
+"term": "Electrical energy",
+"simple": "Energy carried by an electric current.",
+"everyday": "Same as everyday English.",
+"example": "The lamp changes electrical energy into light and heat."
+},
+{
+"k": "Engineering Science|Energy audit",
+"term": "Energy audit",
+"simple": "A check of where energy goes in a system: how much is used, how much is useful and how much is lost.",
+"everyday": "In everyday English: an audit is an official check of money.",
+"example": "The energy audit shows most energy is lost as heat."
+},
+{
+"k": "Engineering Science|Energy input",
+"term": "Energy input",
+"simple": "The total energy put into a system.",
+"everyday": "Same as everyday English.",
+"example": "The energy input to the motor is 100 J."
+},
+{
+"k": "Engineering Science|Energy loss",
+"term": "Energy loss",
+"simple": "Energy that goes to the surroundings and is not useful, such as heat from friction.",
+"everyday": "Same as everyday English.",
+"example": "The energy loss in the gearbox is heat."
+},
+{
+"k": "Engineering Science|Equilibrium",
+"term": "Equilibrium",
+"simple": "A state where forces and moments are balanced. The object does not move or turn.",
+"everyday": "In everyday English: a balance.",
+"example": "The beam is in equilibrium."
+},
+{
+"k": "Engineering Science|Error detection",
+"term": "Error detection",
+"simple": "Finding the difference between the wanted value and the real measured value.",
+"everyday": "In everyday English: to find a mistake.",
+"example": "The comparator does error detection by comparing temperatures."
+},
+{
+"k": "Engineering Science|Error signal",
+"term": "Error signal",
+"simple": "The difference between the wanted value and the measured value.",
+"everyday": "In everyday English: an error is a mistake.",
+"example": "The error signal is 5 degrees."
+},
+{
+"k": "Engineering Science|Exclusive OR (XOR)",
+"term": "Exclusive OR (XOR)",
+"simple": "A logic function that gives 1 only when its two inputs are different.",
+"everyday": "Not an everyday phrase.",
+"example": "XOR gives 0 when both inputs are 1."
+},
+{
+"k": "Engineering Science|Factor of safety",
+"term": "Factor of safety",
+"simple": "How many times stronger a part is made than the load it carries, for safety.",
+"everyday": "Same as everyday English: being safe.",
+"example": "A factor of safety of 3 means the part could take 3 times the load."
+},
+{
+"k": "Engineering Science|Finite loop",
+"term": "Finite loop",
+"simple": "A program loop that repeats a set number of times and then stops.",
+"everyday": "In everyday English: finite means with an end.",
+"example": "The finite loop flashes the LED five times."
+},
+{
+"k": "Engineering Science|Flexible coupling",
+"term": "Flexible coupling",
+"simple": "A part that joins two shafts and allows a small misalignment.",
+"everyday": "In everyday English: flexible means able to bend.",
+"example": "A flexible coupling joins the motor and the pump."
+},
+{
+"k": "Engineering Science|Flowchart",
+"term": "Flowchart",
+"simple": "A diagram of a program using standard shapes joined by arrows.",
+"everyday": "Not an everyday word.",
+"example": "The flowchart has a diamond for a decision."
+},
+{
+"k": "Engineering Science|Gear ratio",
+"term": "Gear ratio",
+"simple": "The relationship between the number of teeth, or the speeds, of two gears.",
+"everyday": "In everyday English: a ratio compares two numbers.",
+"example": "The gear ratio is 3:1."
+},
+{
+"k": "Engineering Science|Gravitational potential energy",
+"term": "Gravitational potential energy",
+"simple": "Energy stored in an object because of its height.",
+"everyday": "In everyday English: potential means possible.",
+"example": "A book on a shelf has gravitational potential energy."
+},
+{
+"k": "Engineering Science|Hydraulic system",
+"term": "Hydraulic system",
+"simple": "A system that uses pressurised liquid, usually oil, to carry power.",
+"everyday": "Not an everyday word.",
+"example": "A car jack is a hydraulic system."
+},
+{
+"k": "Engineering Science|Infinite loop",
+"term": "Infinite loop",
+"simple": "A program loop that never stops.",
+"everyday": "In everyday English: infinite means with no end.",
+"example": "The program keeps checking the sensor in an infinite loop."
+},
+{
+"k": "Engineering Science|Input-process-output",
+"term": "Input-process-output",
+"simple": "A way of describing a system: what goes in, what happens, and what comes out.",
+"everyday": "Not an everyday phrase.",
+"example": "Input: switch. Process: microcontroller. Output: lamp."
+},
+{
+"k": "Engineering Science|Inverting amplifier",
+"term": "Inverting amplifier",
+"simple": "An op-amp circuit that makes the signal bigger and turns it upside down.",
+"everyday": "Not an everyday phrase.",
+"example": "The output of an inverting amplifier has the opposite sign to the input."
+},
+{
+"k": "Engineering Science|Journal bearing",
+"term": "Journal bearing",
+"simple": "A simple bearing where a shaft turns in a smooth, oiled hole.",
+"everyday": "Not an everyday phrase.",
+"example": "The crankshaft turns in a journal bearing."
+},
+{
+"k": "Engineering Science|Kinetic energy",
+"term": "Kinetic energy",
+"simple": "Energy that an object has because it is moving.",
+"everyday": "Not an everyday word.",
+"example": "A moving car has kinetic energy."
+},
+{
+"k": "Engineering Science|Light-dependent resistor (LDR)",
+"term": "Light-dependent resistor (LDR)",
+"simple": "A resistor whose resistance goes down when more light falls on it.",
+"everyday": "Not an everyday phrase.",
+"example": "An LDR can switch a street light on at night."
+},
+{
+"k": "Engineering Science|Light-emitting diode (LED)",
+"term": "Light-emitting diode (LED)",
+"simple": "A diode that gives off light. It needs a resistor in series to protect it.",
+"everyday": "Not an everyday phrase.",
+"example": "The LED needs a 330 ohm resistor."
+},
+{
+"k": "Engineering Science|Logic gate",
+"term": "Logic gate",
+"simple": "A circuit that follows a logic rule such as AND, OR or NOT.",
+"everyday": "In everyday English: a gate is a door in a fence.",
+"example": "An AND gate gives 1 only if both inputs are 1."
+},
+{
+"k": "Engineering Science|MOSFET",
+"term": "MOSFET",
+"simple": "A transistor used as a switch. A voltage on the gate turns it on.",
+"everyday": "Not an everyday word. It is said \"moss-fet\".",
+"example": "The MOSFET switches the motor."
+},
+{
+"k": "Engineering Science|Mechanical advantage",
+"term": "Mechanical advantage",
+"simple": "How many times a mechanism multiplies the force you put in.",
+"everyday": "In everyday English: advantage means a good point.",
+"example": "A mechanical advantage of 4 means you push 1 N to lift 4 N."
+},
+{
+"k": "Engineering Science|Member force",
+"term": "Member force",
+"simple": "The pulling or pushing force in one bar of a frame.",
+"everyday": "In everyday English: a member is a person in a group.",
+"example": "The member force in the top bar is 10 kN compression."
+},
+{
+"k": "Engineering Science|N-channel enhancement MOSFET",
+"term": "N-channel enhancement MOSFET",
+"simple": "A MOSFET that turns on when the gate voltage is higher than the source voltage.",
+"everyday": "Not an everyday phrase.",
+"example": "The N-channel MOSFET turns on when the gate is high."
+},
+{
+"k": "Engineering Science|NAND equivalent",
+"term": "NAND equivalent",
+"simple": "The same logic circuit made only from NAND gates.",
+"everyday": "Not an everyday phrase.",
+"example": "An AND gate can be built as a NAND equivalent."
+},
+{
+"k": "Engineering Science|NAND gate",
+"term": "NAND gate",
+"simple": "A logic gate whose output is 0 only when all inputs are 1.",
+"everyday": "Not an everyday word.",
+"example": "With both inputs 1, the NAND gate output is 0."
+}
+]

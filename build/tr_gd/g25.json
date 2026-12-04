@@ -1,0 +1,272 @@
+[
+{
+"k": "Graphic Communication|Shape",
+"gd": {
+"t": "Cumadh (shape)",
+"s": "Raon rèidh, dùinte a chaidh a dhèanamh le loidhnichean no lùban, leithid cearcall no ceàrnag.",
+"e": "Mar a tha sa Bheurla làitheil.",
+"x": "Is e cumadh a th’ ann an cearcall."
+}
+},
+{
+"k": "Graphic Communication|Shell feature",
+"gd": {
+"t": "Feart slige (shell feature)",
+"s": "Obrachadh CAD a nì solid falamh, a’ fàgail ballachan de thighead shuidhichte. Faodaidh tu aghaidh a thoirt air falbh gus a dhèanamh fosgailte.",
+"e": "Anns a’ Bheurla làitheil: còmhdach cruaidh a-muigh, leithid slige uighe.",
+"x": "Cleachd feart slige gus am bogsa a dhèanamh falamh le ballachan 2 mm."
+}
+},
+{
+"k": "Graphic Communication|Single-page format",
+"gd": {
+"t": "Cruth aon-duilleig (single-page format)",
+"s": "Rèiteachadh air a dhealbhadh air aon duilleag, leithid postair, bileag no sanas.",
+"e": "Mar a tha sa Bheurla làitheil: aon duilleag.",
+"x": "Is e cruth aon-duilleig a th’ ann am bileag."
+}
+},
+{
+"k": "Graphic Communication|Single-point perspective",
+"gd": {
+"t": "Sealladh aon-phuinge (single-point perspective)",
+"s": "Dealbh sealladh far a bheil aon aghaidh co-shìnte ris an dealbh. Bidh na loidhnichean a tha a’ dol air falbh uile a’ coinneachadh aig aon phuing-fhuadain.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha aon phuing-fhuadain aig sealladh aon-phuinge de choiridor."
+}
+},
+{
+"k": "Graphic Communication|Site plan (Block plan)",
+"gd": {
+"t": "Plana làraich (site plan, block plan)",
+"s": "Dealbh a sheallas suidheachadh togalaich air an fhearann aige.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha am plana làraich a’ sealltainn an taighe, a’ ghàrraidh agus an rathaid."
+}
+},
+{
+"k": "Graphic Communication|Sketch",
+"gd": {
+"t": "Sgeidse (sketch)",
+"s": "Cumadh 2D no seata de loidhnichean a tha na àite tòiseachaidh airson feart CAD.",
+"e": "Anns a’ Bheurla làitheil: dealbh luath, no sealladh comadaidh goirid.",
+"x": "Tarraing sgeidse den phròifil agus an uair sin extrude i."
+}
+},
+{
+"k": "Graphic Communication|Sketch plane",
+"gd": {
+"t": "Plèana sgeidse (sketch plane)",
+"s": "An t-uachdar rèidh a thathar a’ taghadh ann an CAD 3D airson sgeidse 2D ùr a tharraing.",
+"e": "Anns a’ Bheurla làitheil: is e itealan a th’ ann am plane.",
+"x": "Tagh an aghaidh air thoiseach mar a’ phlèana sgeidse."
+}
+},
+{
+"k": "Graphic Communication|Society",
+"gd": {
+"t": "Comann (society)",
+"s": "An coimhearsnachd nas fharsainge de dhaoine a tha fo bhuaidh ghrafaigean, sanasachd agus cho furasta ’s a tha nithean ri chleachdadh.",
+"e": "Anns a’ Bheurla làitheil: buidheann de dhaoine aig a bheil ùidh cumanta, no daoine san fharsaingeachd.",
+"x": "Faodaidh sanasachd buaidh a thoirt air a’ chomann le bhith a’ cumadh na bhios daoine a’ ceannach."
+}
+},
+{
+"k": "Graphic Communication|Software",
+"gd": {
+"t": "Bathar-bog (software)",
+"s": "Prògraman coimpiutair, leithid CAD, DTP agus prògraman deasachaidh dhealbhan.",
+"e": "Mar a tha sa Bheurla làitheil: prògraman, chan e pàirtean fiosaigeach.",
+"x": "Thathar a’ cleachdadh bathar-bog CAD gus an toradh a mhodaladh."
+}
+},
+{
+"k": "Graphic Communication|Solid model",
+"gd": {
+"t": "Modail solid (solid model)",
+"s": "Modail 3D aig a bheil meud a-staigh a bharrachd air taobh a-muigh. Is e nì solid slàn a th’ ann.",
+"e": "Anns a’ Bheurla làitheil: chan eil e falamh, chan e lionn a th’ ann.",
+"x": "Faodar modail solid a chleachdadh gus tomad a’ phàirt obrachadh a-mach."
+}
+},
+{
+"k": "Graphic Communication|Spatial awareness",
+"gd": {
+"t": "Mothachadh spàsail (spatial awareness)",
+"s": "An comas nithean 3D a shamhlachadh, an tionndadh nad inntinn agus tuigsinn mar a tha pàirtean a’ freagairt còmhla.",
+"e": "Anns a’ Bheurla làitheil: tha spatial a’ buntainn ri àite.",
+"x": "Bidh mothachadh spàsail gad chuideachadh am plana a shamhlachadh bhon àirde-sheallaidh."
+}
+},
+{
+"k": "Graphic Communication|Sphere",
+"gd": {
+"t": "Cruinneag (sphere)",
+"s": "Cumadh 3D gu tur cruinn. Tha a h-uile puing air an uachdar an aon astar on mheadhan.",
+"e": "Mar a tha sa Bheurla làitheil: cumadh ball.",
+"x": "Is e cruinneag a th’ ann am ball-coise."
+}
+},
+{
+"k": "Graphic Communication|Spiral",
+"gd": {
+"t": "Spìral (spiral)",
+"s": "Lùb rèidh a thionndaidheas timcheall puing agus a thèid nas fhaide air falbh bhuaipe. Canar helix, chan e spiral, ri cumadh fuaran 3D.",
+"e": "Mar a tha sa Bheurla làitheil: cumadh a tha a’ dol timcheall is timcheall.",
+"x": "Tha fuaran uaireadair na dhualchainn rèidh. Tha fuaran snìomhte na helix."
+}
+},
+{
+"k": "Graphic Communication|Square crop",
+"gd": {
+"t": "Gearradh ceàrnagach (square crop)",
+"s": "A’ gearradh dealbh gu ceàrnag le taobhan co-ionann (1:1).",
+"e": "Anns a’ Bheurla làitheil: is e bàrr a th’ ann an crop, rud a dh’fhàsas tuathanach.",
+"x": "Cleachd gearradh ceàrnagach airson an deilbh meadhanan sòisealta."
+}
+},
+{
+"k": "Graphic Communication|Station point",
+"gd": {
+"t": "Puing-seasaimh (station point)",
+"s": "Suidheachadh sùil an fhir-choimhid a thathar a’ cleachdadh gus dealbh sealladh a thogail.",
+"e": "Anns a’ Bheurla làitheil: is e stèisean rèile no stad bus a th’ ann an station.",
+"x": "Comharraich a’ phuing-seasaimh fon phlana."
+}
+},
+{
+"k": "Graphic Communication|Stepped section",
+"gd": {
+"t": "Earrann cheumannach (stepped section)",
+"s": "Earrann far an atharraich am plèana gearraidh stiùireadh ann an ceumannan gus a dhol tro ghrunn fheartan.",
+"e": "Anns a’ Bheurla làitheil: is e gluasad coise a th’ ann an ceum.",
+"x": "Tha an earrann cheumannach a’ dol tro dhà thuill de dhiofar dhoimhneachd."
+}
+},
+{
+"k": "Graphic Communication|Stock component",
+"gd": {
+"t": "Co-phàirt àbhaisteach (stock component)",
+"s": "Pàirt àbhaisteach a thathar a’ ceannach a-steach, leithid sgriubha, giùlan no lùdag. Cuiridh tu a-steach i bho leabharlann an àite a modaladh.",
+"e": "Anns a’ Bheurla làitheil: tha stock a’ ciallachadh bathar a thathar a’ cumail airson reic.",
+"x": "Cleachd co-phàirt stoc airson na lùdaig."
+}
+},
+{
+"k": "Graphic Communication|Stock model",
+"gd": {
+"t": "Modail deiseil (stock model)",
+"s": "Modail 3D ullaichte a thathar a’ cleachdadh mar bhunait no mar iomradh ann an co-chruinneachadh.",
+"e": "Anns a’ Bheurla làitheil: tha stock a’ ciallachadh bathar a thathar a’ cumail airson reic.",
+"x": "Cuir a-steach modail stoc de sgriubha dhan cho-chruinneachadh."
+}
+},
+{
+"k": "Graphic Communication|Storyboard",
+"gd": {
+"t": "Bòrd-sgeulachd (storyboard)",
+"s": "Seata de dhealbhan beaga an òrdugh a sheallas na seallaidhean planaichte de bheòthachadh no bhidio.",
+"e": "Anns a’ Bheurla làitheil: plana sgeulachd air a shealltainn ann an dealbhan.",
+"x": "Tarraing bòrd-sgeulachd de shia frèamaichean airson a’ bheòthachaidh."
+}
+},
+{
+"k": "Graphic Communication|Studio",
+"gd": {
+"t": "Stiùidio (studio)",
+"s": "Seòmar-obrach airson dealbhadh, le bùird-tarraing, coimpiutairean, clò-bhualadairean agus innealan eile.",
+"e": "Anns a’ Bheurla làitheil: àite far a bheil filmichean, ceòl no ealain air an dèanamh.",
+"x": "Tha deich coimpiutairean anns an stiùideo dealbhaidh."
+}
+},
+{
+"k": "Graphic Communication|Sub-assembly",
+"gd": {
+"t": "Fo-chruinneachadh (sub-assembly)",
+"s": "Buidheann nas lugha de phàirtean a tha fhèin na phàirt de cho-chruinneachadh nas motha.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Tha am motair agus a’ bhogsa-gèar nan fo-cho-chruinneachadh den inneal."
+}
+},
+{
+"k": "Graphic Communication|Subtract",
+"gd": {
+"t": "Thoir air falbh (subtract)",
+"s": "Obrachadh Boolean a bheir cumadh air falbh o chumadh eile, mar eisimpleir gus toll no slot a ghearradh.",
+"e": "Mar a tha sa Bheurla làitheil: a thoirt air falbh.",
+"x": "Thoir air falbh an siolandair on bhloc gus toll a dhèanamh."
+}
+},
+{
+"k": "Graphic Communication|Subtract operation",
+"gd": {
+"t": "Obrachadh toirt air falbh (subtract operation)",
+"s": "Obrachadh Boolean a bheir meud aon sholid air falbh o fhear eile.",
+"e": "Mar a tha sa Bheurla làitheil: a thoirt air falbh.",
+"x": "Cleachd an obrachadh toirt air falbh gus slot a ghearradh sa bhloc."
+}
+},
+{
+"k": "Graphic Communication|Subtractive colour",
+"gd": {
+"t": "Dath toirt-air-falbh (subtractive colour)",
+"s": "Dath a thig nuair a ghabhas inc no peant a-steach cuid den t-solas. Mar as motha de dh’inc a mheasgaicheas tu, is ann as dorcha a bhios an dath.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Bidh clò-bhualadh a’ cleachdadh dath toirt-air-falbh le inc cyan, magenta, buidhe agus dubh."
+}
+},
+{
+"k": "Graphic Communication|Surface",
+"gd": {
+"t": "Uachdar (surface)",
+"s": "Craiceann a-muigh nì 3D. Faodaidh e a bhith rèidh no lùbte.",
+"e": "Anns a’ Bheurla làitheil: bàrr uisge no bùird.",
+"x": "Tha uachdar àrd a’ bhloc rèidh."
+}
+},
+{
+"k": "Graphic Communication|Surface development",
+"gd": {
+"t": "Leasachadh uachdair (surface development)",
+"s": "Pàtran rèidh de dh’uachdaran cumadh 3D, air a shuidheachadh mar gum biodh e air a dhì-phasgadh, gu tric airson saothrachadh.",
+"e": "Chan e abairt làitheil a th’ ann.",
+"x": "Is e lìon-còmhdaich (net) leasachadh uachdair a’ bhogsa."
+}
+},
+{
+"k": "Graphic Communication|Surface finish",
+"gd": {
+"t": "Crìochnachadh uachdair (surface finish)",
+"s": "Coltas is faireachdainn uachdair, leithid lìomhte, mat, meatailt bhruiste no plastaig le inneach.",
+"e": "Anns a’ Bheurla làitheil: tha finish a’ ciallachadh deireadh rudeigin.",
+"x": "Tagh crìochnachadh uachdair mat airson na cèise."
+}
+},
+{
+"k": "Graphic Communication|Surface model",
+"gd": {
+"t": "Modail uachdair (surface model)",
+"s": "Modail didseatach nach eil ach uachdar a-muigh nì. Is dòcha nach eil solid a-staigh.",
+"e": "Anns a’ Bheurla làitheil: an ìre àrd de rudeigin.",
+"x": "Tha modail uachdair de bhodhaig càir a’ sealltainn nan lùban gu soilleir."
+}
+},
+{
+"k": "Graphic Communication|Sweep along a path",
+"gd": {
+"t": "Sguabadh air slighe (sweep along a path)",
+"s": "Feart CAD 3D a ghluaiseas cumadh 2D air slighe lùbte no dhìreach gus foirm 3D a dhèanamh.",
+"e": "Anns a’ Bheurla làitheil: an làr a ghlanadh le bruis.",
+"x": "Sguab cearcall air slighe lùbte gus pìob a mhodaladh."
+}
+},
+{
+"k": "Graphic Communication|Symbol",
+"gd": {
+"t": "Samhla (symbol)",
+"s": "Dealbh sìmplidh no soidhne le brìgh aontaichte, leithid an samhla tilgidh air dealbh.",
+"e": "Anns a’ Bheurla làitheil: soidhne a tha na sheasamh airson rudeigin.",
+"x": "Tha an samhla tilgidh a’ sealltainn tilgeadh treas-ceàrnach."
+}
+}
+]

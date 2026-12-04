@@ -1,0 +1,144 @@
+## Design & Manufacture|Planned obsolescence
+zh: 计划性报废 ¦ 把产品设计成使用较短时间后就会停止工作或过时，让顾客去买新的。 ¦  ¦ 不能更换电池的手机就是计划性报废的一个例子。
+pl: Planowane starzenie się produktów ¦ Projektowanie produktu tak, aby po krótkim czasie przestał działać lub stał się przestarzały, żeby klienci kupili nowy. ¦  ¦ Telefon z baterią, której nie da się wymienić, to przykład planowanego starzenia się produktu.
+ur: منصوبہ بند پرانا پن (Planned obsolescence) ¦ کسی پروڈکٹ کو اس طرح ڈیزائن کرنا کہ وہ تھوڑے عرصے بعد کام کرنا بند کر دے یا فرسودہ ہو جائے، تاکہ گاہک نیا خریدیں۔ ¦  ¦ فون کی ایسی بیٹری جو بدلی نہ جا سکے، منصوبہ بند پرانے پن کی مثال ہے۔
+ar: التقادم المخطَّط (Planned obsolescence) ¦ تصميم منتج بحيث يتوقف عن العمل أو يصبح قديمًا بعد وقت قصير، فيشتري الزبائن منتجًا جديدًا. ¦  ¦ بطارية هاتف لا يمكن تبديلها مثال على التقادم المخطَّط.
+uk: Заплановане старіння ¦ Проєктування виробу так, щоб він перестав працювати або застарів за короткий час, і клієнти купували новий. ¦  ¦ Акумулятор телефона, який не можна замінити, — приклад запланованого старіння.
+## Design & Manufacture|Plasticity
+zh: 塑性 ¦ 材料永久改变形状而不断裂的能力。 ¦ 日常英语中：plastic 是一种材料（塑料）。 ¦ 黏土的塑性很高。
+pl: Plastyczność ¦ Zdolność materiału do trwałej zmiany kształtu bez pękania. ¦ W zwykłym angielskim: „plastic” to tworzywo sztuczne. ¦ Glina ma wysoką plastyczność.
+ur: پلاسٹیسٹی / مستقل شکل بدلنے کی صلاحیت (Plasticity) ¦ مواد کی یہ صلاحیت کہ ٹوٹے بغیر مستقل طور پر شکل بدل لے۔ ¦ عام انگریزی میں: plastic ایک مواد (پلاسٹک) ہے۔ ¦ مٹی کی پلاسٹیسٹی زیادہ ہے۔
+ar: اللدونة (Plasticity) ¦ قدرة المادة على تغيير شكلها بشكل دائم دون أن تنكسر. ¦ في الإنجليزية اليومية: «plastic» مادة (بلاستيك). ¦ للطين لدونة عالية.
+uk: Пластичність (plasticity) ¦ Здатність матеріалу назавжди змінювати форму без руйнування. ¦ У звичайній англійській: plastic — це матеріал (пластик). ¦ Глина має високу пластичність.
+## Design & Manufacture|Press forming
+zh: 冲压成形 ¦ 在两个相配的零件（冲头和凹模）之间，用很大的力把金属板压成形。 ¦ 日常英语中：press 的意思是推、按。 ¦ 汽车车门是用冲压成形制成的。
+pl: Tłoczenie ¦ Kształtowanie blachy między dwiema pasującymi częściami (stemplem i matrycą) pod dużą siłą. ¦ W zwykłym angielskim: „press” oznacza naciskać. ¦ Drzwi samochodów wytwarza się przez tłoczenie.
+ur: پریس فارمنگ (Press forming) ¦ دھات کی چادر کو دو ملتے جلتے حصوں (پنچ اور ڈائی) کے درمیان زیادہ قوت سے شکل دینا۔ ¦ عام انگریزی میں: press کا مطلب دھکیلنا یا دبانا ہے۔ ¦ گاڑی کے دروازے پریس فارمنگ سے بنتے ہیں۔
+ar: التشكيل بالكبس (Press forming) ¦ تشكيل صفيحة معدنية بين قطعتين متطابقتين (المثقب والقالب) بقوة عالية. ¦ في الإنجليزية اليومية: «press» تعني دفع أو ضغط. ¦ تُصنع أبواب السيارات بالتشكيل بالكبس.
+uk: Штампування (press forming) ¦ Формування листового металу між двома відповідними частинами (пуансоном і матрицею) під великою силою. ¦ У звичайній англійській: press означає тиснути. ¦ Двері автомобілів виготовляють штампуванням.
+## Design & Manufacture|Prototype
+zh: 原型（样机） ¦ 为了测试设计而制作的产品的早期版本。 ¦ 日常英语中：不是常用词。 ¦ 椅子的原型坏了，所以我们把它做得更结实。
+pl: Prototyp ¦ Wczesna wersja produktu wykonana w celu przetestowania projektu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Prototyp krzesła się złamał, więc zrobiliśmy je mocniejsze.
+ur: پروٹوٹائپ (Prototype) ¦ پروڈکٹ کا ابتدائی ورژن جو ڈیزائن کو جانچنے کے لیے بنایا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کرسی کا پروٹوٹائپ ٹوٹ گیا، اس لیے ہم نے اسے مضبوط بنایا۔
+ar: النموذج الأولي (Prototype) ¦ نسخة مبكرة من منتج تُصنع لاختبار التصميم. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ انكسر النموذج الأولي للكرسي، فجعلناه أقوى.
+uk: Прототип ¦ Рання версія виробу, зроблена для перевірки дизайну. ¦ У звичайній англійській: це не повсякденне слово. ¦ Прототип стільця зламався, тож ми зробили його міцнішим.
+## Design & Manufacture|Psychology (Design)
+zh: 心理学（设计中） ¦ 用户在使用产品时怎么想、怎么感受，例如颜色和声音让他们有什么感觉。 ¦ 日常英语中：研究心理的学科。 ¦ 红色按钮表示停止。这用到了心理学。
+pl: Psychologia (w projektowaniu) ¦ Jak użytkownicy myślą i czują, gdy używają produktu, na przykład jak kolory i dźwięki wpływają na ich samopoczucie. ¦ W zwykłym angielskim: nauka o umyśle. ¦ Czerwone przyciski oznaczają stop. To wykorzystuje psychologię.
+ur: نفسیات (ڈیزائن میں) (Psychology) ¦ صارفین پروڈکٹ استعمال کرتے وقت کیا سوچتے اور محسوس کرتے ہیں، جیسے رنگ اور آوازیں انہیں کیسا محسوس کراتی ہیں۔ ¦ عام انگریزی میں: ذہن کا مطالعہ۔ ¦ سرخ بٹن کا مطلب رکنا ہے۔ اس میں نفسیات استعمال ہوتی ہے۔
+ar: علم النفس (في التصميم) ¦ كيف يفكر المستخدمون ويشعرون عند استخدام منتج، مثل شعورهم بالألوان والأصوات. ¦ في الإنجليزية اليومية: دراسة العقل. ¦ الأزرار الحمراء تعني التوقف. وهذا يستخدم علم النفس.
+uk: Психологія (в дизайні) ¦ Як користувачі думають і відчувають, коли користуються виробом, наприклад як кольори й звуки впливають на їхні почуття. ¦ У звичайній англійській: наука про розум. ¦ Червоні кнопки означають «стоп». Це використовує психологію.
+## Design & Manufacture|Registered design
+zh: 注册外观设计 ¦ 对产品外观（例如形状或图案）的法律保护。 ¦  ¦ 注册外观设计可以防止别人抄袭这个瓶子的形状。
+pl: Wzór zarejestrowany ¦ Ochrona prawna wyglądu produktu, na przykład jego kształtu lub wzoru. ¦  ¦ Zarejestrowany wzór powstrzymuje innych przed kopiowaniem kształtu butelki.
+ur: رجسٹرڈ ڈیزائن (Registered design) ¦ کسی پروڈکٹ کی ظاہری شکل، جیسے اس کی بناوٹ یا نقش، کی قانونی حفاظت۔ ¦  ¦ رجسٹرڈ ڈیزائن دوسروں کو بوتل کی شکل کی نقل کرنے سے روکتا ہے۔
+ar: التصميم المسجّل (Registered design) ¦ حماية قانونية لمظهر منتج، مثل شكله أو نقشه. ¦  ¦ يمنع التصميم المسجّل الآخرين من نسخ شكل الزجاجة.
+uk: Зареєстрований дизайн ¦ Юридичний захист зовнішнього вигляду виробу, наприклад його форми чи візерунка. ¦  ¦ Зареєстрований дизайн не дозволяє іншим копіювати форму пляшки.
+## Design & Manufacture|Specification
+zh: 规格说明（设计规格） ¦ 产品必须满足的可测量要求的清单。 ¦ 日常英语中：详细的描述。 ¦ 规格说明规定尺寸必须是 200 毫米。
+pl: Specyfikacja ¦ Lista mierzalnych wymagań, które musi spełnić produkt. ¦ W zwykłym angielskim: szczegółowy opis. ¦ Specyfikacja mówi, że rozmiar musi wynosić 200 mm.
+ur: اسپیسیفکیشن (Specification) ¦ قابلِ پیمائش ضروریات کی فہرست جو پروڈکٹ کو پوری کرنی ہوتی ہیں۔ ¦ عام انگریزی میں: تفصیلی بیان۔ ¦ اسپیسیفکیشن کہتی ہے کہ سائز 200 ملی میٹر ہونا چاہیے۔
+ar: المواصفات (Specification) ¦ قائمة بمتطلبات قابلة للقياس يجب أن يلبّيها المنتج. ¦ في الإنجليزية اليومية: وصف مفصّل. ¦ تنص المواصفات على أن الحجم يجب أن يكون 200 ملم.
+uk: Специфікація ¦ Перелік вимірюваних вимог, яким має відповідати виріб. ¦ У звичайній англійській: детальний опис. ¦ Специфікація визначає, що розмір має бути 200 мм.
+## Design & Manufacture|Tensile strength
+zh: 抗拉强度 ¦ 材料在断裂之前能承受的最大拉力。 ¦  ¦ 钢的抗拉强度很高。
+pl: Wytrzymałość na rozciąganie ¦ Największa siła rozciągająca, jaką materiał wytrzymuje, zanim pęknie. ¦  ¦ Stal ma wysoką wytrzymałość na rozciąganie.
+ur: کھنچاؤ برداشت کرنے کی طاقت (Tensile strength) ¦ سب سے زیادہ کھینچنے والی قوت جو مواد ٹوٹنے سے پہلے سہہ سکتا ہے۔ ¦  ¦ اسٹیل کی کھنچاؤ برداشت کرنے کی طاقت زیادہ ہے۔
+ar: مقاومة الشد (Tensile strength) ¦ أكبر قوة شدّ تتحملها المادة قبل أن تنكسر. ¦  ¦ للفولاذ مقاومة شد عالية.
+uk: Міцність на розтяг ¦ Найбільша розтягувальна сила, яку матеріал витримує до розриву. ¦  ¦ Сталь має високу міцність на розтяг.
+## Design & Manufacture|Thermoplastic
+zh: 热塑性塑料 ¦ 受热会变软、可以再次成形的塑料。 ¦  ¦ 亚克力是热塑性塑料。它可以加热后弯曲。
+pl: Tworzywo termoplastyczne ¦ Tworzywo, które mięknie pod wpływem ciepła i można je ponownie formować. ¦  ¦ Akryl jest termoplastem. Można go podgrzać i wygiąć.
+ur: تھرمو پلاسٹک (Thermoplastic) ¦ ایسا پلاسٹک جو گرم کرنے پر نرم ہو جاتا ہے اور دوبارہ شکل دیا جا سکتا ہے۔ ¦  ¦ ایکریلک تھرمو پلاسٹک ہے۔ اسے گرم کر کے موڑا جا سکتا ہے۔
+ar: البلاستيك المطاوع للحرارة (Thermoplastic) ¦ بلاستيك يلين عند تسخينه ويمكن إعادة تشكيله. ¦  ¦ الأكريليك بلاستيك مطاوع للحرارة. يمكن تسخينه وثنيه.
+uk: Термопластик ¦ Пластик, що м'якшає при нагріванні й може бути сформований знову. ¦  ¦ Акрил — це термопластик. Його можна нагріти й зігнути.
+## Design & Manufacture|Tolerance
+zh: 公差 ¦ 与精确尺寸之间允许的差值。 ¦ 日常英语中：耐心，或者接受某事的能力（容忍）。 ¦ 孔是 10 毫米，公差为正负 0.1 毫米。
+pl: Tolerancja ¦ Dozwolona różnica w stosunku do dokładnego wymiaru. ¦ W zwykłym angielskim: cierpliwość albo zdolność do zaakceptowania czegoś. ¦ Otwór ma 10 mm z tolerancją plus minus 0,1 mm.
+ur: ٹالرنس / رواداری (Tolerance) ¦ ٹھیک سائز سے جتنا فرق کی اجازت ہو۔ ¦ عام انگریزی میں: صبر، یا کسی بات کو برداشت کرنے کی صلاحیت۔ ¦ سوراخ 10 ملی میٹر ہے اور ٹالرنس مثبت منفی 0.1 ملی میٹر ہے۔
+ar: التفاوت المسموح (Tolerance) ¦ الفرق المسموح به عن المقاس الدقيق. ¦ في الإنجليزية اليومية: الصبر، أو القدرة على تقبّل شيء. ¦ الثقب 10 ملم بتفاوت زائد أو ناقص 0.1 ملم.
+uk: Допуск ¦ Дозволена різниця від точного розміру. ¦ У звичайній англійській: терпіння або здатність змиритися з чимось (толерантність). ¦ Отвір 10 мм із допуском плюс-мінус 0,1 мм.
+## Design & Manufacture|Toughness
+zh: 韧性 ¦ 材料承受猛烈撞击而不破裂的能力。 ¦ 日常英语中：强壮，或者难以对付。 ¦ 锤头需要有韧性。
+pl: Udarność (wiązkość) ¦ Jak dobrze materiał wytrzymuje silne uderzenie bez pęknięcia. ¦ W zwykłym angielskim: wytrzymały albo trudny do ogarnięcia. ¦ Główka młotka musi mieć dużą udarność.
+ur: سختی برداشت / چوٹ سہنے کی صلاحیت (Toughness) ¦ مواد زور دار ضرب کو ٹوٹے بغیر کتنی اچھی طرح سہتا ہے۔ ¦ عام انگریزی میں: مضبوط، یا جس سے نمٹنا مشکل ہو۔ ¦ ہتھوڑے کے سر میں ٹفنس ہونی چاہیے۔
+ar: المتانة (Toughness) ¦ مدى تحمل المادة لضربة قوية دون أن تنكسر. ¦ في الإنجليزية اليومية: قوي، أو صعب التعامل معه. ¦ يحتاج رأس المطرقة إلى متانة.
+uk: В'язкість (toughness, ударна в'язкість) ¦ Наскільки добре матеріал витримує сильний удар без руйнування. ¦ У звичайній англійській: міцний або складний у поводженні. ¦ Головка молотка потребує в'язкості.
+## Design & Manufacture|Ultrasonic welding
+zh: 超声波焊接 ¦ 用快速振动在接缝处产生热量来连接塑料零件。 ¦ 日常英语中：ultrasonic 指高到听不见的声音（超声波）。 ¦ 超声波焊接把塑料外壳的两半连接起来。
+pl: Zgrzewanie ultradźwiękowe ¦ Łączenie plastikowych części za pomocą szybkich drgań, które wytwarzają ciepło w miejscu połączenia. ¦ W zwykłym angielskim: „ultrasonic” to dźwięk zbyt wysoki, by go słyszeć. ¦ Zgrzewanie ultradźwiękowe łączy dwie połówki plastikowej obudowy.
+ur: الٹراسونک ویلڈنگ (Ultrasonic welding) ¦ پلاسٹک کے پرزوں کو تیز ارتعاش سے جوڑنا جو جوڑ پر حرارت پیدا کرتی ہے۔ ¦ عام انگریزی میں: ultrasonic کا مطلب وہ آواز ہے جو سنائی دینے کے لیے بہت اونچی ہو۔ ¦ الٹراسونک ویلڈنگ پلاسٹک کے خول کے دو حصے جوڑتی ہے۔
+ar: اللحام فوق الصوتي (Ultrasonic welding) ¦ وصل قطع بلاستيكية باستخدام اهتزازات سريعة تولّد حرارة عند الوصلة. ¦ في الإنجليزية اليومية: «ultrasonic» تعني صوتًا أعلى من أن يُسمع (فوق صوتي). ¦ يصل اللحام فوق الصوتي نصفي غلاف بلاستيكي.
+uk: Ультразвукове зварювання ¦ З'єднання пластикових деталей швидкими вібраціями, що створюють тепло в місці з'єднання. ¦ У звичайній англійській: ultrasonic — звук, надто високий, щоб його чути (ультразвук). ¦ Ультразвукове зварювання з'єднує дві половини пластикового корпусу.
+## Design & Manufacture|Vacuum forming
+zh: 真空成型（吸塑） ¦ 给热的塑料板成形的方法。把空气抽走，塑料就被紧紧吸到模具上。 ¦ 日常英语中：vacuum cleaner（吸尘器）把灰尘吸走。 ¦ 酸奶杯可以用真空成型制作。
+pl: Formowanie próżniowe ¦ Sposób kształtowania arkusza gorącego tworzywa. Powietrze jest wysysane, więc tworzywo zostaje ciasno przyciągnięte do formy. ¦ W zwykłym angielskim: odkurzacz zasysa brud. ¦ Kubek na jogurt można wykonać przez formowanie próżniowe.
+ur: ویکیوم فارمنگ (Vacuum forming) ¦ گرم پلاسٹک کی چادر کو شکل دینے کا طریقہ۔ ہوا کھینچ لی جاتی ہے تاکہ پلاسٹک سانچے پر مضبوطی سے کھنچ جائے۔ ¦ عام انگریزی میں: ویکیوم کلینر گندگی کو کھینچ لیتا ہے۔ ¦ دہی کا کپ ویکیوم فارمنگ سے بنایا جا سکتا ہے۔
+ar: التشكيل بالتفريغ (Vacuum forming) ¦ طريقة لتشكيل صفيحة بلاستيك ساخنة. يُسحب الهواء فينشدّ البلاستيك بإحكام على القالب. ¦ في الإنجليزية اليومية: المكنسة الكهربائية تسحب الأوساخ. ¦ يمكن صنع علبة اللبن الزبادي بالتشكيل بالتفريغ.
+uk: Вакуумне формування ¦ Спосіб формування аркуша гарячого пластику. Повітря відсмоктують, і пластик щільно притягується до форми. ¦ У звичайній англійській: пилосос втягує бруд. ¦ Стаканчик для йогурту можна зробити вакуумним формуванням.
+## Practical Woodworking|Band saw
+zh: 带锯 ¦ 一种机器锯，有一条带齿的长钢带环绕两个轮子运转。它用来锯曲线。 ¦ 日常英语中：band 也指一群音乐家（乐队）。 ¦ 用带锯在板上锯出一条曲线。
+pl: Piła taśmowa ¦ Maszyna z długą pętlą stalowej piły z zębami, która biegnie wokół dwóch kół. Tnie krzywizny. ¦ W zwykłym angielskim: „band” to także zespół muzyczny. ¦ Użyj piły taśmowej, aby wyciąć krzywiznę w desce.
+ur: بینڈ سا (Band saw) ¦ مشینی آری جس میں دندانے دار فولاد کی لمبی پٹی دو پہیوں کے گرد چلتی ہے۔ یہ خم دار کٹائی کرتی ہے۔ ¦ عام انگریزی میں: band موسیقاروں کا گروہ بھی ہے۔ ¦ تختے میں خم کاٹنے کے لیے بینڈ سا استعمال کریں۔
+ar: المنشار الشريطي (Band saw) ¦ منشار آلي بشريط طويل مسنّن من الفولاذ يدور حول عجلتين. يقطع المنحنيات. ¦ في الإنجليزية اليومية: «band» أيضًا فرقة موسيقية. ¦ استخدم المنشار الشريطي لقطع منحنى في اللوح.
+uk: Стрічкова пилка ¦ Верстат із довгою замкненою сталевою стрічкою із зубцями, що йде навколо двох коліс. Вона ріже криві. ¦ У звичайній англійській: band — також музичний гурт. ¦ Використайте стрічкову пилку, щоб вирізати криву в дошці.
+## Practical Woodworking|Biscuit joint
+zh: 饼干榫接合（椭圆榫） ¦ 一种接合方式：扁平的椭圆形木片（饼干榫）嵌入两块板的槽中。遇胶会膨胀并卡紧。 ¦ 日常英语中：biscuit 是一种吃的饼干。 ¦ 用饼干榫把两块板边对边连接起来。
+pl: Połączenie na lamelki (biscuit) ¦ Połączenie, w którym płaska, owalna wstawka drewniana (lamelka) wchodzi w szczeliny w dwóch deskach. Klej powoduje jej pęcznienie i trzymanie. ¦ W zwykłym angielskim: „biscuit” to ciastko. ¦ Użyj połączeń na lamelki, aby połączyć dwie deski krawędziami.
+ur: بسکٹ جوائنٹ (Biscuit joint) ¦ ایسا جوڑ جس میں لکڑی کا چپٹا بیضوی ٹکڑا (بسکٹ) دو تختوں کی کھانچوں میں بیٹھتا ہے۔ گوند سے وہ پھول کر مضبوطی سے جم جاتا ہے۔ ¦ عام انگریزی میں: biscuit کھانے کی چیز (بسکٹ) ہے۔ ¦ دو تختوں کو کنارے سے کنارے جوڑنے کے لیے بسکٹ جوائنٹ استعمال کریں۔
+ar: وصلة البسكويت (Biscuit joint) ¦ وصلة تدخل فيها قطعة خشب بيضاوية مسطّحة (البسكويت) في شقوق لوحين. يجعلها الغراء تنتفخ وتتماسك. ¦ في الإنجليزية اليومية: «biscuit» نوع من البسكويت الذي يؤكل. ¦ استخدم وصلات البسكويت لربط لوحين حافة بحافة.
+uk: З'єднання «печиво» (biscuit joint) ¦ З'єднання, в якому плоска овальна дерев'яна вставка (biscuit) входить у пази двох дощок. Клей змушує її набрякнути й міцно триматися. ¦ У звичайній англійській: biscuit — печиво, яке їдять. ¦ Використовуйте з'єднання «печиво», щоб з'єднати дві дошки торцями вздовж краю.
+## Practical Woodworking|Blockboard
+zh: 细木工板（块芯板） ¦ 一种厚板，中间是木条，外面是薄木板。 ¦ 日常英语中：不是常用词。 ¦ 细木工板用于做结实的架子。
+pl: Płyta stolarska (blockboard) ¦ Gruba płyta z listwami drewna w środku i cienkim drewnem z zewnątrz. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Płyty stolarskiej używa się do mocnej półki.
+ur: بلاک بورڈ (Blockboard) ¦ موٹا تختہ جس کے درمیان لکڑی کی پٹیاں اور باہر پتلی لکڑی ہوتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ مضبوط شیلف کے لیے بلاک بورڈ استعمال ہوتا ہے۔
+ar: خشب البلوك (Blockboard) ¦ لوح سميك بشرائح خشب في الوسط وخشب رقيق من الخارج. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُستخدم خشب البلوك لصنع رف قوي.
+uk: Столярна плита (blockboard) ¦ Товста плита з дерев'яними рейками всередині й тонкою деревиною зовні. ¦ У звичайній англійській: це не повсякденне слово. ¦ Столярну плиту використовують для міцної полиці.
+## Practical Woodworking|Bradawl
+zh: 锥子（木工起孔锥） ¦ 一种尖头小工具，给螺丝钻出起始孔。 ¦ 日常英语中：不是常用词。 ¦ 拧螺丝之前先用锥子扎一个孔。
+pl: Szydło (bradawl) ¦ Małe, ostre narzędzie, które robi otwór startowy dla wkręta. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Zrób otwór szydłem, zanim wkręcisz wkręt.
+ur: برادل (Bradawl) ¦ چھوٹا نوکیلا اوزار جو پیچ کے لیے ابتدائی سوراخ بناتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پیچ لگانے سے پہلے برادل سے سوراخ بنائیں۔
+ar: المخرز (Bradawl) ¦ أداة صغيرة مدببة تصنع ثقبًا مبدئيًا للمسمار اللولبي. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ اصنع ثقبًا بالمخرز قبل أن تربط المسمار.
+uk: Шило (bradawl) ¦ Маленький гострий інструмент, що робить початковий отвір для шурупа. ¦ У звичайній англійській: це не повсякденне слово. ¦ Зробіть отвір шилом, перш ніж вкручувати шуруп.
+## Practical Woodworking|Cheek (tenon cheek)
+zh: 榫颊（榫头的宽面） ¦ 榫头宽而平的侧面。 ¦ 日常英语中：脸的一侧（脸颊）。 ¦ 沿着木纹锯出榫头的榫颊。
+pl: Policzek czopa (tenon cheek) ¦ Szeroka, płaska strona czopa. ¦ W zwykłym angielskim: policzek, bok twarzy. ¦ Utnij policzek czopa wzdłuż włókien.
+ur: ٹینن چیک (Tenon cheek) ¦ ٹینن (tenon) کی چوڑی چپٹی سائیڈ۔ ¦ عام انگریزی میں: چہرے کا پہلو (رخسار)۔ ¦ ٹینن کی چیک کو ریشوں کے ساتھ کاٹیں۔
+ar: خد اللسان (Tenon cheek) ¦ الجانب العريض المسطح من اللسان (tenon). ¦ في الإنجليزية اليومية: جانب الوجه (الخد). ¦ اقطع خد اللسان على طول الألياف.
+uk: Щока шипа (tenon cheek) ¦ Широка плоска сторона шипа. ¦ У звичайній англійській: щока, бік обличчя. ¦ Виріжте щоку шипа вздовж волокон.
+## Practical Woodworking|Chipboard
+zh: 刨花板 ¦ 用小木屑加胶压制粘在一起的板。 ¦ 日常英语中：chip 是小碎片，或者炸薯条。 ¦ 便宜的平板包装家具是用刨花板做的。
+pl: Płyta wiórowa ¦ Płyta wykonana z małych wiórów drewna sklejonych klejem i sprasowanych. ¦ W zwykłym angielskim: „chip” to mały kawałek albo frytka. ¦ Tanie meble do samodzielnego montażu są wykonane z płyty wiórowej.
+ur: چپ بورڈ (Chipboard) ¦ لکڑی کے چھوٹے چھوٹے ٹکڑوں کو گوند سے جوڑ کر اور دبا کر بنایا گیا تختہ۔ ¦ عام انگریزی میں: chip کا مطلب چھوٹا ٹکڑا، یا فرنچ فرائی ہے۔ ¦ سستا فلیٹ پیک فرنیچر چپ بورڈ سے بنتا ہے۔
+ar: لوح الرقائق الخشبية (Chipboard) ¦ لوح مصنوع من رقائق خشب صغيرة ملصقة بالغراء ومضغوطة. ¦ في الإنجليزية اليومية: «chip» قطعة صغيرة، أو شريحة بطاطس مقلية. ¦ الأثاث الرخيص المسطّح التعبئة مصنوع من لوح الرقائق الخشبية.
+uk: Деревностружкова плита (ДСП, chipboard) ¦ Плита з дрібної деревної стружки, склеєної клеєм і спресованої. ¦ У звичайній англійській: chip — маленький шматочок або смажена картопля (чіпси). ¦ Дешеві меблі для самостійного збирання виготовлені з ДСП.
+## Practical Woodworking|Chopping (mortise chopping)
+zh: 凿削（凿榫眼） ¦ 用木槌敲击榫眼凿，凿出一个深槽。 ¦ 日常英语中：chop 的意思是用斧头砍。 ¦ 凿削把榫眼里的废料清除掉。
+pl: Wycinanie dłutem (chopping) ¦ Wycinanie głębokiego gniazda przez uderzanie dłutem do gniazd drewnianym młotkiem. ¦ W zwykłym angielskim: „chop” to rąbać siekierą. ¦ Wycinanie dłutem usuwa odpad z gniazda.
+ur: چاپنگ (Mortise chopping) ¦ مورٹائز چھینی پر لکڑی کے ہتھوڑے سے ضرب لگا کر گہرا کھانچا کاٹنا۔ ¦ عام انگریزی میں: chop کا مطلب کلہاڑی سے کاٹنا ہے۔ ¦ چاپنگ مورٹائز سے فالتو لکڑی نکال دیتی ہے۔
+ar: النقر (Mortise chopping) ¦ قطع شق عميق بالطرق على إزميل النقر بمطرقة خشبية. ¦ في الإنجليزية اليومية: «chop» تعني القطع بفأس. ¦ يزيل النقر الفضلات من فجوة النقر (mortise).
+uk: Довбання (mortise chopping) ¦ Вирізання глибокого пазу ударами киянки по стамесці для гнізд. ¦ У звичайній англійській: chop означає рубати сокирою. ¦ Довбання видаляє відходи з гнізда.
+## Practical Woodworking|Cramping blocks (Scrap blocks)
+zh: 垫块（废木块） ¦ 夹在夹具和工件之间的小块废木头，防止夹具在表面留下痕迹。 ¦ 日常英语中：block 是一块木头（块状物）。 ¦ 在 G 形夹下面放垫块，防止压出凹痕。
+pl: Podkładki zaciskowe (kawałki odpadu) ¦ Małe kawałki odpadowego drewna między ścisk a obrabiany przedmiot. Chronią powierzchnię przed śladami od ścisku. ¦ W zwykłym angielskim: „block” to kawał drewna. ¦ Połóż podkładki pod ściskiem typu G, aby nie powstały wgniecenia.
+ur: کریمپنگ بلاکس (اسکریپ بلاکس) ¦ بیکار لکڑی کے چھوٹے ٹکڑے جو کلیمپ اور آپ کے کام کے درمیان رکھے جاتے ہیں۔ یہ کلیمپ کو سطح پر نشان ڈالنے سے روکتے ہیں۔ ¦ عام انگریزی میں: block لکڑی کا ٹکڑا ہے۔ ¦ گڑھے پڑنے سے بچانے کے لیے G-کلیمپ کے نیچے کریمپنگ بلاکس رکھیں۔
+ar: كتل التثبيت (كتل الخردة) ¦ قطع صغيرة من خشب الخردة بين المشبك وقطعة عملك. تمنع المشبك من ترك علامات على السطح. ¦ في الإنجليزية اليومية: «block» كتلة خشب. ¦ ضع كتل التثبيت تحت المشبك على شكل G لمنع الانبعاجات.
+uk: Прокладки для струбцини (відходи деревини) ¦ Маленькі шматочки відходів деревини між струбциною та вашою роботою. Вони не дають струбцині залишити слід на поверхні. ¦ У звичайній англійській: block — шматок дерева. ¦ Покладіть прокладки під G-подібну струбцину, щоб не було вм'ятин.
+## Practical Woodworking|Cupping / Warping
+zh: 瓦形翘曲／翘曲变形 ¦ 木板因为干燥不均匀而弯曲。瓦形翘曲（cupping）是沿宽度方向的弯曲。 ¦ 日常英语中：cup 是喝饮料用的杯子。 ¦ 这块木板出现了瓦形翘曲，所以不平整。
+pl: Paczenie się / Skrzywienie (cupping / warping) ¦ Gdy deska wygina się, bo wysycha nierównomiernie. Cupping to wygięcie na szerokości. ¦ W zwykłym angielskim: „cup” to kubek do picia. ¦ Deska jest wygięta w poprzek (cupping), więc nie jest płaska.
+ur: کپنگ / ورپنگ (Cupping / Warping) ¦ جب تختہ ناہموار خشک ہونے کی وجہ سے مڑ جائے۔ کپنگ چوڑائی کے آر پار مڑنا ہے۔ ¦ عام انگریزی میں: cup پینے کے لیے پیالہ ہے۔ ¦ تختے میں کپنگ ہے، اس لیے وہ ہموار نہیں ہے۔
+ar: التقعّر / الالتواء (Cupping / Warping) ¦ انحناء اللوح بسبب جفافه بشكل غير متساوٍ. التقعّر (cupping) هو الانحناء عبر العرض. ¦ في الإنجليزية اليومية: «cup» كوب للشرب. ¦ يُظهر اللوح تقعّرًا، لذا فهو غير مسطّح.
+uk: Жолобчасте жолоблення / жолоблення (cupping / warping) ¦ Коли дошка вигинається через нерівномірне висихання. Cupping — вигин упоперек ширини. ¦ У звичайній англійській: cup — чашка для напою. ¦ Дошка має cupping, тож вона не пласка.
+## Practical Woodworking|Denibbing
+zh: 打磨颗粒（轻磨去粒） ¦ 用细砂纸轻轻打磨已干的清漆层，去掉灰尘造成的小颗粒。 ¦ 日常英语中：不是常用词。 ¦ 打磨去粒让表面在涂下一层之前变得光滑。
+pl: Szlifowanie ziaren (denibbing) ¦ Lekkie szlifowanie suchej warstwy lakieru drobnym papierem, aby usunąć grudki od kurzu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Denibbing wygładza powierzchnię przed następną warstwą.
+ur: ڈی نبنگ (Denibbing) ¦ وارنش کی خشک تہہ کو باریک کاغذ سے ہلکا سا گھس کر گرد کے ابھار ہٹانا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ڈی نبنگ اگلی تہہ سے پہلے سطح کو ہموار کرتی ہے۔
+ar: إزالة النتوءات (Denibbing) ¦ صنفرة طبقة ورنيش جافة بخفة بورق ناعم لإزالة نتوءات الغبار. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ تجعل إزالة النتوءات السطح ناعمًا قبل الطبقة التالية.
+uk: Знімання «зернят» (denibbing) ¦ Легке шліфування сухого шару лаку дрібним папером, щоб прибрати горбки від пилу. ¦ У звичайній англійській: це не повсякденне слово. ¦ Denibbing робить поверхню гладкою перед наступним шаром.
+## Practical Woodworking|Dovetail joint
+zh: 燕尾榫接合 ¦ 一种牢固的接合，楔形的榫尾和榫销互相锁紧。 ¦ 日常英语中：不是常用词。 ¦ 抽屉常常使用燕尾榫接合。
+pl: Połączenie na jaskółczy ogon ¦ Mocne połączenie z klinowatymi ogonami i czopami, które się blokują. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Szuflady często mają połączenia na jaskółczy ogon.
+ur: ڈووٹیل جوائنٹ (Dovetail joint) ¦ مضبوط جوڑ جس میں پچر کی شکل کی دمیں (tails) اور پنیں (pins) آپس میں پھنس جاتی ہیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ درازوں میں اکثر ڈووٹیل جوائنٹ ہوتے ہیں۔
+ar: وصلة ذيل الحمامة (Dovetail joint) ¦ وصلة قوية بذيول ودبابيس على شكل إسفين تتشابك معًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ غالبًا ما تحتوي الأدراج على وصلات ذيل الحمامة.
+uk: З'єднання «ластівчин хвіст» ¦ Міцне з'єднання з клиноподібними шипами й гніздами, що замикаються разом. ¦ У звичайній англійській: це не повсякденне слово. ¦ Ящики часто мають з'єднання «ластівчин хвіст».

@@ -1,0 +1,77 @@
+{
+ "Graphic Communication|Parallel constraint": {
+  "simple": "A rule in a CAD sketch that keeps two lines side by side, always the same distance apart.",
+  "everyday": "In everyday English, parallel means running side by side. In CAD the software forces the lines to stay that way.",
+  "example": "The two long sides of the rectangle are held parallel by a constraint."
+ },
+ "Graphic Communication|Rendered model": {
+  "simple": "A 3D model shown with realistic colours, materials, light and shadows.",
+  "everyday": "In everyday English, rendered can mean given or made. In CAD it means shown realistically.",
+  "example": "The rendered model of the chair shows shiny metal legs and a wooden seat."
+ },
+ "Graphic Communication|Wireframe": {
+  "simple": "A 3D model shown as lines for its edges only, with no coloured surfaces.",
+  "everyday": "In everyday English, a frame made of wire.",
+  "example": "The wireframe of the cube shows all twelve edges, front and back."
+ },
+ "Graphic Communication|Intersecting features": {
+  "simple": "Shapes in a 3D model that cross through each other and meet along a line.",
+  "everyday": "In everyday English, intersect means to cross, like two roads.",
+  "example": "A pipe passing through a block makes intersecting features."
+ },
+ "Graphic Communication|CAD animation": {
+  "simple": "A short moving film made from a 3D CAD model, such as a product turning or parts fitting together.",
+  "everyday": "In everyday English, animation usually means a cartoon.",
+  "example": "The animation shows the lamp turning slowly so every side can be seen."
+ },
+ "Graphic Communication|CAD simulation": {
+  "simple": "Testing a 3D CAD model on screen to see how the real product would behave.",
+  "everyday": "In everyday English, a simulation is a pretend version of something, such as a flight simulator.",
+  "example": "A simulation shows that the bracket bends when a heavy load is put on it."
+ },
+ "Graphic Communication|CAD illustration": {
+  "simple": "A presentation picture of a product made from its 3D CAD model.",
+  "everyday": "In everyday English, an illustration is a drawn picture in a book or magazine.",
+  "example": "A CAD illustration of the headphones is used on the poster."
+ },
+ "Graphic Communication|Half section": {
+  "simple": "A view of a symmetrical object. One half is cut open to show the inside and the other half shows the outside.",
+  "everyday": "In everyday English, half means one of two equal parts.",
+  "example": "The half section of the pulley shows the inside on one side and the outside on the other."
+ },
+ "Graphic Communication|Removed section": {
+  "simple": "A section view drawn beside the main view, not on top of it, to show the shape at one cut.",
+  "everyday": "In everyday English, removed means taken away.",
+  "example": "A removed section shows the shape of the shaft at cutting line A-A."
+ },
+ "Graphic Communication|Screw threads": {
+  "simple": "A spiral ridge on a bolt, or inside a hole, that lets parts screw together.",
+  "everyday": "In everyday English, thread can mean cotton for sewing.",
+  "example": "The drawing shows an external thread on the bolt and an internal thread in the nut."
+ },
+ "Graphic Communication|Construction drawings": {
+  "simple": "Plans that show builders how to construct a building, such as floor plans and site plans.",
+  "everyday": "In everyday English, construction means building something.",
+  "example": "The floor plan shows the size and position of walls, doors and windows."
+ },
+ "Graphic Communication|Drawing scales": {
+  "simple": "Standard ratios that make a drawing smaller or larger than the real object.",
+  "everyday": "In everyday English, a scale can be for weighing or a musical scale.",
+  "example": "A house plan is drawn at 1:50, so 1 mm on paper is 50 mm in real life."
+ },
+ "Graphic Communication|Pictorial sketching": {
+  "simple": "Quick freehand sketches that show an object in 3D, such as isometric or perspective.",
+  "everyday": "In everyday English, pictorial means to do with pictures.",
+  "example": "She made a quick pictorial sketch of the chair to show her idea."
+ },
+ "Graphic Communication|Cut and paste": {
+  "simple": "Removing something from one place and putting it in another place in a document.",
+  "everyday": "In everyday English, cutting and pasting can mean using scissors and glue.",
+  "example": "She cut the logo from page 1 and pasted it on page 2."
+ },
+ "Graphic Communication|GIF": {
+  "simple": "A small image file with limited colours that can show a short looping animation.",
+  "everyday": "Not a person's name or a brand; it is a type of image file.",
+  "example": "A GIF of a spinning logo plays again and again on the website."
+ }
+}

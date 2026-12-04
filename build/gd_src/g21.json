@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Orientate",
+"term": "Orientate",
+"simple": "To turn a model or a view so that a chosen face looks towards the viewer.",
+"everyday": "Same as everyday English: to position yourself.",
+"example": "Orientate the model so the front face is the elevation."
+},
+{
+"k": "Graphic Communication|Orthographic projection",
+"term": "Orthographic projection",
+"simple": "A way of showing a 3D object using flat views, drawn at right angles to each other, such as the elevation and the plan.",
+"everyday": "Not an everyday word.",
+"example": "Orthographic projection shows the exact shape and sizes of the part."
+},
+{
+"k": "Graphic Communication|Orthographic sketch",
+"term": "Orthographic sketch",
+"simple": "A freehand or instrument drawing that shows an object using aligned views.",
+"everyday": "Not an everyday word.",
+"example": "Make an orthographic sketch of the plan and the elevation."
+},
+{
+"k": "Graphic Communication|Orthographic view",
+"term": "Orthographic view",
+"simple": "A flat view of an object in orthographic projection. In your course the views are called elevation, plan and end elevation.",
+"everyday": "Not an everyday word.",
+"example": "The plan is an orthographic view from above."
+},
+{
+"k": "Graphic Communication|Output",
+"term": "Output",
+"simple": "The finished drawing, render, PDF or 3D print that a computer system produces.",
+"everyday": "Same as everyday English: what is produced.",
+"example": "The output is a printed A3 drawing."
+},
+{
+"k": "Graphic Communication|Output device",
+"term": "Output device",
+"simple": "Hardware that shows or makes information from a computer, such as a monitor, printer or plotter.",
+"everyday": "Not an everyday phrase.",
+"example": "A printer is an output device."
+},
+{
+"k": "Graphic Communication|Oversized (OS) paper",
+"term": "Oversized (OS) paper",
+"simple": "Paper that is bigger than the final page size. The printer prints the bleed, crop marks and registration marks on it, then trims it down. SRA3 is used for A3.",
+"everyday": "In everyday English: oversized means too big.",
+"example": "An A3 poster is printed on SRA3 paper so there is room for the bleed and the crop marks."
+},
+{
+"k": "Graphic Communication|PCD",
+"term": "PCD",
+"simple": "Pitch circle diameter. The diameter of an imaginary circle through the centres of a ring of holes.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "The four bolt holes are on a 50 mm PCD."
+},
+{
+"k": "Graphic Communication|PDF",
+"term": "PDF",
+"simple": "Portable Document Format. A file type that keeps the layout of a page the same on any device.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Save the drawing as a PDF to send to the client."
+},
+{
+"k": "Graphic Communication|PNG",
+"term": "PNG",
+"simple": "A file type (.png) that keeps all the detail and can have a transparent background. It is good for logos.",
+"everyday": "Not an everyday word. It is said by saying each letter, or \"ping\".",
+"example": "Save the logo as a PNG so the background is transparent."
+},
+{
+"k": "Graphic Communication|Page orientation",
+"term": "Page orientation",
+"simple": "Whether the page is vertical (portrait) or horizontal (landscape).",
+"everyday": "In everyday English: orientation can mean the direction you are facing.",
+"example": "Change the page orientation to landscape."
+},
+{
+"k": "Graphic Communication|Page size",
+"term": "Page size",
+"simple": "The size of the page, such as A4, A3 or A5.",
+"everyday": "Not an everyday phrase.",
+"example": "Set the page size to A4."
+},
+{
+"k": "Graphic Communication|Paper",
+"term": "Paper",
+"simple": "Sheets used for drawing or printing, in ISO A sizes and different weights (gsm).",
+"everyday": "Same as everyday English.",
+"example": "Print the drawing on A3 paper."
+},
+{
+"k": "Graphic Communication|Paperless office",
+"term": "Paperless office",
+"simple": "A way of working where drawings and documents are shared on computers instead of on paper.",
+"everyday": "Not an everyday phrase.",
+"example": "A paperless office saves paper and printing."
+},
+{
+"k": "Graphic Communication|Parabola",
+"term": "Parabola",
+"simple": "A curve made when a plane cuts a cone parallel to its sloping side.",
+"everyday": "Not an everyday word.",
+"example": "The cross-section of a satellite dish is a parabola."
+},
+{
+"k": "Graphic Communication|Parallel",
+"term": "Parallel",
+"simple": "Lines or faces that are always the same distance apart and never meet.",
+"everyday": "Same as everyday English.",
+"example": "The top and bottom edges of the rectangle are parallel."
+},
+{
+"k": "Graphic Communication|Parallel dimensioning",
+"term": "Parallel dimensioning",
+"simple": "Placing several dimensions side by side. All of them start from the same line.",
+"everyday": "Not an everyday phrase.",
+"example": "Parallel dimensioning measures all the holes from the left edge."
+},
+{
+"k": "Graphic Communication|Parametric modelling",
+"term": "Parametric modelling",
+"simple": "Making a model whose sizes and links are controlled by values you can edit. When you change a value, the model updates.",
+"everyday": "Not an everyday phrase. A parameter is a value that can change.",
+"example": "Change the hole diameter from 8 mm to 10 mm and the whole model updates."
+},
+{
+"k": "Graphic Communication|Part section",
+"term": "Part section",
+"simple": "A section where only a small area is cut away to show a detail inside.",
+"everyday": "In everyday English: a part is one piece of something.",
+"example": "The part section shows the bolt inside the hole."
+},
+{
+"k": "Graphic Communication|Partial cut",
+"term": "Partial cut",
+"simple": "Removing only part of a model or view to show detail inside while keeping the outside.",
+"everyday": "Not an everyday phrase.",
+"example": "A partial cut shows the screw inside the case."
+},
+{
+"k": "Graphic Communication|Partial section",
+"term": "Partial section",
+"simple": "A section that shows only a selected part as cut away to show detail inside.",
+"everyday": "In everyday English: partial means not complete.",
+"example": "The partial section shows the screw thread only."
+},
+{
+"k": "Graphic Communication|Paste",
+"term": "Paste",
+"simple": "To put copied or cut text, pictures or shapes into a layout.",
+"everyday": "In everyday English: a soft, sticky mixture, like glue.",
+"example": "Copy the logo and paste it onto the next page."
+},
+{
+"k": "Graphic Communication|Pencil",
+"term": "Pencil",
+"simple": "A drawing tool with a lead of different hardnesses, from hard (H) to soft (B).",
+"everyday": "Same as everyday English.",
+"example": "Use a hard H pencil for construction lines."
+},
+{
+"k": "Graphic Communication|Perpendicular",
+"term": "Perpendicular",
+"simple": "Meeting or crossing at exactly 90 degrees.",
+"everyday": "Not an everyday word.",
+"example": "The wall is perpendicular to the base."
+},
+{
+"k": "Graphic Communication|Perpendicular constraint",
+"term": "Perpendicular constraint",
+"simple": "A sketch rule that keeps two lines at 90 degrees to each other.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Apply a perpendicular constraint between the two lines."
+},
+{
+"k": "Graphic Communication|Perspective convergence",
+"term": "Perspective convergence",
+"simple": "Parallel lines that seem to meet at a vanishing point in a perspective drawing.",
+"everyday": "Not an everyday phrase.",
+"example": "The railway lines show perspective convergence."
+},
+{
+"k": "Graphic Communication|Perspective drawing",
+"term": "Perspective drawing",
+"simple": "A realistic 3D drawing where parallel lines going away seem to meet at a vanishing point.",
+"everyday": "In everyday English: a point of view or opinion.",
+"example": "A perspective drawing of the room shows how it looks to a viewer."
+},
+{
+"k": "Graphic Communication|Pictorial view",
+"term": "Pictorial view",
+"simple": "A 3D-style drawing that shows three faces of an object, such as an isometric, oblique, planometric or perspective drawing.",
+"everyday": "In everyday English: relating to pictures.",
+"example": "An isometric drawing is a pictorial view."
+},
+{
+"k": "Graphic Communication|Pixel",
+"term": "Pixel",
+"simple": "The smallest square of colour in a raster image.",
+"everyday": "Not an everyday word.",
+"example": "The image is 800 pixels wide."
+},
+{
+"k": "Graphic Communication|Placeholder text",
+"term": "Placeholder text",
+"simple": "Temporary text put in a text frame to show the font, the alignment and the column layout before the real text is ready.",
+"everyday": "In everyday English: a placeholder is something that holds a place for another thing.",
+"example": "Use placeholder text to test the layout."
+}
+]

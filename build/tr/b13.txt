@@ -1,0 +1,144 @@
+## Practical Woodworking|Stile and rail
+zh: 边梃与横档 ¦ 在框架中，边梃（stile）是竖直的两边，横档（rail）是横向的构件。 ¦ 日常英语中：stile 是翻越篱笆的台阶。 ¦ 一扇门有两根边梃和三根横档。
+pl: Słupek i poprzeczka (stile and rail) ¦ W ramie słupek (stile) to pionowy bok, a poprzeczka (rail) to element poprzeczny. ¦ W zwykłym angielskim: „stile” to schodki do przechodzenia przez płot. ¦ Drzwi mają dwa słupki i trzy poprzeczki.
+ur: اسٹائل اور ریل (Stile and rail) ¦ فریم میں اسٹائل کھڑی طرف ہوتی ہے اور ریل آڑا ٹکڑا۔ ¦ عام انگریزی میں: stile باڑ پار کرنے کی سیڑھیاں ہیں۔ ¦ دروازے میں دو اسٹائلز اور تین ریلز ہوتی ہیں۔
+ar: الدعامة والعارضة (Stile and rail) ¦ في الإطار، الدعامة (stile) هي الجانب العمودي والعارضة (rail) هي القطعة المستعرضة. ¦ في الإنجليزية اليومية: «stile» درجات لتسلّق سياج. ¦ للباب دعامتان وثلاث عوارض.
+uk: Стояк і поперечина (stile and rail) ¦ У рамі стояк (stile) — вертикальна сторона, а поперечина (rail) — поперечний елемент. ¦ У звичайній англійській: stile — східці для переходу через паркан. ¦ Двері мають два стояки й три поперечини.
+## Practical Woodworking|Stopped mortise (blind mortise)
+zh: 半通榫眼（盲榫眼） ¦ 没有穿透木头的槽，所以接合处是隐藏的。 ¦ 日常英语中：blind 的意思是看不见（盲）。 ¦ 半通榫眼从正面看不到。
+pl: Gniazdo nieprzelotowe (stopped mortise) ¦ Gniazdo, które nie przechodzi na wylot, więc połączenie jest ukryte. ¦ W zwykłym angielskim: „blind” oznacza niewidomy. ¦ Gniazdo nieprzelotowe jest niewidoczne z przodu.
+ur: اسٹاپڈ مورٹائز (Stopped mortise) ¦ ایسا کھانچا جو آر پار نہیں جاتا، اس لیے جوڑ چھپا رہتا ہے۔ ¦ عام انگریزی میں: blind کا مطلب نابینا (دیکھ نہ سکنا) ہے۔ ¦ اسٹاپڈ مورٹائز سامنے سے نظر نہیں آتا۔
+ar: نقرة غير نافذة (Stopped mortise) ¦ شق لا تخترق الخشب بالكامل، فتكون الوصلة مخفية. ¦ في الإنجليزية اليومية: «blind» تعني أعمى. ¦ النقرة غير النافذة مخفية من الأمام.
+uk: Глухе гніздо (stopped mortise) ¦ Паз, що не проходить наскрізь, тому з'єднання приховане. ¦ У звичайній англійській: blind означає сліпий. ¦ Глухе гніздо не видно спереду.
+## Practical Woodworking|Stopping
+zh: 填补（腻子填孔） ¦ 在上涂层之前，把木头上的小孔或凹痕填平。 ¦ 日常英语中：不再移动（停止）。 ¦ 用填补材料填平钉孔。
+pl: Szpachlowanie (stopping) ¦ Wypełnianie małych dziur lub wgłębień w drewnie przed wykończeniem. ¦ W zwykłym angielskim: zatrzymywanie się, brak ruchu. ¦ Użyj szpachli, aby wypełnić otwory po gwoździach.
+ur: اسٹاپنگ (Stopping) ¦ فنشنگ سے پہلے لکڑی کے چھوٹے سوراخ یا گڑھے بھرنا۔ ¦ عام انگریزی میں: رک جانا، حرکت نہ کرنا۔ ¦ کیلوں کے سوراخ بھرنے کے لیے اسٹاپنگ استعمال کریں۔
+ar: السدّ بالمعجون (Stopping) ¦ ملء الثقوب الصغيرة أو الانبعاجات في الخشب قبل التشطيب. ¦ في الإنجليزية اليومية: التوقف عن الحركة. ¦ استخدم المعجون لسدّ ثقوب المسامير.
+uk: Шпаклювання (stopping) ¦ Заповнення маленьких отворів чи вм'ятин у деревині перед оздобленням. ¦ У звичайній англійській: зупинка, припинення руху. ¦ Використайте шпаклівку, щоб заповнити отвори від цвяхів.
+## Practical Woodworking|Tailstock
+zh: 尾座 ¦ 车床上支撑木料末端的部件。 ¦ 日常英语中：不是常用词。 ¦ 尾座固定住主轴的末端。
+pl: Konik (tailstock) ¦ Część tokarki, która podpiera koniec drewna. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Konik podtrzymuje koniec przedmiotu.
+ur: ٹیل اسٹاک (Tailstock) ¦ لیتھ کا وہ حصہ جو لکڑی کے سرے کو سہارا دیتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ٹیل اسٹاک اسپنڈل کے سرے کو پکڑے رکھتا ہے۔
+ar: الذنب (Tailstock) ¦ جزء من المخرطة يدعم طرف الخشب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يمسك الذنب طرف قطعة العمل.
+uk: Задня бабка (tailstock) ¦ Частина токарного верстата, що підтримує кінець деревини. ¦ У звичайній англійській: це не повсякденне слово. ¦ Задня бабка тримає кінець заготовки.
+## Practical Woodworking|Varnish
+zh: 清漆 ¦ 一种透明涂层，在木头上干燥后很坚硬。 ¦ 日常英语中：不是常用词。 ¦ 在桌子上刷两遍清漆。
+pl: Lakier ¦ Przezroczysta powłoka, która wysycha na twardo na drewnie. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Nałóż pędzlem dwie warstwy lakieru na stół.
+ur: وارنش (Varnish) ¦ شفاف تہہ جو لکڑی پر سوکھ کر سخت ہو جاتی ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ میز پر وارنش کی دو تہیں برش سے لگائیں۔
+ar: الورنيش (Varnish) ¦ طلاء شفاف يجف صلبًا على الخشب. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ ادهن الطاولة بطبقتين من الورنيش بالفرشاة.
+uk: Лак ¦ Прозоре покриття, що висихає твердим на деревині. ¦ У звичайній англійській: це не повсякденне слово. ¦ Нанесіть пензлем два шари лаку на стіл.
+## Practical Woodworking|Wasting (waste wood)
+zh: 去废料（清除废木） ¦ 清除锯缝之间不需要的木头。 ¦ 日常英语中：waste 的意思是糟蹋、浪费。 ¦ 用叉号标出废料，然后把它清除。
+pl: Usuwanie odpadu (wasting) ¦ Usuwanie niepotrzebnego drewna między nacięciami piły. ¦ W zwykłym angielskim: „waste” to marnować, źle wykorzystywać. ¦ Zaznacz odpad krzyżykiem, a potem go usuń.
+ur: ویسٹنگ (Wasting) ¦ آری کے کٹاؤ کے درمیان غیر ضروری لکڑی ہٹانا۔ ¦ عام انگریزی میں: wasting کا مطلب کسی چیز کو برے طریقے سے استعمال کرنا (ضائع کرنا) ہے۔ ¦ فالتو لکڑی پر کراس کا نشان لگائیں، پھر اسے ہٹا دیں۔
+ar: إزالة الفضلات (Wasting) ¦ إزالة الخشب غير المرغوب فيه بين قطعي المنشار. ¦ في الإنجليزية اليومية: «wasting» تعني استخدام شيء بشكل سيئ (تبديد). ¦ علّم الفضلات بعلامة ×، ثم أزلها.
+uk: Видалення відходів (wasting) ¦ Видалення непотрібної деревини між пропилами пилки. ¦ У звичайній англійській: wasting означає марнувати. ¦ Позначте відходи хрестиком, а потім видаліть їх.
+## Practical Woodworking|Winding sticks
+zh: 测扭棒（测翘棒） ¦ 两根直棒，放在木板上，用来看它有没有扭曲。 ¦ 日常英语中：winding 的意思是绕来绕去（蜿蜒）。 ¦ 用测扭棒检查木板有没有扭曲。
+pl: Listwy do sprawdzania skrętu (winding sticks) ¦ Dwie proste listewki kładzione w poprzek deski, aby sprawdzić, czy jest skręcona. ¦ W zwykłym angielskim: „winding” oznacza kręty, wijący się. ¦ Użyj listew, aby sprawdzić skręcenie.
+ur: وائنڈنگ اسٹکس (Winding sticks) ¦ دو سیدھی چھڑیاں جنہیں تختے کے آر پار رکھ کر دیکھا جاتا ہے کہ وہ مڑا ہوا تو نہیں۔ ¦ عام انگریزی میں: winding کا مطلب چکر کھانا، گھومتے ہوئے جانا ہے۔ ¦ مروڑ جانچنے کے لیے وائنڈنگ اسٹکس استعمال کریں۔
+ar: عصيّ كشف الالتواء (Winding sticks) ¦ عصوان مستقيمتان تضعهما عبر اللوح لترى هل هو ملتوٍ. ¦ في الإنجليزية اليومية: «winding» تعني متعرجًا أو ملتفًّا. ¦ استخدم عصيّ كشف الالتواء للتحقق من الالتواء.
+uk: Лінійки для виявлення скручування (winding sticks) ¦ Дві прямі планки, які кладуть упоперек дошки, щоб побачити, чи вона скручена. ¦ У звичайній англійській: winding означає звивистий. ¦ Використайте їх, щоб перевірити скручування.
+## Practical Metalworking|Allowance
+zh: 加工余量（折边余量） ¦ 加在平面展开图上的额外材料，以便弯折或连接。 ¦ 日常英语中：定期收到的钱（零用钱），或者被允许的事。 ¦ 在金属板上为接缝加上余量。
+pl: Naddatek (allowance) ¦ Dodatkowy materiał dodany do płaskiego wykroju, aby można go było zagiąć lub połączyć. ¦ W zwykłym angielskim: kieszonkowe albo coś dozwolonego. ¦ Dodaj naddatek na szew w blasze.
+ur: الاؤنس (Allowance) ¦ چپٹے نمونے میں شامل کیا گیا اضافی مواد تاکہ اسے موڑا یا جوڑا جا سکے۔ ¦ عام انگریزی میں: باقاعدگی سے ملنے والی رقم (جیب خرچ)، یا کوئی جائز چیز۔ ¦ دھات کی چادر پر جوڑ کے لیے الاؤنس شامل کریں۔
+ar: هامش إضافي (Allowance) ¦ مادة إضافية تُضاف إلى النموذج المسطح ليمكن ثنيه أو وصله. ¦ في الإنجليزية اليومية: مال تحصل عليه بانتظام (مصروف)، أو شيء مسموح به. ¦ أضف هامشًا للوصلة على الصفيحة المعدنية.
+uk: Припуск (allowance) ¦ Додатковий матеріал, доданий до плоскої викрійки, щоб її можна було зігнути або з'єднати. ¦ У звичайній англійській: гроші, які регулярно отримують (кишенькові), або те, що дозволено. ¦ Додайте припуск на шов на листовому металі.
+## Practical Metalworking|Annealing
+zh: 退火 ¦ 把金属加热后缓慢冷却，使其变软。 ¦ 日常英语中：不是常用词。 ¦ 给铜退火，让它软到可以弯曲。
+pl: Wyżarzanie ¦ Nagrzewanie metalu i powolne jego studzenie, aby stał się miękki. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Wyżarz miedź, aby była wystarczająco miękka do gięcia.
+ur: اینیلنگ (Annealing) ¦ دھات کو گرم کر کے آہستہ آہستہ ٹھنڈا کرنا تاکہ وہ نرم ہو جائے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ تانبے کو اینیل کریں تاکہ وہ موڑنے کے لیے کافی نرم ہو جائے۔
+ar: التلدين (Annealing) ¦ تسخين المعدن ثم تبريده ببطء ليصبح ليّنًا. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ لدّن النحاس ليصبح ليّنًا بما يكفي للثني.
+uk: Відпал ¦ Нагрівання металу й повільне охолодження, щоб він став м'яким. ¦ У звичайній англійській: це не повсякденне слово. ¦ Відпаліть мідь, щоб вона була досить м'якою для згинання.
+## Practical Metalworking|Blanking
+zh: 落料（冲裁） ¦ 从金属板上切出一个平面形状。被切下来的那块就是你想要的零件。 ¦ 日常英语中：什么都没有（空白）。 ¦ 落料从板上冲出垫圈的形状。
+pl: Wykrawanie (blanking) ¦ Wycinanie płaskiego kształtu z blachy. Wycięty element jest częścią, której potrzebujesz. ¦ W zwykłym angielskim: pozostawianie czegoś pustym. ¦ Wykrawanie wycina kształt podkładki z blachy.
+ur: بلینکنگ (Blanking) ¦ دھات کی چادر سے چپٹی شکل کاٹنا۔ کٹا ہوا ٹکڑا ہی وہ پرزہ ہوتا ہے جو آپ کو چاہیے۔ ¦ عام انگریزی میں: کسی چیز کو خالی چھوڑنا۔ ¦ بلینکنگ چادر سے واشر کی شکل کاٹتی ہے۔
+ar: القصّ بالتفريغ (Blanking) ¦ قطع شكل مسطح من صفيحة معدنية. القطعة المقطوعة هي الجزء الذي تريده. ¦ في الإنجليزية اليومية: ترك شيء فارغًا. ¦ يقطع التفريغ شكل الحلقة من الصفيحة.
+uk: Вирубування (blanking) ¦ Вирізання плоскої форми з листового металу. Вирізаний шматок і є потрібною деталлю. ¦ У звичайній англійській: залишати щось порожнім. ¦ Вирубування вирізає форму шайби з листа.
+## Practical Metalworking|Blind hole
+zh: 盲孔 ¦ 没有穿透的孔。 ¦ 日常英语中：blind 的意思是看不见（盲）。 ¦ 钻一个 10 毫米深的盲孔。
+pl: Otwór nieprzelotowy ¦ Otwór, który nie przechodzi na wylot. ¦ W zwykłym angielskim: „blind” oznacza niewidomy. ¦ Wywierć otwór nieprzelotowy o głębokości 10 mm.
+ur: بلائنڈ ہول (Blind hole) ¦ ایسا سوراخ جو آر پار نہیں جاتا۔ ¦ عام انگریزی میں: blind کا مطلب نابینا ہے۔ ¦ 10 ملی میٹر گہرا بلائنڈ ہول ڈرل کریں۔
+ar: ثقب أعمى (Blind hole) ¦ ثقب لا ينفذ إلى الجهة الأخرى. ¦ في الإنجليزية اليومية: «blind» تعني أعمى. ¦ اثقب ثقبًا أعمى بعمق 10 ملم.
+uk: Глухий отвір ¦ Отвір, що не проходить наскрізь. ¦ У звичайній англійській: blind означає сліпий. ¦ Просвердліть глухий отвір завглибшки 10 мм.
+## Practical Metalworking|Brazing
+zh: 硬钎焊（铜焊） ¦ 用熔化的黄铜填充金属来连接金属。母材不熔化。 ¦ 日常英语中：不是常用词，读作“bray-zing（布雷-津）”。 ¦ 硬钎焊用黄铜钎料把钢零件连接起来。
+pl: Lutowanie twarde (brazing) ¦ Łączenie metali za pomocą stopionego mosiężnego spoiwa. Metal łączony się nie topi. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „brejzing”. ¦ Lutowanie twarde łączy stalowe części za pomocą spoiwa mosiężnego.
+ur: بریزنگ (Brazing) ¦ پگھلے ہوئے پیتل کے فلر سے دھاتوں کو جوڑنا۔ اصل دھات نہیں پگھلتی۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "بریزنگ" پڑھا جاتا ہے۔ ¦ بریزنگ اسٹیل کے پرزوں کو سپیلٹر سے جوڑتی ہے۔
+ar: اللحام بالنحاس (Brazing) ¦ وصل المعادن باستخدام حشو نحاسي (براص) منصهر. لا ينصهر المعدن الأساسي. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «بريزينغ». ¦ يصل اللحام بالنحاس قطع الفولاذ بحشو السبيلتر.
+uk: Тверде паяння (brazing) ¦ З'єднання металів за допомогою розплавленого латунного припою. Основний метал не плавиться. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «брей-зінг». ¦ Тверде паяння з'єднує сталеві деталі припоєм.
+## Practical Metalworking|Cold chisel
+zh: 冷凿（扁铲） ¦ 一种硬钢凿子，用锤子敲击来切割冷的金属。 ¦ 日常英语中：cold 的意思是不热、冷。 ¦ 用冷凿把铆钉头凿掉。
+pl: Przecinak (cold chisel) ¦ Twarde stalowe dłuto, w które uderza się młotkiem, aby ciąć zimny metal. ¦ W zwykłym angielskim: „cold” oznacza zimny. ¦ Użyj przecinaka, aby ściąć łeb nitu.
+ur: کولڈ چھینی (Cold chisel) ¦ سخت فولاد کی چھینی جسے ہتھوڑے سے مار کر ٹھنڈی دھات کاٹی جاتی ہے۔ ¦ عام انگریزی میں: cold کا مطلب گرم نہیں، ٹھنڈا ہے۔ ¦ رویٹ کا سر کاٹنے کے لیے کولڈ چھینی استعمال کریں۔
+ar: إزميل التقطيع على البارد (Cold chisel) ¦ إزميل من الفولاذ الصلب تضربه بالمطرقة لقطع المعدن البارد. ¦ في الإنجليزية اليومية: «cold» تعني بارد. ¦ استخدم إزميل القطع لقطع رأس البرشام.
+uk: Зубило (cold chisel) ¦ Стамеска з твердої сталі, по якій б'ють молотком, щоб різати холодний метал. ¦ У звичайній англійській: cold означає холодний. ¦ Використайте зубило, щоб зрубати головку заклепки.
+## Practical Metalworking|Compound slide (top slide)
+zh: 复式刀架（上滑板） ¦ 车床的一个部件，可以调成一定角度，用来车削短锥度。 ¦ 日常英语中：slide 是游乐场的滑梯。 ¦ 把复式刀架设定为 15 度。
+pl: Suport poprzeczny górny (compound slide) ¦ Część tokarki, którą można ustawić pod kątem do toczenia krótkich stożków. ¦ W zwykłym angielskim: „slide” to zjeżdżalnia na placu zabaw. ¦ Ustaw suport górny na 15 stopni.
+ur: کمپاؤنڈ سلائیڈ (Compound slide) ¦ لیتھ کا وہ حصہ جسے چھوٹے ٹیپر (ڈھلوان) کے لیے زاویے پر لگایا جا سکتا ہے۔ ¦ عام انگریزی میں: slide کھیل کے میدان کی پھسلن ہے۔ ¦ کمپاؤنڈ سلائیڈ کو 15 ڈگری پر سیٹ کریں۔
+ar: المنزلق المركب (Compound slide) ¦ جزء من المخرطة يمكن ضبطه بزاوية لعمل تدريجات قصيرة (مخروطات). ¦ في الإنجليزية اليومية: «slide» زحليقة في ملعب. ¦ اضبط المنزلق المركب على 15 درجة.
+uk: Верхні санки супорта (compound slide) ¦ Частина токарного верстата, яку можна встановити під кутом для точіння коротких конусів. ¦ У звичайній англійській: slide — гірка на дитячому майданчику. ¦ Встановіть верхні санки на 15 градусів.
+## Practical Metalworking|Countersinking
+zh: 锪孔（埋头孔加工） ¦ 在孔的周围切出一个锥形，使螺钉头与表面齐平。 ¦ 日常英语中：不是常用词。 ¦ 锪孔让螺钉头不会凸出来。
+pl: Pogłębianie stożkowe (countersinking) ¦ Wycinanie stożkowego wgłębienia wokół otworu, aby łeb wkręta był równo z powierzchnią. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Pogłębianie sprawia, że łeb wkręta nie wystaje.
+ur: کاؤنٹر سنکنگ (Countersinking) ¦ سوراخ کے گرد مخروطی شکل کاٹنا تاکہ پیچ کا سر سطح کے برابر بیٹھے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کاؤنٹر سنکنگ پیچ کے سر کو باہر نکلنے سے روکتی ہے۔
+ar: التجويف المخروطي (Countersinking) ¦ قطع شكل مخروطي حول ثقب ليستقر رأس المسمار مستويًا مع السطح. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يمنع التجويف المخروطي بروز رأس المسمار.
+uk: Зенкування ¦ Вирізання конічної форми навколо отвору, щоб головка гвинта була врівень з поверхнею. ¦ У звичайній англійській: це не повсякденне слово. ¦ Зенкування не дає головці гвинта виступати.
+## Practical Metalworking|Cross filing
+zh: 横锉（交叉锉削） ¦ 把锉刀斜着横过金属推动，快速去除材料并保持表面平整。 ¦ 日常英语中：cross 可以表示生气，或者“X”形。 ¦ 用横锉把边缘锉平。
+pl: Piłowanie poprzeczne (cross filing) ¦ Piłowanie przez przesuwanie pilnika ukośnie w poprzek metalu, aby szybko zdjąć materiał i zachować płaską powierzchnię. ¦ W zwykłym angielskim: „cross” może znaczyć zły (rozzłoszczony) albo kształt X. ¦ Użyj piłowania poprzecznego, aby wyrównać krawędź.
+ur: کراس فائلنگ (Cross filing) ¦ ریتی کو دھات پر ترچھا آر پار دھکیل کر گھسنا تاکہ مواد جلدی ہٹے اور سطح ہموار رہے۔ ¦ عام انگریزی میں: cross کا مطلب غصے میں، یا X کی شکل ہو سکتا ہے۔ ¦ کنارے کو ہموار کرنے کے لیے کراس فائلنگ استعمال کریں۔
+ar: البرد المتقاطع (Cross filing) ¦ البرد بدفع المبرد قطريًا عبر المعدن لإزالة المادة بسرعة والحفاظ على استواء السطح. ¦ في الإنجليزية اليومية: «cross» قد تعني غاضبًا أو شكل X. ¦ استخدم البرد المتقاطع لتسوية الحافة.
+uk: Перехресне опилювання (cross filing) ¦ Опилювання напилком, який просувають по діагоналі через метал, щоб швидко зняти матеріал і зберегти поверхню рівною. ¦ У звичайній англійській: cross може означати сердитий або форму X. ¦ Використайте перехресне опилювання, щоб вирівняти край.
+## Practical Metalworking|Deburring
+zh: 去毛刺 ¦ 去掉切割后留下的锋利边缘和粗糙部分。 ¦ 日常英语中：不是常用词。 ¦ 去毛刺让边缘摸起来安全。
+pl: Usuwanie zadziorów ¦ Usuwanie ostrych krawędzi i szorstkich fragmentów pozostałych po cięciu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Usunięcie zadziorów sprawia, że krawędź jest bezpieczna w dotyku.
+ur: ڈی برنگ (Deburring) ¦ کاٹنے کے بعد بچ جانے والے تیز کنارے اور کھردرے حصے ہٹانا۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ڈی برنگ کنارے کو چھونے کے لیے محفوظ بناتی ہے۔
+ar: إزالة النتوءات الحادة (Deburring) ¦ إزالة الحواف الحادة والأجزاء الخشنة المتبقية بعد القطع. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ تجعل إزالة النتوءات الحافة آمنة للمس.
+uk: Зняття задирок ¦ Видалення гострих країв і шорстких місць, що залишилися після різання. ¦ У звичайній англійській: це не повсякденне слово. ¦ Зняття задирок робить край безпечним для дотику.
+## Practical Metalworking|Die
+zh: 板牙（螺纹板牙） ¦ 在圆杆上切出外螺纹的工具。 ¦ 日常英语中：die 的意思是死亡。 ¦ 用板牙在螺栓上切出螺纹。
+pl: Narzynka (die) ¦ Narzędzie do nacinania gwintu zewnętrznego na pręcie. ¦ W zwykłym angielskim: „die” oznacza umrzeć. ¦ Użyj narzynki, aby nagwintować śrubę.
+ur: ڈائی (Die) ¦ سلاخ پر بیرونی پیچ کا دھاگا (thread) کاٹنے کا اوزار۔ ¦ عام انگریزی میں: die کا مطلب مرنا ہے۔ ¦ بولٹ پر دھاگا کاٹنے کے لیے ڈائی استعمال کریں۔
+ar: قالب التسنين الخارجي (Die) ¦ أداة لقطع سنّ لولبي خارجي على قضيب. ¦ في الإنجليزية اليومية: «die» تعني يموت. ¦ استخدم قالب التسنين لقطع سنّ على المسمار.
+uk: Плашка (die) ¦ Інструмент для нарізання зовнішньої різьби на стрижні. ¦ У звичайній англійській: die означає померти. ¦ Використайте плашку, щоб нарізати різьбу на болті.
+## Practical Metalworking|Die stock
+zh: 板牙架 ¦ 带两个手柄的夹持器，用来夹住并转动板牙。 ¦ 日常英语中：不是常用词。 ¦ 把板牙放进板牙架里，然后转动。
+pl: Pokrętło do narzynek (die stock) ¦ Oprawka z dwiema rączkami, która trzyma i obraca narzynkę. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Włóż narzynkę do pokrętła i obracaj.
+ur: ڈائی اسٹاک (Die stock) ¦ دو ہینڈلز والا ہولڈر جو ڈائی کو پکڑتا اور گھماتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ڈائی کو ڈائی اسٹاک میں لگائیں اور گھمائیں۔
+ar: ماسك القالب (Die stock) ¦ حامل بمقبضين يمسك قالب التسنين ويديره. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ ضع القالب في الماسك وأدِره.
+uk: Плашкотримач (die stock) ¦ Тримач із двома ручками, що тримає й обертає плашку. ¦ У звичайній англійській: це не повсякденне слово. ¦ Вставте плашку в плашкотримач і обертайте.
+## Practical Metalworking|Dip coating
+zh: 浸塑（浸涂） ¦ 把金属零件加热后浸入塑料粉末中，使它得到光滑的塑料层。 ¦ 日常英语中：dip 的意思是把东西放进液体里（浸）。 ¦ 工具手柄是浸塑的。
+pl: Powlekanie zanurzeniowe (dip coating) ¦ Nagrzewanie metalowej części i zanurzanie jej w proszku plastikowym, aby powstała gładka warstwa plastiku. ¦ W zwykłym angielskim: „dip” to zanurzyć coś w płynie. ¦ Rączka narzędzia jest powlekana plastikiem metodą zanurzeniową.
+ur: ڈپ کوٹنگ (Dip coating) ¦ دھات کے پرزے کو گرم کر کے پلاسٹک کے پاؤڈر میں ڈبونا تاکہ اس پر ہموار پلاسٹک کی تہہ بن جائے۔ ¦ عام انگریزی میں: dip کا مطلب کسی چیز کو مائع میں ڈبونا ہے۔ ¦ اوزار کے دستے پر پلاسٹک کی ڈپ کوٹنگ ہوتی ہے۔
+ar: الطلاء بالغمس (Dip coating) ¦ تسخين قطعة معدنية وغمسها في مسحوق بلاستيك لتحصل على طبقة بلاستيك ناعمة. ¦ في الإنجليزية اليومية: «dip» تعني غمس شيء في سائل. ¦ مقبض الأداة مطلي بالبلاستيك بالغمس.
+uk: Занурювальне покриття (dip coating) ¦ Нагрівання металевої деталі й занурення в пластиковий порошок, щоб вона отримала гладкий шар пластику. ¦ У звичайній англійській: dip означає занурити щось у рідину. ¦ Ручка інструмента вкрита пластиком способом занурення.
+## Practical Metalworking|Dot punch
+zh: 样冲（点冲） ¦ 一种尖头工具，在划线上打出小点，让线保持可见。 ¦ 日常英语中：dot 是一个小圆点。 ¦ 沿着标出的线用样冲打点。
+pl: Punktak (dot punch) ¦ Ostro zakończone narzędzie, które robi małe kropki na kresce traserskiej, aby pozostała widoczna. ¦ W zwykłym angielskim: „dot” to mała okrągła kropka. ¦ Użyj punktaka wzdłuż zaznaczonej linii.
+ur: ڈاٹ پنچ (Dot punch) ¦ نوکیلا اوزار جو کھینچی ہوئی لکیر پر چھوٹے نقطے بناتا ہے تاکہ وہ نظر آتی رہے۔ ¦ عام انگریزی میں: dot ایک چھوٹا گول نشان (نقطہ) ہے۔ ¦ نشان زد لکیر کے ساتھ ڈاٹ پنچ استعمال کریں۔
+ar: المنقاب النقطي (Dot punch) ¦ أداة مدببة تصنع نقاطًا صغيرة على خط مخطوط ليبقى ظاهرًا. ¦ في الإنجليزية اليومية: «dot» علامة صغيرة مستديرة (نقطة). ¦ استخدم المنقاب النقطي على طول الخط المعلَّم.
+uk: Кернер для точок (dot punch) ¦ Гострий інструмент, що робить маленькі точки на накресленій лінії, щоб вона залишалася видимою. ¦ У звичайній англійській: dot — маленька кругла цятка. ¦ Використайте кернер вздовж розміченої лінії.
+## Practical Metalworking|Engineer's blue (marking-out fluid)
+zh: 划线蓝油（划线涂料） ¦ 涂在金属上的蓝色液体，使划出的线条清晰可见。 ¦ 日常英语中：不是常用短语。 ¦ 划线之前先在金属上涂上划线蓝油。
+pl: Błękit traserski (engineer's blue) ¦ Niebieski płyn nakładany na metal, aby rysy traserskie były dobrze widoczne. ¦ W zwykłym angielskim: nie jest to częste wyrażenie. ¦ Przed trasowaniem nałóż błękit traserski na metal.
+ur: انجینئرز بلو (Engineer's blue) ¦ نیلا مائع جو دھات پر لگایا جاتا ہے تاکہ کھینچی ہوئی لکیریں صاف نظر آئیں۔ ¦ عام انگریزی میں: یہ روزمرہ کا فقرہ نہیں ہے۔ ¦ نشان لگانے سے پہلے دھات پر انجینئرز بلو لگائیں۔
+ar: الأزرق الهندسي (Engineer's blue) ¦ سائل أزرق يُدهن على المعدن لتظهر الخطوط المخطوطة بوضوح. ¦ في الإنجليزية اليومية: ليست عبارة شائعة. ¦ ادهن المعدن بالأزرق الهندسي قبل التعليم.
+uk: Розмічувальна синька (engineer's blue) ¦ Синя рідина, яку наносять на метал, щоб накреслені лінії були чітко видні. ¦ У звичайній англійській: це не поширена фраза. ¦ Нанесіть розмічувальну синьку на метал перед розміткою.
+## Practical Metalworking|Facing
+zh: 车端面 ¦ 在车床上切削旋转工件的端部，使它变平。 ¦ 日常英语中：某样东西的正面。 ¦ 车端面使棒料的端部变平。
+pl: Planowanie czołowe (facing) ¦ Skrawanie końca obracającego się przedmiotu w tokarce, aby go spłaszczyć. ¦ W zwykłym angielskim: przód czegoś. ¦ Planowanie czołowe sprawia, że koniec pręta jest płaski.
+ur: فیسنگ (Facing) ¦ لیتھ میں گھومتے ہوئے ٹکڑے کے سرے کو کاٹ کر چپٹا کرنا۔ ¦ عام انگریزی میں: کسی چیز کا سامنے کا حصہ۔ ¦ فیسنگ سلاخ کے سرے کو چپٹا کرتی ہے۔
+ar: التسوية الوجهية (Facing) ¦ قطع طرف قطعة تدور في المخرطة لجعله مستويًا. ¦ في الإنجليزية اليومية: مقدمة شيء ما. ¦ تجعل التسوية الوجهية طرف القضيب مستويًا.
+uk: Підрізання торця (facing) ¦ Зрізання кінця заготовки, що обертається в токарному верстаті, щоб він став плоским. ¦ У звичайній англійській: передня частина чогось. ¦ Підрізання торця робить кінець прутка плоским.
+## Practical Metalworking|File
+zh: 锉刀 ¦ 一种硬钢工具，有成排的齿，用来去除少量金属。 ¦ 日常英语中：装文件的文件夹。 ¦ 用锉刀把边缘锉光滑。
+pl: Pilnik ¦ Twarde stalowe narzędzie z rzędami zębów do usuwania niewielkich ilości metalu. ¦ W zwykłym angielskim: teczka na papiery lub plik komputerowy. ¦ Użyj pilnika, aby wygładzić krawędź.
+ur: ریتی / فائل (File) ¦ سخت فولاد کا اوزار جس پر دندانوں کی قطاریں ہوتی ہیں اور جو دھات کی تھوڑی مقدار ہٹاتا ہے۔ ¦ عام انگریزی میں: کاغذات رکھنے کا فولڈر۔ ¦ کنارے کو ہموار کرنے کے لیے ریتی (file) استعمال کریں۔
+ar: المبرد (File) ¦ أداة من الفولاذ الصلب بصفوف من الأسنان لإزالة كميات صغيرة من المعدن. ¦ في الإنجليزية اليومية: ملف أو مجلّد للأوراق. ¦ استخدم المبرد لتنعيم الحافة.
+uk: Напилок ¦ Твердий сталевий інструмент із рядами зубців для зняття невеликої кількості металу. ¦ У звичайній англійській: папка для паперів або комп'ютерний файл. ¦ Використайте напилок, щоб згладити край.

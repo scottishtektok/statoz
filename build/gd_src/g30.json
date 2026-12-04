@@ -1,0 +1,212 @@
+[
+{
+"k": "Engineering Science|Two-state feedback",
+"term": "Two-state feedback",
+"simple": "Feedback where the output is only on or off.",
+"everyday": "Not an everyday phrase.",
+"example": "A thermostat uses two-state feedback."
+},
+{
+"k": "Engineering Science|Uniformly distributed load",
+"term": "Uniformly distributed load",
+"simple": "A load spread evenly along a length or over an area.",
+"everyday": "In everyday English: uniform means all the same.",
+"example": "Sand spread evenly on a beam is a uniformly distributed load."
+},
+{
+"k": "Engineering Science|Useful energy output",
+"term": "Useful energy output",
+"simple": "The part of the output energy that does the job you want.",
+"everyday": "Same as everyday English.",
+"example": "The useful energy output of a lamp is light."
+},
+{
+"k": "Engineering Science|Variable resistor",
+"term": "Variable resistor",
+"simple": "A resistor whose resistance you can change.",
+"everyday": "In everyday English: variable means that it changes.",
+"example": "A volume control is a variable resistor."
+},
+{
+"k": "Engineering Science|Voltage divider",
+"term": "Voltage divider",
+"simple": "Two resistors in series that give a smaller output voltage from a supply.",
+"everyday": "Not an everyday phrase.",
+"example": "A voltage divider gives 3 V from a 9 V supply."
+},
+{
+"k": "Engineering Science|Voltage follower",
+"term": "Voltage follower",
+"simple": "An op-amp circuit with a gain of 1. It copies the voltage and does not load the sensor.",
+"everyday": "Not an everyday phrase.",
+"example": "A voltage follower is used as a buffer."
+},
+{
+"k": "Engineering Science|Work done",
+"term": "Work done",
+"simple": "The energy used when a force moves an object. Work done = force x distance.",
+"everyday": "In everyday English: a job completed.",
+"example": "Lifting 10 N by 2 m is 20 J of work done."
+},
+{
+"k": "Engineering Science|Worm and nut",
+"term": "Worm and nut",
+"simple": "A turning screw (worm) moves a nut along its length.",
+"everyday": "In everyday English: a worm is an animal.",
+"example": "A lead screw moves the table using a worm and nut."
+},
+{
+"k": "Engineering Science|Worm and wheel",
+"term": "Worm and wheel",
+"simple": "A screw (worm) turns a toothed wheel. It gives a big speed reduction.",
+"everyday": "In everyday English: a worm is an animal.",
+"example": "A worm and wheel can turn a guitar tuning peg."
+},
+{
+"k": "Engineering Science|Young's modulus",
+"term": "Young's modulus",
+"simple": "A number for how stiff a material is: stress divided by strain.",
+"everyday": "Not an everyday word. It is named after Thomas Young.",
+"example": "Steel has a high Young's modulus."
+},
+{
+"k": "Design & Manufacture|ABS",
+"term": "ABS",
+"simple": "A tough thermoplastic used for moulded products such as toys and phone cases.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "LEGO bricks are made from ABS."
+},
+{
+"k": "Design & Manufacture|Acrylic",
+"term": "Acrylic",
+"simple": "A clear plastic often used instead of glass.",
+"everyday": "In everyday English: acrylic can also be a type of paint.",
+"example": "A shop sign is made from acrylic."
+},
+{
+"k": "Design & Manufacture|Aesthetics",
+"term": "Aesthetics",
+"simple": "How a product looks, feels and sounds. It is about style and appearance.",
+"everyday": "Not an everyday word. It is said \"ess-thet-ics\".",
+"example": "The curved shape improves the aesthetics of the lamp."
+},
+{
+"k": "Design & Manufacture|Aluminium",
+"term": "Aluminium",
+"simple": "A light silver metal that does not rust.",
+"everyday": "Same as everyday English: the metal in drink cans.",
+"example": "Aluminium is used for bicycle frames."
+},
+{
+"k": "Design & Manufacture|Anthropometric data",
+"term": "Anthropometric data",
+"simple": "Measurements of human bodies, such as height and arm length, used to decide the size of a product.",
+"everyday": "Not an everyday phrase.",
+"example": "Anthropometric data helps decide the height of a chair."
+},
+{
+"k": "Design & Manufacture|Ash",
+"term": "Ash",
+"simple": "A strong hardwood that can take shocks. It is used for tool handles.",
+"everyday": "In everyday English: the grey dust after a fire.",
+"example": "A hammer handle can be made from ash."
+},
+{
+"k": "Design & Manufacture|Assembly feature",
+"term": "Assembly feature",
+"simple": "A shape built into a part to help it fit or hold together with other parts.",
+"everyday": "Not an everyday phrase.",
+"example": "A small pin is an assembly feature that helps align two parts."
+},
+{
+"k": "Design & Manufacture|Batch production",
+"term": "Batch production",
+"simple": "Making a group of the same product at one time, such as 100 chairs.",
+"everyday": "In everyday English: a batch is a group, such as a batch of cookies.",
+"example": "A bakery uses batch production to make 200 loaves."
+},
+{
+"k": "Design & Manufacture|Beech",
+"term": "Beech",
+"simple": "A hard wood with a fine, even grain, used for furniture and toys.",
+"everyday": "Not an everyday word.",
+"example": "A chopping board can be made from beech."
+},
+{
+"k": "Design & Manufacture|Block model",
+"term": "Block model",
+"simple": "A simple model made from basic shapes such as foam to check size and form.",
+"everyday": "In everyday English: a block is a piece of wood or a group of buildings.",
+"example": "A foam block model shows the shape of the phone."
+},
+{
+"k": "Design & Manufacture|Brainstorming",
+"term": "Brainstorming",
+"simple": "A way to make many ideas quickly, without judging them yet.",
+"everyday": "In everyday English: a storm is bad weather, but brainstorming is about ideas.",
+"example": "The group used brainstorming to find ideas for a new bin."
+},
+{
+"k": "Design & Manufacture|Brand identity",
+"term": "Brand identity",
+"simple": "The look and style of a company: its name, logo and colours.",
+"everyday": "In everyday English: identity means who you are.",
+"example": "The logo and colours are part of the brand identity."
+},
+{
+"k": "Design & Manufacture|Brass",
+"term": "Brass",
+"simple": "A yellow metal made from copper and zinc.",
+"everyday": "In everyday English: brass instruments in a band.",
+"example": "A door handle is made from brass."
+},
+{
+"k": "Design & Manufacture|Carbon footprint",
+"term": "Carbon footprint",
+"simple": "The total amount of greenhouse gas that a product causes during its whole life.",
+"everyday": "In everyday English: a footprint is a mark left by a foot.",
+"example": "A plane flight has a big carbon footprint."
+},
+{
+"k": "Design & Manufacture|Cast iron",
+"term": "Cast iron",
+"simple": "A hard iron with a lot of carbon. It is shaped by pouring melted metal into a mould.",
+"everyday": "In everyday English: a cast is also a plaster for a broken arm.",
+"example": "A frying pan can be made from cast iron."
+},
+{
+"k": "Design & Manufacture|Commercial manufacture",
+"term": "Commercial manufacture",
+"simple": "Making products to sell to customers.",
+"everyday": "In everyday English: commercial can mean an advert.",
+"example": "The commercial manufacture of phones happens in factories."
+},
+{
+"k": "Design & Manufacture|Comparison against specification",
+"term": "Comparison against specification",
+"simple": "Checking a design against each point in the specification.",
+"everyday": "Not an everyday phrase.",
+"example": "The comparison against specification shows the product is lighter than 500 g."
+},
+{
+"k": "Design & Manufacture|Composite material",
+"term": "Composite material",
+"simple": "A material made by combining two or more different materials to get better properties.",
+"everyday": "In everyday English: made of different parts.",
+"example": "Carbon fibre is a composite material."
+},
+{
+"k": "Design & Manufacture|Computer-aided manufacture",
+"term": "Computer-aided manufacture",
+"simple": "Using computer-controlled machines to make products. It is often called CAM.",
+"everyday": "Not an everyday phrase.",
+"example": "A CNC router is used in computer-aided manufacture."
+},
+{
+"k": "Design & Manufacture|Computer-generated model",
+"term": "Computer-generated model",
+"simple": "A 3D model made in computer software to test and show a design.",
+"everyday": "Not an everyday phrase.",
+"example": "The computer-generated model shows the bottle from every side."
+}
+]

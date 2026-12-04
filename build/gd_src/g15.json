@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Detail",
+"term": "Detail",
+"simple": "A close-up, larger drawing of a small or complex part, such as a joint.",
+"everyday": "In everyday English: a small piece of information.",
+"example": "A detail shows how the window frame joins the wall."
+},
+{
+"k": "Graphic Communication|Detail view",
+"term": "Detail view",
+"simple": "A larger view of a small area of a drawing so that the features are clearer.",
+"everyday": "In everyday English: a close look at something small.",
+"example": "The detail view is drawn at a scale of 5:1."
+},
+{
+"k": "Graphic Communication|Device",
+"term": "Device",
+"simple": "A piece of hardware such as a scanner, graphics tablet, plotter or 3D printer.",
+"everyday": "Same as everyday English: a small machine.",
+"example": "A graphics tablet is an input device."
+},
+{
+"k": "Graphic Communication|Diameter",
+"term": "Diameter",
+"simple": "The distance straight across a circle through the centre.",
+"everyday": "Same as everyday English.",
+"example": "The diameter of the hole is 12 mm."
+},
+{
+"k": "Graphic Communication|Diameter constraint",
+"term": "Diameter constraint",
+"simple": "A sketch size that fixes the full width of a circle through its centre.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Apply a diameter constraint of 20 mm to the circle."
+},
+{
+"k": "Graphic Communication|Diametric dimension",
+"term": "Diametric dimension",
+"simple": "A dimension that shows the diameter of a circle or a round feature.",
+"everyday": "Not an everyday phrase.",
+"example": "The diametric dimension has the symbol Ø."
+},
+{
+"k": "Graphic Communication|Digital camera",
+"term": "Digital camera",
+"simple": "A device that takes photographs and stores them as digital files made of pixels.",
+"everyday": "Same as everyday English.",
+"example": "Use a digital camera to take a photograph for the poster."
+},
+{
+"k": "Graphic Communication|Digital input device",
+"term": "Digital input device",
+"simple": "Hardware that sends information into a computer, such as a keyboard, mouse, scanner or graphics tablet.",
+"everyday": "Not an everyday phrase.",
+"example": "A scanner is a digital input device."
+},
+{
+"k": "Graphic Communication|Digital output device",
+"term": "Digital output device",
+"simple": "Hardware that shows or makes information from a computer file, such as a monitor or a printer.",
+"everyday": "Not an everyday phrase.",
+"example": "A laser printer is a digital output device."
+},
+{
+"k": "Graphic Communication|Digital rights management",
+"term": "Digital rights management",
+"simple": "Controls that limit how a digital file can be used or copied.",
+"everyday": "Not an everyday phrase.",
+"example": "Digital rights management stops people copying the film."
+},
+{
+"k": "Graphic Communication|Dimension line",
+"term": "Dimension line",
+"simple": "A thin line with arrowheads that shows the size and direction of a measurement.",
+"everyday": "In everyday English: a dimension is a size, or a level of reality.",
+"example": "The dimension line shows that the block is 50 mm wide."
+},
+{
+"k": "Graphic Communication|Dimensioning",
+"term": "Dimensioning",
+"simple": "Adding sizes, dimension lines, extension lines and symbols to a technical drawing.",
+"everyday": "Not an everyday word.",
+"example": "Dimensioning shows the length, the width and the hole size."
+},
+{
+"k": "Graphic Communication|Divider",
+"term": "Divider",
+"simple": "A drawing tool with two sharp points. It is used to mark equal distances or to copy measurements.",
+"everyday": "In everyday English: something that separates two areas.",
+"example": "Use dividers to mark five equal steps along the line."
+},
+{
+"k": "Graphic Communication|Document size",
+"term": "Document size",
+"simple": "The exact width and height of a DTP page, such as A4 (210 × 297 mm).",
+"everyday": "Not an everyday phrase.",
+"example": "The document size of the poster is A3."
+},
+{
+"k": "Graphic Communication|Drawing board",
+"term": "Drawing board",
+"simple": "A flat, smooth board with a straight edge that moves in parallel. It holds paper square for drawing.",
+"everyday": "Same as everyday English.",
+"example": "Fix the paper onto the drawing board with tape."
+},
+{
+"k": "Graphic Communication|Drawing convention",
+"term": "Drawing convention",
+"simple": "An agreed way of showing features on a drawing, such as hidden lines, centre lines and section lines.",
+"everyday": "In everyday English: a convention can be a large meeting.",
+"example": "Hidden detail is a drawing convention."
+},
+{
+"k": "Graphic Communication|Drawing instrument",
+"term": "Drawing instrument",
+"simple": "A tool for accurate drawing by hand, such as a compass, set square, protractor or scale rule.",
+"everyday": "In everyday English: an instrument can be a musical instrument.",
+"example": "A set square is a drawing instrument."
+},
+{
+"k": "Graphic Communication|Drawing protocol",
+"term": "Drawing protocol",
+"simple": "The agreed rules a design team follows when producing drawings, such as templates, layers and standards.",
+"everyday": "Not an everyday phrase.",
+"example": "The drawing protocol says each file must have a title block."
+},
+{
+"k": "Graphic Communication|Drawing space",
+"term": "Drawing space",
+"simple": "The area in CAD where you arrange views on a drawing sheet, ready to present or print.",
+"everyday": "In everyday English: an area of room for a person to draw.",
+"example": "Place the three views in drawing space and add a title block."
+},
+{
+"k": "Graphic Communication|Drawing standard",
+"term": "Drawing standard",
+"simple": "Published national or international rules, such as BS 8888, so that drawings are clear and the same everywhere.",
+"everyday": "In everyday English: a standard is how good something is.",
+"example": "BS 8888 is a drawing standard."
+},
+{
+"k": "Graphic Communication|Drop shadow",
+"term": "Drop shadow",
+"simple": "An effect that adds a shadow behind an object or text. It makes the object look lifted off the page.",
+"everyday": "In everyday English: a shadow that falls onto the ground.",
+"example": "Add a drop shadow behind the title so it stands out."
+},
+{
+"k": "Graphic Communication|Edge",
+"term": "Edge",
+"simple": "The line where two faces of a 3D model meet.",
+"everyday": "In everyday English: the outer limit of something, or the sharp side of a knife.",
+"example": "Select the top edge to add a fillet."
+},
+{
+"k": "Graphic Communication|Edge-defined surface",
+"term": "Edge-defined surface",
+"simple": "A surface in CAD whose shape is controlled by the edges around it.",
+"everyday": "Not an everyday phrase.",
+"example": "Make an edge-defined surface between the four edges."
+},
+{
+"k": "Graphic Communication|Electronic method",
+"term": "Electronic method",
+"simple": "Making, storing or sending graphics using computers and networks instead of paper.",
+"everyday": "Same as everyday English.",
+"example": "Using CAD is an electronic method."
+},
+{
+"k": "Graphic Communication|Electronic sketching",
+"term": "Electronic sketching",
+"simple": "Drawing quick ideas by hand on a screen or graphics tablet, using a digital pen.",
+"everyday": "Not an everyday phrase.",
+"example": "Use electronic sketching to draw three ideas for the logo."
+},
+{
+"k": "Graphic Communication|Electronic technique",
+"term": "Electronic technique",
+"simple": "A skill done on a computer, such as digital rendering, photo retouching or vector tracing.",
+"everyday": "Not an everyday phrase.",
+"example": "Tracing a logo as vectors is an electronic technique."
+},
+{
+"k": "Graphic Communication|Ellipse",
+"term": "Ellipse",
+"simple": "A closed oval curve. It has a long axis and a short axis. A circle seen at an angle looks like an ellipse.",
+"everyday": "Same as everyday English: an oval shape.",
+"example": "Draw an ellipse to show the circular hole in a pictorial drawing."
+},
+{
+"k": "Graphic Communication|Emphasis",
+"term": "Emphasis",
+"simple": "Giving an item extra importance so the viewer notices it.",
+"everyday": "In everyday English: extra stress on a word when you speak.",
+"example": "Use bold red type to give emphasis to the price."
+},
+{
+"k": "Graphic Communication|Enlargement",
+"term": "Enlargement",
+"simple": "Drawing an object or detail bigger than its real size, for example at a scale of 2:1.",
+"everyday": "In everyday English: making a photograph bigger.",
+"example": "The small screw is drawn as an enlargement at a scale of 5:1."
+},
+{
+"k": "Graphic Communication|Enlargement scale",
+"term": "Enlargement scale",
+"simple": "A scale that shows the object bigger than its real size, such as 2:1, so detail is clear.",
+"everyday": "Not an everyday phrase.",
+"example": "A scale of 5:1 is an enlargement scale."
+}
+]

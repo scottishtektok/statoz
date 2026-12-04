@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|CMYK",
+"term": "CMYK",
+"simple": "The four ink colours used in printing: cyan, magenta, yellow and black (K). Mixing the inks makes other colours.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Convert the poster to CMYK before it is printed."
+},
+{
+"k": "Graphic Communication|Cabinet projection",
+"term": "Cabinet projection",
+"simple": "An oblique drawing where the depth lines are drawn at half size, so it looks more natural.",
+"everyday": "In everyday English: a cabinet is a cupboard.",
+"example": "In cabinet projection a depth of 40 mm is drawn as 20 mm."
+},
+{
+"k": "Graphic Communication|Caption",
+"term": "Caption",
+"simple": "The text that describes a picture or illustration. It is placed next to the picture.",
+"everyday": "Not a common everyday word.",
+"example": "The caption under the photograph says where it was taken."
+},
+{
+"k": "Graphic Communication|Cast shadow",
+"term": "Cast shadow",
+"simple": "A dark shape on the ground or a nearby surface where an object blocks the light.",
+"everyday": "In everyday English: to cast is to throw.",
+"example": "The cast shadow of the bottle shows where the light comes from."
+},
+{
+"k": "Graphic Communication|Cavalier projection",
+"term": "Cavalier projection",
+"simple": "An oblique drawing where the depth lines are drawn at full size.",
+"everyday": "In everyday English: a cavalier is a soldier on a horse, or careless.",
+"example": "In cavalier projection a depth of 40 mm is drawn as 40 mm."
+},
+{
+"k": "Graphic Communication|Centre axis",
+"term": "Centre axis",
+"simple": "The imaginary line through the centre of a cylinder or a symmetrical part.",
+"everyday": "Not an everyday phrase.",
+"example": "Use the centre axis to line up the shaft with the hole."
+},
+{
+"k": "Graphic Communication|Centre line",
+"term": "Centre line",
+"simple": "A chain line that marks the centre of a circle or the middle of a symmetrical part.",
+"everyday": "Same as everyday English: a line through the middle.",
+"example": "Draw a centre line through the middle of the hole."
+},
+{
+"k": "Graphic Communication|Centre-axis constraint",
+"term": "Centre-axis constraint",
+"simple": "An assembly relationship that lines up the centre lines of round parts, such as a bolt and a hole.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Use a centre-axis constraint to put the bolt in the hole."
+},
+{
+"k": "Graphic Communication|Circle",
+"term": "Circle",
+"simple": "A round shape. Every point on the line is the same distance from the centre.",
+"everyday": "Same as everyday English.",
+"example": "Draw a circle with a diameter of 20 mm."
+},
+{
+"k": "Graphic Communication|Client group",
+"term": "Client group",
+"simple": "The people or company a graphic is made for.",
+"everyday": "In everyday English: a client is a customer.",
+"example": "The client group wants a leaflet for visitors."
+},
+{
+"k": "Graphic Communication|Cloud computing",
+"term": "Cloud computing",
+"simple": "Using computers and services on the internet instead of only on your own device.",
+"everyday": "In everyday English: a cloud is a white or grey shape in the sky.",
+"example": "Cloud computing lets two designers work on one model."
+},
+{
+"k": "Graphic Communication|Cloud storage",
+"term": "Cloud storage",
+"simple": "Saving files on the internet so you can open them from different devices.",
+"everyday": "In everyday English: a cloud is a white or grey shape in the sky.",
+"example": "Save the file to cloud storage so you can open it at home."
+},
+{
+"k": "Graphic Communication|Colour",
+"term": "Colour",
+"simple": "What we see when light reflects from a surface or comes from a screen. Hue, saturation and value describe a colour.",
+"everyday": "Same as everyday English.",
+"example": "Describe the colour using its hue, saturation and value."
+},
+{
+"k": "Graphic Communication|Colour contrast",
+"term": "Colour contrast",
+"simple": "Using colours that are very different, such as complementary colours or light text on a dark background, so that items stand out.",
+"everyday": "Same as everyday English: a clear difference.",
+"example": "Yellow text on a black background has strong colour contrast."
+},
+{
+"k": "Graphic Communication|Colour fill",
+"term": "Colour fill",
+"simple": "A single solid colour inside a closed shape, frame or background.",
+"everyday": "In everyday English: to make something full.",
+"example": "Apply a red colour fill to the circle."
+},
+{
+"k": "Graphic Communication|Colour harmony",
+"term": "Colour harmony",
+"simple": "Using colours that look good together, such as analogous colours. The layout looks pleasing and unified.",
+"everyday": "In everyday English: harmony is also when music sounds good together.",
+"example": "The poster uses a harmony of blues and greens."
+},
+{
+"k": "Graphic Communication|Colour picker",
+"term": "Colour picker",
+"simple": "A software tool that copies an exact colour from a picture. It is also called an eyedropper.",
+"everyday": "Not an everyday phrase.",
+"example": "Use the colour picker to copy the blue from the logo."
+},
+{
+"k": "Graphic Communication|Colour theory",
+"term": "Colour theory",
+"simple": "The rules about how colours mix, go together and make people feel.",
+"everyday": "Not an everyday phrase.",
+"example": "Colour theory says that blue and orange are complementary colours."
+},
+{
+"k": "Graphic Communication|Coloured pencil",
+"term": "Coloured pencil",
+"simple": "A pencil with coloured wax or oil lead. It is used to add colour and tone to a drawing.",
+"everyday": "Same as everyday English.",
+"example": "Use coloured pencil to add tone to the cylinder."
+},
+{
+"k": "Graphic Communication|Column",
+"term": "Column",
+"simple": "A vertical strip on a page where text is placed.",
+"everyday": "In everyday English: a tall stone pillar, or a newspaper article by one writer.",
+"example": "The page has three columns of text."
+},
+{
+"k": "Graphic Communication|Column rule",
+"term": "Column rule",
+"simple": "A thin line placed between two columns of text.",
+"everyday": "Not an everyday phrase.",
+"example": "A column rule separates the two columns of the article."
+},
+{
+"k": "Graphic Communication|Communication",
+"term": "Communication",
+"simple": "Giving information clearly to an audience using drawings, words or images.",
+"everyday": "Same as everyday English: sharing information.",
+"example": "The drawing is clear communication of the sizes."
+},
+{
+"k": "Graphic Communication|Compass",
+"term": "Compass",
+"simple": "A drawing tool with two legs for drawing circles and arcs.",
+"everyday": "In everyday English: an instrument that shows north.",
+"example": "Use a compass to draw a circle with a radius of 30 mm."
+},
+{
+"k": "Graphic Communication|Complementary colours",
+"term": "Complementary colours",
+"simple": "Colours that are opposite each other on the colour wheel, such as red and green. Together they make a strong contrast.",
+"everyday": "In everyday English: complementary means going well together. Do not confuse it with \"complimentary\", which means praising someone (a compliment) or free.",
+"example": "Orange text on a blue background uses complementary colours."
+},
+{
+"k": "Graphic Communication|Component",
+"term": "Component",
+"simple": "One separate part inside a CAD assembly.",
+"everyday": "Same as everyday English: a part of something.",
+"example": "The hinge is a component of the assembly."
+},
+{
+"k": "Graphic Communication|Composition",
+"term": "Composition",
+"simple": "How text, pictures, shapes and white space are arranged in a layout or illustration.",
+"everyday": "In everyday English: a piece of music or a piece of writing.",
+"example": "The composition places the logo in the top left and the text on the right."
+},
+{
+"k": "Graphic Communication|Computer system",
+"term": "Computer system",
+"simple": "The hardware (monitor, processor, input and output devices) and the software used to make and edit graphics.",
+"everyday": "Same as everyday English: a computer and its parts.",
+"example": "A computer system with a large monitor is used for CAD."
+},
+{
+"k": "Graphic Communication|Computer-aided design (CAD)",
+"term": "Computer-aided design (CAD)",
+"simple": "Using computer software to make, change and check accurate 2D drawings and 3D models.",
+"everyday": "Not an everyday word.",
+"example": "The designer uses computer-aided design to model the chair."
+},
+{
+"k": "Graphic Communication|Computer-aided drawing",
+"term": "Computer-aided drawing",
+"simple": "Making accurate technical drawings on a computer instead of on a drawing board.",
+"everyday": "Not an everyday word.",
+"example": "A computer-aided drawing of the front view is printed on A3 paper."
+},
+{
+"k": "Graphic Communication|Concentric",
+"term": "Concentric",
+"simple": "Two or more circles or arcs that have the same centre point.",
+"everyday": "Not an everyday word.",
+"example": "The hole and the counterbore are concentric."
+}
+]

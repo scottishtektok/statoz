@@ -1,0 +1,212 @@
+[
+{
+"k": "Practical Metalworking|Countersinking",
+"term": "Countersinking",
+"simple": "Cutting a cone shape around a hole so the screw head sits flush.",
+"everyday": "Not an everyday word.",
+"example": "Countersinking stops the screw head sticking out."
+},
+{
+"k": "Practical Metalworking|Cross filing",
+"term": "Cross filing",
+"simple": "Filing by pushing the file diagonally across the metal to remove material fast and keep the surface flat.",
+"everyday": "In everyday English: cross can mean angry or an X shape.",
+"example": "Use cross filing to flatten the edge."
+},
+{
+"k": "Practical Metalworking|Deburring",
+"term": "Deburring",
+"simple": "Removing sharp edges and rough bits left after cutting.",
+"everyday": "Not an everyday word.",
+"example": "Deburring makes the edge safe to touch."
+},
+{
+"k": "Practical Metalworking|Die",
+"term": "Die",
+"simple": "A tool for cutting an external screw thread on a rod.",
+"everyday": "In everyday English: to die means to stop living.",
+"example": "Use a die to cut a thread on the bolt."
+},
+{
+"k": "Practical Metalworking|Die stock",
+"term": "Die stock",
+"simple": "A holder with two handles that holds and turns the die.",
+"everyday": "Not an everyday word.",
+"example": "Put the die in the die stock and turn it."
+},
+{
+"k": "Practical Metalworking|Dip coating",
+"term": "Dip coating",
+"simple": "Heating a metal part and dipping it in plastic powder so it gets a smooth plastic layer.",
+"everyday": "In everyday English: to dip is to put something into liquid.",
+"example": "A tool handle is dip coated in plastic."
+},
+{
+"k": "Practical Metalworking|Dot punch",
+"term": "Dot punch",
+"simple": "A pointed tool that makes small dots on a scribed line so it stays visible.",
+"everyday": "In everyday English: a dot is a small round mark.",
+"example": "Use a dot punch along the marked line."
+},
+{
+"k": "Practical Metalworking|Engineer's blue (marking-out fluid)",
+"term": "Engineer's blue (marking-out fluid)",
+"simple": "A blue liquid painted on metal so scribed lines show clearly.",
+"everyday": "Not an everyday phrase.",
+"example": "Paint engineer's blue on the metal before marking out."
+},
+{
+"k": "Practical Metalworking|Facing",
+"term": "Facing",
+"simple": "Cutting the end of a spinning piece in a lathe to make it flat.",
+"everyday": "In everyday English: the front of something.",
+"example": "Facing makes the end of the bar flat."
+},
+{
+"k": "Practical Metalworking|File",
+"term": "File",
+"simple": "A hard steel tool with rows of teeth for removing small amounts of metal.",
+"everyday": "In everyday English: a folder for papers.",
+"example": "Use a file to smooth the edge."
+},
+{
+"k": "Practical Metalworking|File card",
+"term": "File card",
+"simple": "A wire brush that cleans the teeth of a file.",
+"everyday": "In everyday English: a card is a piece of stiff paper.",
+"example": "Clean the file with a file card."
+},
+{
+"k": "Practical Metalworking|Filing",
+"term": "Filing",
+"simple": "Using a file to shape or smooth metal.",
+"everyday": "In everyday English: putting papers in a folder.",
+"example": "Filing removes the sharp edge."
+},
+{
+"k": "Practical Metalworking|Flux",
+"term": "Flux",
+"simple": "A paste or powder that cleans the metal and helps the solder or brazing metal flow.",
+"everyday": "Not an everyday word.",
+"example": "Apply flux to the joint before heating."
+},
+{
+"k": "Practical Metalworking|Four-jaw chuck",
+"term": "Four-jaw chuck",
+"simple": "A lathe chuck with four jaws that you move one by one. It holds square or odd shapes.",
+"everyday": "In everyday English: a jaw is part of your face.",
+"example": "Use a four-jaw chuck to hold square bar."
+},
+{
+"k": "Practical Metalworking|Guillotine",
+"term": "Guillotine",
+"simple": "A machine with a long blade that cuts straight lines in sheet metal.",
+"everyday": "In everyday English: a machine used in the past for executions.",
+"example": "Cut the sheet on the guillotine."
+},
+{
+"k": "Practical Metalworking|Hardening",
+"term": "Hardening",
+"simple": "Heating steel and cooling it quickly to make it hard.",
+"everyday": "In everyday English: becoming hard.",
+"example": "Hardening makes the chisel hard."
+},
+{
+"k": "Practical Metalworking|Hazard",
+"term": "Hazard",
+"simple": "Something that could cause harm, such as a sharp edge or a hot surface.",
+"everyday": "Same as everyday English: a danger.",
+"example": "Swarf is a hazard because it is sharp."
+},
+{
+"k": "Practical Metalworking|Knurling",
+"term": "Knurling",
+"simple": "Pressing a pattern of small ridges on a round surface to give grip.",
+"everyday": "Not an everyday word. It is said \"nurling\".",
+"example": "The handle is knurled so it does not slip."
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"term": "Pickling (Acid bath)",
+"simple": "Putting hot metal in a weak acid to remove scale and flux.",
+"everyday": "In everyday English: preserving food in vinegar.",
+"example": "Pickling cleans the brazed copper."
+},
+{
+"k": "Practical Metalworking|Pilot hole",
+"term": "Pilot hole",
+"simple": "A small first hole that guides a larger drill.",
+"everyday": "In everyday English: a pilot flies an aeroplane.",
+"example": "Drill a pilot hole before the big hole."
+},
+{
+"k": "Practical Metalworking|Pinning (file pinning)",
+"term": "Pinning (file pinning)",
+"simple": "When small bits of metal get stuck in the file teeth and scratch the surface.",
+"everyday": "In everyday English: a pin is a thin pointed piece of metal.",
+"example": "Pinning leaves scratches on the work."
+},
+{
+"k": "Practical Metalworking|Reaming",
+"term": "Reaming",
+"simple": "Making a drilled hole slightly bigger and smoother with a reamer.",
+"everyday": "Not an everyday word.",
+"example": "Reaming makes the hole accurate."
+},
+{
+"k": "Practical Metalworking|Scriber",
+"term": "Scriber",
+"simple": "A pointed tool for scratching lines on metal.",
+"everyday": "Not an everyday word.",
+"example": "Use a scriber to mark the line."
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"term": "Silver soldering",
+"simple": "Joining metals with a strong silver-based filler metal at high temperature.",
+"everyday": "In everyday English: silver is a metal.",
+"example": "Silver soldering joins brass parts."
+},
+{
+"k": "Practical Metalworking|Slag",
+"term": "Slag",
+"simple": "The glassy crust on top of a weld from the coating on the electrode. You chip it off.",
+"everyday": "Not an everyday word.",
+"example": "Chip off the slag after MMA welding."
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"term": "Snap-head rivet",
+"simple": "A solid rivet with a round head. Its tail is hammered into a dome.",
+"everyday": "In everyday English: to snap is to break.",
+"example": "Use a snap-head rivet to join two plates."
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"term": "Soft soldering",
+"simple": "Joining metals with a low-melting alloy and a soldering iron.",
+"everyday": "In everyday English: soft means not hard.",
+"example": "Soft soldering joins wires."
+},
+{
+"k": "Practical Metalworking|Soldering",
+"term": "Soldering",
+"simple": "Joining metals with a melted filler metal that flows into the joint.",
+"everyday": "Not an everyday word.",
+"example": "Soldering joins the copper pipes."
+},
+{
+"k": "Practical Metalworking|Spelter",
+"term": "Spelter",
+"simple": "A brass filler rod used for brazing.",
+"everyday": "Not an everyday word.",
+"example": "Use spelter with flux to braze the steel."
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"term": "Surface plate",
+"simple": "A very flat block of cast iron or granite that is used as a reference when marking out.",
+"everyday": "In everyday English: a plate is for food.",
+"example": "Put the metal on the surface plate to mark it out."
+}
+]

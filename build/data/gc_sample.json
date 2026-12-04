@@ -1,0 +1,104 @@
+{
+ "Graphic Communication|Bleed": {
+  "simple": "Extra artwork that goes past the edge of the page. After printing, the paper is trimmed in line with the crop marks and the extra part is removed. This stops thin white edges.",
+  "everyday": "In everyday English: to lose blood.",
+  "example": "A poster has a blue background. The blue goes 3 mm past the crop marks, so there is no white edge after the paper is trimmed."
+ },
+ "Graphic Communication|Value": {
+  "simple": "How light or how dark a colour is. Light colours have a high value and dark colours have a low value. You can see value if you make the picture black and white.",
+  "everyday": "In everyday English: how much something costs, or how important it is.",
+  "example": "In a black and white copy, light yellow looks almost white (high value) and dark navy looks almost black (low value)."
+ },
+ "Graphic Communication|Tone": {
+  "simple": "A colour with grey added to it. The colour looks softer, duller and less bright than the pure colour.",
+  "everyday": "In everyday English: the sound of a voice, or the mood of a message.",
+  "example": "Mix pure red with grey paint to make a soft, dull red. This is a tone of red."
+ },
+ "Graphic Communication|Shade": {
+  "simple": "A colour with black added to it. The colour becomes darker. (A colour with white added is called a tint.)",
+  "everyday": "In everyday English: a place out of the sun.",
+  "example": "Add black to bright blue to make a dark navy blue. This is a shade of blue."
+ },
+ "Graphic Communication|Hue": {
+  "simple": "The pure name of a colour, such as red, blue or green. Hue tells you which colour family it is, not how light or how bright it is.",
+  "everyday": "Not a common everyday word. People usually say \"colour\".",
+  "example": "Light blue and dark blue have the same hue (blue) but a different value."
+ },
+ "Graphic Communication|Saturation": {
+  "simple": "How strong and bright a colour is. A colour with high saturation is vivid and pure. A colour with low saturation looks dull and grey.",
+  "everyday": "In everyday English: completely wet.",
+  "example": "A red traffic sign has high saturation. A faded red brick has low saturation."
+ },
+ "Graphic Communication|Leading": {
+  "simple": "The space between one line of text and the next line. More leading means a bigger gap between the lines, so long text is easier to read.",
+  "everyday": "In everyday English: being in front, or being in charge. (In this subject it is said \"ledding\".)",
+  "example": "The body text is 10 pt with 12 pt leading. This leaves a small, even gap between each line.",
+  "say": "ledding"
+ },
+ "Graphic Communication|Kerning": {
+  "simple": "Changing the space between just two letters that are next to each other. Some pairs, such as A and V, look too far apart, so you move them closer.",
+  "everyday": "Not an everyday word.",
+  "example": "In the word AVOCADO the gap between A and V looks too big, so the designer uses kerning to move them closer."
+ },
+ "Graphic Communication|Tracking": {
+  "simple": "Changing the space between all the letters in a word, a line or a paragraph at the same time. More tracking makes the text look wide and open.",
+  "everyday": "In everyday English: following someone, or checking where a parcel is.",
+  "example": "The designer adds more tracking to the title so every letter in it is spaced further apart."
+ },
+ "Graphic Communication|Gutter": {
+  "simple": "The empty space between two columns of text on a page. It can also mean the space in the middle between two facing pages of a book.",
+  "everyday": "In everyday English: the channel at the edge of a road or roof that carries rain water.",
+  "example": "A newspaper page has three columns. The gap between each pair of columns is the gutter."
+ },
+ "Graphic Communication|Plane": {
+  "simple": "A flat surface in a CAD program. You choose a plane first, such as the front plane, and then draw your 2D sketch on it.",
+  "everyday": "In everyday English: an aeroplane, or a tool for smoothing wood.",
+  "example": "Select the front plane, draw a circle on it, then extrude the circle to make a cylinder."
+ },
+ "Graphic Communication|Section": {
+  "simple": "A drawing that shows the inside of an object, as if a cutting plane had cut through it. A line on the main view shows where the cutting plane is.",
+  "everyday": "In everyday English: one part of something bigger, such as a section of a book.",
+  "example": "A section through a cup shows how thick the walls are and the empty space inside.",
+  "also": "In printing, a section is also a printed sheet folded to the size of a page."
+ },
+ "Graphic Communication|Render": {
+  "simple": "A realistic picture made by the computer from a 3D model. The program adds colour, materials, light and shadows so it looks like a photo.",
+  "everyday": "In everyday English: to make something become a certain way, or to cover a wall with cement.",
+  "example": "The designer renders the chair model with a wood material and window light to show it to a client."
+ },
+ "Graphic Communication|Elevation": {
+  "simple": "A flat view of the front of an object or building, seen straight on at eye level. It shows height and width, but not depth.",
+  "everyday": "In everyday English: how high a place is above the sea.",
+  "example": "The front elevation of a house shows the door, the windows and the roof from the front."
+ },
+ "Graphic Communication|Plan": {
+  "simple": "A flat view of an object or building from directly above, as if you were looking down from the ceiling. It shows the shape on the ground.",
+  "everyday": "In everyday English: an idea of what you will do.",
+  "example": "The plan of a classroom shows the walls, the door and the desks from above."
+ },
+ "Graphic Communication|Scale": {
+  "simple": "A ratio that tells you how big the drawing is compared with the real object. A scale of 1:2 means the drawing is half the real size.",
+  "everyday": "In everyday English: a machine for weighing, or the skin of a fish.",
+  "example": "A part is 100 mm long in real life. It is drawn 50 mm long, so the scale is 1:2."
+ },
+ "Graphic Communication|Hatching": {
+  "simple": "Thin lines drawn close together, usually at 45 degrees, on a section drawing. They show the material that the cutting plane has cut through.",
+  "everyday": "In everyday English: a baby bird coming out of an egg.",
+  "example": "On the section of a metal block, the material that the cutting plane has cut through is filled with 45 degree lines. These lines are the hatching."
+ },
+ "Graphic Communication|Vanishing point": {
+  "simple": "A point on the horizon line where the lines that go back into the picture meet. It makes a drawing look 3D.",
+  "everyday": "In everyday English: a place where something disappears.",
+  "example": "In a perspective drawing of a road, the two sides of the road meet at the vanishing point in the distance."
+ },
+ "Graphic Communication|Tolerance": {
+  "simple": "The amount a measurement is allowed to be bigger or smaller than the size on the drawing. Parts outside this range are not accepted.",
+  "everyday": "In everyday English: being patient with things or people you do not like.",
+  "example": "A hole is 20 mm with a tolerance of plus or minus 0.5 mm. Any hole from 19.5 mm to 20.5 mm is correct."
+ },
+ "Graphic Communication|Margin": {
+  "simple": "The empty space between the edge of the page and the content, such as text and pictures. It stops things being cut off or too close to the edge.",
+  "everyday": "In everyday English: the difference between two numbers, or extra profit.",
+  "example": "The page has a 15 mm margin on all four sides, so no text touches the edge."
+ }
+}

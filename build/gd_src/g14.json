@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Concentric constraint",
+"term": "Concentric constraint",
+"simple": "A sketch rule that makes two or more circles or arcs share the same centre.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Apply a concentric constraint to the two circles."
+},
+{
+"k": "Graphic Communication|Cone",
+"term": "Cone",
+"simple": "A solid with a round base and a curved side that narrows to a point at the top.",
+"everyday": "Same as everyday English: an ice-cream cone or a traffic cone.",
+"example": "A traffic cone has the shape of a cone."
+},
+{
+"k": "Graphic Communication|Conic section",
+"term": "Conic section",
+"simple": "A curve made when a plane cuts through a cone, such as a circle, an ellipse, a parabola or a hyperbola.",
+"everyday": "Not an everyday word.",
+"example": "A plane cutting a cone at an angle makes an ellipse."
+},
+{
+"k": "Graphic Communication|Connecting arc",
+"term": "Connecting arc",
+"simple": "An arc of a set radius that joins two lines or curves smoothly in a tangent construction.",
+"everyday": "Not an everyday phrase.",
+"example": "The connecting arc of 20 mm joins the two lines."
+},
+{
+"k": "Graphic Communication|Consistency",
+"term": "Consistency",
+"simple": "Repeating the same fonts, colours, margins and alignment on every page so that the publication looks unified.",
+"everyday": "In everyday English: always acting in the same way.",
+"example": "Use the same heading style on every page to keep consistency."
+},
+{
+"k": "Graphic Communication|Construction line",
+"term": "Construction line",
+"simple": "A thin, light guide line used to find geometry. It is not meant to stay on the final drawing.",
+"everyday": "In everyday English: construction means building.",
+"example": "Draw a construction line, then use it to find the centre."
+},
+{
+"k": "Graphic Communication|Context",
+"term": "Context",
+"simple": "The place or background shown around a product in a picture. It shows how the product is used.",
+"everyday": "In everyday English: the situation in which something happens.",
+"example": "Show the chair in a living room to give it context."
+},
+{
+"k": "Graphic Communication|Contour line",
+"term": "Contour line",
+"simple": "A line on a map that joins points at the same height above sea level.",
+"everyday": "Not an everyday word. It is said \"con-tour\".",
+"example": "Close contour lines show a steep slope."
+},
+{
+"k": "Graphic Communication|Contrast",
+"term": "Contrast",
+"simple": "Placing opposites together, such as large and small, dark and light, or bold and thin. It creates interest and shows what is important.",
+"everyday": "Same as everyday English: a clear difference between two things.",
+"example": "Large white text on a dark background has strong contrast."
+},
+{
+"k": "Graphic Communication|Convention",
+"term": "Convention",
+"simple": "An agreed standard way of showing something, such as BS 8888 line types.",
+"everyday": "In everyday English: a large meeting of people.",
+"example": "A dashed line is a convention for hidden detail."
+},
+{
+"k": "Graphic Communication|Cool colour",
+"term": "Cool colour",
+"simple": "A colour from the blue, green and violet side of the colour wheel. It feels calm and seems to move back.",
+"everyday": "Same as everyday English: cool means a little cold.",
+"example": "Use cool colours for a leaflet about a swimming pool."
+},
+{
+"k": "Graphic Communication|Coordinate system",
+"term": "Coordinate system",
+"simple": "A set of axes and a starting point used to say exactly where something is in a model.",
+"everyday": "Not an everyday phrase.",
+"example": "The coordinate system has an origin at the corner of the part."
+},
+{
+"k": "Graphic Communication|Copy",
+"term": "Copy",
+"simple": "In DTP, the written text of a publication. It can also mean to duplicate something.",
+"everyday": "In everyday English: to make a second version of something.",
+"example": "The copy for the leaflet is written by the client."
+},
+{
+"k": "Graphic Communication|Copyright",
+"term": "Copyright",
+"simple": "The legal right of the person who made an original work. Other people must ask before they copy it.",
+"everyday": "In everyday English: \"right\" can also mean correct.",
+"example": "You must have permission to use a photograph that is under copyright."
+},
+{
+"k": "Graphic Communication|Cosmetic thread",
+"term": "Cosmetic thread",
+"simple": "A simple drawing or model of a screw thread. It shows that a thread is there without modelling every turn.",
+"everyday": "In everyday English: cosmetic means about appearance, like make-up.",
+"example": "Add a cosmetic thread to the end of the bolt."
+},
+{
+"k": "Graphic Communication|Creativity",
+"term": "Creativity",
+"simple": "Having new, imaginative and useful visual ideas in response to a brief.",
+"everyday": "Same as everyday English.",
+"example": "The poster shows creativity in its layout."
+},
+{
+"k": "Graphic Communication|Crop mark",
+"term": "Crop mark",
+"simple": "Thin lines printed at the corners of the page. They show where the paper is trimmed.",
+"everyday": "In everyday English: a crop is a plant that a farmer grows.",
+"example": "The crop marks show where to trim the poster."
+},
+{
+"k": "Graphic Communication|Crop marks",
+"term": "Crop marks",
+"simple": "Thin lines printed at the corners of the page. They show where the paper is trimmed.",
+"everyday": "In everyday English: a crop is a plant that a farmer grows.",
+"example": "The crop marks show where to trim the poster."
+},
+{
+"k": "Graphic Communication|Cross-section",
+"term": "Cross-section",
+"simple": "A view showing the inside shape of an object as if it was sliced straight through.",
+"everyday": "In everyday English: a typical group of people.",
+"example": "The cross-section of the pipe is a ring."
+},
+{
+"k": "Graphic Communication|Curved surface",
+"term": "Curved surface",
+"simple": "A surface that bends smoothly, such as the side of a cylinder.",
+"everyday": "Same as everyday English.",
+"example": "The side of a can is a curved surface."
+},
+{
+"k": "Graphic Communication|Cut-away",
+"term": "Cut-away",
+"simple": "A 3D drawing where part of the outside is removed to show the inside parts.",
+"everyday": "In everyday English: a cut-away is a scene shown in a film.",
+"example": "The cut-away drawing shows the motor inside the case."
+},
+{
+"k": "Graphic Communication|Cylinder",
+"term": "Cylinder",
+"simple": "A 3D shape with two equal round ends and one curved side.",
+"everyday": "Same as everyday English: a round tube shape.",
+"example": "A tin can is a cylinder."
+},
+{
+"k": "Graphic Communication|DRM",
+"term": "DRM",
+"simple": "Digital rights management: controls that limit how a digital file can be used or copied.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "DRM stops people copying the film."
+},
+{
+"k": "Graphic Communication|DXF",
+"term": "DXF",
+"simple": "A drawing exchange file type (.dxf). It moves drawing shapes from one CAD program to another.",
+"everyday": "Not an everyday word. It is said by saying each letter.",
+"example": "Save the 2D drawing as a DXF for the laser cutter."
+},
+{
+"k": "Graphic Communication|Decal",
+"term": "Decal",
+"simple": "A picture placed on the surface of a 3D model, such as a label or a logo.",
+"everyday": "Not an everyday word.",
+"example": "Place a decal of the logo on the front of the bottle."
+},
+{
+"k": "Graphic Communication|Depth",
+"term": "Depth",
+"simple": "A way of making a flat picture look as if it has distance, with things in front and things behind.",
+"everyday": "In everyday English: how deep something is.",
+"example": "A drop shadow and overlapping shapes add depth."
+},
+{
+"k": "Graphic Communication|Design element",
+"term": "Design element",
+"simple": "A basic building block of a design, such as a line, shape, form, colour, texture or space.",
+"everyday": "In everyday English: an element is a part of something.",
+"example": "Line is a design element."
+},
+{
+"k": "Graphic Communication|Design principle",
+"term": "Design principle",
+"simple": "A rule for arranging design elements well, such as balance, alignment, contrast or proximity.",
+"everyday": "In everyday English: a principle is a belief about what is right.",
+"example": "Balance is a design principle."
+},
+{
+"k": "Graphic Communication|Desktop publishing",
+"term": "Desktop publishing",
+"simple": "Using a computer to create a whole publication, such as a poster or a magazine, and prepare it for printing.",
+"everyday": "Not an everyday phrase.",
+"example": "Create the leaflet using desktop publishing software."
+},
+{
+"k": "Graphic Communication|Desktop publishing (DTP)",
+"term": "Desktop publishing (DTP)",
+"simple": "Using a computer to create a whole publication, such as a poster or a magazine, and prepare it for printing. DTP is the short form.",
+"everyday": "Not an everyday phrase.",
+"example": "Produce the leaflet using DTP software."
+}
+]

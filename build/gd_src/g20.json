@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Locus",
+"term": "Locus",
+"simple": "The path of points that follows a stated rule, such as a point moving on a wheel.",
+"everyday": "Not an everyday word.",
+"example": "The locus of a point on a rolling wheel is a curve."
+},
+{
+"k": "Graphic Communication|Lorem ipsum",
+"term": "Lorem ipsum",
+"simple": "Latin placeholder text with no meaning. It is used to test a layout before the real text is written.",
+"everyday": "Not an everyday phrase.",
+"example": "Fill the columns with lorem ipsum to check the layout."
+},
+{
+"k": "Graphic Communication|Manhole",
+"term": "Manhole",
+"simple": "A covered hole in a drain that people can open to check or clean the drain.",
+"everyday": "In everyday English: a hole in the road with a cover.",
+"example": "The manhole is shown on the site plan."
+},
+{
+"k": "Graphic Communication|Manual process",
+"term": "Manual process",
+"simple": "Making drawings by hand with tools such as pencils and drawing boards, not on a computer.",
+"everyday": "In everyday English: done by hand.",
+"example": "Drawing with a pencil is a manual process."
+},
+{
+"k": "Graphic Communication|Manual technique",
+"term": "Manual technique",
+"simple": "A hand skill, such as crating, shading or line weight.",
+"everyday": "Same as everyday English: a skill done by hand.",
+"example": "Shading with a pencil is a manual technique."
+},
+{
+"k": "Graphic Communication|Manufacturing",
+"term": "Manufacturing",
+"simple": "Making physical products in a factory from raw materials, using production drawings.",
+"everyday": "Same as everyday English: making things.",
+"example": "Manufacturing uses dimensioned drawings."
+},
+{
+"k": "Graphic Communication|Manufacturing industry",
+"term": "Manufacturing industry",
+"simple": "Businesses and factories that make physical products, often in large numbers.",
+"everyday": "Same as everyday English.",
+"example": "The manufacturing industry uses CAD drawings to make products."
+},
+{
+"k": "Graphic Communication|Marker",
+"term": "Marker",
+"simple": "A felt-tip pen used to add colour quickly to drawings.",
+"everyday": "In everyday English: a pen for writing on a board.",
+"example": "Use a marker to colour the product."
+},
+{
+"k": "Graphic Communication|Marketing",
+"term": "Marketing",
+"simple": "Promoting and selling products to customers using branding, packaging, posters and adverts.",
+"everyday": "Same as everyday English.",
+"example": "Marketing uses a poster to advertise the product."
+},
+{
+"k": "Graphic Communication|Mate constraint",
+"term": "Mate constraint",
+"simple": "An assembly relationship that puts chosen faces or features in contact.",
+"everyday": "In everyday English: a mate is a friend.",
+"example": "Apply a mate constraint between the lid and the box."
+},
+{
+"k": "Graphic Communication|Material",
+"term": "Material",
+"simple": "The substance a product is made from, or the surface type in a render, such as metal, plastic, wood, glass or card.",
+"everyday": "In everyday English: cloth, or information used for a piece of work.",
+"example": "Apply a steel material to the model."
+},
+{
+"k": "Graphic Communication|Measured perspective",
+"term": "Measured perspective",
+"simple": "A perspective drawing made using measured sizes and a stated viewpoint.",
+"everyday": "Not an everyday phrase.",
+"example": "The measured perspective uses a station point and a picture plane."
+},
+{
+"k": "Graphic Communication|Mesh",
+"term": "Mesh",
+"simple": "A group of connected points, edges and faces that makes a 3D shape on the computer.",
+"everyday": "In everyday English: a net made of wire or string.",
+"example": "The STL file stores the model as a mesh of small triangles."
+},
+{
+"k": "Graphic Communication|Mirror",
+"term": "Mirror",
+"simple": "A command that makes an exact copy of a shape on the other side of a line or plane, like a reflection.",
+"everyday": "In everyday English: a piece of glass that shows your reflection.",
+"example": "Mirror the left side of the sketch to make the right side."
+},
+{
+"k": "Graphic Communication|Mirror feature",
+"term": "Mirror feature",
+"simple": "A CAD operation that makes a copy of a feature reflected across a plane or line.",
+"everyday": "In everyday English: a mirror is a piece of glass that shows your reflection.",
+"example": "Use mirror feature to copy the hole to the other side."
+},
+{
+"k": "Graphic Communication|Model",
+"term": "Model",
+"simple": "A 3D digital version of an object, or a physical test object. It is used to test and show a design.",
+"everyday": "In everyday English: a person who shows clothes, or a small copy of something.",
+"example": "Make a model of the chair from card."
+},
+{
+"k": "Graphic Communication|Model space",
+"term": "Model space",
+"simple": "The area in CAD where you make the model at its real size.",
+"everyday": "In everyday English: space for a person or toy model.",
+"example": "Make the part in model space at full size, then place the views on the drawing sheet."
+},
+{
+"k": "Graphic Communication|Modelling edit",
+"term": "Modelling edit",
+"simple": "Changing an existing feature in the model, such as the depth of an extrusion or the radius of a fillet.",
+"everyday": "Not an everyday phrase.",
+"example": "Make a modelling edit to change the plate from 5 mm to 8 mm thick."
+},
+{
+"k": "Graphic Communication|Modelling feature",
+"term": "Modelling feature",
+"simple": "A 3D operation such as extrude, revolve, loft, sweep, hole, shell or fillet that builds a digital part.",
+"everyday": "Not an everyday phrase.",
+"example": "Extrude is a modelling feature."
+},
+{
+"k": "Graphic Communication|Modelling plan",
+"term": "Modelling plan",
+"simple": "A planned list of the sketches and features, in order, that you will use to build a model.",
+"everyday": "Not an everyday phrase.",
+"example": "The modelling plan starts with a rectangle extruded to 20 mm."
+},
+{
+"k": "Graphic Communication|Modelling tree",
+"term": "Modelling tree",
+"simple": "A list of the sketches, features and operations in the order they were made.",
+"everyday": "In everyday English: a tree is a plant.",
+"example": "Right-click the feature in the modelling tree to edit it."
+},
+{
+"k": "Graphic Communication|Monitor",
+"term": "Monitor",
+"simple": "A screen used to see CAD models, DTP layouts and colour proofs.",
+"everyday": "In everyday English: to watch something carefully.",
+"example": "Calibrate the monitor so the colours are correct."
+},
+{
+"k": "Graphic Communication|Multi-page format",
+"term": "Multi-page format",
+"simple": "A layout with several connected pages, such as a magazine or a brochure. It uses master pages and a grid.",
+"everyday": "Same as everyday English: more than one page.",
+"example": "A magazine is a multi-page format."
+},
+{
+"k": "Graphic Communication|Network",
+"term": "Network",
+"simple": "Computers linked together so people can share files, libraries and storage.",
+"everyday": "In everyday English: a group of people or things that are connected.",
+"example": "Save the file on the school network."
+},
+{
+"k": "Graphic Communication|Normal",
+"term": "Normal",
+"simple": "A line at 90 degrees to a tangent at the point where it touches a curve.",
+"everyday": "In everyday English: usual or ordinary.",
+"example": "The normal to the curve passes through the centre of the circle."
+},
+{
+"k": "Graphic Communication|Oblique drawing",
+"term": "Oblique drawing",
+"simple": "A 3D drawing method that shows the front face in true shape with the depth lines going back at an angle.",
+"everyday": "In everyday English: oblique means not straight.",
+"example": "An oblique drawing keeps the circles on the front face as circles."
+},
+{
+"k": "Graphic Communication|Oblique projection",
+"term": "Oblique projection",
+"simple": "A drawing method where the front face is shown in true shape and the depth goes back at an angle.",
+"everyday": "In everyday English: oblique means not straight.",
+"example": "An oblique projection shows the front of the cabinet in true shape."
+},
+{
+"k": "Graphic Communication|Oblique view",
+"term": "Oblique view",
+"simple": "A 3D drawing that shows the front face in true shape and the depth lines at 45 degrees.",
+"everyday": "In everyday English: indirect, not straight.",
+"example": "The oblique view shows the front of the cabinet with no distortion."
+},
+{
+"k": "Graphic Communication|One-point perspective",
+"term": "One-point perspective",
+"simple": "A perspective drawing where all the lines going away meet at one vanishing point.",
+"everyday": "In everyday English: a perspective is a point of view.",
+"example": "A one-point perspective of a corridor shows one vanishing point."
+},
+{
+"k": "Graphic Communication|Opacity",
+"term": "Opacity",
+"simple": "How much an object blocks the light. Low opacity means you can see through it.",
+"everyday": "Not an everyday word. Opaque means you cannot see through it.",
+"example": "Set the opacity of the shape to 50 percent."
+}
+]

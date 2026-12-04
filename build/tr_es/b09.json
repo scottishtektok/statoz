@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Metalworking|Hardening",
+"es": {
+"t": "Temple",
+"s": "Calentar acero y enfriarlo rápido para endurecerlo.",
+"e": "En inglés cotidiano: volverse duro.",
+"x": "El temple endurece el cincel."
+}
+},
+{
+"k": "Practical Metalworking|Hazard",
+"es": {
+"t": "Peligro (riesgo)",
+"s": "Algo que podría causar daño, como un borde afilado o una superficie caliente.",
+"e": "Igual que en inglés cotidiano: un peligro.",
+"x": "La viruta es un peligro porque está afilada."
+}
+},
+{
+"k": "Practical Metalworking|Heat treatment",
+"es": {
+"t": "Tratamiento térmico",
+"s": "Calentar y enfriar el metal de forma controlada para cambiar sus propiedades.",
+"e": "En inglés cotidiano: un «treatment» es un tratamiento médico.",
+"x": "El temple es un tratamiento térmico que endurece el acero."
+}
+},
+{
+"k": "Practical Metalworking|Heat-affected zone",
+"es": {
+"t": "Zona afectada por el calor",
+"s": "La zona del metal junto a una soldadura que ha cambiado por el calor pero no se ha fundido.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La zona afectada por el calor puede ser más débil."
+}
+},
+{
+"k": "Practical Metalworking|High-carbon steel",
+"es": {
+"t": "Acero de alto carbono",
+"s": "Acero con mucho carbono. Se puede endurecer mucho.",
+"e": "En inglés cotidiano: el carbono está en la mina del lápiz.",
+"x": "Un cincel se hace de acero de alto carbono."
+}
+},
+{
+"k": "Practical Metalworking|Junior hacksaw",
+"es": {
+"t": "Sierra de arco pequeña",
+"s": "Una sierra de arco pequeña para cortar metal fino.",
+"e": "En inglés cotidiano: «junior» significa más joven.",
+"x": "Usa una sierra de arco pequeña para una varilla fina."
+}
+},
+{
+"k": "Practical Metalworking|Knurling",
+"es": {
+"t": "Moleteado",
+"s": "Presionar un dibujo de pequeñas estrías en una superficie redonda para dar agarre.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «nerling».",
+"x": "El mango está moleteado para que no resbale."
+}
+},
+{
+"k": "Practical Metalworking|Lathe",
+"es": {
+"t": "Torno",
+"s": "Una máquina que hace girar la pieza mientras una herramienta de corte le da forma.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Tornea la barra redonda en el torno."
+}
+},
+{
+"k": "Practical Metalworking|Mandrel",
+"es": {
+"t": "Mandril (del remache)",
+"s": "El pasador fino que se tira a través de un remache ciego para fijarlo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El mandril se rompe cuando el remache queda fijado."
+}
+},
+{
+"k": "Practical Metalworking|Marking out",
+"es": {
+"t": "Trazado",
+"s": "Dibujar líneas y marcas en el metal antes de cortarlo o darle forma.",
+"e": "En inglés cotidiano: «marking» es corregir deberes.",
+"x": "Haz el trazado con un punzón de trazar."
+}
+},
+{
+"k": "Practical Metalworking|Micrometer",
+"es": {
+"t": "Micrómetro",
+"s": "Una herramienta precisa que mide tamaños muy pequeños con un tornillo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa un micrómetro para medir la varilla de 5 mm."
+}
+},
+{
+"k": "Practical Metalworking|MIG welding",
+"es": {
+"t": "Soldadura MIG",
+"s": "Soldadura que usa un hilo que sale de una pistola y un gas protector.",
+"e": "MIG significa gas inerte con metal (metal inert gas).",
+"x": "La soldadura MIG es rápida para el acero."
+}
+},
+{
+"k": "Practical Metalworking|Mild steel",
+"es": {
+"t": "Acero dulce",
+"s": "Un acero común con poco carbono. Es fácil de cortar, doblar y soldar.",
+"e": "En inglés cotidiano: «mild» significa suave o poco fuerte.",
+"x": "El bastidor es de acero dulce."
+}
+},
+{
+"k": "Practical Metalworking|MMA welding",
+"es": {
+"t": "Soldadura MMA",
+"s": "Soldadura con una varilla recubierta (electrodo) que se funde. También se llama soldadura con electrodo revestido.",
+"e": "MMA significa arco metálico manual (manual metal arc).",
+"x": "La soldadura MMA se usa al aire libre."
+}
+},
+{
+"k": "Practical Metalworking|Non-ferrous metal",
+"es": {
+"t": "Metal no ferroso",
+"s": "Un metal sin hierro, como el cobre o el aluminio.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El cobre es un metal no ferroso."
+}
+},
+{
+"k": "Practical Metalworking|Normalising",
+"es": {
+"t": "Normalizado",
+"s": "Calentar acero y dejarlo enfriar al aire para que la estructura sea uniforme.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El normalizado elimina las tensiones del acero."
+}
+},
+{
+"k": "Practical Metalworking|Odd-leg calipers",
+"es": {
+"t": "Compás hermafrodita (odd-leg calipers)",
+"s": "Una herramienta de marcar con una pata doblada que traza una línea paralela a un borde.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un compás hermafrodita para marcar una línea a 10 mm del borde."
+}
+},
+{
+"k": "Practical Metalworking|Parallel turning",
+"es": {
+"t": "Cilindrado",
+"s": "Cortar una barra en el torno para que el diámetro sea igual a lo largo.",
+"e": "En inglés cotidiano: las líneas paralelas nunca se juntan.",
+"x": "El cilindrado forma un cilindro liso."
+}
+},
+{
+"k": "Practical Metalworking|Parent metal",
+"es": {
+"t": "Metal base",
+"s": "El metal que se está uniendo.",
+"e": "En inglés cotidiano: un «parent» es un padre o una madre.",
+"x": "El metal base no se funde durante la soldadura fuerte."
+}
+},
+{
+"k": "Practical Metalworking|Parting off",
+"es": {
+"t": "Tronzado",
+"s": "Cortar la pieza en el torno para separar la pieza terminada.",
+"e": "En inglés cotidiano: «part» es separar.",
+"x": "Usa el tronzado para cortar la pieza de la barra."
+}
+},
+{
+"k": "Practical Metalworking|Personal protective equipment",
+"es": {
+"t": "Equipo de protección individual",
+"s": "Equipo de seguridad como gafas, guantes y botas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa equipo de protección individual cuando uses la amoladora."
+}
+},
+{
+"k": "Practical Metalworking|Pickling (Acid bath)",
+"es": {
+"t": "Decapado (baño de ácido)",
+"s": "Meter metal caliente en un ácido débil para quitar la cascarilla y el fundente.",
+"e": "En inglés cotidiano: conservar alimentos en vinagre.",
+"x": "El decapado limpia el cobre soldado."
+}
+},
+{
+"k": "Practical Metalworking|Pillar drill",
+"es": {
+"t": "Taladro de columna",
+"s": "Una taladradora montada en una columna vertical. Hace agujeros rectos y precisos.",
+"e": "En inglés cotidiano: un «pillar» es una columna alta.",
+"x": "Usa el taladro de columna para hacer el agujero."
+}
+},
+{
+"k": "Practical Metalworking|Polishing compound",
+"es": {
+"t": "Pasta de pulir",
+"s": "Una pasta con grano muy fino que se usa para dar brillo al metal.",
+"e": "En inglés cotidiano: un «compound» es una mezcla.",
+"x": "Frota pasta de pulir en el disco de pulir."
+}
+},
+{
+"k": "Practical Metalworking|Pop-rivet gun",
+"es": {
+"t": "Remachadora pop",
+"s": "Una herramienta que tira del mandril para fijar un remache ciego.",
+"e": "En inglés cotidiano: «pop» es reventar.",
+"x": "Aprieta la remachadora pop para fijar el remache."
+}
+},
+{
+"k": "Practical Metalworking|PPE",
+"es": {
+"t": "EPI",
+"s": "Equipo de seguridad como gafas y guantes. Significa equipo de protección individual (en inglés, PPE).",
+"e": "No es una palabra de uso cotidiano. Se dice letra por letra.",
+"x": "Usa siempre el EPI en el taller."
+}
+},
+{
+"k": "Practical Metalworking|Quenching",
+"es": {
+"t": "Enfriamiento rápido",
+"s": "Enfriar metal caliente con rapidez metiéndolo en agua o aceite.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Enfría el acero en aceite después de calentarlo."
+}
+},
+{
+"k": "Practical Metalworking|Reaming",
+"es": {
+"t": "Escariado",
+"s": "Hacer un agujero taladrado algo más grande y liso con un escariador.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El escariado hace el agujero preciso."
+}
+},
+{
+"k": "Practical Metalworking|Risk assessment",
+"es": {
+"t": "Evaluación de riesgos",
+"s": "Buscar peligros y decidir cómo mantenerse seguro antes de trabajar.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La evaluación de riesgos dice que hay que usar gafas al taladrar."
+}
+},
+{
+"k": "Practical Metalworking|Rivet",
+"es": {
+"t": "Remache",
+"s": "Un pasador de metal que se usa para unir piezas de forma permanente.",
+"e": "Igual que en inglés cotidiano.",
+"x": "Une las dos placas con un remache."
+}
+},
+{
+"k": "Practical Metalworking|Scriber",
+"es": {
+"t": "Punta de trazar",
+"s": "Una herramienta puntiaguda para rayar líneas en el metal.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa una punta de trazar para marcar la línea."
+}
+},
+{
+"k": "Practical Metalworking|Silver soldering",
+"es": {
+"t": "Soldadura de plata",
+"s": "Unir metales con un metal de aportación resistente a base de plata a alta temperatura.",
+"e": "En inglés cotidiano: la plata es un metal.",
+"x": "La soldadura de plata une piezas de latón."
+}
+},
+{
+"k": "Practical Metalworking|Snap-head rivet",
+"es": {
+"t": "Remache de cabeza redonda",
+"s": "Un remache macizo con cabeza redonda. Su cola se golpea hasta formar una cúpula.",
+"e": "En inglés cotidiano: «snap» es romper o chasquear.",
+"x": "Usa un remache de cabeza redonda para unir dos placas."
+}
+},
+{
+"k": "Practical Metalworking|Soft soldering",
+"es": {
+"t": "Soldadura blanda",
+"s": "Unir metales con una aleación de bajo punto de fusión y un soldador.",
+"e": "En inglés cotidiano: «soft» es blando.",
+"x": "La soldadura blanda une cables."
+}
+},
+{
+"k": "Practical Metalworking|Soldering",
+"es": {
+"t": "Soldadura (con aportación)",
+"s": "Unir metales con un metal de aportación fundido que fluye hacia la unión.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "La soldadura une los tubos de cobre."
+}
+},
+{
+"k": "Practical Metalworking|Spelter",
+"es": {
+"t": "Varilla de latón (spelter)",
+"s": "Una varilla de aportación de latón que se usa para la soldadura fuerte.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Usa varilla de latón con fundente para soldar el acero."
+}
+},
+{
+"k": "Practical Metalworking|Steel rule",
+"es": {
+"t": "Regla de acero",
+"s": "Una regla de metal para medir y marcar líneas rectas.",
+"e": "En inglés cotidiano: una «rule» es una norma o ley.",
+"x": "Usa una regla de acero para medir 100 mm."
+}
+},
+{
+"k": "Practical Metalworking|Step turning",
+"es": {
+"t": "Cilindrado escalonado",
+"s": "Cortar una barra en el torno para obtener dos o más diámetros.",
+"e": "En inglés cotidiano: un «step» es un escalón.",
+"x": "El cilindrado escalonado hace un resalte en el eje."
+}
+},
+{
+"k": "Practical Metalworking|Surface finish",
+"es": {
+"t": "Acabado superficial",
+"s": "Cómo se ve y se siente la superficie de una pieza de metal, por ejemplo limada, pulida, cepillada o pintada.",
+"e": "En inglés cotidiano: «finish» significa el final.",
+"x": "Pulir el soporte le da un acabado superficial brillante."
+}
+},
+{
+"k": "Practical Metalworking|Surface plate",
+"es": {
+"t": "Mármol de trazado (placa de superficie)",
+"s": "Un bloque muy plano de hierro fundido o granito que se usa de referencia al trazar.",
+"e": "En inglés cotidiano: un «plate» es un plato.",
+"x": "Pon el metal en el mármol de trazado para marcarlo."
+}
+},
+{
+"k": "Practical Metalworking|Tap",
+"es": {
+"t": "Macho de roscar",
+"s": "Una herramienta para cortar una rosca dentro de un agujero.",
+"e": "En inglés cotidiano: un «tap» es un grifo.",
+"x": "Usa un macho de roscar para cortar una rosca en el agujero."
+}
+},
+{
+"k": "Practical Metalworking|Tap wrench",
+"es": {
+"t": "Giramachos",
+"s": "Un mango que sujeta el macho de roscar y lo hace girar.",
+"e": "En inglés cotidiano: un «wrench» es una llave inglesa.",
+"x": "Sujeta el macho en el giramachos."
+}
+},
+{
+"k": "Practical Metalworking|Taper turning",
+"es": {
+"t": "Cilindrado cónico",
+"s": "Cortar una barra en el torno para que un extremo sea más fino que el otro.",
+"e": "En inglés cotidiano: «taper» es hacerse más fino.",
+"x": "El cilindrado cónico hace una forma de cono."
+}
+},
+{
+"k": "Practical Metalworking|Tapping drill size",
+"es": {
+"t": "Broca para roscar",
+"s": "El tamaño de broca que se usa antes de cortar una rosca. Para M6 es de 5 mm.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Taladra un agujero de 5 mm antes de roscar una rosca M6."
+}
+},
+{
+"k": "Practical Metalworking|Tempering",
+"es": {
+"t": "Revenido",
+"s": "Calentar con suavidad acero templado para que sea menos quebradizo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Reviene el cincel después de templarlo."
+}
+},
+{
+"k": "Practical Metalworking|Three-jaw chuck",
+"es": {
+"t": "Plato de tres garras",
+"s": "Un plato de torno con tres garras que se mueven a la vez para sujetar barra redonda.",
+"e": "En inglés cotidiano: «jaw» es la mandíbula.",
+"x": "Sujeta la barra en el plato de tres garras."
+}
+},
+{
+"k": "Practical Metalworking|TIG welding",
+"es": {
+"t": "Soldadura TIG",
+"s": "Soldadura con un electrodo de tungsteno que no se funde y un gas protector.",
+"e": "TIG significa gas inerte con tungsteno (tungsten inert gas).",
+"x": "La soldadura TIG hace soldaduras limpias en acero fino."
+}
+},
+{
+"k": "Practical Metalworking|Tin snips",
+"es": {
+"t": "Tijeras de hojalatero",
+"s": "Tijeras manuales para cortar chapa fina.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Corta la chapa con tijeras de hojalatero."
+}
+},
+{
+"k": "Practical Metalworking|Tolerance",
+"es": {
+"t": "Tolerancia",
+"s": "La diferencia permitida respecto a la medida exacta.",
+"e": "En inglés cotidiano: paciencia.",
+"x": "La tolerancia es de más o menos 0,2 mm."
+}
+},
+{
+"k": "Practical Metalworking|Tool post",
+"es": {
+"t": "Portaherramientas del torno",
+"s": "La parte del torno que sujeta la herramienta de corte.",
+"e": "En inglés cotidiano: un «post» es un poste, o el servicio de correos.",
+"x": "Aprieta la herramienta en el portaherramientas."
+}
+},
+{
+"k": "Practical Metalworking|Turning",
+"es": {
+"t": "Torneado",
+"s": "Cortar una pieza de metal que gira en un torno para darle forma redonda.",
+"e": "En inglés cotidiano: «turn» es cambiar de dirección.",
+"x": "El torneado reduce el diámetro de la barra."
+}
+},
+{
+"k": "Practical Metalworking|Vernier calipers",
+"es": {
+"t": "Calibre pie de rey",
+"s": "Una herramienta que mide exteriores, interiores y profundidades con mucha precisión.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un calibre pie de rey para medir el diámetro."
+}
+},
+{
+"k": "Practical Metalworking|Weld bead",
+"es": {
+"t": "Cordón de soldadura",
+"s": "La línea de metal que se forma al soldar.",
+"e": "En inglés cotidiano: una «bead» es una cuenta, una bolita redonda.",
+"x": "El cordón de soldadura debe ser liso y uniforme."
+}
+},
+{
+"k": "Practical Metalworking|Weld distortion",
+"es": {
+"t": "Deformación por soldadura",
+"s": "Cuando una pieza cambia de forma por el calor de la soldadura.",
+"e": "En inglés cotidiano: «distortion» es un cambio de forma.",
+"x": "Los puntos de soldadura ayudan a reducir la deformación."
+}
+},
+{
+"k": "Practical Metalworking|Weld penetration",
+"es": {
+"t": "Penetración de la soldadura",
+"s": "Lo profundo que llega la soldadura dentro del metal.",
+"e": "En inglés cotidiano: «penetrate» es entrar en algo.",
+"x": "Una buena penetración de la soldadura hace una unión resistente."
+}
+},
+{
+"k": "Practical Metalworking|Welding",
+"es": {
+"t": "Soldadura (por fusión)",
+"s": "Unir metales fundiéndolos juntos, a menudo con un metal de aportación.",
+"e": "En inglés cotidiano: unir.",
+"x": "La soldadura une dos placas de acero."
+}
+},
+{
+"k": "Practical Metalworking|Wet-and-dry paper",
+"es": {
+"t": "Papel de lija al agua",
+"s": "Un papel de lija impermeable que se puede usar con agua.",
+"e": "En inglés cotidiano: «wet» es mojado y «dry» es seco.",
+"x": "Usa papel de lija al agua para alisar el metal."
+}
+},
+{
+"k": "Practical Metalworking|Work holding",
+"es": {
+"t": "Sujeción de la pieza",
+"s": "Sujetar la pieza con firmeza para que no se mueva mientras trabajas en ella.",
+"e": "En inglés cotidiano: «work» es un trabajo.",
+"x": "Sujetar la pieza en un tornillo de banco es más seguro."
+}
+},
+{
+"k": "Practical Metalworking|Working drawing",
+"es": {
+"t": "Plano de taller",
+"s": "Un dibujo técnico con medidas que dice cómo hacer la pieza.",
+"e": "En inglés cotidiano: «working» es trabajar.",
+"x": "El plano de taller muestra el tamaño de los agujeros."
+}
+},
+{
+"k": "Practical Woodworking|Abrasion",
+"es": {
+"t": "Abrasión (lijado)",
+"s": "Frotar una superficie con algo áspero, como papel de lija, para alisarla.",
+"e": "En inglés cotidiano: un raspón en la piel.",
+"x": "La abrasión quita las marcas que deja el cepillo."
+}
+},
+{
+"k": "Practical Woodworking|Adjusting lever",
+"es": {
+"t": "Palanca de ajuste",
+"s": "La parte de un cepillo que mueve el hierro de corte hacia los lados para nivelar la cuchilla.",
+"e": "En inglés cotidiano: una «lever» es una barra que empujas para mover algo.",
+"x": "Mueve la palanca de ajuste para que el corte quede nivelado."
+}
+},
+{
+"k": "Practical Woodworking|Band saw",
+"es": {
+"t": "Sierra de cinta",
+"s": "Una sierra de máquina con una larga cinta de acero dentada que gira sobre dos ruedas. Corta curvas.",
+"e": "En inglés cotidiano: una «band» también es un grupo de músicos.",
+"x": "Usa la sierra de cinta para cortar una curva en la tabla."
+}
+},
+{
+"k": "Practical Woodworking|Belt sander",
+"es": {
+"t": "Lijadora de banda",
+"s": "Una máquina con una cinta móvil de papel de lija que alisa la madera con rapidez.",
+"e": "En inglés cotidiano: un «belt» es un cinturón.",
+"x": "La lijadora de banda alisa el tablero de la mesa."
+}
+},
+{
+"k": "Practical Woodworking|Bench hook",
+"es": {
+"t": "Tope de banco (bench hook)",
+"s": "Una tabla plana que se engancha en el borde del banco. Sujeta la madera mientras la serras.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Apoya la madera contra el tope de banco y sierra."
+}
+},
+{
+"k": "Practical Woodworking|Bench vice",
+"es": {
+"t": "Tornillo de banco",
+"s": "Una herramienta fija al banco. Sus mordazas sujetan la madera con fuerza.",
+"e": "En inglés cotidiano: un «vice» es un vicio, un mal hábito.",
+"x": "Sujeta la madera en el tornillo de banco."
+}
+},
+{
+"k": "Practical Woodworking|Between-centres turning",
+"es": {
+"t": "Torneado entre puntos",
+"s": "Tornear madera en un torno con la madera sujeta entre dos puntos, el cabezal y el contrapunto.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Las patas de mesa se hacen por torneado entre puntos."
+}
+},
+{
+"k": "Practical Woodworking|Bevel-edged chisel",
+"es": {
+"t": "Formón de cantos biselados",
+"s": "Un formón con los lados inclinados para llegar a las esquinas.",
+"e": "En inglés cotidiano: un «chisel» es una herramienta para tallar piedra.",
+"x": "Usa un formón de cantos biselados para limpiar una esquina."
+}
+},
+{
+"k": "Practical Woodworking|Biscuit joint",
+"es": {
+"t": "Unión con galleta",
+"s": "Una unión en la que una pieza ovalada y plana de madera (galleta) encaja en ranuras de dos tablas. El pegamento la hace hincharse y sujetar.",
+"e": "En inglés cotidiano: un «biscuit» es una galleta que se come.",
+"x": "Usa uniones con galleta para unir dos tablas canto con canto."
+}
+},
+{
+"k": "Practical Woodworking|Block plane",
+"es": {
+"t": "Cepillo de contrafibra (block plane)",
+"s": "Un cepillo pequeño que se usa para la testa, los cantos y superficies pequeñas.",
+"e": "En inglés cotidiano: un «plane» también es un avión.",
+"x": "Usa un cepillo de contrafibra para recortar el extremo de la tabla."
+}
+},
+{
+"k": "Practical Woodworking|Blockboard",
+"es": {
+"t": "Tablero alistonado",
+"s": "Un tablero grueso con listones de madera en el centro y madera fina por fuera.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El tablero alistonado se usa para una estantería resistente."
+}
+},
+{
+"k": "Practical Woodworking|Bradawl",
+"es": {
+"t": "Lezna",
+"s": "Una herramienta pequeña y puntiaguda que hace un agujero de inicio para un tornillo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Haz un agujero con la lezna antes de atornillar."
+}
+},
+{
+"k": "Practical Woodworking|Bridle joint",
+"es": {
+"t": "Unión de caja y espiga abierta",
+"s": "Una unión en la que una ranura de una pieza recibe una lengüeta en el extremo de otra pieza.",
+"e": "En inglés cotidiano: una «bridle» es parte del arnés de un caballo.",
+"x": "Una unión de caja y espiga abierta se usa en la esquina de un marco."
+}
+},
+{
+"k": "Practical Woodworking|Bull-nose plane",
+"es": {
+"t": "Cepillo de nariz roma (bull-nose plane)",
+"s": "Un cepillo corto con la cuchilla delantera muy cerca del frente. Puede cepillar cerca de una esquina.",
+"e": "En inglés cotidiano: un «bull» es un toro.",
+"x": "Usa un cepillo de nariz roma para limpiar el interior de un rebaje."
+}
+},
+{
+"k": "Practical Woodworking|Cap iron",
+"es": {
+"t": "Contrahierro",
+"s": "Una pieza de metal que se coloca sobre la cuchilla de un cepillo. Controla la viruta.",
+"e": "En inglés cotidiano: una «cap» es una gorra o una tapa.",
+"x": "Coloca el contrahierro cerca del filo de la cuchilla."
+}
+},
+{
+"k": "Practical Woodworking|Carcase construction",
+"es": {
+"t": "Construcción de cuerpo (carcase)",
+"s": "Hacer una forma de caja con paneles unidos, como un armario.",
+"e": "En inglés cotidiano: un «carcass» es el cuerpo de un animal muerto.",
+"x": "Un cajonero usa construcción de cuerpo."
+}
+},
+{
+"k": "Practical Woodworking|Cedar",
+"es": {
+"t": "Cedro",
+"s": "Una madera blanda que huele bien y dura mucho al aire libre.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El cedro se usa para casetas de jardín."
+}
+},
+{
+"k": "Practical Woodworking|Chipboard",
+"es": {
+"t": "Aglomerado",
+"s": "Un tablero hecho con virutas pequeñas de madera pegadas con cola y prensadas.",
+"e": "En inglés cotidiano: un «chip» es un trozo pequeño, o una patata frita.",
+"x": "Los muebles baratos para montar se hacen con aglomerado."
+}
+},
+{
+"k": "Practical Woodworking|Combination plane",
+"es": {
+"t": "Cepillo combinado",
+"s": "Un cepillo con muchas cuchillas distintas, que se usa para hacer ranuras y molduras.",
+"e": "En inglés cotidiano: una «combination» es una mezcla.",
+"x": "Usa un cepillo combinado para cortar una moldura."
+}
+},
+{
+"k": "Practical Woodworking|Coping saw",
+"es": {
+"t": "Sierra de marquetería (coping saw)",
+"s": "Una sierra con una hoja fina en un marco. Corta curvas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa una sierra de marquetería para cortar una curva."
+}
+},
+{
+"k": "Practical Woodworking|Corner rebate joint",
+"es": {
+"t": "Unión de esquina con rebaje",
+"s": "Una unión de esquina en la que una pieza tiene un escalón cortado en el canto para recibir la otra pieza.",
+"e": "En inglés cotidiano: un «rebate» es un reembolso de dinero.",
+"x": "La parte trasera de un cajón puede usar una unión de esquina con rebaje."
+}
+},
+{
+"k": "Practical Woodworking|Countersink bit",
+"es": {
+"t": "Broca avellanadora",
+"s": "Una broca que hace un agujero en forma de cono para que la cabeza del tornillo quede a ras.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa una broca avellanadora para que la cabeza del tornillo quede plana."
+}
+},
+{
+"k": "Practical Woodworking|Cramping blocks (Scrap blocks)",
+"es": {
+"t": "Tacos de protección",
+"s": "Trozos pequeños de madera sobrante entre la sargento y tu pieza. Evitan que la sargento marque la superficie.",
+"e": "En inglés cotidiano: un «block» es un trozo de madera.",
+"x": "Pon tacos de protección bajo la sargento para evitar abolladuras."
+}
+},
+{
+"k": "Practical Woodworking|Cross halving joint",
+"es": {
+"t": "Unión a media madera en cruz",
+"s": "Una unión en la que dos piezas se cruzan. Se quita la mitad del grosor de cada pieza para que queden a ras.",
+"e": "En inglés cotidiano: «halving» es dividir entre dos.",
+"x": "Una unión a media madera en cruz se usa en una celosía."
+}
+},
+{
+"k": "Practical Woodworking|Cross-cut saw",
+"es": {
+"t": "Serrucho de corte transversal",
+"s": "Una sierra con dientes para cortar a contrafibra.",
+"e": "En inglés cotidiano: una «cross» es una X, o una persona enfadada.",
+"x": "Usa un serrucho de corte transversal para cortar la tabla a medida."
+}
+},
+{
+"k": "Practical Woodworking|Cupping / Warping",
+"es": {
+"t": "Alabeo (combado)",
+"s": "Cuando una tabla se curva porque se seca de forma desigual. El combado es la curvatura a lo ancho.",
+"e": "En inglés cotidiano: una «cup» es una taza.",
+"x": "La tabla tiene combado, así que no está plana."
+}
+},
+{
+"k": "Practical Woodworking|Cutting gauge",
+"es": {
+"t": "Gramil de cuchilla",
+"s": "Una herramienta con una pequeña cuchilla. Marca una línea a lo largo o a lo ancho de la fibra.",
+"e": "En inglés cotidiano: un «gauge» es un instrumento de medida.",
+"x": "Usa un gramil de cuchilla para marcar una línea a través de la fibra."
+}
+},
+{
+"k": "Practical Woodworking|Cutting iron",
+"es": {
+"t": "Hierro de corte",
+"s": "La cuchilla afilada de un cepillo que corta virutas finas.",
+"e": "En inglés cotidiano: «iron» es un metal, o una plancha para la ropa.",
+"x": "Afila el hierro de corte en una piedra."
+}
+},
+{
+"k": "Practical Woodworking|Cutting list",
+"es": {
+"t": "Lista de corte",
+"s": "Una lista de todas las piezas que necesitas, con medidas y cantidades.",
+"e": "En inglés cotidiano: una lista de cosas.",
+"x": "La lista de corte dice cuatro patas de 400 mm de largo."
+}
+},
+{
+"k": "Practical Woodworking|Danish oil",
+"es": {
+"t": "Aceite danés",
+"s": "Un aceite fino que penetra en la madera. La protege y deja ver la veta.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Pasa aceite danés por la mesa con un trapo."
+}
+},
+{
+"k": "Practical Woodworking|Diametric dimension",
+"es": {
+"t": "Cota de diámetro",
+"s": "Una medida de un dibujo que indica el diámetro de un círculo.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "La cota de diámetro de la espiga es de 10 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dip coating",
+"es": {
+"t": "Recubrimiento por inmersión",
+"s": "Un acabado en el que una pieza se sumerge en un líquido de recubrimiento y se saca.",
+"e": "En inglés cotidiano: «dip» es meter algo rápido en un líquido.",
+"x": "El mango de una herramienta puede recubrirse por inmersión."
+}
+},
+{
+"k": "Practical Woodworking|Disc sander",
+"es": {
+"t": "Lijadora de disco",
+"s": "Una máquina con un disco redondo de papel de lija que gira.",
+"e": "En inglés cotidiano: un «disc» es un círculo plano.",
+"x": "Usa una lijadora de disco para alisar un borde curvo."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail halving",
+"es": {
+"t": "Media madera en cola de milano",
+"s": "Una unión a media madera con lados inclinados que evita que las dos piezas se separen.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una unión a media madera en cola de milano mantiene unido un marco."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail joint",
+"es": {
+"t": "Unión en cola de milano",
+"s": "Una unión resistente con colas y espigas en forma de cuña que se traban entre sí.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Los cajones suelen tener uniones en cola de milano."
+}
+},
+{
+"k": "Practical Woodworking|Dovetail template",
+"es": {
+"t": "Plantilla de cola de milano",
+"s": "Una guía para marcar el ángulo de una cola de milano.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa la plantilla de cola de milano para marcar las colas."
+}
+},
+{
+"k": "Practical Woodworking|Dowel",
+"es": {
+"t": "Espiga (clavija)",
+"s": "Un pasador redondo y corto de madera que alinea y refuerza una unión.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Mete una espiga en el agujero con cola."
+}
+},
+{
+"k": "Practical Woodworking|Dowel joint",
+"es": {
+"t": "Unión con espigas",
+"s": "Una unión en la que pasadores redondos de madera encajan en agujeros de ambas piezas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Una unión con espigas une el travesaño a la pata."
+}
+},
+{
+"k": "Practical Woodworking|Dowel rod",
+"es": {
+"t": "Varilla de espiga",
+"s": "Un palo redondo y largo de madera que se corta en espigas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Corta la varilla en trozos de 30 mm."
+}
+},
+{
+"k": "Practical Woodworking|Dry cramping",
+"es": {
+"t": "Montaje en seco con sargentos",
+"s": "Montar la unión con sargentos y sin cola para comprobar que encaja.",
+"e": "En inglés cotidiano: «dry» es seco.",
+"x": "Haz un montaje en seco antes de encolar."
+}
+},
+{
+"k": "Practical Woodworking|Epoxy resin",
+"es": {
+"t": "Resina epoxi",
+"s": "Un pegamento resistente de dos componentes. Mezclas dos líquidos y se endurece.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Mezcla la resina epoxi y extiéndela sobre la unión."
+}
+}
+]

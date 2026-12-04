@@ -1,0 +1,2 @@
+window.STATIC_T=window.STATIC_T||{};window.STATIC_FRAC=0.62;
+window.STATIC_F={'Graphic Communication|Scale':.1,'Graphic Communication|Perspective':.25,'Design & Manufacture|Malleability':.4,'Design & Manufacture|Elasticity':.4,'Design & Manufacture|Injection moulding':.5,'Design & Manufacture|Die casting':.5,'Graphic Communication|Clutch':.12,'Engineering Science|Clutch':.12,'Engineering Science|Equilibrium':.78,'Engineering Science|Tear-out (spelching)':.92,'Practical Woodworking|Tear-out (spelching)':.92};

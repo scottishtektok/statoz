@@ -1,0 +1,902 @@
+[
+{
+"k": "Practical Woodworking|Stile and rail",
+"es": {
+"t": "Montante y travesaño",
+"s": "En un marco, el montante es el lado vertical y el travesaño es la pieza que lo cruza.",
+"e": "En inglés cotidiano: un «stile» es un paso para cruzar una valla.",
+"x": "Una puerta tiene dos montantes y tres travesaños."
+}
+},
+{
+"k": "Practical Woodworking|Through mortise and tenon",
+"es": {
+"t": "Caja y espiga pasante",
+"s": "Una unión en la que la ranura atraviesa la pieza y se ve el extremo de la espiga.",
+"e": "En inglés cotidiano: «through» significa de lado a lado.",
+"x": "La espiga se ve por fuera en una caja y espiga pasante."
+}
+},
+{
+"k": "Practical Woodworking|Stopped mortise (blind mortise)",
+"es": {
+"t": "Caja ciega",
+"s": "Una ranura que no atraviesa del todo, así que la unión queda oculta.",
+"e": "En inglés cotidiano: «blind» significa que no puede ver.",
+"x": "Una caja ciega queda oculta por delante."
+}
+},
+{
+"k": "Practical Woodworking|Paring",
+"es": {
+"t": "Pelado (con formón)",
+"s": "Quitar rebanadas finas de madera con un formón afilado, usando solo la presión de la mano.",
+"e": "En inglés cotidiano: «pare» es pelar o cortar trozos finos de una fruta.",
+"x": "Pela el hombro con un formón de cantos biselados."
+}
+},
+{
+"k": "Practical Woodworking|Chopping (mortise chopping)",
+"es": {
+"t": "Escopleado",
+"s": "Cortar una ranura profunda golpeando un escoplo con un mazo.",
+"e": "En inglés cotidiano: «chop» es cortar con un hacha.",
+"x": "El escopleado quita el sobrante de la caja."
+}
+},
+{
+"k": "Practical Woodworking|Sole (plane sole)",
+"es": {
+"t": "Suela (del cepillo)",
+"s": "La parte inferior plana de un cepillo.",
+"e": "En inglés cotidiano: la suela de un zapato, o un tipo de pescado.",
+"x": "Mantén plana la suela del cepillo."
+}
+},
+{
+"k": "Practical Woodworking|Mouth (plane mouth)",
+"es": {
+"t": "Boca (del cepillo)",
+"s": "La abertura estrecha de la suela de un cepillo por donde sale la cuchilla.",
+"e": "En inglés cotidiano: la abertura de la cara.",
+"x": "Las virutas salen por la boca del cepillo."
+}
+},
+{
+"k": "Practical Woodworking|Tear-out (spelching)",
+"es": {
+"t": "Arranque de fibras (astillado)",
+"s": "Astillado áspero de las fibras de la madera cuando cepillas a contrafibra o la herramienta rompe al final.",
+"e": "En inglés cotidiano: «tear» es rasgar papel.",
+"x": "Cepilla en el otro sentido para evitar el arranque de fibras."
+}
+},
+{
+"k": "Practical Woodworking|Winding sticks",
+"es": {
+"t": "Reglas de torsión (winding sticks)",
+"s": "Dos listones rectos que se ponen cruzados sobre una tabla para ver si está alabeada.",
+"e": "En inglés cotidiano: «winding» es dar vueltas y vueltas.",
+"x": "Usa las reglas de torsión para comprobar si hay alabeo."
+}
+},
+{
+"k": "Practical Woodworking|Wasting (waste wood)",
+"es": {
+"t": "Desperdicio (madera sobrante)",
+"s": "Quitar la madera que no se quiere entre los cortes de sierra.",
+"e": "En inglés cotidiano: «waste» es usar algo mal, desperdiciar.",
+"x": "Marca el desperdicio con una cruz y luego quítalo."
+}
+},
+{
+"k": "Practical Woodworking|Pin and tail (dovetail joint)",
+"es": {
+"t": "Espiga y cola (cola de milano)",
+"s": "Las espigas y las colas son las formas de cuña que se traban en una unión en cola de milano.",
+"e": "En inglés cotidiano: un «pin» es un alfiler y una «tail» es la cola de un animal.",
+"x": "Corta primero las colas y luego marca las espigas."
+}
+},
+{
+"k": "Practical Woodworking|Lapped dovetail",
+"es": {
+"t": "Cola de milano ciega",
+"s": "Una cola de milano en la que las colas no llegan a la cara frontal, así que la testa queda oculta.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "El frente de un cajón lleva una cola de milano ciega."
+}
+},
+{
+"k": "Practical Woodworking|Gouge (woodturning gouge)",
+"es": {
+"t": "Gubia",
+"s": "Un formón curvo que se usa en el torno o para tallar.",
+"e": "No es una palabra de uso cotidiano. En inglés se dice «gouj».",
+"x": "Usa una gubia para desbastar un cuenco."
+}
+},
+{
+"k": "Practical Woodworking|Skew chisel",
+"es": {
+"t": "Formón oblicuo (skew chisel)",
+"s": "Un formón plano de torno con el filo en ángulo para cortes lisos y molduras.",
+"e": "En inglés cotidiano: «skew» es torcido.",
+"x": "Usa un formón oblicuo para dejar liso el cilindro."
+}
+},
+{
+"k": "Practical Woodworking|Denibbing",
+"es": {
+"t": "Desbarbado de barniz",
+"s": "Lijar con suavidad una capa seca de barniz con papel fino para quitar los granos de polvo.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "El desbarbado deja lisa la superficie antes de la siguiente capa."
+}
+},
+{
+"k": "Practical Woodworking|Beeswax finish",
+"es": {
+"t": "Acabado con cera de abeja",
+"s": "Una cera natural que se frota y se pule para proteger la madera con un brillo suave.",
+"e": "En inglés cotidiano: la cera que hacen las abejas.",
+"x": "Abrillanta el acabado con cera de abeja con un paño suave."
+}
+},
+{
+"k": "Practical Metalworking|Engineer's blue (marking-out fluid)",
+"es": {
+"t": "Azul de trazar (líquido de trazado)",
+"s": "Un líquido azul que se pinta sobre el metal para que se vean claras las líneas trazadas.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Pinta azul de trazar sobre el metal antes de marcar."
+}
+},
+{
+"k": "Practical Metalworking|Vernier height gauge",
+"es": {
+"t": "Gramil de altura con nonio",
+"s": "Una herramienta sobre una base pesada que traza líneas precisas a una altura fija.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa un gramil de altura con nonio sobre el mármol de trazado."
+}
+},
+{
+"k": "Practical Metalworking|Vee block (V-block)",
+"es": {
+"t": "Prisma en V",
+"s": "Un bloque de acero con una ranura en forma de V que sujeta barra redonda.",
+"e": "En inglés cotidiano: una V es la forma de la letra V.",
+"x": "Pon la barra en un prisma en V para marcar el centro."
+}
+},
+{
+"k": "Practical Metalworking|Pinning (file pinning)",
+"es": {
+"t": "Empastado de la lima",
+"s": "Cuando pequeños trozos de metal se quedan atascados en los dientes de la lima y rayan la superficie.",
+"e": "En inglés cotidiano: un «pin» es una pieza fina y puntiaguda de metal.",
+"x": "El empastado deja rayas en la pieza."
+}
+},
+{
+"k": "Practical Metalworking|File card",
+"es": {
+"t": "Cepillo de limpiar limas",
+"s": "Un cepillo de alambre que limpia los dientes de una lima.",
+"e": "En inglés cotidiano: una «card» es un trozo de cartulina.",
+"x": "Limpia la lima con el cepillo de limpiar limas."
+}
+},
+{
+"k": "Practical Metalworking|Pilot hole",
+"es": {
+"t": "Agujero guía",
+"s": "Un primer agujero pequeño que guía una broca más grande.",
+"e": "En inglés cotidiano: un «pilot» es quien pilota un avión.",
+"x": "Haz un agujero guía antes del agujero grande."
+}
+},
+{
+"k": "Practical Metalworking|Centre drill (combined drill and countersink)",
+"es": {
+"t": "Broca de centrar",
+"s": "Una broca corta y resistente que hace un agujero pequeño de inicio con forma de cono.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Usa una broca de centrar para empezar el agujero con precisión."
+}
+},
+{
+"k": "Practical Metalworking|Blind hole",
+"es": {
+"t": "Agujero ciego",
+"s": "Un agujero que no atraviesa del todo.",
+"e": "En inglés cotidiano: «blind» significa que no puede ver.",
+"x": "Taladra un agujero ciego de 10 mm de profundidad."
+}
+},
+{
+"k": "Practical Metalworking|Swarf",
+"es": {
+"t": "Viruta metálica (swarf)",
+"s": "Trozos y rizos de metal que se hacen al taladrar o tornear. Están afilados.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Quita la viruta de la máquina con un cepillo, no con la mano."
+}
+},
+{
+"k": "Practical Metalworking|Cutting fluid (coolant)",
+"es": {
+"t": "Fluido de corte (refrigerante)",
+"s": "Un líquido que enfría la herramienta y reduce la fricción al cortar.",
+"e": "En inglés cotidiano: «fluid» es un líquido.",
+"x": "Usa fluido de corte cuando taladres acero."
+}
+},
+{
+"k": "Practical Metalworking|Spindle speed (RPM)",
+"es": {
+"t": "Velocidad del husillo (RPM)",
+"s": "Lo rápido que gira el taladro o el torno, en revoluciones por minuto.",
+"e": "En inglés cotidiano: un «spindle» es un huso, una varilla fina para el hilo.",
+"x": "Usa una velocidad del husillo más baja para brocas grandes."
+}
+},
+{
+"k": "Practical Metalworking|Chuck key",
+"es": {
+"t": "Llave del mandril",
+"s": "Una llave que aprieta o afloja el mandril. Quítala siempre antes de empezar.",
+"e": "En inglés cotidiano: una «key» abre una cerradura.",
+"x": "Saca la llave del mandril antes de encender la máquina."
+}
+},
+{
+"k": "Practical Metalworking|Compound slide (top slide)",
+"es": {
+"t": "Carro orientable (carro superior)",
+"s": "Una parte del torno que se puede poner en ángulo para conos cortos.",
+"e": "En inglés cotidiano: un «slide» es un tobogán de un parque.",
+"x": "Pon el carro orientable a 15 grados."
+}
+},
+{
+"k": "Practical Metalworking|Cross slide",
+"es": {
+"t": "Carro transversal",
+"s": "La parte del torno que mueve la herramienta hacia la pieza o lejos de ella.",
+"e": "En inglés cotidiano: un «slide» es un tobogán de un parque.",
+"x": "Mueve el carro transversal para fijar la profundidad de corte."
+}
+},
+{
+"k": "Practical Metalworking|Taper tap, second tap, and plug tap",
+"es": {
+"t": "Machos de roscar: cónico, intermedio y final",
+"s": "Tres machos de roscar que se usan en orden para cortar una rosca: cónico, intermedio y final.",
+"e": "No es una expresión de uso cotidiano.",
+"x": "Empieza con el macho cónico, luego usa el intermedio y termina con el final."
+}
+},
+{
+"k": "Practical Metalworking|Capillary action (brazing & soldering)",
+"es": {
+"t": "Acción capilar (soldadura fuerte y blanda)",
+"s": "La forma en que el estaño fundido es atraído hacia un hueco pequeño de la unión.",
+"e": "En inglés cotidiano: «capillary» se relaciona con tubos diminutos.",
+"x": "La acción capilar atrae el estaño hacia la unión."
+}
+},
+{
+"k": "Practical Metalworking|Tinning",
+"es": {
+"t": "Estañado",
+"s": "Cubrir la punta del soldador o el metal con una capa fina de estaño fundido.",
+"e": "En inglés cotidiano: el «tin» es un metal, o una lata.",
+"x": "Estaña el soldador antes de soldar."
+}
+},
+{
+"k": "Practical Metalworking|Tack weld",
+"es": {
+"t": "Punto de soldadura",
+"s": "Una soldadura pequeña y temporal que mantiene las piezas en su sitio antes de la soldadura completa.",
+"e": "En inglés cotidiano: una «tack» es una tachuela, un clavo pequeño.",
+"x": "Da puntos de soldadura en las esquinas antes de soldar la unión."
+}
+},
+{
+"k": "Practical Metalworking|Slag",
+"es": {
+"t": "Escoria",
+"s": "La costra vítrea que queda sobre una soldadura por el revestimiento del electrodo. Se quita a golpes.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Quita la escoria a golpes después de la soldadura MMA."
+}
+},
+{
+"k": "Practical Metalworking|Planishing",
+"es": {
+"t": "Planeado (con martillo)",
+"s": "Golpear con suavidad con un martillo una chapa ya formada sobre un tas liso para quitar marcas.",
+"e": "No es una palabra de uso cotidiano.",
+"x": "Planea el cuenco para dejarlo liso."
+}
+},
+{
+"k": "Design & Manufacture|3D printing",
+"es": {
+"t": "Impresión 3D",
+"s": "Una máquina construye un objeto sólido capa a capa a partir de un modelo 3D del ordenador.",
+"e": "No es imprimir palabras en papel; la máquina hace un objeto sólido.",
+"x": "Una impresora 3D del colegio hace un prototipo de plástico de un soporte para el móvil."
+}
+},
+{
+"k": "Design & Manufacture|Trademark",
+"es": {
+"t": "Marca registrada",
+"s": "Un nombre, logotipo o símbolo protegido por la ley para que nadie más lo pueda usar.",
+"e": "En el uso cotidiano es el signo de una marca; en derecho está protegido para que otros no lo copien.",
+"x": "El logotipo de la empresa es una marca registrada, así que la competencia no puede copiarlo."
+}
+},
+{
+"k": "Design & Manufacture|Design right",
+"es": {
+"t": "Derecho de diseño",
+"s": "Un derecho legal que impide que otras personas copien la forma y el aspecto de tu producto.",
+"e": "No es el derecho a diseñar algo; protege un diseño que ya existe.",
+"x": "Una diseñadora tiene el derecho de diseño de una lámpara nueva, así que otras empresas no pueden copiar su forma."
+}
+},
+{
+"k": "Design & Manufacture|Mood board",
+"es": {
+"t": "Panel de inspiración (mood board)",
+"s": "Un collage de imágenes, colores y materiales que muestra el estilo de un diseño.",
+"e": "No es un tablero que muestra tu estado de ánimo; es una herramienta de diseño.",
+"x": "Un panel de inspiración para una silla de cafetería muestra madera, plantas verdes y colores cálidos."
+}
+},
+{
+"k": "Design & Manufacture|Branding",
+"es": {
+"t": "Creación de marca (branding)",
+"s": "Dar a un producto o empresa un nombre, logotipo y estilo que la gente reconozca.",
+"e": "No es marcar a fuego a los animales; aquí significa crear una identidad para un producto.",
+"x": "El mismo logotipo y los mismos colores aparecen en la botella, la caja y el sitio web."
+}
+},
+{
+"k": "Design & Manufacture|Test rig",
+"es": {
+"t": "Banco de pruebas",
+"s": "Un montaje construido para probar un producto siempre de la misma manera.",
+"e": "No es una plataforma petrolífera; aquí es un montaje de pruebas.",
+"x": "Un banco de pruebas deja caer el mismo peso sobre la funda de un móvil para ver si se rompe."
+}
+},
+{
+"k": "Design & Manufacture|Just-in-time production",
+"es": {
+"t": "Producción justo a tiempo",
+"s": "Las piezas llegan justo cuando se necesitan, así que la fábrica guarda muy poco material.",
+"e": "No se trata de llegar a tiempo a una reunión; es un método de producción.",
+"x": "Una fábrica de coches recibe los asientos unas horas antes de colocarlos."
+}
+},
+{
+"k": "Design & Manufacture|Drop forging",
+"es": {
+"t": "Forja por estampación",
+"s": "El metal caliente se golpea entre dos matrices para hacer una pieza resistente con forma.",
+"e": "No es falsificar una firma; «forging» aquí significa dar forma a metal caliente.",
+"x": "Las llaves fijas se forjan por estampación para darles resistencia."
+}
+},
+{
+"k": "Design & Manufacture|Piercing",
+"es": {
+"t": "Punzonado",
+"s": "Un punzón atraviesa una chapa de metal para hacer un agujero.",
+"e": "No es hacerse un piercing en la oreja; es un proceso de trabajo del metal.",
+"x": "El punzonado hace los agujeros de un soporte de metal."
+}
+},
+{
+"k": "Design & Manufacture|Thermoforming",
+"es": {
+"t": "Termoformado",
+"s": "Una lámina de plástico se calienta hasta ablandarse y luego se da forma sobre un molde.",
+"e": "«Termo» significa calor; «formado» significa dar forma.",
+"x": "Una bandeja de comida se termoforma a partir de una lámina de plástico."
+}
+},
+{
+"k": "Design & Manufacture|Injection blow moulding",
+"es": {
+"t": "Moldeo por inyección-soplado",
+"s": "Se moldea por inyección un tubo pequeño de plástico y después el aire lo sopla hasta darle forma de botella.",
+"e": "Dos pasos en una máquina: primero la inyección y después el soplado.",
+"x": "Los frascos pequeños de medicina se hacen por inyección-soplado."
+}
+},
+{
+"k": "Design & Manufacture|Extrusion blow moulding",
+"es": {
+"t": "Moldeo por extrusión-soplado",
+"s": "Un tubo de plástico caliente queda atrapado en un molde y se hincha con aire.",
+"e": "El tubo se hace por extrusión y luego se hincha como un globo dentro de un molde.",
+"x": "Las botellas de leche y de detergente se hacen por extrusión-soplado."
+}
+},
+{
+"k": "Design & Manufacture|Biomimicry",
+"es": {
+"t": "Biomimética",
+"s": "Copiar ideas de la naturaleza para resolver problemas de diseño.",
+"e": "No es fingir ser un animal; significa aprender de los diseños de la naturaleza.",
+"x": "El velcro se inspiró en los abrojos que se pegan a la ropa."
+}
+},
+{
+"k": "Design & Manufacture|Technology transfer",
+"es": {
+"t": "Transferencia de tecnología",
+"s": "Usar la tecnología de un producto o una industria en otro distinto.",
+"e": "No es mover un ordenador; significa que una tecnología se reutiliza en otro sitio.",
+"x": "La fibra de carbono de los aviones se usa ahora para hacer cuadros de bicicleta."
+}
+},
+{
+"k": "Design & Manufacture|Biodegradable polymer",
+"es": {
+"t": "Polímero biodegradable",
+"s": "Un plástico que los microbios pueden descomponer en sustancias naturales.",
+"e": "La mayoría de los plásticos no se descomponen de forma natural; este tipo sí.",
+"x": "Una bolsa biodegradable se descompone en un montón de compost."
+}
+},
+{
+"k": "Design & Manufacture|Interview",
+"es": {
+"t": "Entrevista",
+"s": "Hacer preguntas a una persona en una conversación para saber lo que piensa.",
+"e": "No es una entrevista de trabajo; aquí se usa para investigar a los usuarios.",
+"x": "Un diseñador entrevista a una persona usuaria de silla de ruedas sobre los problemas de una cocina."
+}
+},
+{
+"k": "Design & Manufacture|Observation",
+"es": {
+"t": "Observación",
+"s": "Mirar cómo la gente usa un producto y anotar lo que hace.",
+"e": "No es solo mirar; significa mirar con atención y registrar.",
+"x": "Una diseñadora observa a niños abriendo un cartón de zumo y anota dónde tienen dificultades."
+}
+},
+{
+"k": "Design & Manufacture|Deep drawing",
+"es": {
+"t": "Embutición profunda",
+"s": "Un punzón estira una chapa plana de metal hasta darle una forma hueca, como una taza o un fregadero.",
+"e": "No es dibujar una imagen; aquí «drawing» significa estirar metal.",
+"x": "Un fregadero de acero inoxidable se hace por embutición profunda."
+}
+},
+{
+"k": "Design & Manufacture|Sequence of operations",
+"es": {
+"t": "Secuencia de operaciones",
+"s": "Una lista de los pasos para hacer un producto, en el orden correcto.",
+"e": "No es una secuencia matemática; es un plan de fabricación.",
+"x": "La secuencia de operaciones dice: trazar, cortar, limar, taladrar, comprobar."
+}
+},
+{
+"k": "Design & Manufacture|Flexible manufacturing system",
+"es": {
+"t": "Sistema de fabricación flexible",
+"s": "Una línea de fábrica controlada por ordenador que puede cambiar rápido entre fabricar productos distintos.",
+"e": "Aquí «flexible» significa que se puede cambiar lo que se fabrica, no que se doble.",
+"x": "Una línea flexible hace tres diseños de funda de móvil en el mismo día."
+}
+},
+{
+"k": "Design & Manufacture|Standardisation",
+"es": {
+"t": "Normalización",
+"s": "Acordar tamaños y reglas comunes para que encajen piezas de fabricantes distintos.",
+"e": "En el uso cotidiano puede significar solo hacer las cosas iguales.",
+"x": "El USB-C está normalizado, así que cualquier conector USB-C encaja en cualquier puerto USB-C."
+}
+},
+{
+"k": "Design & Manufacture|Sub-contracting",
+"es": {
+"t": "Subcontratación",
+"s": "Pagar a otra empresa para que haga una pieza o parte del trabajo.",
+"e": "No es un contrato dentro de otro contrato; significa que otra empresa hace el trabajo.",
+"x": "Una empresa de bicicletas subcontrata la fabricación de sus neumáticos."
+}
+},
+{
+"k": "Design & Manufacture|Lifestyle board",
+"es": {
+"t": "Panel de estilo de vida",
+"s": "Un collage de imágenes que muestra a las personas que usarán un producto y cómo viven.",
+"e": "No es un panel sobre decisiones de estilo de vida; muestra al usuario objetivo.",
+"x": "Un panel de estilo de vida para una botella deportiva muestra corredores, ciclistas y clases de gimnasio."
+}
+},
+{
+"k": "Design & Manufacture|Gas-assisted injection moulding",
+"es": {
+"t": "Moldeo por inyección asistido por gas",
+"s": "Se sopla gas dentro del plástico fundido en el molde para hacer huecas las piezas gruesas.",
+"e": "El gas es nitrógeno, no un combustible.",
+"x": "El asa hueca de una silla de plástico se hace con moldeo por inyección asistido por gas."
+}
+},
+{
+"k": "Design & Manufacture|Flow chart",
+"es": {
+"t": "Diagrama de flujo",
+"s": "Un diagrama de formas y flechas que muestra los pasos de un proceso en orden.",
+"e": "No es un gráfico de agua que fluye.",
+"x": "Un diagrama de flujo muestra cada paso para hacer un estuche, con un control de calidad."
+}
+},
+{
+"k": "Design & Manufacture|Automation",
+"es": {
+"t": "Automatización",
+"s": "Las máquinas y los robots hacen el trabajo con poca ayuda de las personas.",
+"e": "En el uso cotidiano significa algo que ocurre solo.",
+"x": "Los robots sueldan las carrocerías de los coches en la línea de montaje."
+}
+},
+{
+"k": "Design & Manufacture|Mind map",
+"es": {
+"t": "Mapa mental",
+"s": "Un diagrama con una idea en el centro y ramas de ideas relacionadas que salen de ella.",
+"e": "En inglés cotidiano, un mapa muestra lugares. Un mapa mental muestra ideas.",
+"x": "Dibujó un mapa mental con «luz de bicicleta» en el centro y ramas para el coste, la seguridad y los materiales."
+}
+},
+{
+"k": "Design & Manufacture|Lateral thinking",
+"es": {
+"t": "Pensamiento lateral",
+"s": "Resolver un problema probando ideas poco habituales y creativas en lugar de la obvia.",
+"e": "En inglés cotidiano, «lateral» significa de lado.",
+"x": "Con pensamiento lateral, se preguntó cómo evitar la basura sin papeleras y diseñó un juego."
+}
+},
+{
+"k": "Design & Manufacture|SCAMPER",
+"es": {
+"t": "SCAMPER",
+"s": "Una lista de siete preguntas que ayuda a mejorar un producto o a encontrar ideas nuevas.",
+"e": "No es una palabra con otro significado; es un nombre inventado con las primeras letras de siete palabras.",
+"x": "Con SCAMPER, el equipo preguntó «¿podemos eliminar el asa?» y diseñó una taza sin asa."
+}
+},
+{
+"k": "Design & Manufacture|Celebrity endorsement",
+"es": {
+"t": "Patrocinio de famosos",
+"s": "Se paga a una persona famosa para que diga que le gusta un producto y así lo compre más gente.",
+"e": "En inglés cotidiano, «endorse» significa decir que apoyas algo.",
+"x": "Un futbolista con unas zapatillas de una marca en un anuncio es patrocinio de famosos."
+}
+},
+{
+"k": "Design & Manufacture|Focus group",
+"es": {
+"t": "Grupo de discusión",
+"s": "Un grupo pequeño de usuarios objetivo que habla de un producto y da su opinión.",
+"e": "En inglés cotidiano, un «focus» es el centro de atención.",
+"x": "El diseñador mostró tres prototipos de bolso a un grupo de discusión y anotó sus comentarios."
+}
+},
+{
+"k": "Design & Manufacture|Lean manufacturing",
+"es": {
+"t": "Fabricación ajustada (lean)",
+"s": "Fabricar productos con la menor pérdida posible de tiempo, materiales y existencias.",
+"e": "En inglés cotidiano, «lean» puede significar delgado o sin grasa.",
+"x": "Una fábrica ajustada pide solo las piezas que necesita, así que no hay existencias sin usar."
+}
+},
+{
+"k": "Design & Manufacture|Metal spinning",
+"es": {
+"t": "Repujado en torno (metal spinning)",
+"s": "Un disco plano de metal gira en un torno y se presiona sobre una forma para hacer una pieza redonda y hueca.",
+"e": "En inglés cotidiano, «spinning» es girar y girar, o hilar.",
+"x": "Un cuenco se hace repujando en torno un disco de aluminio."
+}
+},
+{
+"k": "Design & Manufacture|Stamping",
+"es": {
+"t": "Estampación",
+"s": "Una prensa empuja una herramienta con forma sobre una chapa de metal para cortar o dar forma a muchas piezas idénticas.",
+"e": "En inglés cotidiano, «stamp» puede ser pisar fuerte o marcar con un sello de tinta.",
+"x": "Los paneles de la carrocería de un coche se hacen por estampación de chapa de acero."
+}
+},
+{
+"k": "Design & Manufacture|Fair trade",
+"es": {
+"t": "Comercio justo",
+"s": "Comprar y vender de modo que las personas que hacen el producto cobran un precio justo.",
+"e": "En inglés cotidiano, «fair» significa correcto e igual y «trade» significa comprar y vender.",
+"x": "El chocolate tiene la etiqueta de comercio justo, así que los agricultores recibieron un precio justo."
+}
+},
+{
+"k": "Design & Manufacture|6Rs",
+"es": {
+"t": "Las 6R",
+"s": "Seis palabras de acción que empiezan por R, como reducir, reutilizar y reciclar, que ayudan a los diseñadores a reducir residuos.",
+"e": "No son seis letras del alfabeto; son seis palabras de acción que empiezan todas por R.",
+"x": "Con las 6R, el diseñador hizo una lámpara que se puede reparar, no tirar."
+}
+},
+{
+"k": "Graphic Communication|Tint",
+"es": {
+"t": "Tinte claro (tint)",
+"s": "Un color al que se ha añadido blanco. El color se ve más claro y pálido que el color puro.",
+"e": "En inglés cotidiano: un ligero toque de color, como el cristal tintado o el pelo teñido.",
+"x": "Añade blanco al rojo puro para hacer un tinte claro de rojo, que es el rosa."
+}
+},
+{
+"k": "Graphic Communication|Parallel constraint",
+"es": {
+"t": "Restricción de paralelismo",
+"s": "Una regla de un croquis de CAD que mantiene dos líneas una al lado de la otra, siempre a la misma distancia.",
+"e": "En inglés cotidiano, «parallel» significa que van una al lado de la otra. En CAD el programa obliga a las líneas a seguir así.",
+"x": "Los dos lados largos del rectángulo se mantienen paralelos con una restricción."
+}
+},
+{
+"k": "Graphic Communication|Rendered model",
+"es": {
+"t": "Modelo renderizado",
+"s": "Un modelo 3D mostrado con colores, materiales, luz y sombras realistas.",
+"e": "En inglés cotidiano, «rendered» puede significar dado o hecho. En CAD significa mostrado de forma realista.",
+"x": "El modelo renderizado de la silla muestra patas de metal brillante y un asiento de madera."
+}
+},
+{
+"k": "Graphic Communication|Wireframe",
+"es": {
+"t": "Modelo alámbrico",
+"s": "Un modelo 3D mostrado solo con líneas en sus aristas, sin superficies de color.",
+"e": "En inglés cotidiano, un armazón hecho de alambre.",
+"x": "El modelo alámbrico del cubo muestra las doce aristas, delanteras y traseras."
+}
+},
+{
+"k": "Graphic Communication|Intersecting features",
+"es": {
+"t": "Operaciones que se intersecan",
+"s": "Formas de un modelo 3D que se atraviesan y se encuentran a lo largo de una línea.",
+"e": "En inglés cotidiano, «intersect» significa cruzarse, como dos carreteras.",
+"x": "Un tubo que atraviesa un bloque forma operaciones que se intersecan."
+}
+},
+{
+"k": "Graphic Communication|CAD animation",
+"es": {
+"t": "Animación CAD",
+"s": "Una película corta en movimiento hecha a partir de un modelo 3D de CAD, como un producto que gira o piezas que encajan.",
+"e": "En inglés cotidiano, una animación suele ser un dibujo animado.",
+"x": "La animación muestra la lámpara girando despacio para que se vean todos los lados."
+}
+},
+{
+"k": "Graphic Communication|CAD simulation",
+"es": {
+"t": "Simulación CAD",
+"s": "Probar en pantalla un modelo 3D de CAD para ver cómo se comportaría el producto real.",
+"e": "En inglés cotidiano, una simulación es una versión fingida de algo, como un simulador de vuelo.",
+"x": "Una simulación muestra que el soporte se dobla cuando se le pone una carga pesada."
+}
+},
+{
+"k": "Graphic Communication|CAD illustration",
+"es": {
+"t": "Ilustración CAD",
+"s": "Una imagen de presentación de un producto hecha a partir de su modelo 3D de CAD.",
+"e": "En inglés cotidiano, una ilustración es un dibujo de un libro o una revista.",
+"x": "Una ilustración CAD de los auriculares se usa en el cartel."
+}
+},
+{
+"k": "Graphic Communication|Half section",
+"es": {
+"t": "Media sección",
+"s": "Una vista de un objeto simétrico. Una mitad está cortada para mostrar el interior y la otra mitad muestra el exterior.",
+"e": "En inglés cotidiano, «half» significa una de dos partes iguales.",
+"x": "La media sección de la polea muestra el interior en un lado y el exterior en el otro."
+}
+},
+{
+"k": "Graphic Communication|Removed section",
+"es": {
+"t": "Sección abatida",
+"s": "Una sección dibujada junto a la vista principal, no sobre ella, para mostrar la forma en un corte.",
+"e": "En inglés cotidiano, «removed» significa quitado.",
+"x": "Una sección abatida muestra la forma del eje en el plano de corte A-A."
+}
+},
+{
+"k": "Graphic Communication|Screw threads",
+"es": {
+"t": "Roscas",
+"s": "Una cresta en espiral en un perno, o dentro de un agujero, que permite atornillar piezas.",
+"e": "En inglés cotidiano, «thread» puede significar el hilo de coser.",
+"x": "El dibujo muestra una rosca exterior en el perno y una rosca interior en la tuerca."
+}
+},
+{
+"k": "Graphic Communication|Construction drawings",
+"es": {
+"t": "Planos de construcción",
+"s": "Planos que muestran a los constructores cómo construir un edificio, como las plantas y los planos del solar.",
+"e": "En inglés cotidiano, «construction» significa construir algo.",
+"x": "La planta muestra el tamaño y la posición de las paredes, las puertas y las ventanas."
+}
+},
+{
+"k": "Graphic Communication|Drawing scales",
+"es": {
+"t": "Escalas de dibujo",
+"s": "Proporciones normalizadas que hacen un dibujo más pequeño o más grande que el objeto real.",
+"e": "En inglés cotidiano, una «scale» puede ser una báscula o una escala musical.",
+"x": "El plano de una casa se dibuja a 1:50, así que 1 mm en el papel son 50 mm en la realidad."
+}
+},
+{
+"k": "Graphic Communication|Pictorial sketching",
+"es": {
+"t": "Bocetos pictóricos",
+"s": "Bocetos rápidos a mano alzada que muestran un objeto en 3D, como isométrico o en perspectiva.",
+"e": "En inglés cotidiano, «pictorial» significa relacionado con imágenes.",
+"x": "Hizo un boceto pictórico rápido de la silla para mostrar su idea."
+}
+},
+{
+"k": "Graphic Communication|Cut and paste",
+"es": {
+"t": "Cortar y pegar",
+"s": "Quitar algo de un lugar y ponerlo en otro lugar de un documento.",
+"e": "En inglés cotidiano, cortar y pegar puede significar usar tijeras y pegamento.",
+"x": "Cortó el logotipo de la página 1 y lo pegó en la página 2."
+}
+},
+{
+"k": "Graphic Communication|GIF",
+"es": {
+"t": "GIF",
+"s": "Un archivo de imagen pequeño con pocos colores que puede mostrar una animación corta en bucle.",
+"e": "No es un nombre de persona ni una marca; es un tipo de archivo de imagen.",
+"x": "Un GIF de un logotipo que gira se repite una y otra vez en el sitio web."
+}
+},
+{
+"k": "Graphic Communication|Colour wheel",
+"es": {
+"t": "Círculo cromático",
+"s": "Un círculo de colores en orden. Muestra qué colores combinan y cuáles chocan.",
+"e": "En inglés cotidiano, una «wheel» es una rueda, una pieza redonda que gira. Un círculo cromático no gira: es una tabla.",
+"x": "El rojo y el verde están opuestos en el círculo cromático, así que contrastan mucho."
+}
+},
+{
+"k": "Graphic Communication|Primary colour",
+"es": {
+"t": "Color primario",
+"s": "Un color básico que no se puede obtener mezclando otros colores, por ejemplo rojo, amarillo o azul.",
+"e": "En inglés cotidiano, «primary» puede significar primero o más importante.",
+"x": "Al mezclar los colores primarios azul y amarillo se obtiene verde."
+}
+},
+{
+"k": "Graphic Communication|Secondary colour",
+"es": {
+"t": "Color secundario",
+"s": "Un color que se obtiene mezclando dos colores primarios, por ejemplo naranja o verde.",
+"e": "En inglés cotidiano, «secondary» puede significar segundo en importancia.",
+"x": "El rojo mezclado con amarillo da naranja, un color secundario."
+}
+},
+{
+"k": "Graphic Communication|Tertiary colour",
+"es": {
+"t": "Color terciario",
+"s": "Un color que se obtiene mezclando un color primario con el secundario que tiene al lado, por ejemplo azul verdoso.",
+"e": "En inglés cotidiano, «tertiary» significa tercero.",
+"x": "El azul mezclado con verde da azul verdoso, un color terciario."
+}
+},
+{
+"k": "Graphic Communication|Colour mood",
+"es": {
+"t": "Ambiente de color",
+"s": "La sensación que los colores dan a quien los mira, como calma o emoción.",
+"e": "En inglés cotidiano, «mood» significa cómo se siente una persona.",
+"x": "El azul y el verde dan un ambiente de color tranquilo a un cartel de un spa."
+}
+},
+{
+"k": "Graphic Communication|Focal point",
+"es": {
+"t": "Punto focal",
+"s": "La parte de un diseño que ves primero porque destaca.",
+"e": "En inglés cotidiano, «focal» puede significar central o más importante.",
+"x": "El botón rojo grande es el punto focal del anuncio."
+}
+},
+{
+"k": "Graphic Communication|Silhouette",
+"es": {
+"t": "Silueta",
+"s": "La forma oscura y sólida de un objeto sin detalles dentro.",
+"e": "En inglés cotidiano, una silueta es la forma oscura de alguien sobre un fondo claro.",
+"x": "El logotipo usa la silueta de una montaña."
+}
+},
+{
+"k": "Graphic Communication|Golden ratio",
+"es": {
+"t": "Proporción áurea",
+"s": "Una proporción especial, de aproximadamente 1 a 1,6, que se ve equilibrada y agradable.",
+"e": "En inglés cotidiano, una proporción compara dos cantidades. Esta es una proporción especial que se usa en diseño.",
+"x": "El cartel mide 16 cm de ancho y 10 cm de alto, cerca de la proporción áurea."
+}
+},
+{
+"k": "Graphic Communication|Dynamic effects",
+"es": {
+"t": "Efectos dinámicos",
+"s": "Formas de hacer que un diseño parezca que se mueve, como líneas diagonales o formas inclinadas.",
+"e": "En inglés cotidiano, «dynamic» significa lleno de energía y cambio.",
+"x": "Las líneas diagonales dan efectos dinámicos al cartel deportivo."
+}
+},
+{
+"k": "Graphic Communication|Radial balance",
+"es": {
+"t": "Equilibrio radial",
+"s": "Equilibrio en el que las partes se extienden en círculo desde un punto central.",
+"e": "En inglés cotidiano, «radial» significa que se extiende desde un centro, como los radios de una rueda.",
+"x": "Los pétalos de un logotipo con forma de flor muestran equilibrio radial."
+}
+},
+{
+"k": "Graphic Communication|Negative space",
+"es": {
+"t": "Espacio negativo",
+"s": "La zona vacía alrededor y entre las formas principales de un diseño.",
+"e": "En inglés cotidiano, «negative» significa malo. En diseño no: significa simplemente el espacio vacío.",
+"x": "El espacio en blanco entre las dos caras también forma la silueta de un jarrón."
+}
+},
+{
+"k": "Graphic Communication|Manual illustration",
+"es": {
+"t": "Ilustración manual",
+"s": "Un dibujo hecho a mano con lápices, rotuladores o bolígrafos, no en ordenador.",
+"e": "En inglés cotidiano, «manual» significa hecho a mano.",
+"x": "Usó rotuladores para hacer una ilustración manual de la zapatilla."
+}
+}
+]

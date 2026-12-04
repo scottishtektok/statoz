@@ -1,0 +1,212 @@
+[
+{
+"k": "Graphic Communication|Isometric drawing",
+"term": "Isometric drawing",
+"simple": "A 3D drawing method with vertical lines upright and the other two axes at 30 degrees to the horizontal.",
+"everyday": "Not an everyday word.",
+"example": "An isometric drawing of a cube shows three faces."
+},
+{
+"k": "Graphic Communication|Isometric projection",
+"term": "Isometric projection",
+"simple": "A 3D drawing method where the three axes are shortened by the same amount.",
+"everyday": "Not an everyday phrase.",
+"example": "An isometric projection is drawn using 30 degree lines."
+},
+{
+"k": "Graphic Communication|Isometric scale",
+"term": "Isometric scale",
+"simple": "A scale for isometric drawings where lengths along the axes are shorter than the true lengths.",
+"everyday": "Not an everyday phrase.",
+"example": "Isometric scale is about 82 percent of true length."
+},
+{
+"k": "Graphic Communication|Isometric view",
+"term": "Isometric view",
+"simple": "A 3D drawing with vertical lines upright and the other two axes at 30 degrees to the horizontal.",
+"everyday": "Not an everyday word.",
+"example": "The isometric view shows three faces of the cube."
+},
+{
+"k": "Graphic Communication|JPEG",
+"term": "JPEG",
+"simple": "A file type (.jpg) for photographs. It makes the file smaller by removing some detail.",
+"everyday": "Not an everyday word. It is said \"jay-peg\".",
+"example": "Save the photograph as a JPEG to keep the file small."
+},
+{
+"k": "Graphic Communication|Justification",
+"term": "Justification",
+"simple": "Setting text so that every line is the same length, with straight edges on the left and the right. The space between the words changes to make this work.",
+"everyday": "In everyday English: a good reason for doing something.",
+"example": "Justified text has straight edges on both sides, like a newspaper column."
+},
+{
+"k": "Graphic Communication|Keyframe",
+"term": "Keyframe",
+"simple": "A frame in an animation that sets an important position. The computer makes the frames between keyframes.",
+"everyday": "In everyday English: key means important.",
+"example": "Set a keyframe at the start and one at the end of the movement."
+},
+{
+"k": "Graphic Communication|Landscape",
+"term": "Landscape",
+"simple": "A page that is wider than it is tall. It is horizontal.",
+"everyday": "In everyday English: a view of land, such as hills and fields.",
+"example": "The leaflet is set in landscape orientation."
+},
+{
+"k": "Graphic Communication|Layer",
+"term": "Layer",
+"simple": "A transparent digital sheet in CAD or DTP software. Different parts of a design are kept on separate layers so they are easy to edit.",
+"everyday": "In everyday English: one level of something, such as a layer of clothing.",
+"example": "Put the text on one layer and the photograph on another layer."
+},
+{
+"k": "Graphic Communication|Layout",
+"term": "Layout",
+"simple": "How text, headings, pictures and white space are arranged on a page or screen.",
+"everyday": "In everyday English: the way things are arranged in a place.",
+"example": "The layout has a large photograph and two columns of text."
+},
+{
+"k": "Graphic Communication|Leader line",
+"term": "Leader line",
+"simple": "A thin line that joins a note or symbol to the feature it describes.",
+"everyday": "In everyday English: a leader is a person who guides a group.",
+"example": "The leader line points from the note to the hole."
+},
+{
+"k": "Graphic Communication|Library component",
+"term": "Library component",
+"simple": "A ready-made standard part or symbol stored in a CAD library, such as a bolt, a nut or a door.",
+"everyday": "In everyday English: a library is a building where you borrow books.",
+"example": "Insert a library component for the M6 bolt."
+},
+{
+"k": "Graphic Communication|Light",
+"term": "Light",
+"simple": "In a render, the light that makes highlights, mid-tones and shadows. It shows the form of the object.",
+"everyday": "In everyday English: not heavy, or the brightness from the sun or a lamp.",
+"example": "Add light from the top left."
+},
+{
+"k": "Graphic Communication|Light source",
+"term": "Light source",
+"simple": "The place, direction and type of light in a render, such as the sun, a spotlight or a point light.",
+"everyday": "Not an everyday phrase.",
+"example": "The light source is above and to the left, so the shadow falls to the right."
+},
+{
+"k": "Graphic Communication|Lighting rig",
+"term": "Lighting rig",
+"simple": "A planned set of digital lights used to light a 3D scene.",
+"everyday": "In everyday English: a rig is equipment, such as an oil rig.",
+"example": "Set up a lighting rig with three lights."
+},
+{
+"k": "Graphic Communication|Limit of size",
+"term": "Limit of size",
+"simple": "The largest and smallest sizes allowed for a part after the tolerance is applied.",
+"everyday": "In everyday English: a limit is a point you cannot go past.",
+"example": "The limits of size are 19.5 mm and 20.5 mm."
+},
+{
+"k": "Graphic Communication|Limitation",
+"term": "Limitation",
+"simple": "A weakness or restriction of a tool, file type or process.",
+"everyday": "Same as everyday English: something that limits you.",
+"example": "A limitation of a JPEG is that it loses some detail."
+},
+{
+"k": "Graphic Communication|Line",
+"term": "Line",
+"simple": "A basic design element that joins two points. It is used for outlines and to guide the eye.",
+"everyday": "In everyday English: a queue of people, or a telephone line.",
+"example": "The thick line shows the outline of the part."
+},
+{
+"k": "Graphic Communication|Line of intersection",
+"term": "Line of intersection",
+"simple": "The line or curve where two surfaces or solids meet, drawn in the views.",
+"everyday": "Not an everyday phrase.",
+"example": "Plot the line of intersection of the two pipes."
+},
+{
+"k": "Graphic Communication|Line of symmetry",
+"term": "Line of symmetry",
+"simple": "A centre line in the drawing. The shape on one side matches the shape on the other side.",
+"everyday": "Not an everyday phrase.",
+"example": "The line of symmetry goes through the middle of the bottle."
+},
+{
+"k": "Graphic Communication|Line quality",
+"term": "Line quality",
+"simple": "How clear, even and neat a drawn line is.",
+"everyday": "Not an everyday phrase.",
+"example": "Use a sharp pencil for good line quality."
+},
+{
+"k": "Graphic Communication|Line spacing",
+"term": "Line spacing",
+"simple": "The space between lines of text. In DTP it is also called leading.",
+"everyday": "Same as everyday English: the space between lines.",
+"example": "Increase the line spacing to make the paragraph easier to read."
+},
+{
+"k": "Graphic Communication|Line tool",
+"term": "Line tool",
+"simple": "A basic drawing command that draws straight lines between points.",
+"everyday": "Same as everyday English: a tool for lines.",
+"example": "Use the line tool to draw the outline."
+},
+{
+"k": "Graphic Communication|Line type",
+"term": "Line type",
+"simple": "A standard style of line, such as thick, dashed or chain, that has a particular meaning in BS 8888.",
+"everyday": "In everyday English: a type of fishing line, or a type of rope.",
+"example": "A dashed line type shows hidden detail."
+},
+{
+"k": "Graphic Communication|Line weight",
+"term": "Line weight",
+"simple": "How thick or dark a line is. Thick lines show the outline, and thin lines show construction and dimensions.",
+"everyday": "In everyday English: weight means how heavy something is.",
+"example": "Draw the outline with a thick line weight and the dimension lines with a thin one."
+},
+{
+"k": "Graphic Communication|Linear array",
+"term": "Linear array",
+"simple": "A CAD pattern that repeats a feature along a straight line at equal spaces.",
+"everyday": "In everyday English: an array is a group of things.",
+"example": "Make a linear array of five slots."
+},
+{
+"k": "Graphic Communication|Linear constraint",
+"term": "Linear constraint",
+"simple": "A sketch rule that sets a straight-line distance between points or lines.",
+"everyday": "In everyday English: a constraint is a limit.",
+"example": "Apply a linear constraint of 30 mm between the two points."
+},
+{
+"k": "Graphic Communication|Linear dimension",
+"term": "Linear dimension",
+"simple": "A dimension that shows a straight-line distance, such as horizontal, vertical or at an angle.",
+"everyday": "Not an everyday phrase.",
+"example": "The linear dimension shows that the plate is 80 mm long."
+},
+{
+"k": "Graphic Communication|Linear section",
+"term": "Linear section",
+"simple": "A section made by one straight cutting plane through an object.",
+"everyday": "Not an everyday phrase.",
+"example": "The linear section A-A shows the inside of the cylinder."
+},
+{
+"k": "Graphic Communication|Location plan",
+"term": "Location plan",
+"simple": "A drawing at a small scale, based on a map, that shows where a site is in the town.",
+"everyday": "Not an everyday phrase.",
+"example": "The location plan is at 1:1250."
+}
+]

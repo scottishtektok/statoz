@@ -1,0 +1,144 @@
+## Design & Manufacture|Compression moulding
+zh: 压缩成型（模压） ¦ 把热固性塑料放在加热的模具中压制来制作零件的方法。 ¦ 日常英语中：compression 的意思是挤压。 ¦ 电源插座可以用压缩成型制作。
+pl: Formowanie tłoczne (prasowanie) ¦ Sposób wytwarzania części z tworzywa termoutwardzalnego przez prasowanie go w podgrzewanej formie. ¦ W zwykłym angielskim: „compression” oznacza ściskanie. ¦ Gniazdka elektryczne można wytwarzać przez formowanie tłoczne.
+ur: کمپریشن مولڈنگ (Compression moulding) ¦ تھرموسیٹنگ پلاسٹک سے پرزے بنانے کا طریقہ جس میں اسے گرم سانچے میں دبایا جاتا ہے۔ ¦ عام انگریزی میں: compression کا مطلب دبانا یا نچوڑنا ہے۔ ¦ بجلی کے ساکٹ کمپریشن مولڈنگ سے بنائے جا سکتے ہیں۔
+ar: القولبة بالضغط (Compression moulding) ¦ طريقة لصنع قطع من البلاستيك المتصلب بالحرارة بضغطه في قالب مسخّن. ¦ في الإنجليزية اليومية: «compression» تعني الضغط أو العصر. ¦ يمكن صنع مقابس الكهرباء بالقولبة بالضغط.
+uk: Пресове формування (compression moulding) ¦ Спосіб виготовлення деталей із термореактивної пластмаси шляхом пресування у нагрітій формі. ¦ У звичайній англійській: compression означає стиснення. ¦ Електричні розетки можна виготовляти пресовим формуванням.
+## Design & Manufacture|Compressive strength
+zh: 抗压强度 ¦ 材料在失效之前能承受的最大压力（推力）。 ¦  ¦ 混凝土的抗压强度很高。
+pl: Wytrzymałość na ściskanie ¦ Największa siła ściskająca, jaką materiał wytrzymuje, zanim ulegnie zniszczeniu. ¦  ¦ Beton ma wysoką wytrzymałość na ściskanie.
+ur: دباؤ برداشت کرنے کی طاقت (Compressive strength) ¦ سب سے زیادہ دبانے والی قوت جو مواد ناکام ہونے سے پہلے سہہ سکتا ہے۔ ¦  ¦ کنکریٹ کی دبانے کی طاقت زیادہ ہوتی ہے۔
+ar: مقاومة الانضغاط (Compressive strength) ¦ أكبر قوة دفع تتحملها المادة قبل أن تنهار. ¦  ¦ للخرسانة مقاومة انضغاط عالية.
+uk: Міцність на стиск ¦ Найбільша стискальна сила, яку матеріал витримує до руйнування. ¦  ¦ Бетон має високу міцність на стиск.
+## Design & Manufacture|Constraint
+zh: 限制条件 ¦ 对设计的限制，例如成本、尺寸、时间或材料。 ¦ 日常英语中：阻止你做某事的东西。 ¦ 5 英镑的预算就是一个限制条件。
+pl: Ograniczenie ¦ Limit w projekcie, na przykład koszt, rozmiar, czas lub materiały. ¦ W zwykłym angielskim: coś, co cię powstrzymuje. ¦ Budżet 5 funtów jest ograniczeniem.
+ur: کنسٹرینٹ / پابندی (Constraint) ¦ ڈیزائن پر حد، جیسے لاگت، سائز، وقت یا مواد۔ ¦ عام انگریزی میں: کوئی چیز جو آپ کو روکے۔ ¦ 5 پاؤنڈ کا بجٹ ایک پابندی (constraint) ہے۔
+ar: القيد (Constraint) ¦ حدّ على التصميم، مثل التكلفة أو الحجم أو الوقت أو المواد. ¦ في الإنجليزية اليومية: شيء يمنعك. ¦ ميزانية 5 جنيهات هي قيد.
+uk: Обмеження ¦ Межа для дизайну, наприклад вартість, розмір, час чи матеріали. ¦ У звичайній англійській: те, що вас стримує. ¦ Бюджет 5 фунтів — це обмеження.
+## Design & Manufacture|Criterion
+zh: 标准（评价标准） ¦ 用来评判设计的标准。复数是 criteria。 ¦  ¦ 其中一个标准是椅子必须能承受 100 公斤。
+pl: Kryterium ¦ Standard używany do oceny projektu. Liczba mnoga to „criteria”. ¦  ¦ Jednym kryterium jest to, że krzesło musi utrzymać 100 kg.
+ur: معیار (Criterion) ¦ ایک پیمانہ جس سے ڈیزائن کو پرکھا جاتا ہے۔ جمع criteria ہے۔ ¦  ¦ ایک معیار یہ ہے کہ کرسی 100 کلو وزن اٹھا سکے۔
+ar: المعيار (Criterion) ¦ مقياس يُستخدم للحكم على تصميم. الجمع هو criteria. ¦  ¦ أحد المعايير أن الكرسي يجب أن يتحمل 100 كغ.
+uk: Критерій ¦ Стандарт, за яким оцінюють дизайн. Множина — criteria. ¦  ¦ Один із критеріїв: стілець має витримувати 100 кг.
+## Design & Manufacture|Design for disassembly
+zh: 可拆卸设计 ¦ 设计产品时让它容易拆开，以便维修或回收。 ¦  ¦ 用螺丝而不是胶水，产品就容易拆开。
+pl: Projektowanie z myślą o demontażu ¦ Projektowanie produktu tak, aby łatwo go było rozebrać w celu naprawy lub recyklingu. ¦  ¦ Wkręty zamiast kleju ułatwiają rozebranie produktu.
+ur: ڈیزائن فار ڈس ایسمبلی (Design for disassembly) ¦ کسی پروڈکٹ کو اس طرح ڈیزائن کرنا کہ مرمت یا ری سائیکلنگ کے لیے اسے کھولنا آسان ہو۔ ¦  ¦ گوند کی بجائے پیچ استعمال کرنے سے پروڈکٹ آسانی سے کھل جاتا ہے۔
+ar: التصميم من أجل التفكيك ¦ تصميم منتج بحيث يسهل تفكيكه للإصلاح أو إعادة التدوير. ¦  ¦ استخدام البراغي بدل الغراء يجعل المنتج سهل التفكيك.
+uk: Проєктування з урахуванням розбирання ¦ Проєктування виробу так, щоб його було легко розібрати для ремонту чи переробки. ¦  ¦ Шурупи замість клею роблять виріб легким для розбирання.
+## Design & Manufacture|Ductility
+zh: 延展性（延性） ¦ 材料被拉成细丝的难易程度。 ¦  ¦ 铜的延性好，所以可以拉成金属丝。
+pl: Ciągliwość ¦ Jak łatwo materiał można rozciągnąć w cienki drut. ¦  ¦ Miedź ma dobrą ciągliwość, więc można z niej robić drut.
+ur: لچک پذیری / تار بننے کی صلاحیت (Ductility) ¦ کوئی مواد کتنی آسانی سے کھینچ کر پتلی تار میں بنایا جا سکتا ہے۔ ¦  ¦ تانبے میں ڈکٹیلٹی اچھی ہے، اس لیے اس سے تار بن سکتی ہے۔
+ar: المطيلية (Ductility) ¦ مدى سهولة سحب المادة لتصبح سلكًا رفيعًا. ¦  ¦ للنحاس مطيلية جيدة، لذلك يمكن تحويله إلى سلك.
+uk: Пластичність (ductility, тягучість) ¦ Наскільки легко матеріал можна витягнути в тонкий дріт. ¦  ¦ Мідь має добру тягучість, тому з неї можна робити дріт.
+## Design & Manufacture|Elasticity
+zh: 弹性 ¦ 材料被拉伸或推压后恢复原来形状的能力。 ¦ 日常英语中：某样东西有多有弹性、有多容易拉伸。 ¦ 弹簧的弹性很高。
+pl: Sprężystość ¦ Zdolność materiału do powrotu do pierwotnego kształtu po rozciągnięciu lub ściśnięciu. ¦ W zwykłym angielskim: jak bardzo coś jest rozciągliwe. ¦ Sprężyna ma wysoką sprężystość.
+ur: لچک (Elasticity) ¦ مواد کی یہ صلاحیت کہ کھینچنے یا دبانے کے بعد اپنی پہلی شکل پر واپس آ جائے۔ ¦ عام انگریزی میں: کوئی چیز کتنی لچکدار ہے۔ ¦ اسپرنگ کی لچک زیادہ ہوتی ہے۔
+ar: المرونة (Elasticity) ¦ قدرة المادة على العودة إلى شكلها الأول بعد شدّها أو دفعها. ¦ في الإنجليزية اليومية: مدى قابلية شيء للتمدد. ¦ للنابض مرونة عالية.
+uk: Пружність ¦ Здатність матеріалу повертатися до первісної форми після розтягування чи стискання. ¦ У звичайній англійській: наскільки щось розтяжне. ¦ Пружина має високу пружність.
+## Design & Manufacture|Ergonomics
+zh: 人体工程学（人机工程学） ¦ 设计产品使其适合人体，让人感到舒适和安全。 ¦ 日常英语中：不是常用词，读作“er-go-nom-ics（额-够-诺米-克斯）”。 ¦ 带弧形的手柄符合人体工程学。
+pl: Ergonomia ¦ Projektowanie produktów dopasowanych do ciała człowieka, aby były wygodne i bezpieczne. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „er-go-nom-iks”. ¦ Uchwyt o zakrzywionym kształcie to dobra ergonomia.
+ur: ارگونومکس (Ergonomics) ¦ پروڈکٹس کو انسانی جسم کے مطابق ڈیزائن کرنا تاکہ وہ آرام دہ اور محفوظ ہوں۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "ار-گو-نوم-کس" پڑھا جاتا ہے۔ ¦ خمدار شکل کا دستہ اچھی ارگونومکس ہے۔
+ar: بيئة العمل والتصميم الملائم للإنسان (Ergonomics) ¦ تصميم المنتجات لتناسب جسم الإنسان فتكون مريحة وآمنة. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «إر-غو-نوم-يكس». ¦ المقبض ذو الشكل المنحني مثال جيد على الراحة الجسدية (ergonomics).
+uk: Ергономіка ¦ Проєктування виробів так, щоб вони пасували людському тілу, були зручними й безпечними. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «ер-го-но-мікс». ¦ Ручка вигнутої форми — це хороша ергономіка.
+## Design & Manufacture|Extrusion moulding
+zh: 挤出成型 ¦ 把软的塑料或金属推过一个有形状的孔（模口）来制作长条形状的方法。 ¦ 日常英语中：不是常用词。 ¦ 塑料管是用挤出成型制作的。
+pl: Wytłaczanie ¦ Sposób wytwarzania długich kształtów przez przepychanie miękkiego tworzywa lub metalu przez otwór o określonym kształcie (ciągadło). ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Plastikowe rury są wytwarzane przez wytłaczanie.
+ur: ایکسٹروژن مولڈنگ (Extrusion moulding) ¦ لمبی شکلیں بنانے کا طریقہ جس میں نرم پلاسٹک یا دھات کو شکل والے سوراخ (ڈائی) سے دھکیلا جاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ پلاسٹک کے پائپ ایکسٹروژن مولڈنگ سے بنتے ہیں۔
+ar: القولبة بالبثق (Extrusion moulding) ¦ طريقة لصنع أشكال طويلة بدفع بلاستيك أو معدن لين عبر فتحة مشكّلة (قالب سحب). ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ تُصنع الأنابيب البلاستيكية بالقولبة بالبثق.
+uk: Екструзійне формування ¦ Спосіб виготовлення довгих профілів проштовхуванням м'якого пластику чи металу крізь отвір певної форми (фільєру). ¦ У звичайній англійській: це не повсякденне слово. ¦ Пластикові труби виготовляють екструзією.
+## Design & Manufacture|Fixture
+zh: 夹具（固定装置） ¦ 在加工零件时把工件固定在位置上的工具。 ¦ 日常英语中：建筑物里固定的东西，例如灯具。 ¦ 夹具在钻孔时固定住板材。
+pl: Przyrząd mocujący (fixture) ¦ Narzędzie, które utrzymuje obrabiany element w odpowiednim położeniu podczas jego wykonywania. ¦ W zwykłym angielskim: coś na stałe zamontowanego w budynku, na przykład oprawa oświetleniowa. ¦ Przyrząd mocujący trzyma płytę podczas wiercenia.
+ur: فکسچر (Fixture) ¦ ایک اوزار جو بناتے وقت ورک پیس کو اپنی جگہ پر پکڑے رکھتا ہے۔ ¦ عام انگریزی میں: عمارت میں لگی ہوئی کوئی چیز، جیسے روشنی کا فکسچر۔ ¦ فکسچر پلیٹ کو ڈرل کرتے وقت پکڑے رکھتا ہے۔
+ar: أداة التثبيت (Fixture) ¦ أداة تُمسك قطعة الشغل في مكانها أثناء تصنيعها. ¦ في الإنجليزية اليومية: شيء مثبّت في مبنى، مثل وحدة إضاءة. ¦ تمسك أداة التثبيت اللوح أثناء ثقبه.
+uk: Пристосування (fixture) ¦ Інструмент, що тримає заготовку на місці під час її обробки. ¦ У звичайній англійській: щось, закріплене в будівлі, наприклад світильник. ¦ Пристосування тримає пластину під час свердління.
+## Design & Manufacture|Form
+zh: 形态（造型） ¦ 产品的整体形状和结构。 ¦ 日常英语中：需要填写的表格，或者学校的年级。 ¦ 这把椅子的形态是圆形的。
+pl: Forma ¦ Ogólny kształt i budowa produktu. ¦ W zwykłym angielskim: formularz do wypełnienia albo klasa w szkole. ¦ Forma krzesła jest okrągła.
+ur: فارم / شکل (Form) ¦ کسی پروڈکٹ کی مجموعی شکل اور ساخت۔ ¦ عام انگریزی میں: بھرنے کا فارم، یا اسکول کی جماعت۔ ¦ کرسی کی شکل (form) گول ہے۔
+ar: الشكل (Form) ¦ الشكل العام وبنية المنتج. ¦ في الإنجليزية اليومية: استمارة تملؤها، أو صف دراسي. ¦ شكل الكرسي مستدير.
+uk: Форма ¦ Загальна форма й будова виробу. ¦ У звичайній англійській: бланк для заповнення або клас у школі. ¦ Форма стільця кругла.
+## Design & Manufacture|Function
+zh: 功能 ¦ 产品是用来做什么的，它起什么作用。 ¦ 日常英语中：用途，或者一场聚会。 ¦ 水壶的功能是烧水。
+pl: Funkcja ¦ Do czego służy produkt i co robi. ¦ W zwykłym angielskim: cel albo przyjęcie, impreza. ¦ Funkcją czajnika jest gotowanie wody.
+ur: فنکشن / کام (Function) ¦ کوئی پروڈکٹ کس کام کے لیے ہے اور کیا کرتا ہے۔ ¦ عام انگریزی میں: مقصد، یا کوئی تقریب۔ ¦ کیتلی کا کام (function) پانی ابالنا ہے۔
+ar: الوظيفة (Function) ¦ ما الغرض من المنتج وماذا يفعل. ¦ في الإنجليزية اليومية: غرض، أو حفلة. ¦ وظيفة الغلاية هي غلي الماء.
+uk: Функція ¦ Для чого призначений виріб і що він робить. ¦ У звичайній англійській: мета або вечірка, захід. ¦ Функція чайника — кип'ятити воду.
+## Design & Manufacture|Gantt chart
+zh: 甘特图 ¦ 一种条形图，在时间线上显示各项任务以及它们何时进行。 ¦ 日常英语中：不是常用词，读作“gant（甘特）”。 ¦ 甘特图显示什么时候切割、钻孔和上漆。
+pl: Wykres Gantta ¦ Wykres słupkowy pokazujący zadania i to, kiedy się odbywają, na osi czasu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. Czyta się „gant”. ¦ Wykres Gantta pokazuje, kiedy ciąć, wiercić i malować.
+ur: گینٹ چارٹ (Gantt chart) ¦ بار چارٹ جو ٹائم لائن پر کام اور ان کا وقت دکھاتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ اسے "گینٹ" پڑھا جاتا ہے۔ ¦ گینٹ چارٹ دکھاتا ہے کہ کب کاٹنا، ڈرل کرنا اور رنگ کرنا ہے۔
+ar: مخطط غانت (Gantt chart) ¦ مخطط شريطي يُظهر المهام ووقت حدوثها على خط زمني. ¦ في الإنجليزية اليومية: ليست كلمة يومية. تُنطق «غانت». ¦ يُظهر مخطط غانت متى نقطع ونثقب ونطلي.
+uk: Діаграма Ганта ¦ Стовпчаста діаграма, що показує завдання й коли вони виконуються, на шкалі часу. ¦ У звичайній англійській: це не повсякденне слово. Вимовляється «гант». ¦ Діаграма Ганта показує, коли різати, свердлити й фарбувати.
+## Design & Manufacture|Hardness
+zh: 硬度 ¦ 材料抵抗划痕和凹痕的能力。 ¦ 日常英语中：hard 的意思是困难。 ¦ 钢的硬度比铝高。
+pl: Twardość ¦ Jak dobrze materiał opiera się zarysowaniom i wgnieceniom. ¦ W zwykłym angielskim: „hard” oznacza też trudny. ¦ Stal ma większą twardość niż aluminium.
+ur: سختی (Hardness) ¦ کوئی مواد خراشوں اور گڑھوں کا کتنا مقابلہ کرتا ہے۔ ¦ عام انگریزی میں: hard کا مطلب مشکل بھی ہے۔ ¦ اسٹیل کی سختی ایلومینیم سے زیادہ ہے۔
+ar: الصلادة (Hardness) ¦ مدى مقاومة المادة للخدوش والانبعاجات. ¦ في الإنجليزية اليومية: «hard» تعني صعبًا أيضًا. ¦ للفولاذ صلادة أعلى من الألمنيوم.
+uk: Твердість ¦ Наскільки добре матеріал опирається подряпинам і вм'ятинам. ¦ У звичайній англійській: hard означає також важкий, складний. ¦ Сталь має більшу твердість, ніж алюміній.
+## Design & Manufacture|Injection moulding
+zh: 注塑成型 ¦ 制作塑料零件的方法。熔化的塑料在高压下被推入钢模具。 ¦ 日常英语中：injection 是医用的针头注射。 ¦ 乐高积木是用注塑成型制成的。
+pl: Formowanie wtryskowe ¦ Sposób wytwarzania plastikowych części. Stopione tworzywo jest wtłaczane pod wysokim ciśnieniem do stalowej formy. ¦ W zwykłym angielskim: „injection” to zastrzyk igłą medyczną. ¦ Klocki LEGO są wytwarzane przez formowanie wtryskowe.
+ur: انجیکشن مولڈنگ (Injection moulding) ¦ پلاسٹک کے پرزے بنانے کا طریقہ۔ پگھلے ہوئے پلاسٹک کو زیادہ دباؤ سے فولادی سانچے میں دھکیلا جاتا ہے۔ ¦ عام انگریزی میں: injection کا مطلب طبی سوئی سے ٹیکہ ہے۔ ¦ لیگو کی اینٹیں انجیکشن مولڈنگ سے بنتی ہیں۔
+ar: القولبة بالحقن (Injection moulding) ¦ طريقة لصنع قطع بلاستيكية. يُدفع البلاستيك المصهور بضغط عالٍ إلى قالب فولاذي. ¦ في الإنجليزية اليومية: «injection» هي حقنة بإبرة طبية. ¦ تُصنع مكعبات ليغو بالقولبة بالحقن.
+uk: Лиття під тиском (injection moulding) ¦ Спосіб виготовлення пластикових деталей. Розплавлений пластик під високим тиском вдавлюють у сталеву форму. ¦ У звичайній англійській: injection — медичний укол голкою. ¦ Цеглинки LEGO виготовляють литтям під тиском.
+## Design & Manufacture|Intellectual property (IP)
+zh: 知识产权（IP） ¦ 对一个想法或设计的法律保护，例如专利、注册外观设计、商标或版权。 ¦ 日常英语中：property 的意思是你拥有的东西（财产）。 ¦ 知识产权可以防止其他公司抄袭这个设计。
+pl: Własność intelektualna (IP) ¦ Ochrona prawna pomysłu lub projektu, na przykład patent, zarejestrowany wzór, znak towarowy lub prawo autorskie. ¦ W zwykłym angielskim: „property” to coś, co posiadasz (własność). ¦ Własność intelektualna powstrzymuje inne firmy przed kopiowaniem projektu.
+ur: دانشورانہ املاک (Intellectual property / IP) ¦ کسی خیال یا ڈیزائن کی قانونی حفاظت، جیسے پیٹنٹ، رجسٹرڈ ڈیزائن، ٹریڈ مارک یا کاپی رائٹ۔ ¦ عام انگریزی میں: property کا مطلب وہ چیز ہے جس کے آپ مالک ہوں۔ ¦ IP دوسری کمپنیوں کو ڈیزائن کی نقل کرنے سے روکتی ہے۔
+ar: الملكية الفكرية (IP) ¦ حماية قانونية لفكرة أو تصميم، مثل براءة الاختراع أو التصميم المسجّل أو العلامة التجارية أو حقوق النشر. ¦ في الإنجليزية اليومية: «property» تعني شيئًا تملكه. ¦ تمنع الملكية الفكرية الشركات الأخرى من نسخ التصميم.
+uk: Інтелектуальна власність (IP) ¦ Правовий захист ідеї чи дизайну, наприклад патент, зареєстрований дизайн, торгова марка або авторське право. ¦ У звичайній англійській: property означає те, чим ви володієте. ¦ IP не дозволяє іншим компаніям копіювати дизайн.
+## Design & Manufacture|Investment casting
+zh: 熔模铸造（失蜡铸造） ¦ 制作精细金属零件的方法。蜡型外面包上陶瓷，把蜡熔化流出，再把金属倒进去。 ¦ 日常英语中：investment 的意思是把钱投到某样东西上（投资）。 ¦ 首饰可以用熔模铸造制作。
+pl: Odlewanie precyzyjne (metodą traconego wosku) ¦ Sposób wytwarzania szczegółowych części metalowych. Woskowy kształt pokrywa się ceramiką, wosk wytapia się, a następnie wlewa metal. ¦ W zwykłym angielskim: „investment” to inwestycja, wkładanie pieniędzy w coś. ¦ Biżuterię można wytwarzać odlewaniem precyzyjnym.
+ur: انویسٹمنٹ کاسٹنگ (Investment casting) ¦ باریک تفصیل والے دھاتی پرزے بنانے کا طریقہ۔ موم کی شکل پر سرامک چڑھایا جاتا ہے، موم پگھلا کر نکالا جاتا ہے، پھر دھات ڈالی جاتی ہے۔ ¦ عام انگریزی میں: investment کا مطلب کسی چیز میں پیسہ لگانا ہے۔ ¦ زیورات انویسٹمنٹ کاسٹنگ سے بنائے جا سکتے ہیں۔
+ar: السباكة بالشمع المفقود (Investment casting) ¦ طريقة لصنع قطع معدنية دقيقة التفاصيل. يُغطّى شكل شمعي بالسيراميك، ثم يُذاب الشمع ويُصبّ المعدن. ¦ في الإنجليزية اليومية: «investment» تعني وضع المال في شيء ما (استثمار). ¦ يمكن صنع المجوهرات بالسباكة بالشمع المفقود.
+uk: Лиття за виплавлюваними моделями ¦ Спосіб виготовлення детальних металевих деталей. Воскову форму вкривають керамікою, віск витоплюють, потім заливають метал. ¦ У звичайній англійській: investment — вкладення грошей у щось (інвестиція). ¦ Ювелірні вироби можна виготовляти литтям за виплавлюваними моделями.
+## Design & Manufacture|Jig
+zh: 导向夹具（钻模） ¦ 引导切削工具或固定零件的工具，使每个零件都做得一样。 ¦ 日常英语中：不是常用词。 ¦ 钻孔夹具让每次孔都钻在同一个位置。
+pl: Przyrząd prowadzący (jig) ¦ Narzędzie, które prowadzi narzędzie tnące lub trzyma części tak, aby każda część była wykonana tak samo. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Przyrząd wiertarski sprawia, że otwory są za każdym razem w tym samym miejscu.
+ur: جگ (Jig) ¦ ایک اوزار جو کاٹنے والے اوزار کی رہنمائی کرتا ہے یا پرزوں کو پکڑتا ہے تاکہ ہر پرزہ ایک جیسا بنے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ ڈرلنگ جگ ہر بار سوراخ ایک ہی جگہ پر بناتا ہے۔
+ar: القالب الموجّه (Jig) ¦ أداة توجّه أداة القطع أو تمسك القطع بحيث تُصنع كل قطعة بالشكل نفسه. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يجعل قالب الثقب الفتحات في المكان نفسه كل مرة.
+uk: Кондуктор (jig) ¦ Пристосування, що спрямовує ріжучий інструмент або тримає деталі, щоб кожна деталь була виготовлена однаково. ¦ У звичайній англійській: це не повсякденне слово. ¦ Свердлильний кондуктор робить отвори щоразу в тому самому місці.
+## Design & Manufacture|Malleability
+zh: 可锻性（展性） ¦ 材料被锤打或轧制成形而不开裂的难易程度。 ¦ 日常英语中：不是常用词。 ¦ 金的可锻性很高。
+pl: Kowalność ¦ Jak łatwo materiał można kuć młotkiem lub walcować bez pękania. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Złoto ma wysoką kowalność.
+ur: ٹھوکنے کی لچک (Malleability) ¦ کوئی مواد کتنی آسانی سے ہتھوڑے سے ٹھوک کر یا بیل کر بغیر ٹوٹے شکل میں ڈھالا جا سکتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ سونے کی ملیبلٹی زیادہ ہے۔
+ar: القابلية للطرق (Malleability) ¦ مدى سهولة طرق المادة أو درفلتها لتتشكل دون أن تتشقق. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ للذهب قابلية عالية للطرق.
+uk: Ковкість ¦ Наскільки легко матеріал можна кувати молотом або прокатувати, не тріскаючи. ¦ У звичайній англійській: це не повсякденне слово. ¦ Золото має високу ковкість.
+## Design & Manufacture|Mock-up
+zh: 实体模型（样机） ¦ 全尺寸的模型，通常用卡纸或泡沫制作，用来测试尺寸和形状。 ¦ 日常英语中：不是常用词。 ¦ 用卡纸做的椅子模型可以显示它是否舒适。
+pl: Makieta (w skali 1:1) ¦ Model w pełnej wielkości, często z kartonu lub pianki, służący do sprawdzenia rozmiaru i kształtu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Kartonowa makieta krzesła pokazuje, czy jest wygodne.
+ur: ماک اپ (Mock-up) ¦ پورے سائز کا ماڈل، اکثر گتے یا فوم سے بنا، جو سائز اور شکل کی جانچ کے لیے استعمال ہوتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ کرسی کا گتے کا ماک اپ دکھاتا ہے کہ وہ آرام دہ ہے یا نہیں۔
+ar: النموذج الواقعي (Mock-up) ¦ نموذج بالحجم الكامل، غالبًا من الكرتون أو الفوم، يُستخدم لاختبار الحجم والشكل. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر نموذج الكرتون للكرسي ما إذا كانت مريحة.
+uk: Макет (у натуральну величину, mock-up) ¦ Модель повного розміру, часто з картону чи піни, для перевірки розміру й форми. ¦ У звичайній англійській: це не повсякденне слово. ¦ Картонний макет стільця показує, чи зручний він.
+## Design & Manufacture|Model
+zh: 模型 ¦ 设计的三维复制品，数字的或实物的，用来测试和展示想法。 ¦ 日常英语中：时装模特，或者小的玩具复制品。 ¦ 手机的泡沫模型显示了它的大小。
+pl: Model ¦ Trójwymiarowa kopia projektu, cyfrowa lub fizyczna, służąca do sprawdzania i pokazywania pomysłów. ¦ W zwykłym angielskim: modelka/model mody albo mała zabawkowa kopia. ¦ Piankowy model telefonu pokazuje jego rozmiar.
+ur: ماڈل (Model) ¦ ڈیزائن کی تین ابعادی نقل، ڈیجیٹل یا حقیقی، جو خیالات کو پرکھنے اور دکھانے کے لیے استعمال ہوتی ہے۔ ¦ عام انگریزی میں: فیشن ماڈل، یا کھلونے کی چھوٹی نقل۔ ¦ فون کا فوم ماڈل اس کا سائز دکھاتا ہے۔
+ar: النموذج (Model) ¦ نسخة ثلاثية الأبعاد من التصميم، رقمية أو مادية، تُستخدم لاختبار الأفكار وعرضها. ¦ في الإنجليزية اليومية: عارضة أزياء، أو نسخة صغيرة لعبة. ¦ يُظهر نموذج الفوم للهاتف حجمه.
+uk: Модель ¦ Тривимірна копія дизайну, цифрова або фізична, для перевірки та демонстрації ідей. ¦ У звичайній англійській: манекенниця чи манекенник, або маленька іграшкова копія. ¦ Пінопластова модель телефона показує його розмір.
+## Design & Manufacture|Over-moulding
+zh: 包覆成型 ¦ 把软塑料模塑在硬塑料零件外面，例如手柄上的橡胶握把。 ¦ 日常英语中：over 的意思是在……上面。 ¦ 牙刷有包覆成型的握柄。
+pl: Wtrysk dwukomponentowy (overmolding) ¦ Formowanie miękkiego tworzywa na twardej plastikowej części, na przykład gumowy uchwyt na rączce. ¦ W zwykłym angielskim: „over” oznacza nad, na. ¦ Szczoteczka do zębów ma uchwyt wykonany metodą overmoldingu.
+ur: اوور مولڈنگ (Over-moulding) ¦ سخت پلاسٹک کے پرزے پر نرم پلاسٹک ڈھالنا، جیسے دستے پر ربڑ کی گرفت۔ ¦ عام انگریزی میں: over کا مطلب اوپر ہے۔ ¦ ٹوتھ برش پر اوور مولڈ گرفت ہوتی ہے۔
+ar: القولبة فوق قطعة (Over-moulding) ¦ قولبة بلاستيك لين فوق قطعة بلاستيكية صلبة، مثل قبضة مطاطية على مقبض. ¦ في الإنجليزية اليومية: «over» تعني فوق. ¦ لفرشاة الأسنان قبضة مقولبة فوق القطعة.
+uk: Накладне формування (over-moulding) ¦ Формування м'якого пластику поверх твердої пластикової деталі, наприклад гумова накладка на ручці. ¦ У звичайній англійській: over означає над, зверху. ¦ Зубна щітка має ручку з накладним формуванням.
+## Design & Manufacture|Patent
+zh: 专利 ¦ 一种法律权利，在若干年内禁止其他人制造或销售你的新发明。 ¦ 日常英语中：patent 也可以表示明显的，或者漆皮（亮面皮革）。 ¦ 这位发明家拥有这种新锁的专利。
+pl: Patent ¦ Prawo, które na pewną liczbę lat zabrania innym wytwarzania lub sprzedawania twojego nowego wynalazku. ¦ W zwykłym angielskim: „patent” może znaczyć oczywisty albo lakierowana skóra. ¦ Wynalazca ma patent na nowy zamek.
+ur: پیٹنٹ (Patent) ¦ ایک قانونی حق جو کئی سالوں تک دوسروں کو آپ کی نئی ایجاد بنانے یا بیچنے سے روکتا ہے۔ ¦ عام انگریزی میں: patent کا مطلب واضح، یا چمکدار چمڑا بھی ہو سکتا ہے۔ ¦ موجد کے پاس نئے تالے کا پیٹنٹ ہے۔
+ar: براءة الاختراع (Patent) ¦ حق قانوني يمنع الآخرين من صنع اختراعك الجديد أو بيعه لعدد من السنوات. ¦ في الإنجليزية اليومية: قد تعني «patent» واضحًا، أو جلدًا لامعًا. ¦ يملك المخترع براءة اختراع للقفل الجديد.
+uk: Патент ¦ Юридичне право, що забороняє іншим виготовляти чи продавати ваш новий винахід протягом кількох років. ¦ У звичайній англійській: patent може означати очевидний або лакова шкіра. ¦ Винахідник має патент на новий замок.
+## Design & Manufacture|Physiology
+zh: 生理学 ¦ 人体在使用产品时是如何工作的，例如肌肉力量和疲劳。 ¦ 日常英语中：不是常用词。 ¦ 生理学显示，人推重的杠杆时会感到疲劳。
+pl: Fizjologia ¦ Jak działa ciało człowieka, na przykład siła mięśni i zmęczenie, gdy używa produktu. ¦ W zwykłym angielskim: nie jest to słowo codzienne. ¦ Fizjologia pokazuje, że ludzie męczą się, gdy pchają ciężką dźwignię.
+ur: فزیالوجی (Physiology) ¦ انسانی جسم کیسے کام کرتا ہے، جیسے پٹھوں کی طاقت اور تھکن، جب وہ کوئی پروڈکٹ استعمال کرتا ہے۔ ¦ عام انگریزی میں: یہ روزمرہ کا لفظ نہیں ہے۔ ¦ فزیالوجی بتاتی ہے کہ بھاری لیور کو دھکیلنے سے لوگ تھک جاتے ہیں۔
+ar: علم وظائف الأعضاء (Physiology) ¦ كيف يعمل جسم الإنسان، مثل قوة العضلات والتعب، عند استخدام منتج. ¦ في الإنجليزية اليومية: ليست كلمة يومية. ¦ يُظهر علم وظائف الأعضاء أن الناس يتعبون عند دفع رافعة ثقيلة.
+uk: Фізіологія ¦ Як працює людське тіло, наприклад сила м'язів і втома, коли воно користується виробом. ¦ У звичайній англійській: це не повсякденне слово. ¦ Фізіологія показує, що люди втомлюються, коли штовхають важкий важіль.

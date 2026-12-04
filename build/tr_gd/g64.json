@@ -1,0 +1,191 @@
+[
+ {
+  "k": "Practical Woodworking|G clamp",
+  "gd": {
+   "t": "Clamp G (G clamp)",
+   "s": "Clamp ann an cumadh na litreach G. Bidh sgriubha ann an gàirdean a’ teannachadh gus am fiodh a chumail daingeann.",
+   "e": "",
+   "x": "Cleachd clamp G gus an co-cheangal glaiste a chumail fhad ’s a tha an glaodh a’ tioradh."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Band clamp",
+  "gd": {
+   "t": "Clamp bann (band clamp)",
+   "s": "Strap a thèid timcheall rud agus a theannaichear gus na pàirtean a tharraing còmhla, airson frèamaichean a ghlaodhadh nuair nach cùm clamps àbhaisteach iad.",
+   "e": "",
+   "x": "Tha clamp bann a’ cumail ceithir taobhan frèam dealbh còmhla."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Knifing and notching",
+  "gd": {
+   "t": "Sgian-comharrachaidh is eag (knifing and notching)",
+   "s": "A’ comharrachadh loidhne gheàrraidh le sgian-comharrachaidh an àite peansail, agus an uairsin eag bheag V a ghearradh air taobh na sgudail gus am bi an sàbh a’ tòiseachadh dìreach air an loidhne.",
+   "e": "",
+   "x": "Chomharraich e loidhne an ghualainn leis an sgian agus ghearr e eag mus do shàbh e an tenon."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Squareness",
+  "gd": {
+   "t": "Ceàrnachd (squareness)",
+   "s": "Cho dìreach ’s a tha dà oir no uachdar a’ dèanamh fìor cheart-cheàrn (90°). Thèid a sgrùdadh le ceàrnag-dheuchainn.",
+   "e": "",
+   "x": "Sgrùd i ceàrnachd an ceann le ceàrnag-dheuchainn."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Granny's tooth",
+  "gd": {
+   "t": "Fiacail na seanmhar (granny's tooth)",
+   "s": "Locair-làimhe le lann bheag a’ nochdadh fon bhodhaig. Bidh e a’ dèanamh bonn slotan còmhnard agus air doimhneachd cheart.",
+   "e": "",
+   "x": "Cleachd e gus bonn an t-slota a dhèanamh còmhnard."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Turning blank",
+  "gd": {
+   "t": "Blank cuairteachaidh (turning blank)",
+   "s": "Pìos fiodha air a ghearradh agus ullachadh, gu tric ceàrnagach, deiseil airson a chur air an lathe agus a thionndadh cruinn.",
+   "e": "",
+   "x": "Plèan na h-oiribh far a’ bhlank mus tèid e air an lathe."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Twist drill bit",
+  "gd": {
+   "t": "Bit drile toinnte (twist drill bit)",
+   "s": "Bit drile le grooves cuairteagach a bheir an sgudal a-mach às an toll. Thèid a chleachdadh gus tuill chruinn a dhèanamh ann am meatailt, fiodh is plastaig.",
+   "e": "",
+   "x": "Bidh bit drile toinnte a’ dèanamh an tuill airson an sgriubha."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Tee halving joint",
+  "gd": {
+   "t": "Co-cheangal letheach T (tee halving joint)",
+   "s": "Co-cheangal far a bheil aon phìos a’ crìochnachadh ann am meadhan pìos eile. Thèid leth tiugh gach pìos a ghearradh air falbh gus am bi iad còmhnard.",
+   "e": "",
+   "x": "Tha co-cheangal letheach T a’ ceangal an rèile ri meadhan na cois."
+  }
+ },
+ {
+  "k": "Practical Woodworking|Corner halving joint",
+  "gd": {
+   "t": "Co-cheangal letheach oisein (corner halving joint)",
+   "s": "Co-cheangal far a bheil dà phìos a’ coinneachadh aig oisean. Thèid leth tiugh gach pìos a ghearradh air falbh gus am bi na cinn còmhnard agus a’ dèanamh L.",
+   "e": "",
+   "x": "Tha an co-cheangal letheach oisein a’ ceangal dà rèile àrd an fhrèam."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Machine vice",
+  "gd": {
+   "t": "Vice-inneal (machine vice)",
+   "s": "Vice làidir air a bholtadh ri bòrd inneal mar inneal-milleadh no drile-cuilbh. Cumaidh e an obair gu daingeann fhad ’s a thèid a gearradh no a drileadh.",
+   "e": "",
+   "x": "Cuir am bàr san vice-inneal mus drilich thu."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Through hole",
+  "gd": {
+   "t": "Toll tro-chèile (through hole)",
+   "s": "Toll a tha a’ dol tron stuth gu lèir, gus am faicear troimhe. Mu choinneamh toll dall.",
+   "e": "",
+   "x": "Leigidh toll tro-chèile am boilt a dhol tron phlàta."
+  }
+ },
+ {
+  "k": "Practical Metalworking|Twist drill bit",
+  "gd": {
+   "t": "Bit drile toinnte (twist drill bit)",
+   "s": "Bit drile le grooves cuairteagach a bheir an sgudal a-mach às an toll. Thèid a chleachdadh gus tuill chruinn a dhèanamh ann am meatailt, fiodh is plastaig.",
+   "e": "",
+   "x": "Bidh bit drile toinnte a’ dèanamh an tuill airson an sgriubha."
+  }
+ },
+ {
+  "k": "Engineering Science|Pitch circle diameter",
+  "gd": {
+   "t": "Trast-thomhas cearcall pitch (pitch circle diameter)",
+   "s": "Trast-thomhas a’ chearcaill smaoineachail a tha a’ dol tron phoit far a bheil fiaclan dà ghèar a’ suathadh. Thèid a chleachdadh gus meud ghèaran agus an astar eadar na meadhanan obrachadh a-mach.",
+   "e": "",
+   "x": "Bidh dà ghèar a’ glasadh mar bu chòir nuair a bhios na cearcaill pitch aca a’ suathadh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Blueprint",
+  "gd": {
+   "t": "Dealbh-plana gorm (blueprint)",
+   "s": "Lethbhreac traidiseanta de dhealbh teicneòlach, loidhnichean geala air pàipear gorm. An-diugh tha am facal cuideachd air seata sam bith de dhealbhan obrach.",
+   "e": "",
+   "x": "Dh’obraich an togalaiche bhon dealbh-plana airson an leudachaidh."
+  }
+ },
+ {
+  "k": "Graphic Communication|Ray tracing",
+  "gd": {
+   "t": "Lorg-ghathan (ray tracing)",
+   "s": "Dòigh reandaraidh far am bi coimpiutair a’ leantainn slighe gathan solais bhon chamara gu nithean is stòran solais, gus faileasan, sgàilean is trìd-shoilleireachd fhìor a dhèanamh.",
+   "e": "",
+   "x": "Tha lorg-ghathan a’ dèanamh gum bi an gloinne a’ coimhead trìd-shoilleir le fìor fhaileasan."
+  }
+ },
+ {
+  "k": "Graphic Communication|Projection line",
+  "gd": {
+   "t": "Loidhne ro-tharraing (projection line)",
+   "s": "Loidhne chaol a tha a’ ceangal puing air aon sealladh ris an aon phuing air sealladh eile ann an dealbh orthographic, gus am bi na seallaidhean air an loidhnigeadh.",
+   "e": "",
+   "x": "Tha loidhnichean ro-tharraing a’ ceangal an t-sealladh aghaidh ris a’ phlana."
+  }
+ },
+ {
+  "k": "Graphic Communication|Engineering drawing",
+  "gd": {
+   "t": "Dealbh einnseanaireachd (engineering drawing)",
+   "s": "Dealbh teicneòlach anns a bheil a h-uile rud a tha a dhìth gus pàirt a dhèanamh: seallaidhean, tomhasan, fulangachd agus nòtaichean, air an tarraing a rèir ìrean aontaichte.",
+   "e": "",
+   "x": "Tha an dealbh einnseanaireachd a’ sealltainn trast-thomhas an tuill agus a fhulangachd."
+  }
+ },
+ {
+  "k": "Graphic Communication|Dimension",
+  "gd": {
+   "t": "Tomhas (dimension)",
+   "s": "Meud a tha air a shealltainn air dealbh, leithid fad, leud, àirde, trast-thomhas no ceàrn, air a sgrìobhadh mar àireamh le loidhnichean tomhais.",
+   "e": "",
+   "x": "Tha an tomhas a’ sealltainn gu bheil am plàta 80 mm a dh’fhaid."
+  }
+ },
+ {
+  "k": "Graphic Communication|BSI (British Standards Institute)",
+  "gd": {
+   "t": "BSI (Institiud Ìrean Bhreatainn)",
+   "s": "An buidheann Breatannach a tha a’ foillseachadh ìrean (riaghailtean aontaichte) airson toraidhean is dealbhan, mar BS 8888 airson dealbhan teicneòlach, gus am bi a h-uile duine a’ tarraing is a’ dèanamh san aon dòigh.",
+   "e": "",
+   "x": "Tha an dealbh a’ leantainn ìre BSI airson seòrsaichean loidhne agus tomhasan."
+  }
+ },
+ {
+  "k": "Graphic Communication|Architecture",
+  "gd": {
+   "t": "Ailtireachd (architecture)",
+   "s": "Ealain agus saidheans dealbhadh thaighean agus nan àiteachan timcheall orra. Bidh ailtirean a’ tarraing planaichean, àrdachaidhean agus modailean gus na dealbhan aca a shealltainn.",
+   "e": "",
+   "x": "Tharraing oileanach ailtireachd planaichean làir an leabharlainn."
+  }
+ },
+ {
+  "k": "Graphic Communication|CAD modelling",
+  "gd": {
+   "t": "Modailearachd CAD (CAD modelling)",
+   "s": "A’ cleachdadh bathar-bog dealbhaidh le cuideachadh coimpiutair gus modail 3D a thogail, mar as trice le bhith a’ tarraing sgeidse 2D agus a’ cur ri feartan leithid extrusion.",
+   "e": "",
+   "x": "Ann am modailearachd CAD, bidh thu a’ extrude an sgeidse gus bloc a dhèanamh."
+  }
+ }
+]
