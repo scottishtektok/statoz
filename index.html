@@ -11341,10 +11341,10 @@ renderAll();
 <script>
 /* Flash Cards label in the chosen language (Review-approved labels, 5 Dec 2026). English keeps the two-line "Flash Cards". */
 (function(){
-  var L={gd:'Cairtean-cuimhne','zh-CN':'闪卡',pl:'Fiszki',ar:'بطاقات تعليمية',ur:'فلیش کارڈز',uk:'Картки',es:'Tarjetas',ru:'Карточки',pa:'ਫਲੈਸ਼ਕਾਰਡ',fr:'Cartes',it:'Flashcard'};
+  var L={gd:'Cairtean-cuimhne','zh-CN':'闪卡',pl:'Fiszki',ar:'بطاقات تعليمية',ur:'فلیش کارڈز',uk:'Картки',es:'Tarjetas',ru:'Карточки',pa:'ਫਲੈਸ਼|ਕਾਰਡ',fr:'Cartes',it:'Flash|card'};
   var b=document.getElementById('tbCards'),sel=document.getElementById('language');if(!b||!sel)return;
   var l=b.querySelector('.tb-lbl');if(!l)return;var en=l.innerHTML;
-  function relabel(){var t=L[sel.value];if(t){/* two-word labels stack on two lines like English "Flash / Cards" */var m=t.match(/^(\S+?[-\s])(\S.*)$/);if(m){l.textContent='';l.appendChild(document.createTextNode(m[1].trim()));var br=document.createElement('br');br.className='tb-br';l.appendChild(br);l.appendChild(document.createTextNode(m[2]));}else l.textContent=t;l.classList.add('tb-lbl-tr');}else{l.innerHTML=en;l.classList.remove('tb-lbl-tr');}}
+  function relabel(){var t=L[sel.value];if(t){/* two-word labels, and compounds split at | (Flash|card), stack on two lines like English "Flash / Cards" */var m=t.match(/^(\S+?[-\s|])(\S.*)$/);if(m){l.textContent='';l.appendChild(document.createTextNode(m[1].replace('|','').trim()));var br=document.createElement('br');br.className='tb-br';l.appendChild(br);l.appendChild(document.createTextNode(m[2]));}else l.textContent=t;l.classList.add('tb-lbl-tr');}else{l.innerHTML=en;l.classList.remove('tb-lbl-tr');}}
   sel.addEventListener('change',relabel);relabel();
 })();
 </script>
