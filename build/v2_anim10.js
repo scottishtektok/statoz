@@ -109,7 +109,7 @@ G(['radial array'],function(){
  var cx=150,cy=120,R=50,o=ci(cx,cy,4,C.slate)+ci(cx,cy,R,'none',C.mut,1.2),i;
  for(i=0;i<6;i++){var a=-Math.PI/2+i*Math.PI/3;o+=A.appear(i,6,ci((cx+R*Math.cos(a)).toFixed(1),(cy+R*Math.sin(a)).toFixed(1),14,i?C.bl3:C.bl2,C.navy,2.4));}
  o+=lab(184,66,'original',C.slate,'start',12)+lab(232,116,'copies go round\na centre point',C.red,'start',12);
- return F('RADIAL ARRAY',o,'Radial array = copies placed in a circle round a centre','Like the bolt holes in a wheel');});
+ return F('RADIAL ARRAY',o,'Radial array = geometry or features repeated equally around a centre point','PCD (pitch circle diameter) = the diameter of the circle through the centres of the features');});
 
 // ---------- PCD: the pitch circle is a centre line (chain line) ----------
 G(['pcd'],function(){

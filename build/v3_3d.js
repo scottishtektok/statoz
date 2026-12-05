@@ -191,12 +191,18 @@ G(['Box array','Rectangular array'],function(){
 G(['Radial array'],function(){
  var p=iso(170,108,1.05),o,i;
  o=cyl(p,0,0,54,0,12,BLUE);
+ var ring='M'+circPts(0,0,36,60).map(function(q){var r=p(q[0],q[1],12);return r[0].toFixed(1)+','+r[1].toFixed(1);}).join('L')+'Z';
+ o+='<path d="'+ring+'" fill="none" stroke="'+C.red+'" stroke-width="1.6" stroke-dasharray="5 4"/>';
  var holes='';
  for(i=0;i<8;i++){var a=i*Math.PI/4-Math.PI/2,x=36*Math.cos(a),y=36*Math.sin(a);holes+=pg(P(circPts(x,y,7,24).map(function(q){return p(q[0],q[1],12);})),i===5?'#7f1d1d':'#334155',C.navy,2);}
- o+=holes;var c=p(0,0,12);o+=ci(c[0],c[1],3.5,C.red);
+ o+=holes;
+ var d1=p(36*Math.cos(3*Math.PI/4),36*Math.sin(3*Math.PI/4),12),d2=p(36*Math.cos(-Math.PI/4),36*Math.sin(-Math.PI/4),12);
+ o+='<line x1="'+d1[0].toFixed(1)+'" y1="'+d1[1].toFixed(1)+'" x2="'+d2[0].toFixed(1)+'" y2="'+d2[1].toFixed(1)+'" stroke="'+C.red+'" stroke-width="1.6" stroke-dasharray="5 4"/>';
+ var c=p(0,0,12);o+=ci(c[0],c[1],3.5,C.red);
  var f=p(36*Math.cos(3*Math.PI/4),36*Math.sin(3*Math.PI/4),12);o+=ar(62,70,f[0]-9,f[1]-3,C.slate,1.8)+lab(40,66,'original',C.slate,'middle',12);
- o+=lab(320,100,'copies go round',C.red,'middle',12)+lab(320,114,'a centre point',C.red,'middle',12);
- return F('RADIAL ARRAY',o,'Radial array = copies placed in a circle round a centre','Like the bolt holes in a wheel');});
+ o+=lab(322,78,'features repeated',C.red,'middle',12)+lab(322,92,'equally around',C.red,'middle',12)+lab(322,106,'a centre point',C.red,'middle',12);
+ o+=lab(322,130,'PCD = pitch circle',C.red,'middle',12)+lab(322,144,'diameter',C.red,'middle',12);
+ return F('RADIAL ARRAY',o,'Radial array = geometry or features repeated equally around a centre point','PCD (pitch circle diameter) = the diameter of the circle through the centres of the features');});
 // ===== mirror =====
 G(['Mirror','Mirror feature'],function(){
  var p=iso(200,128,0.95),o='',R=0.7071;
