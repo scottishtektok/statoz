@@ -700,7 +700,7 @@ window.shortsFor=function(r,code){
 
     <div class="search-row">
       <div class="search-wrap">
-        <input id="searchInput" type="search" placeholder="Search any English word or Chinese (中文) term…" autocomplete="off" aria-label="Instant vocabulary search">
+        <input id="searchInput" type="search" placeholder="Search a word or term…" autocomplete="off" aria-label="Instant vocabulary search">
         <button id="clearSearchBtn" class="clear-btn" type="button" aria-label="Clear search">✕</button>
       </div>
     </div>
@@ -10881,7 +10881,7 @@ function practiceFor(row) {
 async function renderAll() {
   const myToken = ++renderToken;
   const code = langEl.value;
-  searchEl.placeholder = langSearchPlaceholder[code] || 'Search a word or term…';
+  searchEl.placeholder = 'Search a word or term…'; // one short placeholder in every language: the longer ones were cut off on phones
   const q = searchEl.value.trim();
   clearSearchBtn.classList.toggle('show', q.length > 0);
   (function(){var h=document.getElementById('searchHint');if(!h)return;
