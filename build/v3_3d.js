@@ -192,9 +192,9 @@ G(['Radial array'],function(){
  var p=iso(170,108,1.05),o,i;
  o=cyl(p,0,0,54,0,12,BLUE);
  var holes='';
- for(i=0;i<8;i++){var a=i*Math.PI/4-Math.PI/2,x=36*Math.cos(a),y=36*Math.sin(a);holes+=pg(P(circPts(x,y,7,24).map(function(q){return p(q[0],q[1],12);})),i?'#334155':'#7f1d1d',C.navy,2);}
+ for(i=0;i<8;i++){var a=i*Math.PI/4-Math.PI/2,x=36*Math.cos(a),y=36*Math.sin(a);holes+=pg(P(circPts(x,y,7,24).map(function(q){return p(q[0],q[1],12);})),i===5?'#7f1d1d':'#334155',C.navy,2);}
  o+=holes;var c=p(0,0,12);o+=ci(c[0],c[1],3.5,C.red);
- var f=p(0,-36,12);o+=ar(86,72,f[0]-8,f[1]-4,C.slate,1.8)+lab(66,70,'original',C.slate,'middle',12);
+ var f=p(36*Math.cos(3*Math.PI/4),36*Math.sin(3*Math.PI/4),12);o+=ar(62,70,f[0]-9,f[1]-3,C.slate,1.8)+lab(40,66,'original',C.slate,'middle',12);
  o+=lab(320,100,'copies go round',C.red,'middle',12)+lab(320,114,'a centre point',C.red,'middle',12);
  return F('RADIAL ARRAY',o,'Radial array = copies placed in a circle round a centre','Like the bolt holes in a wheel');});
 // ===== mirror =====
