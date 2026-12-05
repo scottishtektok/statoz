@@ -318,6 +318,10 @@ body{background-color:#f4f7fb;background-image:linear-gradient(rgba(30,64,175,.0
 .cmd-item .cmd-tr{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:#1a3296;font-weight:600}
 
 /* Vocabulary Cards */
+.terms-band{display:flex;align-items:center;gap:10px;margin:14px 2px 10px;color:#1e40af;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.terms-band::before,.terms-band::after{content:'';flex:1;height:2px;background:linear-gradient(90deg,transparent,#2f6bff)}
+.terms-band::after{background:linear-gradient(270deg,transparent,#2f6bff)}
+.terms-band span{background:#eaf0ff;border:1.5px solid #2f6bff;border-radius:999px;padding:3px 14px}
 .terms{display:grid;gap:12px}
 .term{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .term.specialist-card{border-left:4px solid var(--red)}
@@ -700,6 +704,8 @@ window.shortsFor=function(r,code){
   <div id="topicChips" class="topic-chips" aria-label="Topic filters"></div>
 
   
+
+  <div class="terms-band no-print" aria-hidden="true"><span>▼ Terms</span></div>
 
   <section id="terms" class="terms" aria-live="polite"></section>
 
