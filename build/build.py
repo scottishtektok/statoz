@@ -32,6 +32,14 @@ for _r in (vocab if _LV else []):
     if _idx:
         _top=_ORDER.index(_TOP.get(_r['subject'],'Advanced Higher'))
         _r['level']='; '.join(_ORDER[min(_idx):_top+1])
+# Review-approved wording overrides (overrides/*.json, applied last so they win)
+_OV=[json.load(open(f,encoding='utf-8')) for f in sorted(glob.glob(f'{B}/overrides/*.json'))]
+_vk={r['subject']+'|'+r['term']:r for r in vocab}
+for _o in _OV:
+    for _k,_v in _o.get('data',{}).items():
+        assert _k in _vk,('override term missing',_k)
+        for _f in ('course_meaning','everyday_meaning_contrast'):
+            if _f in _v: _vk[_k][_f]=_v[_f]
 s=s[:m.end()]+json.dumps(vocab,ensure_ascii=False)+s[m.end()+end:]
 keys={f"{r['subject']}|{r['term']}" for r in vocab}
 import json as _j
@@ -46,6 +54,11 @@ plain={}
 for f in sorted(glob.glob(f'{B}/data/*.json')):
     if 'extra_terms' in f: continue
     plain.update({rk(k):v for k,v in json.load(open(f,encoding='utf-8')).items()})
+for _o in _OV:
+    for _k,_v in _o.get('data',{}).items():
+        for _f in ('simple','example','everyday'):
+            if _f in _v:
+                assert _k in plain,('override plain missing',_k); plain[_k][_f]=_v[_f]
 # lint
 bad=[]
 for k,v in plain.items():
@@ -108,6 +121,11 @@ for f in sorted(glob.glob(f'{B}/tr/*.json')):
 if tbad:
     for b in tbad[:60]: print('TRLINT',b)
     print('TRLINT total',len(tbad)); sys.exit(1)
+for _o in _OV:
+    for _c,_m in _o.get('translations',{}).items():
+        for _k,_v in _m.items():
+            assert _k in trs[_c],('override translation missing',_c,_k)
+            trs[_c][_k].update(_v)
 s=s.replace('window.verifiedTranslations = window.verifiedTranslations || {};','window.verifiedTranslations = '+json.dumps(trs,ensure_ascii=False)+';',1)
 
 # pronunciations: pr/*.txt  -> "## Subject" then "Term ¦ zh ¦ pl ¦ ur ¦ ar ¦ uk"

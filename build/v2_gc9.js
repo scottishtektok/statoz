@@ -39,7 +39,7 @@ def(['Design factor'],function(){
  return F('DESIGN FACTOR',o,'Design factor = something that affects how a product is designed, like function, looks, materials or comfort','Designers balance them all');});
 def(['User trip'],function(){
  var o='',i,xs=[60,140,220,300],t=['find','pick up','use','put away'];for(i=0;i<4;i++){o+=ci(xs[i],100,16,i%2?'#bfdbfe':'#dbeafe',C.navy,2)+lab(xs[i],105,String(i+1),C.navy,'middle',13)+lab(xs[i],136,t[i],C.slate,'middle',11);if(i<3)o+=ar(xs[i]+18,100,xs[i+1]-18,100,C.red);}
- return F('USER TRIP',o,'User trip = a record of the steps a person takes when using a product or doing an activity','Shows where the product helps or annoys');});
+ return F('USER TRIP',o,'User trip = you use a product yourself, step by step, and record what works and what does not','Shows where the product helps or annoys');});
 def(['Design element'],function(){
  var o=rc(40,70,52,42,'#fff',C.navy,{w:1.8})+ln(48,104,84,78,C.navy,3)+lab(66,128,'line',C.slate,'middle',11)
   +rc(100,70,52,42,'#fff',C.navy,{w:1.8})+ci(126,91,15,'#bfdbfe',C.navy,2)+lab(126,128,'shape',C.slate,'middle',11)

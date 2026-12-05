@@ -1,0 +1,218 @@
+{
+ "note": "Approved by Review chat 2026-12-05. D&M rows only, except Graphic Communication Radial array. course_meaning/everyday_meaning_contrast are data fields; simple/example are plainEnglish; trs s/x are verifiedTranslations. Anything not listed stays as live.",
+ "data": {
+  "Graphic Communication|Radial array": {
+   "course_meaning": "A CAD pattern: geometry or features repeated equally around a centre point.",
+   "simple": "Geometry or features repeated equally around a centre point in CAD. The pitch circle diameter (PCD) is the diameter of the circle through the centres of the features.",
+   "example": "Make a radial array of eight holes on a pitch circle diameter of 60 mm."
+  },
+  "Design & Manufacture|Ergonomics": {
+   "course_meaning": "Designing products to suit the people who use them, so they are safe, comfortable and easy to use.",
+   "everyday_meaning_contrast": "Not just about comfort. In this course it also covers safety and ease of use."
+  },
+  "Design & Manufacture|Evaluation": {
+   "course_meaning": "Judging ideas, models, prototypes or products to find strengths, weaknesses and possible improvements. It happens throughout designing, for example by testing or by checking against the brief and specification.",
+   "simple": "Judging ideas, models or products to find strengths, weaknesses and improvements. You do this all through designing."
+  },
+  "Design & Manufacture|User trip": {
+   "course_meaning": "A research method where you use a product yourself, step by step, and record its strengths, weaknesses and your opinions. In a user trial, other suitable people use it and are observed.",
+   "simple": "A research method where you use a product yourself, step by step, and record its strengths, weaknesses and your opinions.",
+   "everyday_meaning_contrast": "Not a holiday. You use the product yourself and record what you find.",
+   "example": "On my user trip, I found the lid hard to open."
+  },
+  "Design & Manufacture|Specification": {
+   "course_meaning": "A list of specific requirements that a proposed design or product must meet.",
+   "simple": "A list of specific requirements that a design or product must meet.",
+   "everyday_meaning_contrast": "Not just a description. In design it is a list of requirements that ideas are checked against."
+  },
+  "Design & Manufacture|Jig": {
+   "course_meaning": "A device that holds and positions parts and guides the tool, so that repeated work is accurate and consistent."
+  },
+  "Design & Manufacture|Anthropometric data": {
+   "everyday_meaning_contrast": "Not a single person's size. Design data tables show body measurements for groups, at the 5th, 50th and 95th percentiles."
+  },
+  "Design & Manufacture|Vacuum forming": {
+   "everyday_meaning_contrast": "Not vacuum cleaning. It is a way of shaping plastic sheet into products such as cups, packaging and baths."
+  },
+  "Design & Manufacture|Thermoplastic": {
+   "everyday_meaning_contrast": "Not just any plastic. It is a plastic that softens when heated and can be reshaped, such as ABS, acrylic, polypropylene or polystyrene."
+  }
+ },
+ "translations": {
+  "zh-CN": {
+   "Graphic Communication|Radial array": {
+    "s": "在 CAD 中，几何图形或特征围绕一个中心点等距重复。节圆直径（PCD）是经过各特征中心的圆的直径。",
+    "x": "在直径为 60 mm 的节圆上做一个八个孔的环形阵列。"
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "对构思、模型或产品作出评判，找出优点、缺点和可改进之处。整个设计过程中都要这样做。"
+   },
+   "Design & Manufacture|User trip": {
+    "s": "一种研究方法：你亲自一步一步地使用产品，并记录它的优点、缺点和你的看法。",
+    "x": "在用户行程中，我发现盖子很难打开。"
+   },
+   "Design & Manufacture|Specification": {
+    "s": "设计或产品必须满足的具体要求的清单。"
+   }
+  },
+  "pl": {
+   "Graphic Communication|Radial array": {
+    "s": "Geometria lub elementy powtarzane w równych odstępach wokół punktu środkowego w CAD. Średnica okręgu podziałowego (PCD) to średnica okręgu przechodzącego przez środki tych elementów.",
+    "x": "Wykonaj szyk kołowy ośmiu otworów na okręgu podziałowym o średnicy 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Ocenianie pomysłów, modeli lub produktów, aby znaleźć mocne strony, słabe strony i możliwe ulepszenia. Robi się to przez cały czas projektowania."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Metoda badawcza, w której samodzielnie używasz produktu, krok po kroku, i zapisujesz jego mocne strony, słabe strony oraz swoje opinie.",
+    "x": "Podczas mojej ścieżki użytkownika okazało się, że pokrywkę trudno otworzyć."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Lista konkretnych wymagań, które musi spełniać projekt lub produkt."
+   }
+  },
+  "ur": {
+   "Graphic Communication|Radial array": {
+    "s": "CAD میں جیومیٹری یا خصوصیات جو ایک مرکزی نقطے کے گرد برابر فاصلوں پر دہرائی جاتی ہیں۔ پچ سرکل ڈایامیٹر (PCD) اس دائرے کا قطر ہے جو ان خصوصیات کے مرکزوں سے گزرتا ہے۔",
+    "x": "60 mm پچ سرکل ڈایامیٹر پر آٹھ سوراخوں کا ریڈیل ارے بنائیں۔"
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "خیالات، ماڈلز یا مصنوعات کو جانچنا تاکہ خوبیاں، خامیاں اور بہتری کے مواقع معلوم ہوں۔ یہ کام پورے ڈیزائن کے دوران کیا جاتا ہے۔"
+   },
+   "Design & Manufacture|User trip": {
+    "s": "تحقیق کا ایک طریقہ جس میں آپ خود مصنوعہ کو قدم بہ قدم استعمال کرتے ہیں اور اس کی خوبیاں، خامیاں اور اپنی رائے درج کرتے ہیں۔",
+    "x": "صارف کے سفر کے دوران مجھے معلوم ہوا کہ ڈھکن کھولنا مشکل ہے۔"
+   },
+   "Design & Manufacture|Specification": {
+    "s": "مخصوص ضروریات کی فہرست جو کسی ڈیزائن یا مصنوعہ کو لازماً پوری کرنی ہوتی ہیں۔"
+   }
+  },
+  "ar": {
+   "Graphic Communication|Radial array": {
+    "s": "أشكال هندسية أو ميزات تتكرر بالتساوي حول نقطة مركزية في CAD. قطر دائرة الخطوة (PCD) هو قطر الدائرة التي تمر بمراكز هذه الميزات.",
+    "x": "أنشئ مصفوفة دائرية من ثمانية ثقوب على دائرة خطوة قطرها 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "الحكم على الأفكار أو النماذج أو المنتجات لإيجاد نقاط القوة والضعف والتحسينات. تقوم بذلك طوال عملية التصميم."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "طريقة بحث تستخدم فيها المنتج بنفسك خطوة بخطوة، وتسجّل نقاط قوته وضعفه وآراءك.",
+    "x": "أثناء رحلة المستخدم وجدتُ أن فتح الغطاء صعب."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "قائمة بمتطلبات محددة يجب أن يلبّيها التصميم أو المنتج."
+   }
+  },
+  "uk": {
+   "Graphic Communication|Radial array": {
+    "s": "Геометрія або елементи, рівномірно повторені навколо центральної точки в CAD. PCD (pitch circle diameter) — це діаметр кола, що проходить через центри цих елементів.",
+    "x": "Створіть колове розташування з восьми отворів із PCD 60 мм."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Оцінювання ідей, моделей або виробів, щоб знайти сильні й слабкі сторони та можливі покращення. Це роблять протягом усього проєктування."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Метод дослідження, коли ви самі крок за кроком користуєтеся виробом і записуєте його сильні та слабкі сторони й свою думку.",
+    "x": "Під час проходження шляху користувача мені було важко відкрити кришку."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Перелік конкретних вимог, яким має відповідати проєкт або виріб."
+   }
+  },
+  "gd": {
+   "Graphic Communication|Radial array": {
+    "s": "Geoimeatras no feartan air an ath-aithris gu co-ionann timcheall puing-mheadhain ann an CAD. Is e PCD (pitch circle diameter) trast-thomhas a’ chearcaill a tha a’ dol tro mheadhanan nam feartan.",
+    "x": "Dèan pàtran cearcallach de dh’ochd tuill le PCD de 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "A’ breithneachadh bheachdan, mhodailean no thoraidhean gus neartan, laigsean agus leasachaidhean a lorg. Nì thu seo fad an dealbhaidh."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Dòigh rannsachaidh far an cleachd thu fhèin toradh, ceum air cheum, agus an clàraich thu a neartan, a laigsean agus do bheachdan."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Liosta de riatanasan sònraichte a dh’fheumas dealbhadh no toradh a choileanadh."
+   }
+  },
+  "es": {
+   "Graphic Communication|Radial array": {
+    "s": "Geometría o elementos repetidos a intervalos iguales alrededor de un punto central en CAD. El PCD (pitch circle diameter) es el diámetro del círculo que pasa por los centros de los elementos.",
+    "x": "Haz una matriz polar de ocho agujeros con un PCD de 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Juzgar ideas, modelos o productos para encontrar puntos fuertes, puntos débiles y mejoras. Se hace durante todo el proceso de diseño."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Un método de investigación en el que usas tú mismo un producto, paso a paso, y anotas sus puntos fuertes, sus puntos débiles y tus opiniones.",
+    "x": "En mi recorrido del usuario comprobé que la tapa era difícil de abrir."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Una lista de requisitos específicos que debe cumplir un diseño o un producto."
+   }
+  },
+  "ru": {
+   "Graphic Communication|Radial array": {
+    "s": "Геометрия или элементы, равномерно повторённые вокруг центральной точки в САПР. PCD (pitch circle diameter) — это диаметр окружности, проходящей через центры этих элементов.",
+    "x": "Сделайте круговой массив из восьми отверстий с PCD 60 мм."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Оценка идей, моделей или изделий, чтобы найти сильные и слабые стороны и возможные улучшения. Это делают на всём протяжении проектирования."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Метод исследования, при котором вы сами шаг за шагом пользуетесь изделием и записываете его сильные и слабые стороны и своё мнение.",
+    "x": "Во время «пути пользователя» мне было трудно открыть крышку."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Список конкретных требований, которым должен соответствовать проект или изделие."
+   }
+  },
+  "pa": {
+   "Graphic Communication|Radial array": {
+    "s": "ਕੈਡ ਵਿੱਚ ਜਿਓਮੈਟਰੀ ਜਾਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਜੋ ਕੇਂਦਰ ਬਿੰਦੂ ਦੁਆਲੇ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਦੁਹਰਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। PCD (ਪਿੱਚ ਸਰਕਲ ਡਾਇਆਮੀਟਰ) ਉਸ ਚੱਕਰ ਦਾ ਵਿਆਸ ਹੈ ਜੋ ਇਹਨਾਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੇ ਕੇਂਦਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।",
+    "x": "60 mm PCD ਉੱਤੇ ਅੱਠ ਛੇਕਾਂ ਦਾ ਗੋਲ ਕਤਾਰ-ਨਮੂਨਾ ਬਣਾਓ।"
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "ਵਿਚਾਰਾਂ, ਮਾਡਲਾਂ ਜਾਂ ਉਤਪਾਦਾਂ ਨੂੰ ਪਰਖਣਾ ਤਾਂ ਜੋ ਖੂਬੀਆਂ, ਕਮੀਆਂ ਅਤੇ ਸੁਧਾਰ ਲੱਭੇ ਜਾ ਸਕਣ। ਇਹ ਸਾਰੇ ਡਿਜ਼ਾਈਨ ਦੌਰਾਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+   },
+   "Design & Manufacture|User trip": {
+    "s": "ਖੋਜ ਦਾ ਇੱਕ ਤਰੀਕਾ ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਆਪ ਉਤਪਾਦ ਨੂੰ ਕਦਮ-ਦਰ-ਕਦਮ ਵਰਤਦੇ ਹੋ ਅਤੇ ਇਸ ਦੀਆਂ ਖੂਬੀਆਂ, ਕਮੀਆਂ ਅਤੇ ਆਪਣੀ ਰਾਏ ਦਰਜ ਕਰਦੇ ਹੋ।",
+    "x": "ਯੂਜ਼ਰ ਟ੍ਰਿਪ ਦੌਰਾਨ ਮੈਂ ਦੇਖਿਆ ਕਿ ਢੱਕਣ ਖੋਲ੍ਹਣਾ ਔਖਾ ਸੀ।"
+   },
+   "Design & Manufacture|Specification": {
+    "s": "ਖਾਸ ਲੋੜਾਂ ਦੀ ਸੂਚੀ ਜੋ ਕਿਸੇ ਡਿਜ਼ਾਈਨ ਜਾਂ ਉਤਪਾਦ ਨੂੰ ਪੂਰੀਆਂ ਕਰਨੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।"
+   }
+  },
+  "fr": {
+   "Graphic Communication|Radial array": {
+    "s": "Géométrie ou fonctions répétées à intervalles égaux autour d'un point central en CAO. Le PCD (pitch circle diameter) est le diamètre du cercle qui passe par les centres de ces éléments.",
+    "x": "Faire une répétition circulaire de huit trous avec un PCD de 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Juger des idées, des maquettes ou des produits pour trouver les points forts, les points faibles et les améliorations. On le fait tout au long de la conception."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Une méthode de recherche où vous utilisez vous-même un produit, étape par étape, et notez ses points forts, ses points faibles et votre avis.",
+    "x": "Pendant mon parcours utilisateur, j'ai constaté que le couvercle était difficile à ouvrir."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Liste d'exigences précises qu'une conception ou un produit doit respecter."
+   }
+  },
+  "it": {
+   "Graphic Communication|Radial array": {
+    "s": "Geometria o funzioni ripetute a intervalli uguali attorno a un punto centrale nel CAD. Il PCD (pitch circle diameter) è il diametro del cerchio che passa per i centri di questi elementi.",
+    "x": "Fare una serie polare di otto fori con un PCD di 60 mm."
+   },
+   "Design & Manufacture|Evaluation": {
+    "s": "Giudicare idee, modelli o prodotti per trovare punti di forza, punti deboli e miglioramenti. Si fa durante tutta la progettazione."
+   },
+   "Design & Manufacture|User trip": {
+    "s": "Un metodo di ricerca in cui usi tu stesso un prodotto, passo dopo passo, e annoti i suoi punti di forza, i punti deboli e le tue opinioni.",
+    "x": "Durante il mio percorso dell'utente ho notato che il coperchio era difficile da aprire."
+   },
+   "Design & Manufacture|Specification": {
+    "s": "Un elenco di requisiti specifici che un progetto o un prodotto deve rispettare."
+   }
+  }
+ }
+}
