@@ -56,7 +56,7 @@ for f in sorted(glob.glob(f'{B}/data/*.json')):
     plain.update({rk(k):v for k,v in json.load(open(f,encoding='utf-8')).items()})
 for _o in _OV:
     for _k,_v in _o.get('data',{}).items():
-        for _f in ('simple','example','everyday'):
+        for _f in ('simple','example','everyday','example2'):
             if _f in _v:
                 assert _k in plain,('override plain missing',_k); plain[_k][_f]=_v[_f]
 # lint

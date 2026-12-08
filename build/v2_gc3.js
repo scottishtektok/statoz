@@ -143,9 +143,9 @@ def(['auxiliary view','auxiliary elevation','auxiliary plan'],function(){var P=[
 def(['true shape'],function(){var o=pg('60,150 150,150 150,100 100,70 60,70','#dbeafe',C.navy,2.2)+ln(100,70,150,100,C.red,3)+lab(106,64,'sloping face',C.red,'start',12)
  +pg('230,60 330,60 330,120 230,120','#93c5fd',C.navy,2.4)+lab(280,94,'TRUE SHAPE',C.navy,'middle',13)+lab(280,142,'(looks straight at the face)',C.slate,'middle',12);
  return F('TRUE SHAPE',o,'True shape = the real size and shape of a face, seen by looking straight at it','A sloping face looks smaller from the front');});
-def(['true length','foreshortening'],function(){var o=ln(60,70,160,70,C.navy,4)+lab(110,60,'A - B',C.navy,'middle',12)+lab(110,90,'parallel to the view:',C.green,'middle',12)+lab(110,105,'TRUE LENGTH',C.green,'middle',13)
- +ln(250,70,330,150,C.navy,4)+ln(250,150,330,150,C.red,4)+ln(250,150,250,70,C.mut,1.3,'4 3')+ln(330,150,330,150,C.red,1)+lab(290,168,'seen from the front: shorter',C.red,'middle',12)+lab(290,60,'tilted line',C.navy,'middle',12);
- return F('TRUE LENGTH',o,'True length = the real length of a line. A tilted line looks shorter (foreshortened)','Foreshortened = looks shorter than it really is');});
+def(['true length','foreshortening'],function(){var o=ln(60,70,160,70,C.navy,4)+lab(110,90,'Line parallel to the view:',C.green,'middle',12)+lab(110,105,'TRUE LENGTH',C.green,'middle',13)
+ +ln(250,70,330,150,C.navy,4)+ln(250,150,330,150,C.red,4)+ln(250,150,250,70,C.mut,1.3,'4 3')+ln(330,150,330,150,C.red,1)+lab(290,168,'looks shorter',C.red,'middle',12)+lab(290,60,'tilted line',C.navy,'middle',12);
+ return F('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');});
 function cyl2(x,y,w,h,f){return rc(x,y,w,h,f||'#dbeafe',C.navy,{w:2.2});}
 def(['intersection','interpenetration','line of intersection','intersecting surfaces','intersect'],function(){
  var o=cyl2(70,96,230,40,'#bfdbfe')+cyl2(160,64,40,112,'#dbeafe')+rc(160,96,40,40,'#bfdbfe',null,{});

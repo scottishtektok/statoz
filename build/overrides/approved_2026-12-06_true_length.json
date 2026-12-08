@@ -1,0 +1,63 @@
+{
+ "note": "Approved by Review chat 2026-12-06: GC True length (review log entries 'GC True length for National 5', ladder example, translations, and Full definition ending with plane of projection). example2 = ladder example, shown after the main example; translation l = ladder. Approved languages only: zh-CN, pl, uk, es, ru, fr, it. ar, ur, pa, gd HELD: keep old live translation.",
+ "data": {
+  "Graphic Communication|True length": {
+   "course_meaning": "The real length of a line or edge. A line that is not parallel to the view (it is tilted) looks shorter. This is called foreshortening. You see the true length when the line is parallel to the view, so you look straight at it, with your line of sight at 90° to the line. In technical terms, the line is parallel to the plane of projection (the flat surface the view is drawn on), and your line of sight is at 90° to that plane.",
+   "everyday_meaning_contrast": "In everyday English, true means correct or honest. In Graphic Communication, true length means the real length of a line, seen when the line is parallel to the view.",
+   "simple": "The real length of a line or edge. A line that is not parallel to your view looks shorter.",
+   "example": "The sloping edge looks shorter in the front view because it is not parallel to that view, so you draw a new view looking at 90° to the edge.",
+   "example2": "Think of a ladder leaning against a wall. Seen from the side, you see its true length. Seen from the front, it looks shorter, because it is not parallel to your view."
+  }
+ },
+ "translations": {
+  "zh-CN": {
+   "Graphic Communication|True length": {
+    "s": "线或棱边的真实长度。与视图不平行的线看起来更短。",
+    "x": "斜棱边在主视图中看起来更短，因为它与该视图不平行，所以要另画一个视图，沿与该棱边成90°的方向去看。",
+    "l": "想象一把斜靠在墙上的梯子。从侧面看，你能看到它的实长。从正面看，它显得更短，因为它与你的视图不平行。"
+   }
+  },
+  "pl": {
+   "Graphic Communication|True length": {
+    "s": "Rzeczywista długość linii lub krawędzi. Linia, która nie jest równoległa do widoku, wygląda na krótszą.",
+    "x": "Skośna krawędź wygląda na krótszą w widoku z przodu, bo nie jest równoległa do tego widoku, więc rysuje się nowy widok, patrząc pod kątem 90° do krawędzi.",
+    "l": "Wyobraź sobie drabinę opartą o ścianę. Patrząc z boku, widzisz jej rzeczywistą długość. Patrząc z przodu, wygląda na krótszą, bo nie jest równoległa do twojego widoku."
+   }
+  },
+  "uk": {
+   "Graphic Communication|True length": {
+    "s": "Справжня довжина лінії або ребра. Лінія, яка не паралельна вашому виду, здається коротшою.",
+    "x": "Похиле ребро на вигляді спереду здається коротшим, бо воно не паралельне цьому виду, тому креслять новий вигляд, дивлячись під кутом 90° до ребра.",
+    "l": "Уявіть драбину, що стоїть, спершись на стіну. Збоку ви бачите її справжню довжину. Спереду вона здається коротшою, бо не паралельна вашому виду."
+   }
+  },
+  "es": {
+   "Graphic Communication|True length": {
+    "s": "La longitud real de una línea o arista. Una línea que no es paralela a tu vista parece más corta.",
+    "x": "La arista inclinada parece más corta en la vista frontal porque no es paralela a esa vista, así que se dibuja una vista nueva mirando perpendicularmente (a 90°) a la arista.",
+    "l": "Piensa en una escalera apoyada en una pared. Vista de lado, ves su longitud real. Vista de frente, parece más corta, porque no es paralela a tu vista."
+   }
+  },
+  "ru": {
+   "Graphic Communication|True length": {
+    "s": "Истинная длина линии или ребра. Линия, не параллельная вашему виду, выглядит короче.",
+    "x": "Наклонное ребро на виде спереди выглядит короче, потому что оно не параллельно этому виду, поэтому строят новый вид, глядя под углом 90° к ребру.",
+    "l": "Представьте лестницу, приставленную к стене. Сбоку вы видите её истинную длину. Спереди она выглядит короче, потому что не параллельна вашему виду."
+   }
+  },
+  "fr": {
+   "Graphic Communication|True length": {
+    "s": "La vraie longueur d'une ligne ou d'une arête. Une ligne qui n'est pas parallèle à votre vue paraît plus courte.",
+    "x": "L'arête inclinée paraît plus courte sur la vue de face parce qu'elle n'est pas parallèle à cette vue ; on dessine donc une nouvelle vue en regardant perpendiculairement (à 90°) à l'arête.",
+    "l": "Pensez à une échelle appuyée contre un mur. Vue de côté, on voit sa longueur réelle. Vue de face, elle paraît plus courte, parce qu'elle n'est pas parallèle à votre vue."
+   }
+  },
+  "it": {
+   "Graphic Communication|True length": {
+    "s": "La lunghezza reale di una linea o di uno spigolo. Una linea che non è parallela alla tua vista sembra più corta.",
+    "x": "Lo spigolo inclinato sembra più corto nella vista frontale perché non è parallelo a quella vista, quindi si disegna una nuova vista guardando a 90° rispetto allo spigolo.",
+    "l": "Pensa a una scala a pioli appoggiata a un muro. Vista di lato, vedi la sua lunghezza reale. Vista di fronte, sembra più corta, perché non è parallela alla tua vista."
+   }
+  }
+ }
+}

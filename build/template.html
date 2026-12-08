@@ -1854,7 +1854,7 @@ function verifiedFields(r, code) {
   const v = trFor(r, code) || {};
   let term = v.t || '';
   if (!term && code === 'zh-CN' && r.zh_term) term = r.zh_term;
-  return { term: term || NO_TR, mean: v.s || NO_TR, cont: v.e || '', eg: v.x || '' };
+  return { term: term || NO_TR, mean: v.s || NO_TR, cont: v.e || '', eg: v.x || '', eg2: v.l || '' };
 }
 function dispTerm(r, code, t) {
   // Show the English exam term next to the translated term (every language, every entry).
@@ -2132,6 +2132,7 @@ async function renderAll() {
             <p class="everyday">${escapeHtml(pe.everyday)}</p>
             ${pe.also ? `<p class="eg"><strong>Also:</strong> ${escapeHtml(pe.also)}</p>` : ''}
             <p class="eg"><strong>Example:</strong> ${escapeHtml(pe.example)}</p>
+            ${pe.example2 ? `<p class="eg"><strong>Example:</strong> ${escapeHtml(pe.example2)}</p>` : ''}
             ${code === 'en' && window.shortsFor ? window.shortsFor(r, 'en') : ''}
             <details class="fulldef"><summary>Full Definition</summary><p class="meaning">${escapeHtml(r.course_meaning)}</p></details>
             ${code === 'en' && window.ppBoxFor ? window.ppBoxFor(r, 'en') : ''}` : `
@@ -2156,6 +2157,7 @@ async function renderAll() {
             <p class="everyday" id="eal-cont-${idx}" style="${vf.cont ? '' : 'display:none'}">${escapeHtml(initialEalContrast)}</p>
             <div class="label" style="${vf.eg ? '' : 'display:none'}">Example</div>
             <p class="eg" id="eal-eg-${idx}" style="${vf.eg ? '' : 'display:none'}">${escapeHtml(vf.eg)}</p>
+            <p class="eg" id="eal-eg2-${idx}" style="${vf.eg2 ? '' : 'display:none'}">${escapeHtml(vf.eg2 || '')}</p>
             ${window.shortsFor ? window.shortsFor(r, code) : ''}
             ${window.ppBoxFor ? window.ppBoxFor(r, code) : ''}
           </section>`}
@@ -2194,6 +2196,7 @@ async function renderAll() {
     setTr(document.getElementById(`eal-mean-${i}`), f.mean);
     setTr(document.getElementById(`eal-cont-${i}`), f.cont);
     setTr(document.getElementById(`eal-eg-${i}`), f.eg);
+    setTr(document.getElementById(`eal-eg2-${i}`), f.eg2);
   }
 }
 
