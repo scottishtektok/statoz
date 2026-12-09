@@ -1,5 +1,5 @@
 {
- "note": "Approved by Review 2026-12-09 (three reviewers, 3/3) against the Leckie N4&5 textbook notes and course specs; Project file claude/STAtoZ_approved_textbook_2026-12-09.json. D&M rows only. English only. Held: simple/example lines (need translation, queue Q3); Vacuum forming caption (drawing still labels 'mould (former)'); Secondary function caption (drawing shows a kettle); Mock-up contrast (card hidden). captions = diagram caption lines, keyed by diagram title.",
+ "note": "Approved by Review 2026-12-09 (three reviewers, 3/3) against the Leckie N4&5 textbook notes and course specs; Project file claude/STAtoZ_approved_textbook_2026-12-09.json. D&M rows only. English only. Held: simple/example lines (need translation, queue Q3); Secondary function caption (drawing shows a kettle); Mock-up contrast (card hidden). captions = diagram caption lines, keyed by diagram title. Vacuum forming: owner chose 9 Dec to relabel the drawing 'mould (former)' as 'pattern' (build/v2_anim3.js) to match.",
  "data": {
   "Design & Manufacture|Function": {
    "course_meaning": "What a product is designed to do. It may have a main (primary) function and extra (secondary) functions.",
@@ -13,6 +13,13 @@
   }
  },
  "captions": {
-  "ROTATIONAL MOULDING": ["Rotational moulding = plastic powder is heated in a mould that turns, so it coats the inside", "Used for water tanks, canoes and traffic cones"]
+  "ROTATIONAL MOULDING": [
+   "Rotational moulding = plastic powder is heated in a mould that turns, so it coats the inside",
+   "Used for water tanks, canoes and traffic cones"
+  ],
+  "VACUUM FORMING": [
+   "Vacuum forming = a heated plastic sheet is sucked over a pattern by a vacuum",
+   "Used for packaging trays, chocolate boxes and cups"
+  ]
  }
 }

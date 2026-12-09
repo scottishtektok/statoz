@@ -76,7 +76,7 @@ D(['vacuum forming'],function(){
  o+='<polyline points="'+P(form)+'" fill="none" stroke="'+C.blue+'" stroke-width="4" stroke-linejoin="round">'+aA('points',[P(flat),P(flat),P(form),P(form),P(flat)],7,'0;.25;.55;.88;1')+'</polyline>';
  o+='<g>'+seg('opacity',['0','1','1','0','0'],'0;.08;.25;.3;1',7)+ln(130,78,270,78,HOT,3,'8 4')+lab(200,68,'heater',HOT,'middle',11)+'</g>';
  o+='<g>'+seg('opacity',['0','0','1','1','0'],'0;.3;.38;.85;1',7)+ar(200,200,200,184,C.red,2.6)+lab(214,200,'air sucked out',C.red,'start',11)+'</g>';
- o+=lab(200,104,'plastic sheet',C.blue,'middle',11)+lab(290,166,'mould\n(former)',C.slate,'start',11);
+ o+=lab(200,104,'plastic sheet',C.blue,'middle',11)+lab(290,166,'pattern',C.slate,'start',11);
  return F('VACUUM FORMING',o,'A heated plastic sheet is pulled down over a mould by sucking the air out. It cools in the shape of the mould.',null);});
 
 D(['compression moulding'],function(){
