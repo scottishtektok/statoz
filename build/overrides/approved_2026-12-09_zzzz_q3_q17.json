@@ -1,0 +1,16 @@
+{
+ "note": "Q3 (owner passed it VF_s 2/3 fix, 9 Dec 22:10; record claude/reviews/2026-12-09_translations_Q3_Q8.md) and Q17 (ru ladder text l: 3/3 reviewers 9 Dec 22:15; uk 2/3 HELD for owner). Record: claude/reviews/2026-12-09_Q17_Q6.md.",
+ "data": {},
+ "translations": {
+  "it": {
+   "Design & Manufacture|Vacuum forming": {
+    "s": "L'aria viene aspirata da sotto il foglio, così la plastica viene tirata e aderisce strettamente al modello (pattern)."
+   }
+  },
+  "ru": {
+   "Graphic Communication|True length": {
+    "l": "Вид спереди (elevation) показывает лестницу, приставленную к стене, если смотреть спереди. Верх лестницы находится дальше от вас, чем её низ, поэтому лестница не параллельна виду. Она выглядит короче: примерно 3,5 м. Вид сбоку (end elevation) показывает ту же лестницу сбоку. Здесь лестница параллельна виду, поэтому вы видите её истинную длину: 4 м."
+   }
+  }
+ }
+}

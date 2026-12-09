@@ -285,7 +285,7 @@ body{background-color:#f4f7fb;background-image:linear-gradient(rgba(30,64,175,.0
 .tb-cap{font-size:17px;line-height:1;order:2}
 .tb-lbl{font:800 11px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;text-transform:uppercase;text-align:left}
 @media(min-width:900px){.tb-lbl::first-letter{text-transform:uppercase}.tb-br{display:none}.tb-lbl{text-transform:lowercase;font-size:13.5px;letter-spacing:.02em}.tb-cap{font-size:18px}.tb-cards{padding:4px 18px}}
-.titleblock small{display:block;font-size:8.5px;letter-spacing:.08em;color:#64748b;text-transform:uppercase}
+.titleblock small{display:block;font-size:8.5px;letter-spacing:.08em;color:#64748b;text-transform:uppercase;white-space:normal;overflow-wrap:anywhere;line-height:1.15}
 .titleblock b{font-size:11.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(min-width:900px){.titleblock{font-size:12.5px}.titleblock b{font-size:13.5px}.titleblock div{padding:7px 14px}}
 @media print{.sheetframe,.titleblock{display:none!important}body{background-image:none!important;padding-bottom:0!important}}
@@ -535,7 +535,7 @@ input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-sea
   .tb-merge>div:nth-child(3){padding-left:6px;padding-right:6px}
   .tb-merge>div:nth-child(3) b{overflow:visible;text-overflow:clip;white-space:nowrap}
   .tb-merge>div:first-child small{font-size:0}
-  .tb-merge>div:first-child small::after{content:'Subject \00b7  Level';font-size:8.5px}
+  .tb-merge>div:first-child small::after{content:attr(data-m);font-size:8.5px}
   .titleblock div{padding:4px 6px}
   .titleblock b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;font-size:11px}
   .tb-cards,.tb-quiz{min-width:46px!important;padding:4px 6px!important}.titleblock.tb-merge{grid-template-columns:minmax(0,1fr) auto auto auto!important}.titleblock.tb-merge .tb-cards{padding-left:12px!important;padding-right:8px!important}
@@ -2499,7 +2499,7 @@ renderAll();
 })();
 </script>
 <div class="sheetframe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<div class="titleblock off" id="titleBlock"><div aria-hidden="true"><small>Subject</small><b id="tbSubj"></b></div><div aria-hidden="true"><small>Level</small><b id="tbLvl"></b></div><div aria-hidden="true"><small>Term</small><b id="tbNum"></b></div><button type="button" id="tbCards" class="tb-cards" aria-label="Practise these terms with flashcards" title="Practise these terms with flashcards"><span class="tb-cap" aria-hidden="true">🎓</span><span class="tb-lbl" aria-hidden="true">Flash<br class="tb-br">Cards</span></button></div>
+<div class="titleblock off" id="titleBlock"><div aria-hidden="true"><small id="tbSubjL" data-m="Subject · Level">Subject</small><b id="tbSubj"></b></div><div aria-hidden="true"><small id="tbLvlL">Level</small><b id="tbLvl"></b></div><div aria-hidden="true"><small id="tbNumL">Term</small><b id="tbNum"></b></div><button type="button" id="tbCards" class="tb-cards" aria-label="Practise these terms with flashcards" title="Practise these terms with flashcards"><span class="tb-cap" aria-hidden="true">🎓</span><span class="tb-lbl" aria-hidden="true">Flash<br class="tb-br">Cards</span></button></div>
 <script>
 /* Flash Cards label in the chosen language (Review-approved labels, 5 Dec 2026). English keeps the two-line "Flash Cards". */
 (function(){
@@ -2508,6 +2508,18 @@ renderAll();
   var l=b.querySelector('.tb-lbl');if(!l)return;var en=l.innerHTML;
   function relabel(){var t=L[sel.value];if(t){/* two-word labels, and compounds split at | (Flash|card), stack on two lines like English "Flash / Cards" */var m=t.match(/^(\S+?[-\s|])(\S.*)$/);if(m){l.textContent='';l.appendChild(document.createTextNode(m[1].replace('|','').trim()));var br=document.createElement('br');br.className='tb-br';l.appendChild(br);l.appendChild(document.createTextNode(m[2]));}else l.textContent=t;l.classList.add('tb-lbl-tr');}else{l.innerHTML=en;l.classList.remove('tb-lbl-tr');}}
   sel.addEventListener('change',relabel);relabel();
+})();
+/* Title bar labels in the chosen language (Q6, owner 9 Dec 2026): Subject, Level, Term, All, Flash Cards tooltip. Labels wrap to two lines if needed. */
+(function(){
+  var E={s:'Subject',l:'Level',t:'Term',all:'All',tip:'Practise these terms with flashcards'};
+  var L={"gd": {"s": "Cuspair", "l": "Ìre", "t": "Briathar", "all": "Na h-uile", "tip": "Ionnsaich na briathran seo le cairtean-cuimhne"}, "zh-CN": {"s": "科目", "l": "级别", "t": "词语", "all": "全部", "tip": "用闪卡练习这些词语"}, "pl": {"s": "Przedmiot", "l": "Poziom", "t": "Pojęcie", "all": "Wszystkie", "tip": "Ćwicz te pojęcia na fiszkach"}, "ar": {"s": "المادة", "l": "المستوى", "t": "المصطلح", "all": "الكل", "tip": "تدرّب على هذه المصطلحات بالبطاقات التعليمية"}, "ur": {"s": "مضمون", "l": "سطح", "t": "اصطلاح", "all": "سب", "tip": "ان اصطلاحات کی فلیش کارڈز سے مشق کریں"}, "uk": {"s": "Предмет", "l": "Рівень", "t": "Термін", "all": "Усі", "tip": "Тренуйся з цими термінами на картках"}, "es": {"s": "Asignatura", "l": "Nivel", "t": "Término", "all": "Todos", "tip": "Practica estos términos con tarjetas"}, "ru": {"s": "Предмет", "l": "Уровень", "t": "Термин", "all": "Все", "tip": "Тренируйся с этими терминами на карточках"}, "pa": {"s": "ਵਿਸ਼ਾ", "l": "ਪੱਧਰ", "t": "ਸ਼ਬਦ", "all": "ਸਾਰੇ", "tip": "ਇਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਦਾ ਫਲੈਸ਼ ਕਾਰਡਾਂ ਨਾਲ ਅਭਿਆਸ ਕਰੋ"}, "fr": {"s": "Matière", "l": "Niveau", "t": "Terme", "all": "Tous", "tip": "Entraîne-toi sur ces termes avec des cartes"}, "it": {"s": "Materia", "l": "Livello", "t": "Termine", "all": "Tutti", "tip": "Esercitati su questi termini con le flashcard"}}; /* reviewer 1 9 Dec 22:15 (pl tip fix; es/fr/it All plural); gd tip: owner's Gaelic speaker to check */
+  var sel=document.getElementById('language');
+  window.STZtb=function(k){var c=sel?sel.value:'en';return (L[c]&&L[c][k])||E[k];};
+  function relabel(){var g=window.STZtb,a=document.getElementById('tbSubjL'),b=document.getElementById('tbLvlL'),c=document.getElementById('tbNumL'),fc=document.getElementById('tbCards');
+    if(a){a.textContent=g('s');a.setAttribute('data-m',g('s')+' \u00b7 '+g('l'));}if(b)b.textContent=g('l');if(c)c.textContent=g('t');
+    if(fc){fc.setAttribute('aria-label',g('tip'));fc.title=g('tip');}
+    window.dispatchEvent(new Event('resize'));}
+  if(sel)sel.addEventListener('change',relabel);relabel();
 })();
 </script>
 <script>
@@ -2522,8 +2534,8 @@ renderAll();
     var SA={'Graphic Communication':'Graph Comm','Engineering Science':'Eng Sci','Design & Manufacture':'D & M','Practical Woodworking':'PWW','Practical Metalworking':'PMW'},LA={'National 4':'N4','National 5':'N5','Higher':'Higher','Advanced Higher':'Adv. H'};
     var sv=(sel.selectedOptions[0]||{}).textContent||'',lvv=(lv.selectedOptions[0]||{}).textContent||'';
     var wide=window.innerWidth>=960;
-    document.getElementById('tbSubj').textContent=all?'All':(wide?sv:(SA[sv]||sv));
-    document.getElementById('tbLvl').textContent=all?'All':(wide?lvv:(LA[lvv]||lvv));
+    var ALL=(window.STZtb?window.STZtb('all'):'All');document.getElementById('tbSubj').textContent=all?ALL:(wide?sv:(SA[sv]||sv));
+    document.getElementById('tbLvl').textContent=all?ALL:(wide?lvv:(LA[lvv]||lvv));
     var merge=window.innerWidth<=560;tb.classList.toggle('tb-merge',merge);
     tb.style.gridTemplateColumns=merge?'1fr auto auto auto':'1.5fr 1fr .75fr auto auto';
     if(merge&&!all){var ts=document.getElementById('tbSubj');ts.textContent='';var s1=document.createElement('span');s1.className='tb-s';s1.textContent=SA[sv]||sv;var s2=document.createElement('span');s2.className='tb-l';s2.textContent='\u00a0\u00b7 '+(LA[lvv]||lvv);ts.appendChild(s1);ts.appendChild(s2);}
