@@ -1,0 +1,43 @@
+{
+ "note": "Owner decisions 9 Dec 2026 18:01. Gaelic (Q9, owner: 'fix'): True length s/l corrections from the 9 Dec Q5 review (3/3 errors; 'an taic ri balla' 2/3), and the 6 Q3/Q8 lines with reviewer corrections (toothpaste, 'bhon taobh shìos dheth'); AI reviewers were UNSURE on Gaelic terms; NO Gaelic speaker check. Q12 (owner: apply if best): True length e fixes fr/it (double colon), ur/pa (verb).",
+ "translations": {
+  "gd": {
+   "Graphic Communication|True length": {
+    "s": "Fìor fhad loidhne no oire. Tha loidhne nach eil co-shìnte ris an t-sealladh agad a’ coimhead nas giorra.",
+    "x": "Tha an oir chlaonach a’ coimhead nas giorra anns an àirde-sheallaidh (elevation) air sgàth ’s nach eil i co-shìnte ris an t-sealladh sin, agus mar sin tha thu a’ tarraing sealladh ùr a’ coimhead aig 90° ris an oir.",
+    "l": "Smaoinich air fàradh a tha an taic ri balla. Bhon taobh chì thu am fìor fhad aige. Bhon aghaidh, tha e a’ coimhead nas giorra air sgàth ’s nach eil e co-shìnte ris an t-sealladh agad."
+   },
+   "Design & Manufacture|Injection moulding": {
+    "s": "Dòigh air pàirtean plastaig a dhèanamh. Thèid plastaig leaghte a sparradh a-steach do mhùld, far am fuaraich e agus an cruadhaich e.",
+    "x": "Thèid mullaichean tiùban uachdar-fhiaclan a dhèanamh le mùldadh in-stealladh."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "A’ dèanamh thoraidhean plastaig falamh. Thèid fùdar plastaig a theasachadh am broinn mùld a chumas a’ tionndadh, agus mar sin còmhdaichidh am plastaig taobh a-staigh a’ mhùld."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "Dòigh air siota plastaig teth a chumadh. Thèid èadhar a shùghadh a-mach bhon taobh shìos dheth, agus mar sin thèid am plastaig a tharraing teann thairis air pàtran (pattern).",
+    "x": "Faodar treidhe bogsa seoclaid a dhèanamh le cumadh falamhaidh."
+   }
+  },
+  "fr": {
+   "Graphic Communication|True length": {
+    "e": "En anglais courant : « true » veut dire vrai, correct."
+   }
+  },
+  "it": {
+   "Graphic Communication|True length": {
+    "e": "In inglese comune: «true» vuol dire vero, corretto."
+   }
+  },
+  "ur": {
+   "Graphic Communication|True length": {
+    "e": "عام انگریزی میں: true کا مطلب درست ہے۔"
+   }
+  },
+  "pa": {
+   "Graphic Communication|True length": {
+    "e": "ਆਮ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ: \"true\" ਦਾ ਮਤਲਬ ਸਹੀ ਹੈ।"
+   }
+  }
+ }
+}
