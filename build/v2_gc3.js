@@ -143,9 +143,20 @@ def(['auxiliary view','auxiliary elevation','auxiliary plan'],function(){var P=[
 def(['true shape'],function(){var o=pg('60,150 150,150 150,100 100,70 60,70','#dbeafe',C.navy,2.2)+ln(100,70,150,100,C.red,3)+lab(106,64,'sloping face',C.red,'start',12)
  +pg('230,60 330,60 330,120 230,120','#93c5fd',C.navy,2.4)+lab(280,94,'TRUE SHAPE',C.navy,'middle',13)+lab(280,142,'(looks straight at the face)',C.slate,'middle',12);
  return F('TRUE SHAPE',o,'True shape = the real size and shape of a face, seen by looking straight at it','A sloping face looks smaller from the front');});
-def(['true length','foreshortening'],function(){var o=ln(60,70,160,70,C.navy,4)+lab(110,90,'Line parallel to the view:',C.green,'middle',12)+lab(110,105,'TRUE LENGTH',C.green,'middle',13)
- +ln(250,70,330,150,C.navy,4)+ln(250,150,330,150,C.red,4)+ln(250,150,250,70,C.mut,1.3,'4 3')+ln(330,150,330,150,C.red,1)+lab(290,168,'looks shorter',C.red,'middle',12)+lab(290,60,'tilted line',C.navy,'middle',12);
+def(['true length','foreshortening'],function(){
+ function dots(x0,y0,x1,y1,c){var r='';for(var i=1;i<5;i++){var t=i/5;r+='<circle cx="'+(x0+(x1-x0)*t).toFixed(1)+'" cy="'+(y0+(y1-y0)*t).toFixed(1)+'" r="3.2" fill="#fff" stroke="'+c+'" stroke-width="2"/>';}return r;}
+ var o=rc(20,52,100,98,'#eef2f7',C.slate,{w:1.5})+lab(28,66,'wall',C.slate,'start',11)+ln(10,150,130,150,C.mut,2)+ln(50,73,50,150,C.red,4)+ln(90,73,90,150,C.red,4);
+ for(var j=0;j<5;j++){var y=84+j*13;o+=ln(50,y,90,y,C.red,2.4);}
+ o+=ln(126,73,296,73,C.mut,1.3)+ln(130,150,176,150,C.mut,1.3);
+ o+=ln(140,73,140,150,C.red,1.6)+ln(134,73,146,73,C.red,1.6)+ln(134,150,146,150,C.red,1.6)+lab(162,108,'about',C.red,'middle',11)+lab(162,123,'3.5 m',C.red,'middle',12);
+ o+=ln(176,150,392,150,C.mut,2)+ln(300,52,300,150,C.slate,5)+lab(306,66,'wall',C.slate,'start',11);
+ o+=ln(253.0,150.0,253.0,61.0,C.green,2.4,'5 4')+lab(246,100,'stood up:',C.green,'end',11)+lab(246,114,'still 4 m',C.green,'end',12);
+ o+=ln(253.0,150.0,297.5,72.9,C.green,5)+dots(253.0,150.0,297.5,72.9,C.green)+pth('M271.0 150.0 A18 18 0 0 0 262.0 134.4',null,C.navy,2)+lab(283,145,'60°',C.navy,'middle',10);
+ o+=pth('M295.5 62.8 A97 97 0 0 0 263.1 53.5',null,C.slate,2.2)+'<polygon points="254.2,52.6 263.6,49.1 262.7,58.0" fill="'+C.slate+'"/>';
+ o+=lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)
+  +lab(276,172,'End elevation (side):',C.green,'middle',12)+lab(276,188,'TRUE LENGTH: 4 m',C.green,'middle',13);
  return F('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');});
+
 function cyl2(x,y,w,h,f){return rc(x,y,w,h,f||'#dbeafe',C.navy,{w:2.2});}
 def(['intersection','interpenetration','line of intersection','intersecting surfaces','intersect'],function(){
  var o=cyl2(70,96,230,40,'#bfdbfe')+cyl2(160,64,40,112,'#dbeafe')+rc(160,96,40,40,'#bfdbfe',null,{});
