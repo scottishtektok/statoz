@@ -111,7 +111,7 @@ function truelen(){var X=window.V2,C=X.C,ln=X.ln,rc=X.rc,tx=X.tx;
  var lad='<line x1="253.0" y1="150.0" x2="253.0" y2="61.0" stroke="'+C.green+'" stroke-width="5" stroke-linecap="round"/>';
  for(var i=1;i<5;i++)lad+='<circle cx="253.0" cy="'+(150.0-89.0*i/5).toFixed(1)+'" r="3.2" fill="#fff" stroke="'+C.green+'" stroke-width="2"/>';
  o+='<g transform="rotate(30'+PV+')"><animateTransform attributeName="transform" type="rotate" values="30'+PV+';30'+PV+';0'+PV+';0'+PV+';0'+PV+';30'+PV+'" keyTimes="'+KT+'" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1" dur="'+D+'s" repeatCount="indefinite"/>'+lad+'</g>';
- o+='<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>'+lab(244,92,'stood up:',C.green,'end',11)+lab(244,106,'still 4 m',C.green,'end',12)+'</g>';
+ o+='<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>'+lab(244,92,'stood up:',C.green,'end',11)+lab(244,106,'4 m',C.green,'end',12)+'</g>';
  o+='<g><animate attributeName="opacity" values="1;1;0.35;0.35;0.35;1" keyTimes="'+KT+'" dur="'+D+'s" repeatCount="indefinite"/>'+lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)+'</g>'
   +lab(276,172,'End elevation (side):',C.green,'middle',12)+lab(276,188,'TRUE LENGTH: 4 m',C.green,'middle',13);
  return X.frame('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');}

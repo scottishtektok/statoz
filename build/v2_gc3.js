@@ -150,7 +150,7 @@ def(['true length','foreshortening'],function(){
  o+=ln(126,73,296,73,C.mut,1.3)+ln(130,150,176,150,C.mut,1.3);
  o+=ln(140,73,140,150,C.red,1.6)+ln(134,73,146,73,C.red,1.6)+ln(134,150,146,150,C.red,1.6)+lab(162,108,'about',C.red,'middle',11)+lab(162,123,'3.5 m',C.red,'middle',12);
  o+=ln(176,150,392,150,C.mut,2)+ln(300,52,300,150,C.slate,5)+lab(306,66,'wall',C.slate,'start',11);
- o+=ln(253.0,150.0,253.0,61.0,C.green,2.4,'5 4')+lab(246,100,'stood up:',C.green,'end',11)+lab(246,114,'still 4 m',C.green,'end',12);
+ o+=ln(253.0,150.0,253.0,61.0,C.green,2.4,'5 4')+lab(246,100,'stood up:',C.green,'end',11)+lab(246,114,'4 m',C.green,'end',12);
  o+=ln(253.0,150.0,297.5,72.9,C.green,5)+dots(253.0,150.0,297.5,72.9,C.green)+pth('M271.0 150.0 A18 18 0 0 0 262.0 134.4',null,C.navy,2)+lab(283,145,'60°',C.navy,'middle',10);
  o+=pth('M295.5 62.8 A97 97 0 0 0 263.1 53.5',null,C.slate,2.2)+'<polygon points="254.2,52.6 263.6,49.1 262.7,58.0" fill="'+C.slate+'"/>';
  o+=lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)
