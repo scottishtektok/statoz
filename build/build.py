@@ -15,6 +15,8 @@ def rk(k): return RENAME.get(k,k)
 for r in vocab:
     r['term']=RENAME.get(r['subject']+'|'+r['term'],r['subject']+'|'+r['term']).split('|',1)[1]
 REMOVED={('Graphic Communication','Projector'),('Graphic Communication','Hole basis system'),('Graphic Communication','Zebra stripe analysis'),('Graphic Communication','Station point'),('Graphic Communication','Linear section'),('Graphic Communication','Sectional shape'),('Graphic Communication','Barrel nut'),('Graphic Communication','Development'),('Graphic Communication','Sweep'),('Graphic Communication','Sweep along a path'),('Graphic Communication','Auxiliary elevation'),('Graphic Communication','Auxiliary plan'),('Graphic Communication','Normal'),('Graphic Communication','Off-set lithography')}  # spec audit decision 16 Nov
+HIDDEN={('Design & Manufacture','Mock-up')}  # hidden for now, data kept (owner 9 Dec 2026: no source defines it; Review queue 9 Dec 11:36)
+REMOVED=REMOVED|HIDDEN
 vocab=[r for r in vocab if (r['subject'],r['term']) not in REMOVED]
 import json as _j
 import os as _os
@@ -172,7 +174,7 @@ s=s.replace('Works offline. † Technical','Works offline. All rights reserved: 
 import re as _re
 if not os.environ.get('STATOZ_QUIZ'): s=_re.sub(r'<!--QUIZ-->.*?<!--/QUIZ-->','',s,flags=_re.S)
 else: s=s.replace('<!--QUIZ-->','').replace('<!--/QUIZ-->','')
-s=s.replace('<!--ABUILD-->',('<script>'+''.join(open(B+'/'+_x,encoding='utf-8').read() for _x in ['ab_bank.js','ab_bank2.js','ab_bank3.js','ab_bank4.js','ab_bank6.js','ab_bank8.js','ab_bank5.js','ab_bank9.js','ab_bank10.js','ab_bank11.js','ab_gloss.js'])+open(B+'/ab_engine.js',encoding='utf-8').read()+'</script>') if os.environ.get('STATOZ_QUIZ') else '')
+s=s.replace('<!--ABUILD-->',('<script>'+''.join(open(B+'/'+_x,encoding='utf-8').read() for _x in ['ab_bank.js','ab_bank2.js','ab_bank3.js','ab_bank4.js','ab_bank6.js','ab_bank8.js','ab_bank5.js','ab_bank9.js','ab_bank10.js','ab_bank11.js','ab_gloss.js','ab_hidden.js'])+open(B+'/ab_engine.js',encoding='utf-8').read()+'</script>') if os.environ.get('STATOZ_QUIZ') else '')
 if os.environ.get('STATOZ_QUIZ'): s=s.replace('//QBANK',''.join(open(B+'/'+_f,encoding='utf-8').read() for _f in sorted(os.path.basename(x) for x in glob.glob(B+'/quiz_bank_*.js'))))
 s=s.replace('<!--ZHTRAD-->',('<script>'+open('zh_trad.js',encoding='utf8').read()+'</script>') if os.environ.get('STATOZ_ZHTRAD') else '')
 s=s.replace('<!--NEWLANG-->',''.join('<option value="%s">%s</option>\n'%(c,OPTL[c]) for c in NEWL)).replace('<!--NLANG-->',str(7+len(NEWL)))
