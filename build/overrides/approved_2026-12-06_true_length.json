@@ -1,5 +1,5 @@
 {
- "note": "Approved by Review chat 2026-12-06: GC True length (review log entries 'GC True length for National 5', ladder example, translations, and Full definition ending with plane of projection). example2 = ladder example, shown after the main example; translation l = ladder. Approved languages only: zh-CN, pl, uk, es, ru, fr, it. ar, ur, pa, gd HELD: keep old live translation.",
+ "note": "Approved by Review chat 2026-12-06: GC True length (review log entries 'GC True length for National 5', ladder example, translations, and Full definition ending with plane of projection). example2 = ladder example, shown after the main example; translation l = ladder. Approved languages only: zh-CN, pl, uk, es, ru, fr, it. ar, ur, pa, gd HELD: keep old live translation. 2026-12-09: ar, ur, pa, gd added at owner's decision (owner: \"all correct. or correct enough. publish\"); AI reviewers had held them, no native-speaker check.",
  "data": {
   "Graphic Communication|True length": {
    "course_meaning": "The real length of a line or edge. A line that is not parallel to the view (it is tilted) looks shorter. This is called foreshortening. You see the true length when the line is parallel to the view, so you look straight at it, with your line of sight at 90° to the line. In technical terms, the line is parallel to the plane of projection (the flat surface the view is drawn on), and your line of sight is at 90° to that plane.",
@@ -57,6 +57,34 @@
     "s": "La lunghezza reale di una linea o di uno spigolo. Una linea che non è parallela alla tua vista sembra più corta.",
     "x": "Lo spigolo inclinato sembra più corto nella vista frontale perché non è parallelo a quella vista, quindi si disegna una nuova vista guardando a 90° rispetto allo spigolo.",
     "l": "Pensa a una scala a pioli appoggiata a un muro. Vista di lato, vedi la sua lunghezza reale. Vista di fronte, sembra più corta, perché non è parallela alla tua vista."
+   }
+  },
+  "ar": {
+   "Graphic Communication|True length": {
+    "s": "الطول الحقيقي لخط أو حافة. الخط غير الموازي لمنظرك يبدو أقصر.",
+    "x": "تبدو الحافة المائلة أقصر في المنظر الأمامي لأنها غير موازية لذلك المنظر، لذلك ترسم منظرًا جديدًا تنظر فيه بشكل عمودي (90°) على الحافة.",
+    "l": "تخيّل سلّمًا مستندًا إلى جدار. عند النظر إليه من الجانب ترى طوله الحقيقي. وعند النظر إليه من الأمام يبدو أقصر، لأنه غير موازٍ لمنظرك."
+   }
+  },
+  "ur": {
+   "Graphic Communication|True length": {
+    "s": "کسی لکیر یا کنارے کی اصل لمبائی۔ جو لکیر آپ کے منظر کے متوازی نہ ہو وہ چھوٹی نظر آتی ہے۔",
+    "x": "ترچھا کنارہ سامنے کے منظر میں چھوٹا نظر آتا ہے کیونکہ وہ اس منظر کے متوازی نہیں ہے، اس لیے آپ نیا منظر بناتے ہیں جس میں کنارے کو 90° کے زاویے سے دیکھا جائے۔",
+    "l": "ایک سیڑھی کا تصور کریں جو دیوار سے ٹکی ہوئی ہے۔ پہلو سے دیکھیں تو اس کی اصل لمبائی نظر آتی ہے۔ سامنے سے دیکھیں تو وہ چھوٹی نظر آتی ہے، کیونکہ وہ آپ کے منظر کے متوازی نہیں ہے۔"
+   }
+  },
+  "pa": {
+   "Graphic Communication|True length": {
+    "s": "ਕਿਸੇ ਰੇਖਾ ਜਾਂ ਕਿਨਾਰੇ ਦੀ ਅਸਲੀ ਲੰਬਾਈ। ਜੋ ਰੇਖਾ ਤੁਹਾਡੇ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੁੰਦੀ, ਉਹ ਛੋਟੀ ਦਿਸਦੀ ਹੈ।",
+    "x": "ਢਲਵਾਂ ਕਿਨਾਰਾ ਸਾਹਮਣੇ ਵਾਲੇ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਛੋਟਾ ਦਿਸਦਾ ਹੈ ਕਿਉਂਕਿ ਉਹ ਉਸ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਤੁਸੀਂ ਨਵਾਂ ਦ੍ਰਿਸ਼ ਬਣਾਉਂਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਕਿਨਾਰੇ ਨੂੰ 90° ਦੇ ਕੋਣ ਤੋਂ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ।",
+    "l": "ਇੱਕ ਪੌੜੀ ਦੀ ਕਲਪਨਾ ਕਰੋ ਜੋ ਕੰਧ ਨਾਲ ਲੱਗ ਕੇ ਖੜ੍ਹੀ ਹੈ। ਪਾਸੇ ਤੋਂ ਵੇਖੋ ਤਾਂ ਇਸ ਦੀ ਅਸਲੀ ਲੰਬਾਈ ਦਿਸਦੀ ਹੈ। ਸਾਹਮਣੇ ਤੋਂ ਵੇਖੋ ਤਾਂ ਇਹ ਛੋਟੀ ਦਿਸਦੀ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਤੁਹਾਡੇ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੈ।"
+   }
+  },
+  "gd": {
+   "Graphic Communication|True length": {
+    "s": "Fìor fhad loidhne no oir. Tha loidhne nach eil co-shìnte ris an t-sealladh agad a’ coimhead nas giorra.",
+    "x": "Tha an t-oir claonach a’ coimhead nas giorra anns an t-sealladh bhon bheulaibh air sgàth ’s nach eil e co-shìnte ris an t-sealladh sin, agus mar sin tha thu a’ tarraing sealladh ùr a’ coimhead aig 90° ris an oir.",
+    "l": "Smaoinich air fàradh a tha na laighe an aghaidh balla. Bhon taobh chì thu an fhìor fhad aige. Bhon aghaidh, tha e a’ coimhead nas giorra air sgàth ’s nach eil e co-shìnte ris an t-sealladh agad."
    }
   }
  }
