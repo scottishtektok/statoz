@@ -1,5 +1,5 @@
 {
- "note": "Q10 Foreshortening (owner option A, one general meaning) and Q16 True length example x. English: 3 independent reviewers 9 Dec evening (simple, course_meaning, True length example 3/3; caption line 1 2/3 and chosen by the owner 9 Dec 19:59). Record: claude/reviews/2026-12-09_Q10_foreshortening.md. Evidence: Judgement (standard drawing geometry); no course document defines foreshortening. Translations: 3 reviewers 9 Dec; ru x after a second round (vid speredi). HELD (old text kept): gd s and x (3/3 UNSURE, needs Gaelic speaker); es x: 2/3 text chosen by the owner (option A, 9 Dec 21:47). gd s and x: 3/3 UNSURE, then passed by the owner's Gaelic speaker (9 Dec 21:52), 'a chionn 's nach' wording.",
+ "note": "Q10 Foreshortening (owner option A, one general meaning) and Q16 True length example x. English: 3 independent reviewers 9 Dec evening (simple, course_meaning, True length example 3/3; caption line 1 2/3 and chosen by the owner 9 Dec 19:59). Record: claude/reviews/2026-12-09_Q10_foreshortening.md. Evidence: Judgement (standard drawing geometry); no course document defines foreshortening. Translations: 3 reviewers 9 Dec; ru x after a second round (vid speredi). HELD (old text kept): gd s and x (3/3 UNSURE, needs Gaelic speaker); es x: 2/3 text chosen by the owner (option A, 9 Dec 21:47). gd s and x: 3/3 UNSURE, then passed by the owner's Gaelic speaker (9 Dec 21:52), 'a chionn 's nach' wording. gd l (ladder text A): drafted 9 Dec, owner's Gaelic speaker correction 'na bonn an fhàraidh' (21:58).",
  "data": {
   "Graphic Communication|Foreshortening": {
    "simple": "A line or edge looks shorter than its true length because it is not parallel to the view (it is tilted).",
@@ -101,7 +101,8 @@
     "s": "Tha loidhne no oir a’ coimhead nas giorra na am fìor fhad aice, a chionn ’s nach eil i co-shìnte ris an t-sealladh (tha i air a claonadh)."
    },
    "Graphic Communication|True length": {
-    "x": "Tha oir a tha a’ claonadh thugad no air falbh bhuat a’ coimhead nas giorra anns an àirde-sheallaidh (elevation), a chionn ’s nach eil i co-shìnte ris an t-sealladh sin. Gus am fìor fhad aice a lorg, tarraing sealladh ùr, mar eisimpleir sealladh cuideachaidh (auxiliary view), a’ coimhead aig 90° ris an oir."
+    "x": "Tha oir a tha a’ claonadh thugad no air falbh bhuat a’ coimhead nas giorra anns an àirde-sheallaidh (elevation), a chionn ’s nach eil i co-shìnte ris an t-sealladh sin. Gus am fìor fhad aice a lorg, tarraing sealladh ùr, mar eisimpleir sealladh cuideachaidh (auxiliary view), a’ coimhead aig 90° ris an oir.",
+    "l": "Tha an àirde-sheallaidh (elevation) a’ sealltainn fàradh a tha an taic ri balla, air fhaicinn bhon aghaidh. Tha mullach an fhàraidh nas fhaide air falbh bhuat na bonn an fhàraidh, agus mar sin chan eil am fàradh co-shìnte ris an t-sealladh. Tha e a’ coimhead nas giorra: mu 3.5 m. Tha an àirde-sheallaidh-deiridh (end elevation) a’ sealltainn an aon fhàraidh bhon taobh. An seo tha am fàradh co-shìnte ris an t-sealladh, agus mar sin chì thu am fìor fhad aige: 4 m."
    }
   }
  }
