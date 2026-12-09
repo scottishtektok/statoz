@@ -1,5 +1,5 @@
 {
- "note": "Q10 Foreshortening (owner option A, one general meaning) and Q16 True length example x. English: 3 independent reviewers 9 Dec evening (simple, course_meaning, True length example 3/3; caption line 1 2/3 and chosen by the owner 9 Dec 19:59). Record: claude/reviews/2026-12-09_Q10_foreshortening.md. Evidence: Judgement (standard drawing geometry); no course document defines foreshortening. Translations: 3 reviewers 9 Dec; ru x after a second round (vid speredi). HELD (old text kept): gd s and x (3/3 UNSURE, needs Gaelic speaker); es x (2/3, owner decides).",
+ "note": "Q10 Foreshortening (owner option A, one general meaning) and Q16 True length example x. English: 3 independent reviewers 9 Dec evening (simple, course_meaning, True length example 3/3; caption line 1 2/3 and chosen by the owner 9 Dec 19:59). Record: claude/reviews/2026-12-09_Q10_foreshortening.md. Evidence: Judgement (standard drawing geometry); no course document defines foreshortening. Translations: 3 reviewers 9 Dec; ru x after a second round (vid speredi). HELD (old text kept): gd s and x (3/3 UNSURE, needs Gaelic speaker); es x: 2/3 text chosen by the owner (option A, 9 Dec 21:47).",
  "data": {
   "Graphic Communication|Foreshortening": {
    "simple": "A line or edge looks shorter than its true length because it is not parallel to the view (it is tilted).",
@@ -59,6 +59,9 @@
   "es": {
    "Graphic Communication|Foreshortening": {
     "s": "Una línea o arista parece más corta que su longitud real porque no es paralela a la vista (está inclinada)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Una arista que se inclina hacia ti o se aleja de ti parece más corta en el alzado (elevation), porque no es paralela a esa vista. Para hallar su longitud real, dibuja una vista nueva, como una vista auxiliar (auxiliary view), mirando a 90° respecto a la arista."
    }
   },
   "ru": {
