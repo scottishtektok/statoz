@@ -1,0 +1,97 @@
+{
+ "note": "Q10 Foreshortening (owner option A, one general meaning) and Q16 True length example x. English: 3 independent reviewers 9 Dec evening (simple, course_meaning, True length example 3/3; caption line 1 2/3 and chosen by the owner 9 Dec 19:59). Record: claude/reviews/2026-12-09_Q10_foreshortening.md. Evidence: Judgement (standard drawing geometry); no course document defines foreshortening. Translations: 3 reviewers 9 Dec; ru x after a second round (vid speredi). HELD (old text kept): gd s and x (3/3 UNSURE, needs Gaelic speaker); es x (2/3, owner decides).",
+ "data": {
+  "Graphic Communication|Foreshortening": {
+   "simple": "A line or edge looks shorter than its true length because it is not parallel to the view (it is tilted).",
+   "course_meaning": "A line or edge looks shorter than its true length because it is not parallel to the view. In an elevation or plan, an edge that slopes towards you or away from you looks shorter, so you draw another view, such as an auxiliary view, to find its true length. In some pictorial drawings, edges going back are drawn shorter on purpose: in cabinet oblique, depth is drawn at half size."
+  },
+  "Graphic Communication|True length": {
+   "example": "An edge that slopes towards you or away from you looks shorter in the elevation, because it is not parallel to that view. To find its true length, draw a new view, such as an auxiliary view, looking at 90° to the edge."
+  }
+ },
+ "captions": {
+  "FORESHORTENING": [
+   "Foreshortening = an edge going back is drawn shorter than its true length",
+   "Depth in cabinet oblique is drawn at half size"
+  ]
+ },
+ "translations": {
+  "zh-CN": {
+   "Graphic Communication|Foreshortening": {
+    "s": "线或棱边看起来比它的实长短，因为它与视图不平行（它是倾斜的）。"
+   },
+   "Graphic Communication|True length": {
+    "x": "朝你倾斜或背离你倾斜的棱边在立面图（elevation）中看起来更短，因为它与该视图不平行。要求出它的实长，就另画一个视图，例如辅助视图（auxiliary view），沿与该棱边成90°的方向去看。"
+   }
+  },
+  "pl": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Linia lub krawędź wygląda na krótszą niż jej rzeczywista długość, bo nie jest równoległa do widoku (jest pochylona)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Krawędź, która jest pochylona do ciebie lub od ciebie, wygląda na krótszą w widoku z przodu (elevation), bo nie jest równoległa do tego widoku. Aby znaleźć jej rzeczywistą długość, narysuj nowy widok, na przykład widok pomocniczy (auxiliary view), patrząc na krawędź pod kątem 90°."
+   }
+  },
+  "ur": {
+   "Graphic Communication|Foreshortening": {
+    "s": "کوئی لکیر یا کنارہ اپنی حقیقی لمبائی سے چھوٹا نظر آتا ہے کیونکہ وہ منظر کے متوازی نہیں ہوتا (وہ جھکا ہوا ہوتا ہے)۔"
+   },
+   "Graphic Communication|True length": {
+    "x": "جو کنارہ آپ کی طرف یا آپ سے دور کی طرف ڈھلوان ہو، وہ ایلیویشن (elevation) میں چھوٹا نظر آتا ہے، کیونکہ وہ اس منظر کے متوازی نہیں ہوتا۔ اس کی حقیقی لمبائی معلوم کرنے کے لیے ایک نیا منظر بنائیں، جیسے معاون منظر (auxiliary view)، جس میں کنارے کو 90° کے زاویے سے دیکھا جائے۔"
+   }
+  },
+  "ar": {
+   "Graphic Communication|Foreshortening": {
+    "s": "يبدو الخط أو الحافة أقصر من طوله الحقيقي لأنه غير موازٍ للمنظر (أي أنه مائل)."
+   },
+   "Graphic Communication|True length": {
+    "x": "الحافة المائلة نحوك أو بعيدًا عنك تبدو أقصر في المسقط الأمامي (elevation)، لأنها غير موازية لهذا المسقط. لإيجاد طولها الحقيقي، ارسم منظرًا جديدًا، مثل المنظر المساعد (auxiliary view)، تنظر فيه إلى الحافة بزاوية 90°."
+   }
+  },
+  "uk": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Лінія або ребро здається коротшим за свою справжню довжину, бо воно не паралельне виду (воно нахилене)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Ребро, нахилене до вас або від вас, здається коротшим на виді спереду (elevation), бо воно не паралельне цьому виду. Щоб знайти його справжню довжину, накресліть новий вид, наприклад допоміжний вид (auxiliary view), дивлячись під кутом 90° до ребра."
+   }
+  },
+  "es": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Una línea o arista parece más corta que su longitud real porque no es paralela a la vista (está inclinada)."
+   }
+  },
+  "ru": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Линия или ребро выглядит короче своей истинной длины, потому что не параллельно виду (наклонено)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Ребро, наклонённое к вам или от вас, выглядит короче на виде спереди (elevation), потому что оно не параллельно этому виду. Чтобы найти его истинную длину, постройте новый вид, например дополнительный вид (auxiliary view), глядя под углом 90° к ребру."
+   }
+  },
+  "pa": {
+   "Graphic Communication|Foreshortening": {
+    "s": "ਕੋਈ ਰੇਖਾ ਜਾਂ ਕਿਨਾਰਾ ਆਪਣੀ ਅਸਲ ਲੰਬਾਈ ਤੋਂ ਛੋਟਾ ਦਿਸਦਾ ਹੈ ਕਿਉਂਕਿ ਉਹ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੁੰਦਾ (ਉਹ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ)।"
+   },
+   "Graphic Communication|True length": {
+    "x": "ਜੋ ਕਿਨਾਰਾ ਤੁਹਾਡੇ ਵੱਲ ਜਾਂ ਤੁਹਾਡੇ ਤੋਂ ਦੂਰ ਢਲਵਾਂ ਹੋਵੇ, ਉਹ ਸਾਹਮਣੇ ਦ੍ਰਿਸ਼ (elevation) ਵਿੱਚ ਛੋਟਾ ਦਿਸਦਾ ਹੈ, ਕਿਉਂਕਿ ਉਹ ਉਸ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੁੰਦਾ। ਉਸ ਦੀ ਅਸਲ ਲੰਬਾਈ ਲੱਭਣ ਲਈ, ਇੱਕ ਨਵਾਂ ਦ੍ਰਿਸ਼ ਬਣਾਓ, ਜਿਵੇਂ ਸਹਾਇਕ ਦ੍ਰਿਸ਼ (auxiliary view), ਜਿਸ ਵਿੱਚ ਕਿਨਾਰੇ ਨੂੰ 90° ਦੇ ਕੋਣ ਤੋਂ ਵੇਖਿਆ ਜਾਵੇ।"
+   }
+  },
+  "fr": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Une ligne ou une arête paraît plus courte que sa vraie longueur parce qu'elle n'est pas parallèle à la vue (elle est inclinée)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Une arête qui s'incline vers vous ou s'éloigne de vous paraît plus courte sur l'élévation (elevation), parce qu'elle n'est pas parallèle à cette vue. Pour trouver sa vraie longueur, dessinez une nouvelle vue, par exemple une vue auxiliaire (auxiliary view), en regardant l'arête à 90°."
+   }
+  },
+  "it": {
+   "Graphic Communication|Foreshortening": {
+    "s": "Una linea o uno spigolo sembra più corto della sua lunghezza reale perché non è parallelo alla vista (è inclinato)."
+   },
+   "Graphic Communication|True length": {
+    "x": "Uno spigolo inclinato verso di te o lontano da te sembra più corto nel prospetto (elevation), perché non è parallelo a quella vista. Per trovare la sua lunghezza reale, disegna una nuova vista, per esempio una vista ausiliaria (auxiliary view), guardando lo spigolo a 90°."
+   }
+  }
+ }
+}

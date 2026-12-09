@@ -37,7 +37,7 @@ def(['foreshortening'],function(){
   +ln(250,84,320,84,C.navy,3)+lab(285,76,'real depth',C.slate,'middle',11)
   +ln(250,128,285,110,C.red,3)+lab(285,146,'drawn at half length',C.red,'middle',11)
   +lab(285,160,'(foreshortened)',C.red,'middle',11);
- return F('FORESHORTENING',o,'Foreshortening = a receding edge is drawn shorter than its real length in a pictorial drawing','Depth in cabinet oblique is drawn at half size');});
+ return window.FC('FORESHORTENING',o,'Foreshortening = a receding edge is drawn shorter than its real length in a pictorial drawing','Depth in cabinet oblique is drawn at half size');});
 
 /* BOTTOM-UP / TOP-DOWN */
 sd(G,['Bottom-up modelling'],function(){
