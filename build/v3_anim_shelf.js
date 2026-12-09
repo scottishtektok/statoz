@@ -96,6 +96,27 @@ function fillet(s){var KT='0;0.12;0.5;0.8;0.95;1',D=5;
  // curved top face
  s=put(s,'<polygon points="236.0,66.0 279.3,91.0 258.5,103.0',function(p){var n=p.length;return p.map(function(q,k){return (k>=2&&k<=n-2)?[236,116]:q;});});
  return s;}
-var MAP={'Graphic Communication|Irregular fillet':fillet,'Practical Metalworking|Micrometer':micro,'Practical Woodworking|Sash cramp':sash,'Practical Metalworking|Hacksaw':hacksaw,'Practical Metalworking|Pillar drill':pillar,'Practical Woodworking|Pillar drill':pillar};
+// True length (owner design 9 Dec): the leaning ladder (red) pivots on its foot to stand upright, then turns green = true length
+function truelen(){var X=window.V2,C=X.C,ln=X.ln,rc=X.rc,tx=X.tx;
+ function lab(x,y,t,c,a,z){return tx(x,y,t,{a:a||'middle',s:z||13,w:800,c:c||C.navy});}
+ var D=7,KT='0;0.15;0.5;0.56;0.9;1',ang=(-Math.atan2(55,70)*180/Math.PI).toFixed(1);
+ function col(){return '<animate attributeName="stroke" values="'+C.red+';'+C.red+';'+C.red+';'+C.green+';'+C.green+';'+C.red+'" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>';}
+ var o=rc(20,52,100,98,'#eef2f7',C.slate,{w:1.5})+lab(28,66,'wall',C.slate,'start',11)+ln(10,150,130,150,C.mut,2)+ln(50,80,50,150,C.red,4)+ln(90,80,90,150,C.red,4);
+ for(var j=0;j<5;j++){var y=90+j*13;o+=ln(50,y,90,y,C.red,2.4);}
+ o+=ln(126,80,206,80,C.mut,1.3,'4 3')+ln(130,150,176,150,C.mut,1.3,'4 3');
+ o+=ln(176,150,392,150,C.mut,2)+ln(210,52,210,150,C.slate,5)+lab(204,66,'wall',C.slate,'end',11);
+ // ghost of the leaning position
+ o+='<line x1="270" y1="150" x2="215" y2="80" stroke="'+C.red+'" stroke-width="2" stroke-dasharray="4 4" opacity="0"><animate attributeName="opacity" values="0;0;0.6;0.6;0.6;0" keyTimes="'+KT+'" dur="'+D+'s" repeatCount="indefinite"/></line>';
+ // the ladder, drawn upright about its foot (270,150), rotated to lean
+ var lad='<line x1="270" y1="150" x2="270" y2="61" stroke="'+C.red+'" stroke-width="5" stroke-linecap="round">'+col()+'</line>';
+ for(var i=1;i<5;i++)lad+='<circle cx="270" cy="'+(150-89*i/5).toFixed(1)+'" r="3.2" fill="#fff" stroke="'+C.red+'" stroke-width="2">'+col()+'</circle>';
+ o+='<g transform="rotate('+ang+' 270 150)"><animateTransform attributeName="transform" type="rotate" values="'+ang+' 270 150;'+ang+' 270 150;0 270 150;0 270 150;0 270 150;'+ang+' 270 150" keyTimes="'+KT+'" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1" dur="'+D+'s" repeatCount="indefinite"/>'+lad+'</g>';
+ // true length label appears once green
+ o+='<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>'
+  +'<text x="0" y="0" transform="translate(290 106) rotate(-90)" text-anchor="middle" font-size="12" font-weight="800" fill="'+C.green+'">TRUE LENGTH</text>'
+  +'<text x="0" y="0" transform="translate(304 106) rotate(-90)" text-anchor="middle" font-size="10" font-weight="800" fill="'+C.green+'">(stood up straight)</text></g>';
+ o+=lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)+lab(250,172,'End elevation (side)',C.navy,'middle',12);
+ return X.frame('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');}
+var MAP={'Graphic Communication|True length':truelen,'Graphic Communication|Foreshortening':truelen,'Graphic Communication|Irregular fillet':fillet,'Practical Metalworking|Micrometer':micro,'Practical Woodworking|Sash cramp':sash,'Practical Metalworking|Hacksaw':hacksaw,'Practical Metalworking|Pillar drill':pillar,'Practical Woodworking|Pillar drill':pillar};
 window.getTermVisualSvg=function(r){var x=g(r),f=MAP[r.subject+'|'+r.term];if(!x||!f)return x;try{return f(x);}catch(e){return x;}};
 })();
