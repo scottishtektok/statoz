@@ -113,8 +113,7 @@ function truelen(){var X=window.V2,C=X.C,ln=X.ln,rc=X.rc,tx=X.tx;
  o+='<g transform="rotate('+ang+' 270 150)"><animateTransform attributeName="transform" type="rotate" values="'+ang+' 270 150;'+ang+' 270 150;0 270 150;0 270 150;0 270 150;'+ang+' 270 150" keyTimes="'+KT+'" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1" dur="'+D+'s" repeatCount="indefinite"/>'+lad+'</g>';
  // true length label appears once green
  o+='<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>'
-  +'<text x="0" y="0" transform="translate(290 106) rotate(-90)" text-anchor="middle" font-size="12" font-weight="800" fill="'+C.green+'">TRUE LENGTH</text>'
-  +'<text x="0" y="0" transform="translate(304 106) rotate(-90)" text-anchor="middle" font-size="10" font-weight="800" fill="'+C.green+'">(stood up straight)</text></g>';
+  +lab(250,190,'TRUE LENGTH (stood up straight)',C.green,'middle',12)+'</g>';
  o+=lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)+lab(250,172,'End elevation (side)',C.navy,'middle',12);
  return X.frame('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');}
 var MAP={'Graphic Communication|True length':truelen,'Graphic Communication|Foreshortening':truelen,'Graphic Communication|Irregular fillet':fillet,'Practical Metalworking|Micrometer':micro,'Practical Woodworking|Sash cramp':sash,'Practical Metalworking|Hacksaw':hacksaw,'Practical Metalworking|Pillar drill':pillar,'Practical Woodworking|Pillar drill':pillar};
