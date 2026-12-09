@@ -1,0 +1,165 @@
+{
+ "note": "Approved 9 Dec 2026 (evening): English lines from claude/STAtoZ_approved_textbook_2026-12-09.json (Q3) and the 9 Dec Q5 review (Q8, True length example: elevation). Translations: only lines passed 3/3 by three independent AI reviewers (round 1, or round 2 after fixes); not native-speaker checked. HELD (old live text kept): all gd; zh-CN/uk/fr/it/pa True length x (2/3); it Vacuum forming s (2/3). Record: claude/reviews/2026-12-09_translations_Q3_Q8.md.",
+ "data": {
+  "Design & Manufacture|Injection moulding": {
+   "simple": "A way to make plastic parts. Melted plastic is forced into a mould, where it cools and sets.",
+   "example": "Toothpaste caps are made by injection moulding."
+  },
+  "Design & Manufacture|Rotational moulding": {
+   "simple": "Making hollow plastic products. Plastic powder is heated inside a mould that keeps turning, so the plastic coats the inside."
+  },
+  "Design & Manufacture|Vacuum forming": {
+   "simple": "A way to shape a sheet of hot plastic. Air is sucked out from under it, so the plastic is pulled tightly over a pattern.",
+   "example": "A chocolate box tray can be made by vacuum forming."
+  },
+  "Graphic Communication|True length": {
+   "example": "The sloping edge looks shorter in the elevation because it is not parallel to that view, so you draw a new view looking at 90° to the edge."
+  }
+ },
+ "translations": {
+  "zh-CN": {
+   "Design & Manufacture|Injection moulding": {
+    "s": "制作塑料零件的方法。熔化的塑料被压入模具，在模具里冷却并凝固。",
+    "x": "牙膏盖是用注塑成型制成的。"
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "制作空心塑料产品。塑料粉末在一个不停转动的模具里加热，于是塑料覆盖在模具内壁上。"
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "x": "巧克力盒里的托盘可以用真空成型制作。",
+    "s": "使热塑料板成形的一种方法。把板下面的空气抽走，塑料就被紧紧拉贴在模型（pattern）上。"
+   }
+  },
+  "pl": {
+   "Design & Manufacture|Injection moulding": {
+    "s": "Sposób wytwarzania plastikowych części. Stopione tworzywo jest wtłaczane do formy, gdzie stygnie i twardnieje.",
+    "x": "Nakrętki do pasty do zębów są wytwarzane przez formowanie wtryskowe."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Wytwarzanie pustych w środku wyrobów z plastiku. Proszek z tworzywa jest ogrzewany w formie, która cały czas się obraca, więc tworzywo pokrywa jej wnętrze."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "Sposób kształtowania arkusza gorącego tworzywa. Powietrze jest wysysane spod arkusza, więc tworzywo zostaje ciasno naciągnięte na model (pattern).",
+    "x": "Tackę do pudełka czekoladek można wykonać przez formowanie próżniowe."
+   },
+   "Graphic Communication|True length": {
+    "x": "Skośna krawędź wygląda na krótszą w widoku z przodu (elevation), bo nie jest równoległa do tego widoku, więc rysuje się nowy widok, w którym patrzymy na krawędź pod kątem 90°."
+   }
+  },
+  "ur": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "ٹوتھ پیسٹ کے ڈھکن انجیکشن مولڈنگ سے بنتے ہیں۔",
+    "s": "پلاسٹک کے پرزے بنانے کا طریقہ۔ پگھلے ہوئے پلاسٹک کو زور سے سانچے میں دھکیلا جاتا ہے، جہاں وہ ٹھنڈا ہو کر سخت ہو جاتا ہے۔"
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "کھوکھلی پلاسٹک مصنوعات بنانا۔ پلاسٹک کا پاؤڈر ایک ایسے سانچے کے اندر گرم کیا جاتا ہے جو مسلسل گھومتا رہتا ہے، اس لیے پلاسٹک سانچے کے اندر کی سطح پر چڑھ جاتا ہے۔"
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "گرم پلاسٹک کی چادر کو شکل دینے کا طریقہ۔ چادر کے نیچے سے ہوا کھینچ لی جاتی ہے، اس لیے پلاسٹک پیٹرن (pattern) پر مضبوطی سے کھنچ جاتا ہے۔",
+    "x": "چاکلیٹ کے ڈبے کی ٹرے ویکیوم فارمنگ سے بنائی جا سکتی ہے۔"
+   },
+   "Graphic Communication|True length": {
+    "x": "ترچھا کنارہ ایلیویشن (elevation) میں چھوٹا نظر آتا ہے کیونکہ وہ اس منظر کے متوازی نہیں ہے، اس لیے آپ نیا منظر بناتے ہیں جس میں کنارے کو 90° کے زاویے سے دیکھا جائے۔"
+   }
+  },
+  "ar": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "تُصنع أغطية معجون الأسنان بالقولبة بالحقن.",
+    "s": "طريقة لصنع قطع بلاستيكية. يُدفع البلاستيك المصهور بقوة إلى قالب، حيث يبرد ويتصلّب."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "صنع منتجات بلاستيكية مجوّفة. يُسخَّن مسحوق البلاستيك داخل قالب يظل يدور، فيغطي البلاستيك السطح الداخلي للقالب."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "طريقة لتشكيل صفيحة بلاستيك ساخنة. يُسحب الهواء من تحتها، فينشدّ البلاستيك بإحكام فوق النموذج (pattern).",
+    "x": "يمكن صنع صينية علبة الشوكولاتة بالتشكيل بالتفريغ."
+   },
+   "Graphic Communication|True length": {
+    "x": "تبدو الحافة المائلة أقصر في المسقط الأمامي (elevation) لأنها غير موازية لهذا المسقط، ولذلك ترسم مسقطًا جديدًا تنظر فيه عموديًا (90°) على الحافة."
+   }
+  },
+  "uk": {
+   "Design & Manufacture|Injection moulding": {
+    "s": "Спосіб виготовлення пластикових деталей. Розплавлений пластик вдавлюють у форму, де він охолоджується і твердне.",
+    "x": "Ковпачки для зубної пасти виготовляють литтям під тиском."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Виготовлення порожнистих пластикових виробів. Пластиковий порошок нагрівають усередині форми, яка весь час обертається, тож пластик покриває її внутрішні стінки."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "Спосіб формування аркуша гарячого пластику. Повітря відсмоктують з-під аркуша, і пластик щільно натягується на модель (pattern).",
+    "x": "Лоток для коробки цукерок можна зробити вакуумним формуванням."
+   }
+  },
+  "es": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "Los tapones de la pasta de dientes se fabrican por moldeo por inyección.",
+    "s": "Una forma de fabricar piezas de plástico. El plástico fundido se introduce a presión en un molde, donde se enfría y se endurece."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Fabricar productos de plástico huecos. El polvo de plástico se calienta dentro de un molde que no deja de girar, así que el plástico cubre el interior del molde."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "x": "La bandeja de una caja de bombones se puede fabricar por conformado al vacío.",
+    "s": "Una manera de dar forma a una lámina de plástico caliente. Se extrae el aire de debajo de la lámina, así que el plástico queda bien estirado sobre un modelo (pattern)."
+   },
+   "Graphic Communication|True length": {
+    "x": "La arista inclinada parece más corta en el alzado porque no es paralela a esa vista, así que se dibuja una vista nueva mirando perpendicularmente (a 90°) a la arista."
+   }
+  },
+  "ru": {
+   "Design & Manufacture|Injection moulding": {
+    "s": "Способ изготовления пластиковых деталей. Расплавленный пластик вдавливают в форму, где он остывает и затвердевает.",
+    "x": "Колпачки для зубной пасты делают литьём под давлением."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Изготовление пустотелых пластиковых изделий. Пластиковый порошок нагревают внутри формы, которая всё время вращается, поэтому пластик покрывает её внутренние стенки."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "Способ придания формы листу горячего пластика. Воздух откачивают из-под листа, и пластик плотно натягивается на модель (pattern).",
+    "x": "Лоток для коробки конфет можно сделать вакуумным формованием."
+   },
+   "Graphic Communication|True length": {
+    "x": "Наклонное ребро на виде спереди (elevation) выглядит короче, потому что оно не параллельно этому виду, поэтому строят новый вид, глядя под углом 90° к ребру."
+   }
+  },
+  "pa": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "ਟੂਥਪੇਸਟ ਦੇ ਢੱਕਣ ਇੰਜੈਕਸ਼ਨ ਮੋਲਡਿੰਗ ਨਾਲ ਬਣਦੇ ਹਨ।",
+    "s": "ਪਲਾਸਟਿਕ ਦੇ ਪੁਰਜ਼ੇ ਬਣਾਉਣ ਦਾ ਤਰੀਕਾ। ਪਿਘਲਿਆ ਹੋਇਆ ਪਲਾਸਟਿਕ ਜ਼ੋਰ ਨਾਲ ਸਾਂਚੇ ਵਿੱਚ ਧੱਕਿਆ ਜਾਂਦਾ ਹੈ, ਜਿੱਥੇ ਉਹ ਠੰਢਾ ਹੋ ਕੇ ਸਖ਼ਤ ਹੋ ਜਾਂਦਾ ਹੈ।"
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "ਖੋਖਲੇ ਪਲਾਸਟਿਕ ਉਤਪਾਦ ਬਣਾਉਣਾ। ਪਲਾਸਟਿਕ ਦਾ ਪਾਊਡਰ ਇੱਕ ਅਜਿਹੇ ਸਾਂਚੇ ਦੇ ਅੰਦਰ ਗਰਮ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਜੋ ਲਗਾਤਾਰ ਘੁੰਮਦਾ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਪਲਾਸਟਿਕ ਸਾਂਚੇ ਦੀ ਅੰਦਰਲੀ ਸਤ੍ਹਾ ਉੱਤੇ ਚੜ੍ਹ ਜਾਂਦਾ ਹੈ।"
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "s": "ਗਰਮ ਪਲਾਸਟਿਕ ਦੀ ਚਾਦਰ ਨੂੰ ਆਕਾਰ ਦੇਣ ਦਾ ਤਰੀਕਾ। ਚਾਦਰ ਦੇ ਹੇਠੋਂ ਹਵਾ ਖਿੱਚ ਲਈ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਪਲਾਸਟਿਕ ਪੈਟਰਨ (pattern) ਉੱਤੇ ਕੱਸ ਕੇ ਖਿੱਚਿਆ ਜਾਂਦਾ ਹੈ।",
+    "x": "ਚਾਕਲੇਟ ਦੇ ਡੱਬੇ ਦੀ ਟ੍ਰੇ ਵੈਕਿਊਮ ਫਾਰਮਿੰਗ ਨਾਲ ਬਣ ਸਕਦੀ ਹੈ।"
+   }
+  },
+  "fr": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "Les bouchons de tube de dentifrice sont fabriqués par moulage par injection.",
+    "s": "Une méthode pour fabriquer des pièces en plastique. Du plastique fondu est injecté sous pression dans un moule, où il refroidit et durcit."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Fabrication de produits creux en plastique. De la poudre de plastique est chauffée dans un moule qui tourne sans arrêt, donc le plastique recouvre l'intérieur du moule."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "x": "Le plateau d'une boîte de chocolats peut être fabriqué par thermoformage sous vide.",
+    "s": "Une méthode pour mettre en forme une feuille de plastique chaude. L'air est aspiré sous la feuille, donc le plastique est plaqué fermement sur un modèle (pattern)."
+   }
+  },
+  "it": {
+   "Design & Manufacture|Injection moulding": {
+    "x": "I tappi del dentifricio si fabbricano con lo stampaggio a iniezione.",
+    "s": "Un metodo per fabbricare pezzi di plastica. La plastica fusa viene spinta a pressione in uno stampo, dove si raffredda e si indurisce."
+   },
+   "Design & Manufacture|Rotational moulding": {
+    "s": "Fabbricazione di prodotti di plastica cavi. La polvere di plastica viene riscaldata dentro uno stampo che continua a girare, così la plastica ricopre l'interno dello stampo."
+   },
+   "Design & Manufacture|Vacuum forming": {
+    "x": "Il vassoio di una scatola di cioccolatini si può fabbricare con la termoformatura sottovuoto."
+   }
+  }
+ }
+}

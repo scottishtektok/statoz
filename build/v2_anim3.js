@@ -75,7 +75,7 @@ D(['vacuum forming'],function(){
  var o=R(110,180,180,12,C.mut,C.navy,2)+pg('150,180 165,140 235,140 250,180',C.bl2,C.navy,2.2)+rc(96,114,10,12,C.slate,null)+rc(294,114,10,12,C.slate,null);
  o+='<polyline points="'+P(form)+'" fill="none" stroke="'+C.blue+'" stroke-width="4" stroke-linejoin="round">'+aA('points',[P(flat),P(flat),P(form),P(form),P(flat)],7,'0;.25;.55;.88;1')+'</polyline>';
  o+='<g>'+seg('opacity',['0','1','1','0','0'],'0;.08;.25;.3;1',7)+ln(130,78,270,78,HOT,3,'8 4')+lab(200,68,'heater',HOT,'middle',11)+'</g>';
- o+='<g>'+seg('opacity',['0','0','1','1','0'],'0;.3;.38;.85;1',7)+ar(200,200,200,184,C.red,2.6)+lab(214,200,'air sucked out',C.red,'start',11)+'</g>';
+ o+='<g>'+seg('opacity',['0','0','1','1','0'],'0;.3;.38;.85;1',7)+ar(200,200,200,184,C.red,2.6)+lab(212,208,'air sucked out',C.red,'start',11)+'</g>';
  o+=lab(200,104,'plastic sheet',C.blue,'middle',11)+lab(290,166,'pattern',C.slate,'start',11);
  return F('VACUUM FORMING',o,'A heated plastic sheet is pulled down over a mould by sucking the air out. It cools in the shape of the mould.',null);});
 
