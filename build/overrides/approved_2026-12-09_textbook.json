@@ -20,6 +20,10 @@
   "VACUUM FORMING": [
    "Vacuum forming = a heated plastic sheet is sucked over a pattern by a vacuum",
    "Used for packaging trays, chocolate boxes and cups"
+  ],
+  "SECONDARY FUNCTION": [
+   "Primary function = the main job of a product. Secondary function = an extra, less important job",
+   "Shoe rack: holds shoes (primary); hooks for belts (secondary)"
   ]
  }
 }

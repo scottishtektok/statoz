@@ -2965,8 +2965,16 @@ d(['Aesthetics'],function(){var o=rc(60,80,80,60,'#fecaca',C.navy,{w:2.2,r:30})+
  return F('AESTHETICS',o,'Aesthetics = how a product looks, feels and sounds: its shape, colour, texture and style','The appearance of a design');});
 d(['Function'],function(){var o=rc(150,84,100,50,'#dbeafe',C.navy,{w:2.2})+lab(200,114,'KETTLE',C.navy,'middle',14)+ar(200,150,200,138,C.red)+lab(200,168,'what it DOES: boils water',C.red,'middle',13);
  return F('FUNCTION',o,'Function = the job a product is designed to do','Ask: what does it do?');});
-d(['Primary function','Secondary function'],function(){var o=rc(150,76,100,50,'#dbeafe',C.navy,{w:2.2})+lab(200,106,'KETTLE',C.navy,'middle',14)+lab(60,64,'PRIMARY',C.red,'start',12)+lab(60,80,'boils water',C.red,'start',12)+ar(130,86,150,96,C.red)+lab(268,60,'SECONDARY',C.blue,'start',12)+lab(268,76,'water-level window,',C.blue,'start',12)+lab(268,90,'cord storage',C.blue,'start',12)+ar(300,104,252,106,C.blue)+lab(200,160,'main job first, extra helpful jobs second',C.slate,'middle',12);
- return F('PRIMARY AND SECONDARY FUNCTION',o,'Primary function = the main job of a product. Secondary function = an extra, less important job','Kettle: boils water (primary)');});
+d(['Primary function','Secondary function'],function(){
+ function shoe(x,y,c){return pth('M'+x+' '+y+' h46 q7 0 7 -7 v-4 q0 -4 -5 -5 l-16 -4 l-10 -9 h-19 q-3 0 -3 3 z',c,C.navy,2)+ln(x+3,y-4,x+50,y-4,'#fff',1.6);}
+ function hook(y){return pth('M246 '+y+' h18 v14 q0 9 -9 9 q-6 0 -6 -6',null,C.blue,4.5);}
+ function belt(y,h){return rc(251,y+18,11,h,'#92400e',C.navy,{w:1.5,r:3})+rc(248,y+16+h,17,13,'#fff',C.slate,{w:2.5,r:2})+ln(256.5,y+18+h,256.5,y+27+h,C.slate,2.5);}
+ var o='<g transform="translate(10,0)">'+ln(110,46,110,160,C.navy,4)+ln(246,46,246,160,C.navy,4)+ln(110,102,246,102,C.navy,4)+ln(110,158,246,158,C.navy,4)
+  +shoe(118,102,'#93c5fd')+shoe(180,102,'#fca5a5')+shoe(118,158,'#fde68a')+shoe(180,158,'#a7f3d0')
+  +hook(52)+belt(52,10)+hook(106)+belt(106,12)+'</g>'
+  +lab(16,58,'PRIMARY',C.red,'start',15)+lab(16,76,'holds shoes',C.red,'start',15)+ar(70,88,122,100,C.red)
+  +lab(384,58,'SECONDARY',C.blue,'end',15)+lab(384,76,'hooks for',C.blue,'end',15)+lab(384,94,'belts',C.blue,'end',15)+ar(316,98,282,70,C.blue);
+ return F('PRIMARY AND SECONDARY FUNCTION',o,'Primary function = the main job of a product. Secondary function = an extra, less important job','Shoe rack: holds shoes (primary); hooks for belts (secondary)');});
 d(['Form'],function(){var o=rc(40,80,70,60,'#bfdbfe',C.navy,{w:2.2,r:4})+rc(130,80,70,60,'#bbf7d0',C.navy,{w:2.2,r:30})+pg('220,140 290,140 255,80','#fecaca',C.navy,2.2)+lab(200,166,'same job, different shapes = different form',C.slate,'middle',12)+lab(75,72,'chair?',C.slate,'middle',11);
  return F('FORM',o,'Form = the shape and structure of a product','Form is what you see; function is what it does');});
 d(['Target market'],function(){var o=ci(200,106,52,'#dbeafe',C.navy,2.2)+ci(200,106,24,'#93c5fd',C.navy,2.2)+ci(200,106,6,C.red,C.navy,1.6)+lab(200,176,'the group of people the product is aimed at',C.slate,'middle',12)+lab(332,104,'teenagers',C.red,'start',13).replace('x="332"','x="270"')+ar(268,100,210,104,C.red);
@@ -10385,7 +10393,7 @@ window.STATIC_F={'Graphic Communication|Scale':.1,'Graphic Communication|Perspec
 
 ;(function(){var g=window.getTermVisualSvg,TT=window.STATIC_T||{};window.getTermVisualSvg=function(r){var x=g(r);if(!x||!/<anim|<set /.test(x))return x;var T=TT[r.subject+'|'+r.term];if(T==null)var F=(window.STATIC_F||{})[r.subject+'|'+r.term];T=window.V2_cycle(x)*(F!=null?F:(window.STATIC_FRAC||0.62));try{return window.V2_freeze(x,T);}catch(e){return x.replace(/<animate(Transform|Motion)?\b[^>]*\/>/g,'');}};})();
 
-;(function(){var C=window.CAPS||{};var O={"ROTATIONAL MOULDING": ["Rotational moulding = plastic powder is heated in a mould that turns, so it coats the inside", "Used for water tanks, canoes and traffic cones"], "VACUUM FORMING": ["Vacuum forming = a heated plastic sheet is sucked over a pattern by a vacuum", "Used for packaging trays, chocolate boxes and cups"]};for(var k in O){if(!C[k])throw new Error("caption override missing "+k);C[k]=O[k];}})();
+;(function(){var C=window.CAPS||{};var O={"ROTATIONAL MOULDING": ["Rotational moulding = plastic powder is heated in a mould that turns, so it coats the inside", "Used for water tanks, canoes and traffic cones"], "VACUUM FORMING": ["Vacuum forming = a heated plastic sheet is sucked over a pattern by a vacuum", "Used for packaging trays, chocolate boxes and cups"], "SECONDARY FUNCTION": ["Primary function = the main job of a product. Secondary function = an extra, less important job", "Shoe rack: holds shoes (primary); hooks for belts (secondary)"]};for(var k in O){if(!C[k])throw new Error("caption override missing "+k);C[k]=O[k];}})();
 
 </script>
 <!-- Flashcard Study Mode Modal -->
