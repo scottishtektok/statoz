@@ -102,7 +102,7 @@ function truelen(){var X=window.V2,C=X.C,ln=X.ln,rc=X.rc,tx=X.tx;
  function pth(d,f,s,w,da){return '<path d="'+d+'" fill="'+(f||'none')+'" stroke="'+(s||'none')+'" stroke-width="'+(w||2)+'"'+(da?' stroke-dasharray="'+da+'"':'')+'/>';}
  var D=7,KT='0;0.15;0.5;0.56;0.9;1',PV=' 253.0 150.0';
  var o='<g><animate attributeName="opacity" values="1;1;0.35;0.35;0.35;1" keyTimes="'+KT+'" dur="'+D+'s" repeatCount="indefinite"/>'+rc(20,52,100,98,'#eef2f7',C.slate,{w:1.5})+lab(28,66,'wall',C.slate,'start',11)+ln(10,150,130,150,C.mut,2)+ln(50,73,50,150,C.red,4)+ln(90,73,90,150,C.red,4);
- for(var j=0;j<5;j++){var y=84+j*13;o+=ln(50,y,90,y,C.red,2.4);}
+ [134.6,119.2,103.7,88.3].forEach(function(y){o+=ln(50,y,90,y,C.red,2.4);});
  o+=ln(126,73,296,73,C.mut,1.3)+ln(130,150,176,150,C.mut,1.3);
  o+=ln(140,73,140,150,C.red,1.6)+ln(134,73,146,73,C.red,1.6)+ln(134,150,146,150,C.red,1.6)+lab(162,108,'about',C.red,'middle',11)+lab(162,123,'3.5 m',C.red,'middle',12)+'</g>';
  o+=ln(176,150,392,150,C.mut,2)+ln(300,52,300,150,C.slate,5)+lab(306,66,'wall',C.slate,'start',11);
@@ -112,7 +112,7 @@ function truelen(){var X=window.V2,C=X.C,ln=X.ln,rc=X.rc,tx=X.tx;
  for(var i=1;i<5;i++)lad+='<circle cx="253.0" cy="'+(150.0-89.0*i/5).toFixed(1)+'" r="3.2" fill="#fff" stroke="'+C.green+'" stroke-width="2"/>';
  o+='<g transform="rotate(30'+PV+')"><animateTransform attributeName="transform" type="rotate" values="30'+PV+';30'+PV+';0'+PV+';0'+PV+';0'+PV+';30'+PV+'" keyTimes="'+KT+'" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1;.4 0 .2 1" dur="'+D+'s" repeatCount="indefinite"/>'+lad+'</g>';
  o+='<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="'+KT+'" calcMode="discrete" dur="'+D+'s" repeatCount="indefinite"/>'+lab(244,92,'stood up:',C.green,'end',11)+lab(244,106,'still 4 m',C.green,'end',12)+'</g>';
- o+=lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)
+ o+='<g><animate attributeName="opacity" values="1;1;0.35;0.35;0.35;1" keyTimes="'+KT+'" dur="'+D+'s" repeatCount="indefinite"/>'+lab(70,172,'Elevation (front):',C.red,'middle',12)+lab(70,188,'looks shorter',C.red,'middle',13)+'</g>'
   +lab(276,172,'End elevation (side):',C.green,'middle',12)+lab(276,188,'TRUE LENGTH: 4 m',C.green,'middle',13);
  return X.frame('TRUE LENGTH',o,'True length = the real length of a line. A line not parallel to the view looks shorter.','Foreshortened = looks shorter than it really is');}
 var MAP={'Graphic Communication|True length':truelen,'Graphic Communication|Foreshortening':truelen,'Graphic Communication|Irregular fillet':fillet,'Practical Metalworking|Micrometer':micro,'Practical Woodworking|Sash cramp':sash,'Practical Metalworking|Hacksaw':hacksaw,'Practical Metalworking|Pillar drill':pillar,'Practical Woodworking|Pillar drill':pillar};

@@ -1,0 +1,60 @@
+{
+ "note": "True length ladder example (example2 / l): text A chosen by the owner 9 Dec 18:29 (2 of 3 reviewers' wording). Translations checked by 3 reviewers 9 Dec evening; es/fr/uk/ru with the reviewers' agreed fixes. gd HELD (3/3 UNSURE): old gd l kept. Drawing: build/v2_gc3.js (still), build/v3_anim_shelf.js (animation preview only).",
+ "data": {
+  "Graphic Communication|True length": {
+   "example2": "The elevation shows a ladder leaning against a wall, seen from the front. The top of the ladder is further away from you than the foot, so the ladder is not parallel to the view. It looks shorter: about 3.5 m. The end elevation shows the same ladder from the side. Here the ladder is parallel to the view, so you see its true length: 4 m."
+  }
+ },
+ "translations": {
+  "zh-CN": {
+   "Graphic Communication|True length": {
+    "l": "立面图（elevation）从正面显示一把斜靠在墙上的梯子。梯子顶端比梯脚离你更远，所以梯子与视图不平行。它看起来更短：大约3.5米。端立面图（end elevation）从侧面显示同一把梯子。这里梯子与视图平行，所以你看到的是它的实长：4米。"
+   }
+  },
+  "pl": {
+   "Graphic Communication|True length": {
+    "l": "Widok z przodu (elevation) pokazuje drabinę opartą o ścianę, widzianą z przodu. Górny koniec drabiny jest dalej od ciebie niż jej dolny koniec, więc drabina nie jest równoległa do widoku. Wygląda na krótszą: około 3,5 m. Widok z boku (end elevation) pokazuje tę samą drabinę z boku. Tutaj drabina jest równoległa do widoku, więc widzisz jej rzeczywistą długość: 4 m."
+   }
+  },
+  "ur": {
+   "Graphic Communication|True length": {
+    "l": "ایلیویشن (elevation) میں دیوار سے ٹکی ہوئی ایک سیڑھی سامنے سے دکھائی گئی ہے۔ سیڑھی کا اوپر والا سرا نیچے والے سرے سے آپ سے زیادہ دور ہے، اس لیے سیڑھی منظر کے متوازی نہیں ہے۔ وہ چھوٹی نظر آتی ہے: تقریباً 3.5 میٹر۔ اینڈ ایلیویشن (end elevation) میں وہی سیڑھی پہلو سے دکھائی گئی ہے۔ یہاں سیڑھی منظر کے متوازی ہے، اس لیے آپ اس کی حقیقی لمبائی دیکھتے ہیں: 4 میٹر۔"
+   }
+  },
+  "ar": {
+   "Graphic Communication|True length": {
+    "l": "يُظهر المسقط الأمامي (elevation) سلّمًا مستندًا إلى جدار، كما يُرى من الأمام. أعلى السلّم أبعد عنك من أسفله، لذلك السلّم غير موازٍ للمسقط. يبدو أقصر: نحو 3.5 م. ويُظهر المسقط الجانبي (end elevation) السلّم نفسه من الجانب. هنا السلّم موازٍ للمسقط، لذلك ترى طوله الحقيقي: 4 م."
+   }
+  },
+  "uk": {
+   "Graphic Communication|True length": {
+    "l": "Вигляд спереду (elevation) показує драбину, приставлену до стіни, якщо дивитися спереду. Верх драбини далі від вас, ніж її низ, тому драбина не паралельна цьому вигляду. Вона здається коротшою: приблизно 3,5 м. Вигляд збоку (end elevation) показує ту саму драбину збоку. Тут драбина паралельна вигляду, тому ви бачите її справжню довжину: 4 м."
+   }
+  },
+  "es": {
+   "Graphic Communication|True length": {
+    "l": "El alzado (elevation) muestra una escalera de mano apoyada en una pared, vista de frente. La parte de arriba de la escalera está más lejos de ti que el pie, así que la escalera no es paralela a la vista. Parece más corta: unos 3,5 m. El alzado lateral (end elevation) muestra la misma escalera de lado. Aquí la escalera es paralela a la vista, así que ves su longitud real: 4 m."
+   }
+  },
+  "ru": {
+   "Graphic Communication|True length": {
+    "l": "Фасад (elevation) показывает лестницу, приставленную к стене, если смотреть спереди. Верх лестницы находится дальше от вас, чем её низ, поэтому лестница не параллельна виду. Она выглядит короче: примерно 3,5 м. Вид сбоку (end elevation) показывает ту же лестницу сбоку. Здесь лестница параллельна виду, поэтому вы видите её истинную длину: 4 м."
+   }
+  },
+  "pa": {
+   "Graphic Communication|True length": {
+    "l": "ਸਾਹਮਣਾ ਦ੍ਰਿਸ਼ (elevation) ਕੰਧ ਨਾਲ ਲੱਗੀ ਇੱਕ ਪੌੜੀ ਨੂੰ ਸਾਹਮਣੇ ਤੋਂ ਦਿਖਾਉਂਦਾ ਹੈ। ਪੌੜੀ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਹੇਠਲੇ ਸਿਰੇ ਨਾਲੋਂ ਤੁਹਾਡੇ ਤੋਂ ਵੱਧ ਦੂਰ ਹੈ, ਇਸ ਲਈ ਪੌੜੀ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਨਹੀਂ ਹੈ। ਇਹ ਛੋਟੀ ਦਿਸਦੀ ਹੈ: ਲਗਭਗ 3.5 ਮੀਟਰ। ਸਿਰਾ ਦ੍ਰਿਸ਼ (end elevation) ਉਸੇ ਪੌੜੀ ਨੂੰ ਪਾਸੇ ਤੋਂ ਦਿਖਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਪੌੜੀ ਦ੍ਰਿਸ਼ ਦੇ ਸਮਾਂਤਰ ਹੈ, ਇਸ ਲਈ ਤੁਸੀਂ ਇਸ ਦੀ ਅਸਲ ਲੰਬਾਈ ਵੇਖਦੇ ਹੋ: 4 ਮੀਟਰ।"
+   }
+  },
+  "fr": {
+   "Graphic Communication|True length": {
+    "l": "L'élévation (elevation) montre une échelle appuyée contre un mur, vue de face. Le haut de l'échelle est plus loin de vous que le pied, donc l'échelle n'est pas parallèle à la vue. Elle paraît plus courte : environ 3,5 m. L'élévation latérale (end elevation) montre la même échelle vue de côté. Ici l'échelle est parallèle à la vue, donc vous voyez sa longueur réelle : 4 m."
+   }
+  },
+  "it": {
+   "Graphic Communication|True length": {
+    "l": "Il prospetto (elevation) mostra una scala a pioli appoggiata a un muro, vista di fronte. La cima della scala è più lontana da te del piede, quindi la scala non è parallela alla vista. Sembra più corta: circa 3,5 m. Il prospetto laterale (end elevation) mostra la stessa scala di lato. Qui la scala è parallela alla vista, quindi vedi la sua lunghezza reale: 4 m."
+   }
+  }
+ }
+}

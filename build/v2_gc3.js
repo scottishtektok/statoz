@@ -146,7 +146,7 @@ def(['true shape'],function(){var o=pg('60,150 150,150 150,100 100,70 60,70','#d
 def(['true length','foreshortening'],function(){
  function dots(x0,y0,x1,y1,c){var r='';for(var i=1;i<5;i++){var t=i/5;r+='<circle cx="'+(x0+(x1-x0)*t).toFixed(1)+'" cy="'+(y0+(y1-y0)*t).toFixed(1)+'" r="3.2" fill="#fff" stroke="'+c+'" stroke-width="2"/>';}return r;}
  var o=rc(20,52,100,98,'#eef2f7',C.slate,{w:1.5})+lab(28,66,'wall',C.slate,'start',11)+ln(10,150,130,150,C.mut,2)+ln(50,73,50,150,C.red,4)+ln(90,73,90,150,C.red,4);
- for(var j=0;j<5;j++){var y=84+j*13;o+=ln(50,y,90,y,C.red,2.4);}
+ [134.6,119.2,103.7,88.3].forEach(function(y){o+=ln(50,y,90,y,C.red,2.4);});
  o+=ln(126,73,296,73,C.mut,1.3)+ln(130,150,176,150,C.mut,1.3);
  o+=ln(140,73,140,150,C.red,1.6)+ln(134,73,146,73,C.red,1.6)+ln(134,150,146,150,C.red,1.6)+lab(162,108,'about',C.red,'middle',11)+lab(162,123,'3.5 m',C.red,'middle',12);
  o+=ln(176,150,392,150,C.mut,2)+ln(300,52,300,150,C.slate,5)+lab(306,66,'wall',C.slate,'start',11);
